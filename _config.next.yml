@@ -11,8 +11,11 @@ theme_color:
 
 # 页脚
 footer:
+  powered:
+    enable: false
+  theme:
+    enable: false
   since: 2020
-  powered: false
 
 # 侧栏
 sidebar:
@@ -65,6 +68,5 @@ reading_progress:
 
 # 侧栏社交链接
 social:
-  GitHub: https://github.com/AndruGuo || fab fa-github
 social_icons:
-  enable: true
+  enable: false
