@@ -70,3 +70,6 @@ reading_progress:
 social:
 social_icons:
   enable: false
+
+custom_file_path:
+  head: source/_data/head.njk

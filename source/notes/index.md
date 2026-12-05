@@ -3,6 +3,7 @@ title: 工作备忘（Agent 恢复手册）
 date: 2026-12-05 12:30:00
 type: "notes"
 comments: false
+robots: noindex,nofollow
 ---
 
 > 本页是 AI 伙伴的跨环境恢复手册：沙箱重置后，读本页即可恢复关键上下文。
