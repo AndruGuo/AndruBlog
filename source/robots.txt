@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://blog.andru.de5.net/sitemap.xml
+Sitemap: https://andru.work/sitemap.xml
