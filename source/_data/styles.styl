@@ -1,0 +1,51 @@
+// NexT Muse 小美化（纯 CSS 层，不动功能）
+
+// 文章内标题：左侧渐变色条
+.post-body {
+  h2, h3, h4 {
+    border-left: 4px solid #4f7cff;
+    padding-left: 12px;
+    line-height: 1.4;
+  }
+  h2 {
+    border-bottom: 1px solid rgba(79, 124, 255, 0.25);
+    padding-bottom: 8px;
+  }
+}
+
+// 链接颜色与悬浮
+.post-body a {
+  color: #2563eb;
+  &:hover { color: #1d4ed8; }
+}
+
+// 引用块美化
+.post-body blockquote {
+  background: rgba(79, 124, 255, 0.06);
+  border-left: 4px solid #4f7cff;
+  border-radius: 6px;
+  padding: 12px 16px;
+  color: #445;
+}
+
+// 文章标题下加淡渐变分隔
+.posts-expand .post-title {
+  border-bottom: 2px solid rgba(79, 124, 255, 0.15);
+  padding-bottom: 12px;
+}
+
+// 页头品牌区淡蓝渐变背景
+.header-inner {
+  background: linear-gradient(135deg, #f5f8ff 0%, #eef2fb 100%);
+  border-radius: 8px;
+}
+
+// 代码块圆角
+.highlight, pre {
+  border-radius: 8px;
+}
+
+// 图片圆角阴影
+.post-body img {
+  border-radius: 8px;
+}
