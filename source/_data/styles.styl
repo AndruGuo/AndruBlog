@@ -98,3 +98,13 @@ html .post-toc a:hover, html .site-state-item a:hover
   left auto !important
   right 14px !important
   bottom 90px !important
+
+// 返回顶部：与目录按钮同高，顶部隐藏、滑动后出现
+.back-to-top
+  bottom 61px !important
+  opacity 0 !important
+  visibility hidden !important
+  transition opacity .3s, visibility .3s !important
+.back-to-top.back-to-top-on
+  opacity .8 !important
+  visibility visible !important
