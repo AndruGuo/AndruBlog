@@ -33,11 +33,11 @@
   border-radius: 8px;
 }
 
-// 顶部留白减半
-.header { padding-top: 20px !important; }
+// 顶部留白（微调：稍留呼吸感）
+.header { padding-top: 32px !important; }
 .post-block { padding-top: 35px !important; }
 @media (max-width: 767px) {
-  .header { padding-top: 10px !important; }
+  .header { padding-top: 16px !important; }
   .post-block { padding-top: 18px !important; }
 }
 
@@ -100,11 +100,15 @@ html .post-toc a:hover, html .site-state-item a:hover
   color #fff
   text-decoration none
 
-// 返回顶部按钮移到右侧（和目录入口同侧）
+// 返回顶部：与目录按钮同尺寸同高（26x26, padding 5px, bottom 同值）
 .back-to-top, .back2top
   left auto !important
   right 0 !important
-  padding 10px 8px !important
+  width 26px !important
+  height 26px !important
+  padding 5px !important
+  font-size 12px !important
+  line-height 26px !important
   bottom 90px !important
 
 // 返回顶部：与目录按钮同高，顶部隐藏、滑动后出现
