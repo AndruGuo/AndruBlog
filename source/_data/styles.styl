@@ -66,3 +66,17 @@ html.use-dark
     color #fff
   .site-state-item a, .site-state-item .site-state-item-count, .site-state-item .site-state-item-name
     color #fff
+
+// 补强：深色模式侧栏目录/站点概况全量白字
+html.use-dark
+  .post-toc .toc-link, .post-toc .toc-text, .post-toc .toc-number, .sidebar-nav-toc a
+    color #fff
+  .site-state-item a, .site-state-item span, .site-state-item .site-state-item-count, .site-state-item .site-state-item-name
+    color #fff
+  .sidebar .sidebar-panel, .post-toc-wrap
+    color #fff
+@media (prefers-color-scheme: dark)
+  .post-toc .toc-link, .post-toc .toc-text, .post-toc .toc-number, .sidebar-nav-toc a
+    color #fff
+  .site-state-item a, .site-state-item span
+    color #fff
