@@ -64,7 +64,7 @@ mediumzoom: true
 
 # 阅读进度条
 reading_progress:
-  enable: true
+  enable: false
 
 # 侧栏社交链接
 social:

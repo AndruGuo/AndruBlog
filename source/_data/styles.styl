@@ -54,3 +54,15 @@
     color: #fff !important;
   }
 }
+
+// 深色模式下侧栏目录与站点概况文字改白（20261206 用户反馈）
+html.use-dark
+  .sidebar-toc .toc-item, .sidebar-toc a, .post-toc a
+    color #fff
+  .site-state-item a, .site-state-item .site-state-item-count, .site-state-item .site-state-item-name
+    color #fff
+@media (prefers-color-scheme: dark)
+  .sidebar-toc .toc-item, .sidebar-toc a, .post-toc a
+    color #fff
+  .site-state-item a, .site-state-item .site-state-item-count, .site-state-item .site-state-item-name
+    color #fff
