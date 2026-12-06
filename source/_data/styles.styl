@@ -91,12 +91,9 @@ html.use-dark
 // Muse 侧栏恒为深色底，目录文字一律白字（不分深浅模式）
 .post-toc .toc-link, .post-toc .toc-text, .post-toc .toc-number, .sidebar-nav-toc a, .post-toc a
   color #fff
-.post-toc .toc-link:hover, .post-toc .toc-link.active, .post-toc .toc-link.active .toc-text
-  color #fff
-  font-weight 700
 
-// 目录/站点概况选中态不再用链接蓝
-html .post-toc a:hover, html .site-state-item a:hover
+// 目录选中态恢复主题原色（浅蓝高亮），站点概况链接 hover 仍压蓝
+html .site-state-item a:hover
   color #fff
   text-decoration none
 
@@ -127,20 +124,7 @@ html .post-toc a:hover, html .site-state-item a:hover
   opacity .8 !important
   visibility visible !important
 
-// 彻底压掉主题 toc active/hover 的浅蓝 #87daff（BLOG-T1）
-html .post-toc .toc-link, html .post-toc .toc-link:hover, html .post-toc .toc-link.active,
-html .post-toc .toc-link.active .toc-text, html .post-toc .toc-text, html .post-toc .toc-number,
-html .post-toc a:hover, html .post-toc .toc-link.active:hover .toc-text
+// 目录正文保持白字（深底侧栏），但选中态高亮恢复主题原色
+html .post-toc .toc-text, html .post-toc .toc-number
   color #ffffff !important
-  text-decoration none !important
 
-// BLOG-T1 复测修正：选中态 class 在 li 上（li.nav-item.active.active-current），a 是 nav-link，
-// 主题规则是 .post-toc .nav .active > a —— 之前写的 .toc-link 选择器在 DOM 里不存在，改为直接命中
-html .post-toc .nav .active > a,
-html .post-toc .nav .active-current > a,
-html .post-toc .nav .active-current > a:hover,
-html .post-toc .nav .active .toc-text,
-html .post-toc .nav .active-current .toc-text
-  color #ffffff !important
-  font-weight 700 !important
-  text-decoration none !important
