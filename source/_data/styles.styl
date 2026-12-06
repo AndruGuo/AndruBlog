@@ -115,3 +115,14 @@ html .post-toc .toc-link.active .toc-text, html .post-toc .toc-text, html .post-
 html .post-toc a:hover, html .post-toc .toc-link.active:hover .toc-text
   color #ffffff !important
   text-decoration none !important
+
+// BLOG-T1 复测修正：选中态 class 在 li 上（li.nav-item.active.active-current），a 是 nav-link，
+// 主题规则是 .post-toc .nav .active > a —— 之前写的 .toc-link 选择器在 DOM 里不存在，改为直接命中
+html .post-toc .nav .active > a,
+html .post-toc .nav .active-current > a,
+html .post-toc .nav .active-current > a:hover,
+html .post-toc .nav .active .toc-text,
+html .post-toc .nav .active-current .toc-text
+  color #ffffff !important
+  font-weight 700 !important
+  text-decoration none !important
