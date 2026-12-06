@@ -85,4 +85,10 @@ html.use-dark
 .post-toc .toc-link, .post-toc .toc-text, .post-toc .toc-number, .sidebar-nav-toc a, .post-toc a
   color #fff
 .post-toc .toc-link:hover, .post-toc .toc-link.active, .post-toc .toc-link.active .toc-text
-  color #87daff
+  color #fff
+  font-weight 700
+
+// 目录/站点概况选中态不再用链接蓝
+html .post-toc a:hover, html .site-state-item a:hover
+  color #fff
+  text-decoration none
