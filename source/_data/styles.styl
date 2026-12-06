@@ -108,3 +108,10 @@ html .post-toc a:hover, html .site-state-item a:hover
 .back-to-top.back-to-top-on
   opacity .8 !important
   visibility visible !important
+
+// 彻底压掉主题 toc active/hover 的浅蓝 #87daff（BLOG-T1）
+html .post-toc .toc-link, html .post-toc .toc-link:hover, html .post-toc .toc-link.active,
+html .post-toc .toc-link.active .toc-text, html .post-toc .toc-text, html .post-toc .toc-number,
+html .post-toc a:hover, html .post-toc .toc-link.active:hover .toc-text
+  color #ffffff !important
+  text-decoration none !important
