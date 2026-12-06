@@ -1,1 +1,11 @@
 {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% endif %}
+<script>
+(function(){
+  function b2t(){
+    var b=document.querySelector('.back-to-top');
+    if(b) b.classList.toggle('back-to-top-on', (window.scrollY||document.documentElement.scrollTop)>150);
+  }
+  window.addEventListener('scroll', function(){ requestAnimationFrame(b2t); }, {passive:true});
+  window.addEventListener('DOMContentLoaded', b2t);
+})();
+</script>
