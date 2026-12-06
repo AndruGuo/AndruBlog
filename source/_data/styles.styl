@@ -100,19 +100,22 @@ html .post-toc a:hover, html .site-state-item a:hover
   color #fff
   text-decoration none
 
-// 返回顶部：与目录按钮同尺寸同高（26x26 含内边距）
+// 返回顶部：与目录按钮同尺寸同位置（边距 30px 同目录左侧），只留箭头不显数字
 .back-to-top, .back2top
   left auto !important
-  right 0 !important
+  right 30px !important
   width 26px !important
   height 26px !important
   padding 0 !important
   box-sizing border-box !important
+  text-align center !important
   bottom 90px !important
 .back-to-top .fa, .back-to-top span
   font-size 14px !important
   line-height 26px !important
   display block !important
+.back-to-top > span
+  display none !important
 
 // 返回顶部：与目录按钮同高，顶部隐藏、滑动后出现
 .back-to-top
