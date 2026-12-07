@@ -74,4 +74,4 @@ social_icons:
 custom_file_path:
   style: source/_data/styles.styl
   head: source/_data/head.njk
-  body_end: source/_data/body-end.njk
+  bodyEnd: source/_data/body-end.njk
