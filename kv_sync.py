@@ -41,22 +41,33 @@ def main():
         old = json.load(open(MANIFEST))
     new_manifest = dict(old)  # 成功即记账的清单
     new, uploaded, deleted, failed = {}, 0, 0, 0
+    # 收集全部文件并排序：索引页/导航页优先（额度紧张时保证统计与导航先正确）
+    flist = []
     for dp, _, fns in os.walk(root):
         for fn in fns:
-            p = os.path.join(dp, fn)
-            rel = os.path.relpath(p, root).replace(os.sep, '/')
-            key = 'blog/' + urllib.parse.quote(rel)
-            data = open(p, 'rb').read()
-            md5 = hashlib.md5(data).hexdigest()
-            new[rel] = md5
-            if old.get(rel) == md5:
-                continue  # 未变化，跳过（省写入）
-            ct = MIME.get(os.path.splitext(fn)[1].lower(), 'application/octet-stream')
-            if kv_put(key, data, ct):
-                uploaded += 1; print('UP', rel)
-                new_manifest[rel] = md5  # 成功即记账，避免下次重复上传
-            else:
-                failed += 1; print('FAIL', rel)
+            flist.append(os.path.join(dp, fn))
+    def _pri(p):
+        rel = os.path.relpath(p, root)
+        if rel == 'index.html': return 0
+        if rel.endswith('index.html') and rel.count('/') <= 2: return 1  # 分类/归档/标签页
+        if rel.endswith(('sitemap.xml', 'search.xml', 'css/main.css')): return 2
+        return 3  # 文章页与图片
+    flist.sort(key=_pri)
+    for p in flist:
+        fn = os.path.basename(p)
+        rel = os.path.relpath(p, root).replace(os.sep, '/')
+        key = 'blog/' + urllib.parse.quote(rel)
+        data = open(p, 'rb').read()
+        md5 = hashlib.md5(data).hexdigest()
+        new[rel] = md5
+        if old.get(rel) == md5:
+            continue  # 未变化，跳过（省写入）
+        ct = MIME.get(os.path.splitext(fn)[1].lower(), 'application/octet-stream')
+        if kv_put(key, data, ct):
+            uploaded += 1; print('UP', rel)
+            new_manifest[rel] = md5  # 成功即记账，避免下次重复上传
+        else:
+            failed += 1; print('FAIL', rel)
     # 删除远端已不存在的文件（也消耗写入额度，同样只删真消失的）
     for rel in list(old.keys()):
         if rel not in new:
