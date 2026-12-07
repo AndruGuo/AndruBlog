@@ -5,11 +5,18 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img 2-entry-points-ignored-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/2-entry-points-ignored/
 
 - 引子
 
+{% asset_img 2-entry-points-ignored-fig01.webp %}
+
 - 要点一：开仓前先计算盈亏比，不合适就不做
+
+{% asset_img 2-entry-points-ignored-fig02.webp %}
 
 - 为什么顺序这么重要？
 
@@ -20,6 +27,8 @@ categories: 交易
 - 什么情况下盈亏比会自然变差？
 
 - 要点二：考虑流动性和时间
+
+{% asset_img 2-entry-points-ignored-fig03.webp %}
 
 - 什么是流动性，为什么它影响交易风险？
 
@@ -244,3 +253,4 @@ categories: 交易
 - 为什么你止损做得对止盈却总做错
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

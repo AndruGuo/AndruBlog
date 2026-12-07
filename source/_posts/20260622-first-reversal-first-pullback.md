@@ -5,13 +5,22 @@ tags: [交易, 止损, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img first-reversal-first-pullback-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/first-reversal-first-pullback/
 
 - 先把两个词说清楚：1Rev 和 1PB 到底指什么
 
+{% asset_img first-reversal-first-pullback-fig01.webp %}
+
 - 为什么说这两类是”开盘后最重要的”机会
 
+{% asset_img first-reversal-first-pullback-fig02.webp %}
+
 - 高质量的第一次反转（1Rev）长什么样
+
+{% asset_img first-reversal-first-pullback-fig03.webp %}
 
 - 特征一：背景支持反转，而不是支持延续
 
@@ -21,6 +30,8 @@ categories: 交易
 
 - 高质量的第一次回调（1PB）长什么样
 
+{% asset_img first-reversal-first-pullback-fig04.webp %}
+
 - 标准一：回调的幅度合理、结构完整
 
 - 标准二：信号棒的质量要好
@@ -28,6 +39,8 @@ categories: 交易
 - 标准三：它得是新方向的第一个像样的 HL 或 LH
 
 - 实战执行：入场、止损、出场怎么做
+
+{% asset_img first-reversal-first-pullback-fig05.webp %}
 
 - 入场：突破信号棒的高点或低点
 
@@ -37,6 +50,8 @@ categories: 交易
 
 - 最关键的抉择：今天该抢 1Rev，还是该等 1PB
 
+{% asset_img first-reversal-first-pullback-fig06.webp %}
+
 - 什么时候做 1Rev（第一次反转）
 
 - 什么时候等 1PB（第一次回调）
@@ -44,6 +59,8 @@ categories: 交易
 - 一个给初学者的核心建议
 
 - 把 1Rev 和 1PB 串成一套开盘打法
+
+{% asset_img first-reversal-first-pullback-fig07.webp %}
 
 - 写在最后
 
@@ -232,3 +249,4 @@ categories: 交易
 记住那句最朴素的话：少一点抢最早，多一点等清楚。 真正拉开日内交易者差距的，往往不是谁抓住了那个最刁钻的反转点，而是谁能在大多数看不清的日子里管住手、等到那个清清楚楚的第一次回调。前者是天赋，后者是纪律，而交易这条路上，纪律走得远。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。市场有风险，交易需谨慎。文中涉及的方法和点位均为教学示意，请结合自身实际情况独立决策。
+

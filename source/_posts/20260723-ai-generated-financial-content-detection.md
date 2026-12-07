@@ -5,25 +5,40 @@ tags: [交易, 投资]
 categories: 交易
 ---
 
+{% asset_img ai-generated-financial-content-detection-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ai-generated-financial-content-detection/
 
 - 引子：为什么这些文章读起来都一个味
 
+{% asset_img ai-generated-financial-content-detection-fig01.webp %}
+
 - 表层信号一：结构过度工整，像批量生产的模板
 
+{% asset_img ai-generated-financial-content-detection-fig02.webp %}
+
 - 表层信号二：正确的废话，怎么解释都对
+
+{% asset_img ai-generated-financial-content-detection-fig03.webp %}
 
 - 表层信号三：查无实据的引用，说不清是谁说的
 
 - 更本质的问题：它没有实时行情，也没有持续跟踪能力
 
+{% asset_img ai-generated-financial-content-detection-fig04.webp %}
+
 - 更本质的问题：AI不会为它给出的建议承担任何后果
 
 - 判断框架：面对任何一篇看起来很专业的内容，问自己三个问题
 
+{% asset_img ai-generated-financial-content-detection-fig05.webp %}
+
 - 反过来看：AI在财经内容里到底能不能用
 
 - 自检清单：读一篇财经分析前，先过一遍这几条
+
+{% asset_img ai-generated-financial-content-detection-fig06.webp %}
 
 - 写在最后
 
@@ -148,3 +163,4 @@ AI生成财经内容的识别技巧，说到底不是什么高深的方法，无
 专业感是语言层面的东西，可信度是责任和验证层面的东西。这两者从来不是一回事，混为一谈，才是大多数人容易被带偏的地方。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

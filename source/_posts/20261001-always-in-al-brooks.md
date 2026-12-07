@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img always-in-al-brooks-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/always-in-al-brooks/
 
 - Brooks 原书怎么定义
@@ -14,6 +17,8 @@ categories: 交易
 - Always In 是什么，不是什么
 
 - 方向什么时候翻：先核对这 4 件事
+
+{% asset_img always-in-al-brooks-fig01.webp %}
 
 - 反例：只有一根大阳线时，不算翻转
 
@@ -72,6 +77,8 @@ If you have to be in the market at all times, either long or short, this is what
 ## 方向什么时候翻：先核对这 4 件事
 
 Brooks 讲方向转换，多半落在一次够分量的突破上，很少落在一根孤零零的反转K线上。把他反复强调的特征归纳一下，翻转前可以核对四件事：
+
+{% asset_img always-in-al-brooks-fig02.webp %}
 
 - 连续的大实体趋势K线。 一根大阳线可能只是空头平仓，两三根同向大实体接连出现、每根都收在高点附近、中间没有反向大K线，才说明有新的买方在持续进场。
 
@@ -180,14 +187,21 @@ Always In 只是一个问题，可它把读图的顺序定了下来：先问哪�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img barbed-wire-pattern-thumb.webp %}
+
 铁丝网形态
 
 三根以上大部分重叠、至少含一根十字星、整体很窄。这不是蓄力，是没有共识，所以在这里进场无论哪个方向都会被反复扫。和盘整最直接的区分：你能不能画出清晰的上下边界。
+
+{% asset_img bar-counting-variants-in-practice-thumb.webp %}
 
 数K线的变体与实战判断
 
 标准高2、更深的高2、数到高4。数字越大质量越差，高1到高2是质量提升，高3高4则说明买方一直走不出去。数到高4基本可以判定已经进入交易区间。
 
+{% asset_img channel-is-a-sloped-range-thumb.webp %}
+
 通道就是倾斜的交易区间
 
 上升通道里同样有人在上轨卖出、下轨买入，结构和水平区间完全一样，只是整体在移动。把通道理解成倾斜的区间，就知道上轨附近该减仓而不是加仓。
+

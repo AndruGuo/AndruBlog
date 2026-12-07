@@ -5,6 +5,9 @@ tags: [交易, 美股, 黄金, 交易心理]
 categories: 交易
 ---
 
+{% asset_img causality-bias-trading-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/causality-bias-trading-trap/
 
 - 引子
@@ -260,3 +263,4 @@ categories: 交易
 - 分析思维vs交易思维：为什么你分析对了还亏钱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

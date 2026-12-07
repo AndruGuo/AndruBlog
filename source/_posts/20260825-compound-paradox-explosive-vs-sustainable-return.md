@@ -5,21 +5,38 @@ tags: [交易, 新手入门, 投资]
 categories: 交易
 ---
 
+{% asset_img compound-paradox-explosive-vs-sustainable-return-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/compound-paradox-explosive-vs-sustainable-return/
 
 - 引子
 
+{% asset_img compound-paradox-explosive-vs-sustainable-return-fig01.webp %}
+
 - 1 先算一道题：每天赚1%，一年之后会怎样
+
+{% asset_img compound-paradox-explosive-vs-sustainable-return-fig02.webp %}
 
 - 2 换个周期算：每年稳定翻倍，会发生什么
 
+{% asset_img compound-paradox-explosive-vs-sustainable-return-fig03.webp %}
+
 - 3 为什么”暴利”和”持续”天然互斥
+
+{% asset_img compound-paradox-explosive-vs-sustainable-return-fig04.webp %}
 
 - 4 收益率本身就不稳定，复利这个词严格来说都不该被套用
 
+{% asset_img compound-paradox-explosive-vs-sustainable-return-fig05.webp %}
+
 - 5 一个常见的真实场景：短期暴利之后，为什么反而更容易亏光
 
+{% asset_img compound-paradox-explosive-vs-sustainable-return-fig07.webp %}
+
 - 6 接受二选一之后，该怎么设定自己的收益预期
+
+{% asset_img compound-paradox-explosive-vs-sustainable-return-fig06.webp %}
 
 - 写在最后
 
@@ -96,3 +113,4 @@ categories: 交易
 如果你也想认真校准一下自己对收益的真实预期，先诚实记录下自己过去每一笔交易的真实结果，比继续相信下一次能靠复利实现暴富，要靠谱得多。把每一笔盈亏、每一次仓位调整都如实记下来，用不了太久，你就能看清楚自己真实的长期收益率区间到底落在哪里，而不是继续活在一个被复利公式反向证伪的幻想里。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

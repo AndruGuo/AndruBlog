@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 突破]
 categories: 交易
 ---
 
+{% asset_img false-breakout-two-conditions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/false-breakout-two-conditions/
 
 - 一、假突破的两大特征
@@ -37,6 +40,8 @@ categories: 交易
 
 今天这篇文章，我要教你两个最核心的过滤条件。掌握了这两个条件，你至少能过滤掉70%以上的假突破。
 
+{% asset_img false-breakout-two-conditions-fig01.webp %}
+
 ## 一、假突破的两大特征
 
 先说结论。大部分假突破都有两个共同特征：
@@ -63,6 +68,8 @@ categories: 交易
 
 那怎么判断调整够不够充分？核心看一个东西：调整的时间和幅度，相对于之前那段趋势运行，是否”匹配”。
 
+{% asset_img false-breakout-two-conditions-fig02.webp %}
+
 举个例子：
 
 前面有一段持续了三周的下跌，跌了500点。然后价格开始回调，回调了两天，涨了50点。这时候价格又开始往下跌，破了前低。
@@ -82,6 +89,8 @@ categories: 交易
 请注意，这不是一个精确的数学公式，而是一种视觉感知的训练。你不需要拿尺子量”调整时间必须是趋势时间的60%以上”，你只需要看一眼，觉得”这个调整太短了""这个回调太浅了”，就够了。
 
 这种感觉在看过几百张图表之后，会变成本能。
+
+{% asset_img false-breakout-two-conditions-fig03.webp %}
 
 ## 三、第二道灯：突破的动能
 
@@ -107,6 +116,8 @@ categories: 交易
 
 真正的突破是”踹门而入”，不是”扒门缝偷看”。如果价格在破位的时候表现得犹豫、拖沓、没有力气，那市场在告诉你：这一方没有足够的力量推动行情延续。
 
+{% asset_img false-breakout-two-conditions-fig04.webp %}
+
 ## 四、两个条件的组合判断
 
 实战中，这两个条件要组合起来用。
@@ -126,6 +137,8 @@ categories: 交易
 最差情况：调整不充分 + 动能不足
 
 两道灯都是红灯。这种突破大概率是假的，连看都不用多看。
+
+{% asset_img false-breakout-two-conditions-fig05.webp %}
 
 ## 五、“事后诸葛亮”的反驳
 
@@ -148,6 +161,8 @@ categories: 交易
 会。突破交易本身就带有一定的”追”的成分。但”有条件的追”和”无条件的追”完全不同。你不是看到任何突破都追，你只追那些调整充分且动能强劲的突破。这样的突破即使你在破位K线收盘价入场，后面大概率还有足够的空间可以让你设置止损并获得合理的盈亏比。
 
 不是所有突破都值得追。你只需要追那些两道灯都是绿灯的突破，调整充分，动能强劲。其他的，放过就好。
+
+{% asset_img false-breakout-two-conditions-fig06.webp %}
 
 ## 六、这种判断能力是怎么练出来的
 
@@ -172,6 +187,8 @@ categories: 交易
 持续做三到六个月，你的识别能力会发生质的飞跃。
 
 不要小看”看一眼就知道”这种能力。它不是天赋，它是训练量的结果。
+
+{% asset_img false-breakout-two-conditions-fig07.webp %}
 
 ## 七、为什么你以前总被假突破骗
 
@@ -217,10 +234,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-ways-to-trail-a-stop-thumb.webp %}
+
 移动止损的三种跟法
 
 按结构跟最贴、按 ATR 跟居中、按均线跟最宽松。它一定会让你在最高点之下出场，这是设计如此不是缺陷。接受这一点，就不会因为回吐而去改规则。
 
+{% asset_img wedge-entries-and-stops-thumb.webp %}
+
 楔形的两种入场与三种止损
 
 通道线挂单盈亏比好但胜率低，突破后回调进场反过来。两种没有优劣，选一种坚持用，最怕在两者之间反复切换。止损宽窄的跷跷板动不了，取决于你的系统靠什么赚钱。
+

@@ -5,6 +5,9 @@ tags: [交易, 交易心理, 投资]
 categories: 交易
 ---
 
+{% asset_img compound-interest-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/compound-interest-trading/
 
 - 一、复利的本质
@@ -14,6 +17,8 @@ categories: 交易
 - 复利曲线的形状
 
 - 二、复利的 5 个核心公式
+
+{% asset_img compound-interest-trading-fig01.webp %}
 
 - 公式 1：复利终值
 
@@ -418,3 +423,4 @@ categories: 交易
 - 复利的数学（本篇）
 
 把这 3 篇连起来，你拥有了完整的”长期主义投资知识库”。
+

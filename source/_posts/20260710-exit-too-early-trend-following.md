@@ -5,21 +5,36 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img exit-too-early-trend-following-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/exit-too-early-trend-following/
 
 - 引子：那根被你卖飞的大阳线
 
+{% asset_img exit-too-early-trend-following-fig01.webp %}
+
 - 胜率不足三成，是趋势跟踪的正常状态
+
+{% asset_img exit-too-early-trend-following-fig02.webp %}
 
 - 低胜率乘以高盈亏比，才是这套系统真正的账本
 
+{% asset_img exit-too-early-trend-following-fig03.webp %}
+
 - 过早止盈，砍断的是整套系统赖以生存的那条腿
+
+{% asset_img exit-too-early-trend-following-fig04.webp %}
 
 - 一百笔交易的对比：两个胜率完全相同的交易员
 
 - 为什么我们的大脑天生倾向于落袋为安
 
+{% asset_img exit-too-early-trend-following-fig05.webp %}
+
 - 怎么才能让利润真正奔跑：三个可执行的方法
+
+{% asset_img exit-too-early-trend-following-fig06.webp %}
 
 - 方法一：用移动止损代替固定止盈
 
@@ -160,3 +175,4 @@ categories: 交易
 真正想清楚这套账该怎么算的人，不会再纠结于要不要追求更高的胜率，也不会再因为一次浮盈回撤就慌着离场。他们的注意力会转移到一件更重要的事情上：怎么设计出一套能在关键时刻替自己按住手的规则，然后不折不扣地执行下去。这才是趋势跟踪这门手艺真正难的地方，也是它真正值钱的地方。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

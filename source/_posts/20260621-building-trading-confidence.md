@@ -5,19 +5,34 @@ tags: [交易, 均线, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img building-trading-confidence-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/building-trading-confidence/
 
 - 引子：你不是胆子小，你是手里没有证据
 
+{% asset_img building-trading-confidence-fig01.webp %}
+
 - 交易不自信的四种典型表现：你中了几个
+
+{% asset_img building-trading-confidence-fig02.webp %}
 
 - 为什么喊口号建立不了交易信心
 
+{% asset_img building-trading-confidence-fig03.webp %}
+
 - 信心的第一块基石：你得知道系统长期是赚钱的
+
+{% asset_img building-trading-confidence-fig04.webp %}
 
 - 信心的第二块基石：你得有证据证明自己守得住规矩
 
+{% asset_img building-trading-confidence-fig05.webp %}
+
 - 怎么用数据一步步把信心垒起来
+
+{% asset_img building-trading-confidence-fig06.webp %}
 
 - 写在最后
 
@@ -174,3 +189,4 @@ categories: 交易
 光靠自己盯，你盯不住，这不怪你，是机制的问题。把记录、打分、整理案例这些累人的活交给工具，你只需要专注做对那个动作，让证据替你建立信心。
 
 免责声明：本文为交易教育与复盘方法分享，所有内容仅用于交易心理与纪律训练的学习交流，不构成任何投资建议，也不推荐任何具体标的或操作。市场有风险，交易需谨慎，请根据自身风险承受能力独立决策，盈亏自负。
+

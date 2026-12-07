@@ -5,17 +5,28 @@ tags: [交易, 均线, 成交量]
 categories: 交易
 ---
 
+{% asset_img a-share-intraday-chart-how-to-read-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/a-share-intraday-chart-how-to-read/
 
 - 均价线是什么，怎么算
 
 - 白线一直在黄线上方：低开高走的一天
 
+{% asset_img a-share-intraday-chart-how-to-read-fig01.webp %}
+
 - 冲高后跌破均价线：追高的人在亏
+
+{% asset_img a-share-intraday-chart-how-to-read-fig02.webp %}
 
 - 分时量怎么看：量堆在哪个时段
 
+{% asset_img a-share-intraday-chart-how-to-read-fig04.webp %}
+
 - 尾盘拉升怎么看：拆成两段
+
+{% asset_img a-share-intraday-chart-how-to-read-fig03.webp %}
 
 - 照着看的顺序
 
@@ -113,6 +124,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img auction-reject-break-accept-thumb.webp %}
+
 拍卖三行为：拒绝、突破、接受
 
 价格出到价值区外面只有三种结局，这三种穷尽了所有可能。分辨它们的第一判据是时间：在外面待了几根 K 线。一两根就回来是拒绝，待住并推进是突破，待住不推进是接受。
+

@@ -5,25 +5,46 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img 4-trading-strategies-matrix-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/4-trading-strategies-matrix/
 
 - 引子
 
+{% asset_img 4-trading-strategies-matrix-fig01.webp %}
+
 - 两个维度：方向与波动
+
+{% asset_img 4-trading-strategies-matrix-fig02.webp %}
 
 - 第一象限：有趋势 + 高波动，趋势跟踪
 
+{% asset_img 4-trading-strategies-matrix-fig03.webp %}
+
 - 第二象限：有趋势 + 低波动，等待与观察
+
+{% asset_img 4-trading-strategies-matrix-fig04.webp %}
 
 - 第三象限：无趋势 + 高波动，突破交易
 
+{% asset_img 4-trading-strategies-matrix-fig05.webp %}
+
 - 第四象限：无趋势 + 低波动，区间交易或暂时离场
+
+{% asset_img 4-trading-strategies-matrix-fig06.webp %}
 
 - 如何判断当前市场处于哪个象限
 
+{% asset_img 4-trading-strategies-matrix-fig07.webp %}
+
 - 为什么大多数散户一直用同一种策略
 
+{% asset_img 4-trading-strategies-matrix-fig08.webp %}
+
 - 策略切换的实战执行
+
+{% asset_img 4-trading-strategies-matrix-fig09.webp %}
 
 - 总结
 
@@ -283,14 +304,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img who-places-orders-at-key-levels-thumb.webp %}
+
 谁在关键位挂单
 
 被套的人、踏空的人、止损单、突破单。阻力位上方堆的是买单，支撑位下方堆的是卖单，这就是「突破之后加速」和「跌破之后急跌」的完整解释。
+
+{% asset_img which-way-consolidation-breaks-thumb.webp %}
 
 盘整之后往哪个方向突破
 
 进入盘整前的方向最可靠，其次是边界形状，量能分布只作辅助。但更好的做法是把这三条用来决定仓位，不用来决定方向，两个方向的方案都写好，价格走哪边执行哪个。
 
+{% asset_img wyckoff-four-laws-thumb.webp %}
+
 威科夫四大法则
 
 市场周期、供需、因果、努力与结果。最实用的是因果法则：横盘越长越窄、期间量能越萎缩，突破之后能走的距离越远。这套方法客观，但每一步的使用都需要主观判断，当解释框架比当预测工具更稳定。
+

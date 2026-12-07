@@ -5,17 +5,30 @@ tags: [交易, 止损, 仓位管理, 外汇]
 categories: 交易
 ---
 
+{% asset_img ea-vs-discretionary-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ea-vs-discretionary-trading/
 
 - 引子
 
+{% asset_img ea-vs-discretionary-trading-fig01.webp %}
+
 - EA的真实优势：不是万能，但有几点确实强
+
+{% asset_img ea-vs-discretionary-trading-fig02.webp %}
 
 - EA的真实局限：回测靓丽，实盘惨淡
 
+{% asset_img ea-vs-discretionary-trading-fig03.webp %}
+
 - 主观交易的真实样貌：不是随机拍脑袋
 
+{% asset_img ea-vs-discretionary-trading-fig04.webp %}
+
 - 两者不是对立的：找到你的答案
+
+{% asset_img ea-vs-discretionary-trading-fig05.webp %}
 
 - 总结
 
@@ -182,3 +195,4 @@ EA的本质是一个执行工具，它能很好地做到：按规则执行、不
 - 单一系统还是多系统交易？怎么选
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

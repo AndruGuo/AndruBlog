@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img admit-you-are-not-a-genius-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/admit-you-are-not-a-genius/
 
 - 引子：那种”我发现了圣杯”的感觉
 
+{% asset_img admit-you-are-not-a-genius-fig01.webp %}
+
 - 天才幻觉：运气和实力之间那条被模糊的线
+
+{% asset_img admit-you-are-not-a-genius-fig02.webp %}
 
 - 幻觉如何反噬：从”扩大战果”到”清零重来”
 
+{% asset_img admit-you-are-not-a-genius-fig03.webp %}
+
 - 那次让人清醒的教训：转折点通常长什么样
+
+{% asset_img admit-you-are-not-a-genius-fig04.webp %}
 
 - 从”我能预测市场”到”我在管理概率和风险”
 
+{% asset_img admit-you-are-not-a-genius-fig05.webp %}
+
 - 承认普通人之后：追求可复制，而不是追求惊艳
 
+{% asset_img admit-you-are-not-a-genius-fig06.webp %}
+
 - 反过来看：完成认知转变的交易者身上有什么共同点
+
+{% asset_img admit-you-are-not-a-genius-fig07.webp %}
 
 - 写在最后
 
@@ -166,3 +183,4 @@ categories: 交易
 天才幻觉不是一种性格缺陷，它几乎是每个人接触一个充满不确定性的领域时，大脑自然会产生的一种自我保护机制。承认自己不是天才，不是一件让人沮丧的事，恰恰相反，这是职业化交易者共同走过的一条路。放下”我能预测市场”的执念，换成”我在管理概率和风险”的踏实心态，交易这件事才真正开始变得可持续。稳定盈利从来不需要天才，它只需要一个愿意诚实面对自己、愿意把系统重复一千遍的普通人。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

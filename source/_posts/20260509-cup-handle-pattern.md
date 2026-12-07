@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img cup-handle-pattern-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/cup-handle-pattern/
 
 - 一、什么是杯柄形态
@@ -14,6 +17,8 @@ categories: 交易
 - 形态背后的逻辑
 
 - 二、杯柄形态的 6 个识别标准
+
+{% asset_img cup-handle-pattern-fig01.webp %}
 
 - 标准 1：杯的形状必须是”U 形”
 
@@ -574,3 +579,4 @@ categories: 交易
 - 杯柄形态完全指南（本篇）
 
 把这 4 篇连起来，你拥有了完整的”经典形态实战知识库”。
+

@@ -5,21 +5,38 @@ tags: [交易, 新手入门]
 categories: 交易
 ---
 
+{% asset_img earnings-beat-miss-paradox-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/earnings-beat-miss-paradox/
 
 - 引子：数字明明更好看，账户却更难看
 
+{% asset_img earnings-beat-miss-paradox-fig01.webp %}
+
 - 预期差是什么：决定股价的从来不是好不好，而是比预期强多少
+
+{% asset_img earnings-beat-miss-paradox-fig02.webp %}
 
 - 那把尺子不止一根：公开一致预期之外，还有更激进的「私募数字」
 
+{% asset_img earnings-beat-miss-paradox-fig03.webp %}
+
 - 比这一季数字更重要的，是管理层对下一季说了什么
+
+{% asset_img earnings-beat-miss-paradox-fig04.webp %}
 
 - 市场紧盯的往往不是营收利润，而是几个不起眼的先行指标
 
+{% asset_img earnings-beat-miss-paradox-fig05.webp %}
+
 - 第一反应经常是不完整的：财报后的价格修正还没结束
 
+{% asset_img earnings-beat-miss-paradox-fig06.webp %}
+
 - 写在最后：看财报，要学会去找那把隐藏的尺子
+
+{% asset_img earnings-beat-miss-paradox-fig07.webp %}
 
 一家公司营收利润双双超过分析师预期，公布财报当天股价却大跌两位数百分比。另一家公司业绩明显不及预期，股价反而应声上涨。这不是数据出错，也不是市场疯了，背后是一套很多新手从未认真思考过的定价机制：股价的短期反应，从来不取决于财报数字本身的好坏，而取决于实际结果和市场已经消化进价格里的那个预期之间的差值，也就是「预期差」。今天把这套机制拆开讲清楚。
 
@@ -114,3 +131,4 @@ categories: 交易
 财报交易真正考验的从来不是能不能读懂损益表，而是能不能找到市场心里那把隐藏的尺子。数字本身只是输入项，差值才是答案。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

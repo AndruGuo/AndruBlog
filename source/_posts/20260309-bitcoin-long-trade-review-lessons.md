@@ -5,6 +5,9 @@ tags: [交易, K线, 仓位管理, 比特币]
 categories: 交易
 ---
 
+{% asset_img bitcoin-long-trade-review-lessons-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bitcoin-long-trade-review-lessons/
 
 - 引子
@@ -192,3 +195,4 @@ categories: 交易
 - 仓位管理为什么你总是赚小亏大
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,15 +5,26 @@ tags: [交易, K线, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img count-kline-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/count-kline/
 
 - 一、数K线的唯一目的
 
+{% asset_img count-kline-fig01.webp %}
+
 - 二、什么是”高一”：回调中的第一个警报
+
+{% asset_img count-kline-fig02.webp %}
 
 - 三、什么是”高二”：确认信号 = 进场点
 
+{% asset_img count-kline-fig03.webp %}
+
 - 四、图表上的完整演示
+
+{% asset_img count-kline-fig04.webp %}
 
 - 五、为什么只数到二
 
@@ -125,6 +136,8 @@ categories: 交易
 
 数到二就该行动。数到三就该认错。如果你还在等高五高六，不是市场在骗你，是你在骗自己。
 
+{% asset_img count-kline-fig05.webp %}
+
 ### 认错的具体操作
 
 高三出现后：
@@ -166,6 +179,8 @@ categories: 交易
 视频主要讲了上涨趋势中的”数K线”（数阳线），这里补充下跌版。
 
 在大跌小回的行情中，方法完全对称：
+
+{% asset_img count-kline-fig06.webp %}
 
 低一：回调上涨过程中，第一根看跌K线出现，最低价低于前一根的最低价。警报。
 
@@ -210,3 +225,4 @@ categories: 交易
 评论区聊聊：你之前知道”高一高二”的概念吗？学会了吗？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

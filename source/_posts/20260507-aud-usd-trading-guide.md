@@ -5,6 +5,9 @@ tags: [交易, 黄金, 外汇, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img aud-usd-trading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/aud-usd-trading-guide/
 
 - 一、AUD 的 3 大独特属性
@@ -358,3 +361,4 @@ AUD/USD 是理解全球宏观最好的练习品种。
 - AUD/USD 完全指南：商品货币代表（本篇）
 
 加上之前的 黄金 / 原油 / 外汇 vs 商品，外汇商品系列完整覆盖。
+

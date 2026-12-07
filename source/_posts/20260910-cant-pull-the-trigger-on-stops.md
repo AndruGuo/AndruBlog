@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img cant-pull-the-trigger-on-stops-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/cant-pull-the-trigger-on-stops/
 
 - 一、先做分诊：三个数决定你属于哪一类
@@ -40,6 +43,8 @@ categories: 交易
 三条全部命中，仍然先修方法。原因在下一节，这是最容易搞反的一种情况。
 
 一条都没命中，问题不在止损环节，去查入场频率和单笔仓位，那两个地方更可能是源头。
+
+{% asset_img cant-pull-the-trigger-on-stops-fig01.webp %}
 
 ## 二、为什么三条全中要先修方法
 
@@ -103,6 +108,8 @@ categories: 交易
 
 关于那些已经拖成深套的仓位怎么处理，错过止损点之后该怎么办是专门讲这个的。
 
+{% asset_img cant-pull-the-trigger-on-stops-fig02.webp %}
+
 ## 六、这套分诊的三个失效场景
 
 跳空和流动性缺口造成的止损击穿不属于主观没砍，算进第三个指标会把结论带偏，统计时要先把这类单子剔除。判断标准是：开盘价已经越过止损价，或者盘中根本没有可成交的对手价。
@@ -132,3 +139,4 @@ categories: 交易
 真正需要克服的东西，其实一直是那个「我意志力不够」的自我诊断，它让人停在原地反复自责，而不是去算那三个数。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中的数值标准需结合具体品种和周期调整。交易有风险，入市须谨慎。
+

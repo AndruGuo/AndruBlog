@@ -5,21 +5,36 @@ tags: [交易, 交易心理]
 categories: 交易
 ---
 
+{% asset_img asking-others-opinion-is-seeking-scapegoat-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/asking-others-opinion-is-seeking-scapegoat/
 
 - 引子
 
+{% asset_img asking-others-opinion-is-seeking-scapegoat-fig01.webp %}
+
 - 1 你问的不是问题，是想要一个可以附和的人
+
+{% asset_img asking-others-opinion-is-seeking-scapegoat-fig02.webp %}
 
 - 2 同一个人，赚了是英明神武，亏了是误导责任人
 
+{% asset_img asking-others-opinion-is-seeking-scapegoat-fig03.webp %}
+
 - 3 依赖背后，是”推卸责任”和”走向成熟”的单选题
+
+{% asset_img asking-others-opinion-is-seeking-scapegoat-fig04.webp %}
 
 - 4 依赖不仅存在于”问人”，也存在于”换着看股评”
 
 - 5 破解依赖：把”是否愿意独立负责”作为下单前的最后一道关
 
+{% asset_img asking-others-opinion-is-seeking-scapegoat-fig06.webp %}
+
 - 6 两个交易者的对照：一个在积累经验，一个在积累借口
+
+{% asset_img asking-others-opinion-is-seeking-scapegoat-fig07.webp %}
 
 - 写在最后
 
@@ -100,3 +115,4 @@ categories: 交易
 敢于独立承担一笔交易全部结果的人，才有资格说自己在真正地做交易，而不是在借助别人的判断，为自己的犹豫寻找出口。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

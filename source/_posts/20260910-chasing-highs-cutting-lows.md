@@ -5,6 +5,9 @@ tags: [交易, 止损, 突破, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img chasing-highs-cutting-lows-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/chasing-highs-cutting-lows/
 
 - 一、三个信号一览
@@ -59,6 +62,8 @@ categories: 交易
 
 单笔进场位置高不高是另一个问题，那属于入场时机判据，一进场就反向里的入场分位数说的是那件事，和这里的分布形状不是一回事。
 
+{% asset_img chasing-highs-cutting-lows-fig01.webp %}
+
 ## 四、信号三：看的时候不买，涨起来才买
 
 这一条最能说明问题的性质。
@@ -89,6 +94,8 @@ categories: 交易
 
 **先改第一条。**排序方式改完之后，另外三条会变得容易很多，因为诱因少了一大半。
 
+{% asset_img chasing-highs-cutting-lows-fig02.webp %}
+
 ## 七、三种不算追涨杀跌的情况
 
 **盘前写好的突破买入。**突破价是昨晚写的，今天到价成交，哪怕成交在当日高位，也是执行。分界线永远是「价格有没有事先写下来」。
@@ -112,3 +119,4 @@ categories: 交易
 三个信号里出现两个，先别研究心态，先去改设置。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中阈值需结合个人品种和交易周期调整。交易有风险，入市须谨慎。
+

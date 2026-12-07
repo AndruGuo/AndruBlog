@@ -5,9 +5,14 @@ tags: [交易, K线, 均线, MACD]
 categories: 交易
 ---
 
+{% asset_img 30-second-trend-direction-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/30-second-trend-direction/
 
 - 引子：指标叠满屏幕的困境
+
+{% asset_img 30-second-trend-direction-fig01.webp %}
 
 - 第一步（10秒）：看均线排列
 
@@ -23,6 +28,8 @@ categories: 交易
 
 - 第二步（10秒）：看高低点结构
 
+{% asset_img 30-second-trend-direction-fig04.webp %}
+
 - 上涨趋势的高低点结构
 
 - 下跌趋势的高低点结构
@@ -37,17 +44,25 @@ categories: 交易
 
 - 第三步（10秒）：看K线位置
 
+{% asset_img 30-second-trend-direction-fig06.webp %}
+
 - 这一步的价值
 
 - 三步合一：30秒判断流程
 
+{% asset_img 30-second-trend-direction-fig07.webp %}
+
 - 特殊情况：无趋势（震荡）的识别
+
+{% asset_img 30-second-trend-direction-fig08.webp %}
 
 - 震荡市的4个特征
 
 - 震荡市的正确做法
 
 - 总结：简单系统比复杂系统更容易执行
+
+{% asset_img 30-second-trend-direction-fig10.webp %}
 
 判断趋势方向不需要10个指标叠在屏幕上。MACD、RSI、布林带、KDJ、SAR，你叠得越多越看不清。真正的趋势判断只需要3步、30秒。看完这篇你就会了，而且你会发现：最简单的方法往往最有效。
 
@@ -72,6 +87,8 @@ categories: 交易
 ## 第一步（10秒）：看均线排列
 
 打开你的图表，加上三条均线：20日均线、50日均线、200日均线。
+
+{% asset_img 30-second-trend-direction-fig02.webp %}
 
 只需要看一个东西：三条均线从上到下的排列顺序。
 
@@ -104,6 +121,8 @@ categories: 交易
 - 缠绕 → 没有趋势 → 观望
 
 就这么简单。第一步结束。
+
+{% asset_img 30-second-trend-direction-fig03.webp %}
 
 ### 为什么用这三条均线
 
@@ -152,6 +171,8 @@ categories: 交易
 ### 画线练习方法
 
 如果你刚开始学，可能一下子看不出高低点在哪。一个简单的练习方法：
+
+{% asset_img 30-second-trend-direction-fig05.webp %}
 
 - 打开任意一张日线图
 
@@ -237,6 +258,8 @@ categories: 交易
 
 我的回答通常是：不交易。
 
+{% asset_img 30-second-trend-direction-fig09.webp %}
+
 是的，不交易也是一种交易决策，而且是一种高质量的交易决策。
 
 你会看到很多教程教你”如何在震荡市中做区间交易”，在支撑位做多、在阻力位做空。理论上没问题，实操中极其困难。因为：
@@ -311,6 +334,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img macd-vs-rsi-thumb.webp %}
+
 MACD 和 RSI 怎么选
 
 它们分属趋势类和摆动类，不是竞争关系。真正该问的不是选哪个，是当前行情适合用哪一类。如果只能留一个，留 MACD，它的柱状线信息密度更高。
+

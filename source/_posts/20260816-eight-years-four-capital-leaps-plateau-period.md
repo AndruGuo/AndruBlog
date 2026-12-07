@@ -5,19 +5,34 @@ tags: [交易, 杠杆, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img eight-years-four-capital-leaps-plateau-period-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/eight-years-four-capital-leaps-plateau-period/
 
 - 引子：技术过硬和账户变大，从来不是一回事
 
+{% asset_img eight-years-four-capital-leaps-plateau-period-fig01.webp %}
+
 - 第一次跃迁：几千美金到20多万，靠的是一次真正的想通
+
+{% asset_img eight-years-four-capital-leaps-plateau-period-fig02.webp %}
 
 - 长达六年的瓶颈期：技术在涨，账户不涨
 
+{% asset_img eight-years-four-capital-leaps-plateau-period-fig03.webp %}
+
 - 瓶颈期里到底在等什么：四个容易被忽视的真相
+
+{% asset_img eight-years-four-capital-leaps-plateau-period-fig04.webp %}
 
 - 第二次跃迁：2024年8月，从几千美金再到几百万
 
+{% asset_img eight-years-four-capital-leaps-plateau-period-fig05.webp %}
+
 - 为什么这条曲线的价值不在暴富，而在瓶颈期本身
+
+{% asset_img eight-years-four-capital-leaps-plateau-period-fig06.webp %}
 
 - 写在最后
 
@@ -132,3 +147,4 @@ categories: 交易
 技术过硬和账户变大之间隔着的那几年，才是真正决定一个交易者能不能走远的地方。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

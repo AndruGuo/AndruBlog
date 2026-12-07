@@ -5,21 +5,36 @@ tags: [交易, 止损, 仓位管理, 期货]
 categories: 交易
 ---
 
+{% asset_img admit-you-are-gambling-reduces-risk-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/admit-you-are-gambling-reduces-risk/
 
 - 引子：一个字的选择，藏着完全不同的风险开关
+
+{% asset_img admit-you-are-gambling-reduces-risk-fig01.webp %}
 
 - 「分析」与「赌」：两个词背后是两套心理契约
 
 - 绝对把握是怎么一步步催眠自己的
 
+{% asset_img admit-you-are-gambling-reduces-risk-fig02.webp %}
+
 - 场景对比：同样一笔浮亏，两个人走出完全不同的结局
+
+{% asset_img admit-you-are-gambling-reduces-risk-fig03.webp %}
 
 - 为什么「愿赌服输」反而更能控制风险
 
+{% asset_img admit-you-are-gambling-reduces-risk-fig05.webp %}
+
 - 可执行的自查方法：把「服输」写进开仓前的纪律，而不是等亏损发生了才决定
 
+{% asset_img admit-you-are-gambling-reduces-risk-fig04.webp %}
+
 - 从一个字开始，重塑交易时的自我定位
+
+{% asset_img admit-you-are-gambling-reduces-risk-fig06.webp %}
 
 - 与常见的过度自信讨论有什么不同
 
@@ -106,3 +121,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己有没有「明明在赌却坚信自己在做绝对正确的分析」这个问题，光靠回忆是不够的，需要一份真实的交易数据反馈。
+

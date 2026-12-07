@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 回测, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img ai-quant-scam-signals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ai-quant-scam-signals/
 
 - 六个特征一览
@@ -36,6 +39,8 @@ categories: 交易
 ## 六个特征一览
 
 命中一条要警惕，命中三条以上基本可以结束对话了。
+
+{% asset_img ai-quant-scam-signals-fig01.webp %}
 
 ## 特征一：只给收益曲线，不给逐笔成交记录
 
@@ -111,6 +116,8 @@ categories: 交易
 
 第四，把它的策略描述贴给 AI，让 AI 给证伪清单。 提示词大致是：「以下是某量化策略的公开描述，请列出要判断它是否真实有效，我还需要向对方索取哪些数据，以及这段描述里有哪些自相矛盾或者无法验证的表述。不要评价它好不好。」AI 在挑逻辑漏洞这件事上确实好用，具体写法看怎么用AI分析一只股票。
 
+{% asset_img ai-quant-scam-signals-fig02.webp %}
+
 ## 真做量化的团队通常长什么样
 
 给一个反向参照，避免误伤。
@@ -142,3 +149,4 @@ categories: 交易
 在交钱之前，把这六条逐个核一遍，再做一次小额实测。这两件事加起来花不了一个月，能挡掉绝大部分问题。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

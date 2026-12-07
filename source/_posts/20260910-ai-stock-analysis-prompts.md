@@ -5,6 +5,9 @@ tags: [交易, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img ai-stock-analysis-prompts-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ai-stock-analysis-prompts/
 
 - 所有好用的提示词都有同一个骨架
@@ -38,6 +41,8 @@ categories: 交易
 第三，要求标注出处定位。 让它在每一条结论后面标明来自你给的第几段资料。这样你核对的成本从重读全文降到点对点抽查。
 
 第四，禁止它给买卖建议和目标价。 不是因为它给的一定错，是因为它不知道你的仓位、成本和风险承受度，给出来的建议没有操作含义。这一点在AI选股的边界里展开讲过。
+
+{% asset_img ai-stock-analysis-prompts-fig01.webp %}
 
 ## 提示词一：把原始资料整理成结构化表格
 
@@ -101,6 +106,8 @@ categories: 交易
 
 这三个测试每次换模型都值得重跑一遍，五分钟以内能做完。
 
+{% asset_img ai-stock-analysis-prompts-fig02.webp %}
+
 ## 五条提示词的组合用法
 
 单独用效果一般，串起来才有价值。一个可行的顺序是：
@@ -120,3 +127,4 @@ categories: 交易
 把大模型接进日常交易流程的更多做法，见让AI成为交易副驾。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

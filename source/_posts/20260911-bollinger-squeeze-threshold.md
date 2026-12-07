@@ -5,6 +5,9 @@ tags: [交易, 均线, 突破, 震荡]
 categories: 交易
 ---
 
+{% asset_img bollinger-squeeze-threshold-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bollinger-squeeze-threshold/
 
 - 一、三条判据一次列完
@@ -44,6 +47,8 @@ categories: 交易
 带宽 = （上轨 减 下轨） 除以 中轨 乘以 100
 
 这个公式里的除以中轨很关键，它把带宽变成了百分比，让不同价格水平的股票之间可以比较。直接用上下轨的价差会失真，一只 100 元的股票轨道差 5 元和一只 10 元的股票轨道差 5 元，完全不是一回事。
+
+{% asset_img bollinger-squeeze-threshold-fig01.webp %}
 
 ## 二、10% 分位这个阈值是有出处的
 
@@ -117,6 +122,8 @@ John Bollinger 自己提过一个现象，叫 the head fake：挤压结束之后
 
 日内周期上要把第二条判据的持续时间按周期换算，日线上的 5 个交易日，在 15 分钟周期上大约对应 80 根K线，而不是 5 根。这个换算多数人不做，于是在日内周期上得到了海量假信号。
 
+{% asset_img bollinger-squeeze-threshold-fig02.webp %}
+
 ## 七、参数改了阈值就要重算
 
 以上所有阈值都建立在布林带默认参数（20、2）之上。
@@ -151,6 +158,9 @@ John Bollinger 自己提过一个现象，叫 the head fake：挤压结束之后
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img mean-reversion-midline-setup-thumb.webp %}
+
 中轨回归战法
 
 价格偏离中轨太远会回归，这是均值回归最朴素的逻辑，胜率不错但盈亏比只有 1:1。最大的风险是趋势行情里的沿轨运行，那时候每一次触及上轨做空都是错的。
+

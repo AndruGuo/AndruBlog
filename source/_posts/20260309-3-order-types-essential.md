@@ -5,19 +5,34 @@ tags: [交易, 止损, 突破, 流动性]
 categories: 交易
 ---
 
+{% asset_img 3-order-types-essential-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/3-order-types-essential/
 
 - 引子
 
+{% asset_img 3-order-types-essential-fig01.webp %}
+
 - 市价单：最快，但代价是不确定的价格
+
+{% asset_img 3-order-types-essential-fig02.webp %}
 
 - 限价单：价格确定，但可能等不到
 
+{% asset_img 3-order-types-essential-fig03.webp %}
+
 - 止损单：不是用来止损的工具，是用来保护你的工具
+
+{% asset_img 3-order-types-essential-fig04.webp %}
 
 - 高级用法：订单组合和决策树
 
+{% asset_img 3-order-types-essential-fig05.webp %}
+
 - 总结
+
+{% asset_img 3-order-types-essential-fig06.webp %}
 
 
 
@@ -248,3 +263,4 @@ OCO（One Cancels the Other）是一种组合指令。你同时设两个订单�
 - 盈亏比思维：你评估交易的方式可能全错了
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

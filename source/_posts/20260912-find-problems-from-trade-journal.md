@@ -5,6 +5,9 @@ tags: [交易, 止损, A股, 流动性]
 categories: 交易
 ---
 
+{% asset_img find-problems-from-trade-journal-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/find-problems-from-trade-journal/
 
 - 一、六个切分维度
@@ -67,6 +70,8 @@ categories: 交易
 
 改法是缩小品种池，不是调参数。 把期望为负的那一组从自选里删掉，这一个动作通常能让整体期望提升 0.1R 以上。
 
+{% asset_img find-problems-from-trade-journal-fig01.webp %}
+
 维度四：持仓时长。
 
 按持仓的 K 线根数分三档：短（1 到 3 根）、中（4 到 10 根）、长（10 根以上）。
@@ -111,6 +116,8 @@ categories: 交易
 
 一次只改一个。 同时改两个的结果是 30 笔之后你不知道是哪个动作起了作用。这条规则和周复盘「一次只改一条」是同一条，日周复盘的分工见日复盘和周复盘各回答什么。
 
+{% asset_img find-problems-from-trade-journal-fig02.webp %}
+
 ## 五、和另外两篇的分工
 
 这个话题站内有三篇，分工明确，不要混用。
@@ -145,14 +152,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img build-your-own-pattern-library-thumb.webp %}
+
 建立自己的形态库
 
 每个形态记五项：判据、进场点、止损位、目标算法、失效条件。再配三张截图，其中失败案例最有价值。每季度统计一次，期望值为负的直接删掉，最终留三到五种。
+
+{% asset_img iterating-your-trading-system-thumb.webp %}
 
 交易系统怎么迭代
 
 一套完整的系统有五个组成，多数人只有进场规则那一块。改系统只有三种正当理由，而且一次只改一个变量。真正的迭代是同一套方法不断做减法，不是不断换方法。
 
+{% asset_img managing-a-swing-position-thumb.webp %}
+
 波段持仓每天两分钟
 
 六项检查表：结构、止损位、进场理由、反向信号、时间、总风险。两项不合格减仓，三项不合格出场，而且要在收盘后做，盘中的波动会影响判断。
+

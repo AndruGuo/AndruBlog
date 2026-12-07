@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img 12-candlestick-patterns-cheatsheet-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/12-candlestick-patterns-cheatsheet/
 
 - 第一组：反转看涨形态（下跌末端的 3 个反击信号）
@@ -53,6 +56,8 @@ categories: 交易
 
 这三种形态共同讲的是同一个盘面故事：空方先压低价格，随后卖压耗尽、多方在低位接管收盘价。
 
+{% asset_img 12-candlestick-patterns-cheatsheet-fig01.webp %}
+
 ### 1. 锤子线（Hammer）
 
 - 形态条件：单根 K 线，实体较小（阴阳均可，阳线更强），下影线长度至少达到实体的 2 倍以上，上影线极短或几乎没有。
@@ -85,6 +90,8 @@ categories: 交易
 
 这一组是第一组的完全镜像，重点警惕高位多头力竭。
 
+{% asset_img 12-candlestick-patterns-cheatsheet-fig02.webp %}
+
 ### 4. 上吊线（Hanging Man）
 
 - 形态条件：外观与锤子线完全相同（小实体、长下影至少为实体 2 倍、几乎无上影），差别只在于它出现在连续上涨的高位。
@@ -108,6 +115,8 @@ categories: 交易
 ## 第三组与第四组：趋势中继与多根强组合（6 种进阶结构）
 
 反转形态抓转折，中继与多根强组合用来确认趋势延续或极端情绪切换。
+
+{% asset_img 12-candlestick-patterns-cheatsheet-fig03.webp %}
 
 ### 7. 上升三法（Rising Three Methods）与 8. 下降三法（Falling Three Methods）
 
@@ -139,6 +148,8 @@ categories: 交易
 
 任何单根或双根 K 线形态脱离背景单独使用，优势都非常有限。教科书里常流传「加一个条件胜率就能提到 80%」的说法并不可靠，实盘真正能拉开盈亏差距的，是在下单前逐项过完下面四道过滤，把低质量形态直接剔掉：
 
+{% asset_img 12-candlestick-patterns-cheatsheet-fig04.webp %}
+
 - 先看位置与大势，后看形态：出现在半空中、上下不靠支撑阻力的锤子线和吞没形态直接跳过。先用 30 秒判断当前趋势方向 定大势，只在大周期支撑阻力或箱体边界附近找对应方向的信号（关于箱体下沿假跌破实测可对照 威科夫假跌破四条判据）。
 
 - 用下一根 K 线做确认：除吞没和三根完整组合外，锤子线、上吊线和十字星在当根收盘时都不急于满仓抢跑，等下一根收盘朝预期方向推进再动手。
@@ -164,3 +175,4 @@ categories: 交易
 实体适中、上方距离阻力还有 1:2 以上空间时，收盘进场最干脆，不会踏空强 V 反；如果吞没阳线异常巨大、止损太宽，宁可等回调到该阳线实体中轴附近企稳再接，没给回踩就错过，别为了怕踏空硬扛不合理的盈亏比。
 
 本文只讲方法与机制，不构成任何投资建议。
+

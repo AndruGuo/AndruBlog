@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 止损, 投资]
 categories: 交易
 ---
 
+{% asset_img balance-sheet-recession-zombie-banks-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/balance-sheet-recession-zombie-banks/
 
 - 引子：一场跌了二十年的股灾，为什么迟迟走不出来
 
+{% asset_img balance-sheet-recession-zombie-banks-fig01.webp %}
+
 - 表面故事：一场教科书式的资产泡沫破裂
+
+{% asset_img balance-sheet-recession-zombie-banks-fig02.webp %}
 
 - 银行的选择：明知资不抵债，却选择装作没看见
 
+{% asset_img balance-sheet-recession-zombie-banks-fig03.webp %}
+
 - 僵尸企业机制：贷款没有消失，只是换了个名字继续输血
+
+{% asset_img balance-sheet-recession-zombie-banks-fig04.webp %}
 
 - 资本错配的代价：不是没有钱，是钱去不了该去的地方
 
+{% asset_img balance-sheet-recession-zombie-banks-fig05.webp %}
+
 - 换一个战场：2008年之后，同一个故事又演了一遍
 
+{% asset_img balance-sheet-recession-zombie-banks-fig06.webp %}
+
 - 写在最后：银行拒绝止损的故事，和你不肯止损的账户是同一个故事
+
+{% asset_img balance-sheet-recession-zombie-banks-fig07.webp %}
 
 1989年12月29日，日经225指数在盘中触及历史高位，逼近39000点。此后它一路下跌，中间夹杂几次像模像样的反弹，但每一次反弹都成了新一轮下跌的起点，到2003年触及谷底的时候，指数较高点已经跌去约八成。八成的跌幅足够写进任何一本金融史教材，但真正让日本经济付出代价的，不是这场跌幅本身，而是跌完之后发生的事情：整整一代银行家，选择了闭上眼睛。
 
@@ -132,3 +149,4 @@ categories: 交易
 日经指数用了35年才重新回到1989年的高点。这35年里，真正决定日本经济命运的，从来不是那次跌去八成的暴跌，而是暴跌之后那二十多年里，一整套系统性拒绝承认损失的选择。承认亏损很难，无论是对一家银行，还是对一个交易账户，这一点都没有区别。但历史一次又一次证明，越早承认，代价越小；越晚承认，代价会以复利的方式累积。
 
 以上内容仅代表个人观察与思考，基于公开历史资料整理分析，不构成任何投资建议。交易有风险，入市需谨慎。
+

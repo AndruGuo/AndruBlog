@@ -5,6 +5,9 @@ tags: [交易, 止损, 期货, 美股]
 categories: 交易
 ---
 
+{% asset_img avoid-common-trading-pitfalls-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/avoid-common-trading-pitfalls/
 
 - 引子
@@ -222,3 +225,4 @@ A股有两亿散户，90%长期亏钱。这不是概率问题，这是结构性�
 - 市场最狠的惩罚：错误地赚到钱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

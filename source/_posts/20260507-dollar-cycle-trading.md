@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 图表形态, 黄金]
 categories: 交易
 ---
 
+{% asset_img dollar-cycle-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/dollar-cycle-trading/
 
 - 一、什么是美元周期
@@ -14,6 +17,8 @@ categories: 交易
 - 美元周期的特点
 
 - 二、美元周期的 3 个核心规律
+
+{% asset_img dollar-cycle-trading-fig01.webp %}
 
 - 规律 1：利差驱动美元强弱
 
@@ -428,3 +433,4 @@ Trading View 代码：US10Y。
 - 美元周期与全球资产联动（本篇）
 
 把这 3 篇连起来，你拥有了完整的”宏观交易框架”。
+

@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img financial-tools-mastery-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/financial-tools-mastery-guide/
 
 - 一、金融工具全景：先认清楚武器库里有什么
@@ -272,3 +275,4 @@ ETF：适合绝大多数普通人的核心配置工具
 - [理财、投资、投机、交易：你一直在错配，这很危险]
 
 - [段永平谈投资：普通人到底该怎么做]
+

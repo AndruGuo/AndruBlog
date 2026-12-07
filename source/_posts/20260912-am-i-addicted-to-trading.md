@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 交易纪律, 突破]
 categories: 交易
 ---
 
+{% asset_img am-i-addicted-to-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/am-i-addicted-to-trading/
 
 - 一、判据来源：DSM-5、ICD-11 和六成分模型
@@ -55,6 +58,8 @@ categories: 交易
 
 动用不该动的钱这一条尤其重要。 它意味着风险管理的最外层边界已经被突破。哪些钱绝对不能碰，稳定盈利后要不要拿家里的钱做交易那篇列了四类，这四类里任何一类被动用，就不再是仓位大小的问题。
 
+{% asset_img am-i-addicted-to-trading-fig01.webp %}
+
 ## 五、成瘾和纪律不足的三个区别
 
 把成瘾当成纪律问题处理，是最常见的误判。三个区别可以帮你分开。
@@ -87,6 +92,8 @@ categories: 交易
 
 这里不给戒断方法，因为这超出了一个交易内容能负责的范围。 交易层面能做的只有第一步，后面两步需要专业的人参与。
 
+{% asset_img am-i-addicted-to-trading-fig02.webp %}
+
 ## 写在最后
 
 把成瘾和纪律不足混为一谈，损失是双向的。
@@ -101,10 +108,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img system-one-and-system-two-thumb.webp %}
+
 系统一与系统二
 
 两道题答错和聪明程度无关，难的是意识到需要动笔算。系统二很懒，它倾向于直接接受系统一给出的答案，以逃避繁重的思考。交易里对应的是：看到熟悉形态，手已经点了下单，完全跳过了「这个位置合不合适」。
 
+{% asset_img what-to-do-after-a-losing-streak-thumb.webp %}
+
 连亏之后怎么办
 
 先分清是正常波动、执行走样还是环境切换，三种的处理完全不同。但无论哪一种，第一步都是减仓到四分之一，因为仓位小到不在乎单笔结果时，判断质量会立刻回升。
+

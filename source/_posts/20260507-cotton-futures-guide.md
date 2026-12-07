@@ -5,6 +5,9 @@ tags: [交易, 合约, 期货, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img cotton-futures-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/cotton-futures-guide/
 
 - 一、棉花期货合约规格与基础信息
@@ -24,6 +27,8 @@ categories: 交易
 - 因素 4：纺织/服装需求
 
 - 三、棉花期货的季节性规律
+
+{% asset_img cotton-futures-guide-fig01.webp %}
 
 - 春季（3-5 月）：种植季
 
@@ -416,3 +421,4 @@ categories: 交易
 - 棉花期货完全指南（本篇）
 
 加上之前的 原油（WTI/Brent） 和 黄金，国内 + 国际期货品种已经完整覆盖。
+

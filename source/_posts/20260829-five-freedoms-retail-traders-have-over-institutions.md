@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 震荡, 成交量]
 categories: 交易
 ---
 
+{% asset_img five-freedoms-retail-traders-have-over-institutions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/five-freedoms-retail-traders-have-over-institutions/
 
 - 引子
 
+{% asset_img five-freedoms-retail-traders-have-over-institutions-fig06.webp %}
+
 - 想空仓就空仓，这句话机构操盘手说不出口
+
+{% asset_img five-freedoms-retail-traders-have-over-institutions-fig01.webp %}
 
 - 进场点位可以任性挑，机构受制于自己的资金体量
 
+{% asset_img five-freedoms-retail-traders-have-over-institutions-fig02.webp %}
+
 - 身体不舒服就可以不看盘，机构操盘手离不开岗位
+
+{% asset_img five-freedoms-retail-traders-have-over-institutions-fig03.webp %}
 
 - 不用向任何人汇报逻辑，策略选择完全自主
 
+{% asset_img five-freedoms-retail-traders-have-over-institutions-fig04.webp %}
+
 - 没有规模上限的枷锁，不必被迫分散到不擅长的品种
 
+{% asset_img five-freedoms-retail-traders-have-over-institutions-fig05.webp %}
+
 - 写在最后
+
+{% asset_img five-freedoms-retail-traders-have-over-institutions-fig07.webp %}
 
 经常有人问：机构都跑不赢市场，我们这些散户做交易到底图什么。这个问题问反了方向。一位在机构做过十几年操盘手、后来转做个体交易者的职业交易人给出过一个反直觉的答案：真正决定长期结果的，不是谁的团队更专业、谁的资金更雄厚，而是谁的手脚更自由。机构操盘手被合规、被规模、被汇报关系捆住的地方，恰恰是个体交易者天然拥有的空间。这篇文章从一线视角拆开这个对比，讲清楚普通交易者手里那份容易被低估的自由度，到底值多少钱。
 
@@ -105,6 +122,8 @@ categories: 交易
 
 这不是说个体交易者天生就比机构强，恰恰相反，个体交易者要独自承担机构里由风控、研究、合规共同分担的那部分工作，信息、风险、情绪管理都要靠自己，没有人替你兜底。但这位交易者想强调的核心是：既然结构性约束对机构如此不利，那么个体交易者真正应该做的，不是复制机构的打法，而是认清并放大自己在结构上天然拥有的那几种自由度，把它们变成实实在在的交易优势，而不是浪费在情绪化的操作里。
 
+{% asset_img five-freedoms-retail-traders-have-over-institutions-fig08.webp %}
+
 这条路听起来很简单，找到自己的自由度，把它用足用好，长期坚持下去，理论上应该能跑出比大多数机构更好的结果。但简单不等于容易，这条路最难的地方在于，它需要跨越足够长的周期才能被验证。任何资产、任何市场，都会经历阶段性低迷或剧烈的风格切换，如果只用短短几个月甚至一两年的表现去评判一条路径是不是走得通，得出的结论大概率是片面甚至错误的。真正有意义的验证，是把时间尺度拉长到能覆盖至少一轮完整的市场周期，看这套建立在个体自由度之上的方法，能不能在不同市场环境里持续兑现优势。
 
 不要用一个特别短期的视角去评判一条路能不能走通。真正该做的，是找到一条属于自己的、逻辑站得住的简单路径，然后有耐心地走得足够远，让时间去替你验证它。
@@ -112,3 +131,4 @@ categories: 交易
 如果你正处在怀疑交易这件事是否值得继续的阶段，不妨先问自己一个更具体的问题：机构操盘手做不到的那几件事，随时空仓、精准进场、状态不好就休息、策略完全自主、不被规模绑架，你有没有真正用起来，还是无意识地放弃了这些本该属于你的自由，反而模仿起机构那套受约束的行为模式。想清楚这一点，比纠结”机构都跑不赢市场我还有没有机会”更有价值。
 
 本文仅代表个人观察与思考，不构成任何投资建议，交易有风险，入市需谨慎。
+

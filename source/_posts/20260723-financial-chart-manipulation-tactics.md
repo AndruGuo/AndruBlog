@@ -5,21 +5,38 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img financial-chart-manipulation-tactics-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/financial-chart-manipulation-tactics/
 
 - 引子：图表从来不是数据本身，是数据的一次翻译
 
+{% asset_img financial-chart-manipulation-tactics-fig01.webp %}
+
 - 纵轴范围操纵：同样3%的波动，能被画成暴涨也能被画成平淡
+
+{% asset_img financial-chart-manipulation-tactics-fig02.webp %}
 
 - 时间窗口选择：掐头去尾之后，崩溃和增长可以是同一份数据
 
+{% asset_img financial-chart-manipulation-tactics-fig03.webp %}
+
 - 刻度类型选择：对数刻度和线性刻度，对同一组数据讲的是两种视觉语言
+
+{% asset_img financial-chart-manipulation-tactics-fig04.webp %}
 
 - 双轴对比陷阱：调整两个轴的比例，弱相关也能画成高度同步
 
+{% asset_img financial-chart-manipulation-tactics-fig05.webp %}
+
 - 配色与标注的情绪引导：一个红色大字，决定了你会记住哪个瞬间
 
+{% asset_img financial-chart-manipulation-tactics-fig06.webp %}
+
 - 一份看图前的批判清单
+
+{% asset_img financial-chart-manipulation-tactics-fig07.webp %}
 
 - 写在最后
 
@@ -146,3 +163,4 @@ categories: 交易
 图表不会说谎，因为它呈现的每一个数字都可能是真的。但图表可以选择性地说真话，只说其中最能服务某个叙事的那一部分。看懂这五种手法，你看到的就不再只是一条曲线，而是这条曲线背后那一整套关于该强调什么、该淡化什么的呈现选择。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

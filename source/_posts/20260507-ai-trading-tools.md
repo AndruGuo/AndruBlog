@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 交易心理]
 categories: 交易
 ---
 
+{% asset_img ai-trading-tools-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ai-trading-tools/
 
 - 一、AI 交易的 5 大场景
@@ -20,6 +23,8 @@ categories: 交易
 - 场景 5：心态教练
 
 - 二、推荐的 AI 工具组合
+
+{% asset_img ai-trading-tools-fig01.webp %}
 
 - 主力 AI：Claude / ChatGPT / Gemini
 
@@ -334,3 +339,4 @@ AI 是散户的成长加速器，不是赚钱机器。
 3 个月后你会发现：你的交易效率提升 5 倍，但仍然是你自己在交易。
 
 量化系列下一篇：EA 策略开发完整指南：从想法到实盘。EA（Expert Advisor）是外汇量化的标准工具。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img crypto-trading-principles-vs-traditional-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/crypto-trading-principles-vs-traditional/
 
 - 引子
@@ -236,3 +239,4 @@ BTC和ETH是流动性最好、生态最成熟、操纵难度最高的两个主�
 - 普通散户该不该参与数字货币市场：一个诚实的答案
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。数字货币市场风险极高，请根据自身风险承受能力谨慎决策。
+

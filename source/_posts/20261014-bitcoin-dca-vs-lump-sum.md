@@ -5,17 +5,26 @@ tags: [交易, 交易纪律, 新手入门]
 categories: 交易
 ---
 
+{% asset_img bitcoin-dca-vs-lump-sum-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bitcoin-dca-vs-lump-sum/
 
 - 引子：同一笔钱，两个人的两种遗憾
+
+{% asset_img bitcoin-dca-vs-lump-sum-fig01.webp %}
 
 - 先把定义说清楚：什么是定投，什么不是
 
 - 三组数字：把账算清楚
 
+{% asset_img bitcoin-dca-vs-lump-sum-fig02.webp %}
+
 - 历史上谁更常赢？
 
 - 定投真正的价值：不是收益，是少犯错
+
+{% asset_img bitcoin-dca-vs-lump-sum-fig03.webp %}
 
 - 定投的前提条件：标的不能归零
 
@@ -25,9 +34,13 @@ categories: 交易
 
 - 频率、手续费和时间跨度：三个容易被忽略的细节
 
+{% asset_img bitcoin-dca-vs-lump-sum-fig04.webp %}
+
 - 几个常被问到的问题
 
 - 定投最难的部分：在下跌里继续买
+
+{% asset_img bitcoin-dca-vs-lump-sum-fig05.webp %}
 
 - 新手第一个月的启动清单
 
@@ -188,3 +201,4 @@ categories: 交易
 很多人在定投里最难的一步，不是选标的，而是价格一跌就想暂停、一涨就想追加。这类「手比脑快」的毛病，和你定投多少无关，和你能不能管住自己有关。
 
 免责声明：本文仅为交易知识分享，不构成任何投资建议。文中价格走势和收益数字均为虚构演示，用于说明逻辑，不代表对任何真实行情的判断，定投不保证盈利，也不能规避本金亏损。加密货币波动剧烈，交易有风险，入市须谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 回测]
 categories: 交易
 ---
 
+{% asset_img backtest-winrate-passing-line-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/backtest-winrate-passing-line/
 
 - 一、及格线为什么是期望值 0.2R
@@ -45,6 +48,8 @@ categories: 交易
 
 做日内的人要把及格线整体上抬 2 到 3 个百分点。 完整的成本侵蚀表在胜率 40% 算不算差那篇，这里只取对齐的三档。
 
+{% asset_img backtest-winrate-passing-line-fig01.webp %}
+
 ## 三、第二个条件：这个结论需要多少笔样本
 
 上一节的及格线，只有在样本足够的前提下才是结论，否则只是一个观察。
@@ -58,6 +63,8 @@ categories: 交易
 原因在 σ 那一列。盈亏比 1:5 的系统，单笔结果在 +5 和 −1 之间跳，波动是 1:1 系统的两倍多。波动越大，同样的期望值就越容易被噪音淹没，所以需要更多笔来把噪音平均掉。
 
 所以「我这套系统胜率只要 20% 就够了」这句话的完整版是：我需要 554 笔回测才有资格说这句话。 多数人手里的回测只有一两百笔，在 1:5 的系统上，这个样本量连正负号都确定不了。
+
+{% asset_img backtest-winrate-passing-line-fig02.webp %}
 
 ## 四、怎么用这两张表判自己的回测
 
@@ -101,14 +108,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img rr-and-breakeven-win-rate-thumb.webp %}
+
 盈亏比与盈亏平衡胜率
 
 打平胜率 = 1 ÷ (1 + 盈亏比)。盈亏比 2 就只需要 33.3%。「我这套方法胜率四成能不能赚钱」这个问题本身不完整，必须同时给出盈亏比。先把盈亏比做到 2 以上再谈胜率，因为盈亏比你能控制，胜率是市场给的。
+
+{% asset_img three-impossibles-in-trading-thumb.webp %}
 
 交易的三个不可能
 
 高胜率、高盈亏比、高频率最多同时占两个；既不错过又不追高做不到；既拿住趋势又不回吐也做不到。认清之后选一个方向走到底，把代价提前算清楚。
 
+{% asset_img why-high-win-rate-blows-up-thumb.webp %}
+
 高胜率为什么会爆仓
 
 高胜率是靠加宽止损换来的，你用「每次亏得更多」换了「亏的次数更少」，而市场只在乎总额。四成胜率配 3 倍盈亏比，期望值高于六成胜率配 1.48 倍。高胜率那条曲线最危险的地方，是它在崩掉之前看起来是最好的那条。
+

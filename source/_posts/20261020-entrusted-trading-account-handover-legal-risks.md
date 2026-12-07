@@ -5,17 +5,26 @@ tags: [交易, 投资]
 categories: 交易
 ---
 
+{% asset_img entrusted-trading-account-handover-legal-risks-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/entrusted-trading-account-handover-legal-risks/
 
 - 引子：为什么越亏越容易想把账户交出去
+
+{% asset_img entrusted-trading-account-handover-legal-risks-fig01.webp %}
 
 - 先看判据表：四种情形怎么区分
 
 - 先看法律到底禁止了什么
 
+{% asset_img entrusted-trading-account-handover-legal-risks-fig02.webp %}
+
 - 情形一：持牌机构的合规产品
 
 - 情形二：亲友之间无偿帮忙
+
+{% asset_img entrusted-trading-account-handover-legal-risks-fig03.webp %}
 
 - 情形三：个人收费分成的操盘
 
@@ -25,7 +34,11 @@ categories: 交易
 
 - 情形四：打着代客旗号的骗局
 
+{% asset_img entrusted-trading-account-handover-legal-risks-fig04.webp %}
+
 - 为什么「保本」是最该警惕的两个字
+
+{% asset_img entrusted-trading-account-handover-legal-risks-fig05.webp %}
 
 - 交出账户之前，必须问清的五件事
 
@@ -160,3 +173,4 @@ categories: 交易
 如果你发现自己总是想把账户交给别人，或者每次亏损之后都想「找个更厉害的人」，那个冲动本身值得先量一量。
 
 免责声明：本文仅为知识分享，不构成法律意见或投资建议。文中涉及的法律条文和判例截至2026年10月，具体个案请咨询持牌律师，并以官方最新文本为准。投资有风险，入市需谨慎。
+

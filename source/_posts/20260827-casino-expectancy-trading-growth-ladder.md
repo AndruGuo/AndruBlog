@@ -5,19 +5,34 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img casino-expectancy-trading-growth-ladder-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/casino-expectancy-trading-growth-ladder/
 
 - 引子：赌场不关心你今晚输赢多少
 
+{% asset_img casino-expectancy-trading-growth-ladder-fig01.webp %}
+
 - 大多数散户从来没有算过这笔账
+
+{% asset_img casino-expectancy-trading-growth-ladder-fig02.webp %}
 
 - 交易成长阶梯：从凭感觉到拥抱期望值
 
+{% asset_img casino-expectancy-trading-growth-ladder-fig03.webp %}
+
 - 期望值怎么算：三个变量组合起来看
+
+{% asset_img casino-expectancy-trading-growth-ladder-fig04.webp %}
 
 - 光算清楚期望值还不够，还需要验证它是否稳健
 
+{% asset_img casino-expectancy-trading-growth-ladder-fig05.webp %}
+
 - 一个具体的数字对比：两套听起来都不错的方案
+
+{% asset_img casino-expectancy-trading-growth-ladder-fig06.webp %}
 
 - 写在最后
 
@@ -102,3 +117,4 @@ categories: 交易
 从一个凭感觉、一厢情愿相信自己能赚钱的赌徒，走到一个真正清楚自己期望值、并且愿意反复验证这个期望值是否稳健的概率优势持有者，这中间隔着的不是运气，而是一套认知方式的彻底转变。这套转变没有捷径，它需要你像赌场设计一款新游戏那样，坐下来，认真地把自己的交易方式拆解成几个可以量化的变量，算出一个明确的数字，再用足够多的重复次数去验证这个数字是否真的站得住。这条阶梯每往上走一级都不轻松，但走到顶端的人，看待自己账户里每一笔盈亏的方式，会和还站在底层的人，完全不是一回事。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

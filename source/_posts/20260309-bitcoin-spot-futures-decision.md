@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 止损, 比特币]
 categories: 交易
 ---
 
+{% asset_img bitcoin-spot-futures-decision-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bitcoin-spot-futures-decision/
 
 - 引子
 
+{% asset_img article-252-fig01.webp %}
+
 - 现货和合约：这根本不是同一件事
+
+{% asset_img article-252-fig02.webp %}
 
 - “要不要卖”：先回答这个问题
 
+{% asset_img article-252-fig03.webp %}
+
 - 什么情况下可以考虑用合约对冲
+
+{% asset_img article-252-fig04.webp %}
 
 - 合约对冲的风险：很多人没算清楚这笔账
 
+{% asset_img article-252-fig05.webp %}
+
 - 给普通持币者的建议：别碰合约
 
+{% asset_img article-252-fig06.webp %}
+
 - 总结：持币决策的三条准则
+
+{% asset_img article-252-fig07.webp %}
 
 
 
@@ -200,3 +217,4 @@ categories: 交易
 - 锁单：锁住利润还是锁住亏损
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

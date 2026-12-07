@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img average-down-when-right-when-wrong-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/average-down-when-right-when-wrong/
 
 - 一、四种情形一次列全
@@ -57,6 +60,8 @@ categories: 交易
 
 递增的加仓规模是账户爆掉的最短路径，因为它把最大的一笔资金投在了你判断错得最离谱的位置上。
 
+{% asset_img average-down-when-right-when-wrong-fig01.webp %}
+
 ## 三、情形一为什么成立：它要同时满足四个前提
 
 计划内分批建仓不是「允许补仓」，是「在四个前提同时成立时允许补一次」。
@@ -91,6 +96,8 @@ categories: 交易
 
 三种的共同结构是：先有一个已经出错的仓位，再有一个需要用钱来消除的情绪。 分批建仓的结构正好反过来：先有一个计划，再有一个符合计划的价格。
 
+{% asset_img average-down-when-right-when-wrong-fig02.webp %}
+
 ## 六、盈利加仓和浮亏补仓是两回事
 
 在浮盈的位置上加仓，和在浮亏的位置上补仓，是方向相反的两件事。
@@ -124,3 +131,4 @@ categories: 交易
 计划内分批建仓的完整建法在分批建仓法。注意它和补仓的根本区别：分批是开仓前就写好的，补仓是浮亏之后才想出来的。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中阈值为可执行的起点，需结合具体品种与账户规模调整。交易有风险，入市须谨慎。
+

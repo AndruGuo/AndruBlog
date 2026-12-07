@@ -5,19 +5,30 @@ tags: [交易, 比特币, 投资]
 categories: 交易
 ---
 
+{% asset_img china-crypto-trading-legal-personal-holding-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/china-crypto-trading-legal-personal-holding/
 
 - 引子：先把「违法」这个词拆开
+
+{% asset_img china-crypto-trading-legal-personal-holding-fig01.webp %}
 
 - 先看总表：四种角色的风险分布
 
 - 先看银发〔2026〕42号文到底写了什么
 
+{% asset_img china-crypto-trading-legal-personal-holding-fig02.webp %}
+
 - 角色一：只是持有的人
+
+{% asset_img china-crypto-trading-legal-personal-holding-fig03.webp %}
 
 - 角色二：自己买卖的人
 
 - 角色三：中介、代买、做搬砖的人
+
+{% asset_img china-crypto-trading-legal-personal-holding-fig04.webp %}
 
 - 角色四：提供服务的单位和个人
 
@@ -124,3 +135,4 @@ categories: 交易
 监管政策会继续调整，本文只覆盖截至2026年10月的公开文件。涉及具体个案，请咨询持牌律师，并以中国人民银行等部门的最新公告为准。
 
 免责声明：本文仅为知识分享，不构成法律意见或投资建议。文中涉及的监管文件截至2026年10月，政策可能调整，请以官方最新文本为准。虚拟货币价格波动极大，可能损失全部本金。
+

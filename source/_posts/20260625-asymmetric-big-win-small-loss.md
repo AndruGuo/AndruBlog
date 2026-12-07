@@ -5,25 +5,46 @@ tags: [交易, 止损, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img asymmetric-big-win-small-loss-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/asymmetric-big-win-small-loss/
 
 - 引子：胜率60%的人，为什么还在亏钱？
 
+{% asset_img asymmetric-big-win-small-loss-fig01.webp %}
+
 - 散户为什么正好做反了？
+
+{% asset_img asymmetric-big-win-small-loss-fig02.webp %}
 
 - 职业玩家的核心：刻意制造不对称
 
+{% asset_img asymmetric-big-win-small-loss-fig03.webp %}
+
 - 把”止损”重新定义为”认小错”
+
+{% asset_img asymmetric-big-win-small-loss-fig04.webp %}
 
 - 连亏就停手：别越错越多
 
+{% asset_img asymmetric-big-win-small-loss-fig05.webp %}
+
 - 状态管理：状态不好就别硬做
+
+{% asset_img asymmetric-big-win-small-loss-fig06.webp %}
 
 - 怎么把不对称练成肌肉记忆？
 
+{% asset_img asymmetric-big-win-small-loss-fig07.webp %}
+
 - 复盘，是不对称纪律的照妖镜
 
+{% asset_img asymmetric-big-win-small-loss-fig01.webp %}
+
 - 给你一份不对称纪律自检清单
+
+{% asset_img asymmetric-big-win-small-loss-fig03.webp %}
 
 - 想知道自己有没有真的守住纪律？让数据告诉你
 
@@ -270,3 +291,4 @@ categories: 交易
 - 真人教练：在你又上头、又想报复性交易的时候，有人能拉你一把
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

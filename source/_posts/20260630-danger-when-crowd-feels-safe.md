@@ -5,21 +5,38 @@ tags: [交易, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img danger-when-crowd-feels-safe-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/danger-when-crowd-feels-safe/
 
 - 引子：那个让你不敢下手的瞬间
 
+{% asset_img danger-when-crowd-feels-safe-fig01.webp %}
+
 - 风险是涨出来的，安全是跌出来的
+
+{% asset_img danger-when-crowd-feels-safe-fig02.webp %}
 
 - 群体情绪：一支反着读的温度计
 
+{% asset_img danger-when-crowd-feels-safe-fig03.webp %}
+
 - 逆向不是无脑反着干：接刀子的人都死在哪
+
+{% asset_img danger-when-crowd-feels-safe-fig04.webp %}
 
 - 怎么观察群体情绪的极端
 
+{% asset_img danger-when-crowd-feels-safe-fig05.webp %}
+
 - 怎么判断自己有没有被情绪裹挟
 
+{% asset_img danger-when-crowd-feels-safe-fig06.webp %}
+
 - 为什么大多数人，永远在最危险时最乐观
+
+{% asset_img danger-when-crowd-feels-safe-fig07.webp %}
 
 - 写在最后：把温度计装进脑子里
 
@@ -224,3 +241,4 @@ categories: 交易
 - 管不住手指数：把你被群体情绪裹挟、追涨杀跌的频率量化成一个分数，让”我是不是又上头了”这件抽象的事，变成一个看得见的数字。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

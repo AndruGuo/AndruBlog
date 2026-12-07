@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 外汇, 突破]
 categories: 交易
 ---
 
+{% asset_img eur-usd-trading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/eur-usd-trading-guide/
 
 - 一、EUR/USD 的核心驱动因素
@@ -18,6 +21,8 @@ categories: 交易
 - 驱动 4：欧元的”准避险”属性
 
 - 二、EUR/USD 的最佳交易时段
+
+{% asset_img eur-usd-trading-guide-fig01.webp %}
 
 - 时段 1：伦敦盘（北京时间 15:00-23:00）
 
@@ -364,3 +369,4 @@ EUR/USD 是新手最佳的外汇入门品种。
 把 EUR/USD 做精，再考虑其他货币对。这是外汇成长的标准路径。
 
 外汇货币对系列下一篇：GBP/USD 完全指南：波动率之王。GBP/USD 比 EUR/USD 波动大 30%，机会多但风险也大。
+

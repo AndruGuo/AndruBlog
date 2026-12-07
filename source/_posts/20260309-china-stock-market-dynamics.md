@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img china-stock-market-dynamics-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/china-stock-market-dynamics/
 
 - 引子
@@ -208,3 +211,4 @@ A股的庄家逻辑不是秘密，说白了就是：有能力的人用大资金�
 - 裸K加成交量：机构控盘的痕迹怎么看
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

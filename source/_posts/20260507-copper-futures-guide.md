@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 合约, 期货]
 categories: 交易
 ---
 
+{% asset_img copper-futures-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/copper-futures-guide/
 
 - 一、铜期货合约规格与基础信息
@@ -26,6 +29,8 @@ categories: 交易
 - 因素 4：美元指数
 
 - 三、铜期货的 3 种实战策略
+
+{% asset_img copper-futures-guide-fig01.webp %}
 
 - 策略 1：跟随 LME 铜
 
@@ -352,3 +357,4 @@ categories: 交易
 把铜加进你的 watchlist，你会拥有一个”宏观经济预测工具”。
 
 期货系列下一篇：豆粕期货完全指南：农产品龙头实战。豆粕是中国最大的农产品期货品种，受美国大豆 + 中国饲料需求双重驱动。
+

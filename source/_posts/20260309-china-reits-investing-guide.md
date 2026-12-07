@@ -5,11 +5,18 @@ tags: [交易, A股, 流动性, 投资]
 categories: 交易
 ---
 
+{% asset_img china-reits-investing-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/china-reits-investing-guide/
 
 - 一、国内公募REITs的特点：以基础设施为主
 
+{% asset_img article-164-fig01.webp %}
+
 - 二、如何购买国内公募REITs
+
+{% asset_img article-164-fig02.webp %}
 
 - 通过普通证券账户交易
 
@@ -19,11 +26,15 @@ categories: 交易
 
 - 三、收益来源：分红加价格增值，但比例不一样
 
+{% asset_img article-164-fig03.webp %}
+
 - 分红收益
 
 - 价格增值（或亏损）
 
 - 四、3个主要风险：需要清醒认识
+
+{% asset_img article-164-fig04.webp %}
 
 - 风险一：估值偏高的问题
 
@@ -32,6 +43,8 @@ categories: 交易
 - 风险三：流动性局限
 
 - 五、值不值得参与：判断框架
+
+{% asset_img article-164-fig05.webp %}
 
 - 判断一：你对分红收益率的期望是否合理？
 
@@ -222,3 +235,4 @@ REITs在利率下行周期中表现通常较好（融资成本下降，同时债
 ## 风险提示
 
 本文内容仅供参考和学习，不构成任何投资建议。公募REITs属于上市基金产品，存在市场价格波动风险、底层资产运营风险、流动性风险及政策风险。投资需谨慎，请根据自身风险承受能力独立做出决策。
+

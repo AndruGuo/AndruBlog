@@ -5,19 +5,34 @@ tags: [交易, 比特币, 以太坊, 投资]
 categories: 交易
 ---
 
+{% asset_img crypto-valuation-without-pe-ratio-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/crypto-valuation-without-pe-ratio/
 
 - 引子：把市盈率往币价上一套，才发现完全对不上
 
+{% asset_img crypto-valuation-without-pe-ratio-fig01.webp %}
+
 - 市值与FDV：看着便宜的项目，可能算上未来解锁后贵得吓人
+
+{% asset_img crypto-valuation-without-pe-ratio-fig02.webp %}
 
 - NVT比率：链上世界的市盈率类比，但刷量会让它失真
 
+{% asset_img crypto-valuation-without-pe-ratio-fig03.webp %}
+
 - 梅特卡夫定律：网络效应的解释力，也是过度引用的重灾区
+
+{% asset_img crypto-valuation-without-pe-ratio-fig04.webp %}
 
 - 链上数据分析：活跃地址、交易所净流入流出、大户监控
 
+{% asset_img crypto-valuation-without-pe-ratio-fig05.webp %}
+
 - 泡沫的本质：不是涨得快，而是偏离持久化
+
+{% asset_img crypto-valuation-without-pe-ratio-fig06.webp %}
 
 - 写在最后
 
@@ -116,3 +131,4 @@ NVT的全称是网络价值与交易量比率，算法是网络价值（也就�
 但最后还是要回到那句话：加密资产的合理估值区间比传统资产宽得多，精确定价这件事在这里性价比很低。真正值得你花时间训练的，是识别泡沫本质的能力，看懂价格和基本价值之间的偏离，到底是会被追上的暂时缺口，还是注定要靠时间和下跌来修正的持久扭曲。这个能力练出来了，你在这个没有市盈率的市场里，才算真正有了自己的锚点。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理, 复盘]
 categories: 交易
 ---
 
+{% asset_img bull-market-relax-rules-default-premise-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bull-market-relax-rules-default-premise-trap/
 
 - 引子
 
+{% asset_img bull-market-relax-rules-default-premise-trap-fig01.webp %}
+
 - 1 什么是「默认前提」陷阱
+
+{% asset_img bull-market-relax-rules-default-premise-trap-fig02.webp %}
 
 - 2 规则真正的作用，恰恰是在判断可能出错的时候
 
+{% asset_img bull-market-relax-rules-default-premise-trap-fig03.webp %}
+
 - 3 一个更具体的自查方法：把「牛熊判断」拆成可验证的条件
+
+{% asset_img bull-market-relax-rules-default-premise-trap-fig04.webp %}
 
 - 4 为什么这个陷阱在极端行情里格外致命
 
+{% asset_img bull-market-relax-rules-default-premise-trap-fig05.webp %}
+
 - 5 规则该怎么设计，才能真正应对判断可能出错这件事
 
+{% asset_img bull-market-relax-rules-default-premise-trap-fig06.webp %}
+
 - 6 一个反过来的场景：熊市里的做多信号，同样适用这套逻辑
+
+{% asset_img bull-market-relax-rules-default-premise-trap-fig07.webp %}
 
 - 写在最后
 
@@ -112,3 +129,4 @@ categories: 交易
 说到底，规则不是用来在市场配合你的时候锦上添花的，它存在的全部意义，就是在你对市场的判断可能出错的那些时刻，替你守住最后一道底线。把这道底线的存在理由想清楚，也就不会再轻易被「这次不一样」这种自我说服的念头带偏方向。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

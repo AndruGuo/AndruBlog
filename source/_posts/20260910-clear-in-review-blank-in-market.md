@@ -5,6 +5,9 @@ tags: [交易, 止损, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img clear-in-review-blank-in-market-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/clear-in-review-blank-in-market/
 
 - 一、三个动作一览
@@ -67,6 +70,8 @@ categories: 交易
 
 完整的盘前单子该写哪些字段，交易计划模板里有一份可以直接抄的表。
 
+{% asset_img clear-in-review-blank-in-market-fig01.webp %}
+
 ## 四、动作三：盘中只回答是非题
 
 盘前把当天要面对的情形列成一张表，每行只有两个出口：
@@ -101,6 +106,8 @@ categories: 交易
 
 三个数连续四周达标，说明决策已经搬完了。周度统计和日度统计各自回答什么问题，日复盘和周复盘的分工里说得更细。
 
+{% asset_img clear-in-review-blank-in-market-fig02.webp %}
+
 ## 七、三种情况必须留盘中决策
 
 完全消灭盘中决策既不可能也不必要，但允许的情形要事先列清楚，而且不超过三项：
@@ -128,3 +135,4 @@ categories: 交易
 把重心挪到盘前之后，盘中就只剩下比对。比对不需要状态好，也不需要记性好，它只需要那张纸在手边。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中价格和阈值均为示例，需按自己的品种和规则重算。交易有风险，入市须谨慎。
+

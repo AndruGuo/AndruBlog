@@ -5,6 +5,9 @@ tags: [交易, 止损, 均线]
 categories: 交易
 ---
 
+{% asset_img beginner-trading-journal-fields-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/beginner-trading-journal-fields/
 
 - 一、七个必填字段
@@ -38,6 +41,8 @@ categories: 交易
 第 3 项止损价必须是下单前写的那个数，不是最后实际离场的价。 这两个数一旦混淆，单笔风险就算不出来，后面的 R 值全部作废。
 
 有了这七项，R 值就能自动算出：
+
+{% asset_img beginner-trading-journal-fields-fig01.webp %}
 
 ## 二、五个选填字段，满 50 笔之后再加
 
@@ -95,6 +100,8 @@ categories: 交易
 
 20 笔这个数字的选择理由是：它短到每两三周就会发生一次，能提供反馈；同时又长到不会被单笔的运气主导。
 
+{% asset_img beginner-trading-journal-fields-fig02.webp %}
+
 ## 五、每 20 笔要算的四个数
 
 五分钟，四个数，用七个必填字段全部能算出来。
@@ -130,3 +137,4 @@ categories: 交易
 判断一份日志设计好不好，只需要问一句：这份表你愿意在亏了三笔之后的那个晚上继续填吗。 愿意，它就是对的。整个学习路径里日志的位置，见零基础学炒股的三个月顺序。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。字段设计需结合自身交易品种与频率调整。交易有风险，入市须谨慎。
+

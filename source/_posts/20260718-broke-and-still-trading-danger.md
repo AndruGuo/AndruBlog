@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 交易心理]
 categories: 交易
 ---
 
+{% asset_img broke-and-still-trading-danger-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/broke-and-still-trading-danger/
 
 - 引子：那个视频，你是不是也看过
 
+{% asset_img broke-and-still-trading-danger-fig01.webp %}
+
 - 「贫困翻身」叙事为什么这么好卖
+
+{% asset_img broke-and-still-trading-danger-fig02.webp %}
 
 - 负债状态下做交易，输不起才是最大的风险
 
+{% asset_img broke-and-still-trading-danger-fig03.webp %}
+
 - 心理压力和资金压力，会互相放大
+
+{% asset_img broke-and-still-trading-danger-fig04.webp %}
 
 - 那些讲翻身故事的人，没告诉你的另一面
 
+{% asset_img broke-and-still-trading-danger-fig05.webp %}
+
 - 负债之后，真正该做的第一件事不是交易
 
+{% asset_img broke-and-still-trading-danger-fig06.webp %}
+
 - 把「感觉」换成「事实」，是走出困境的关键一步
+
+{% asset_img broke-and-still-trading-danger-fig07.webp %}
 
 - 写在最后
 
@@ -144,3 +161,4 @@ categories: 交易
 如果你现在正处于负债的状态，请记住一件更朴素但更重要的事：先把自己的财务和心理状态稳住，比赌一次翻身，靠谱得多。慢一点，但是是往前走的慢，而不是原地打转甚至倒退的慢。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

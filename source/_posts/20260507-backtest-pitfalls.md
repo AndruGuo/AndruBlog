@@ -5,6 +5,9 @@ tags: [交易, 美股, 回测, 新手入门]
 categories: 交易
 ---
 
+{% asset_img backtest-pitfalls-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/backtest-pitfalls/
 
 - 一、为什么”回测好但实盘亏”是常态
@@ -12,6 +15,8 @@ categories: 交易
 - 散户的典型经历
 
 - 二、陷阱 1：过拟合（Overfitting）
+
+{% asset_img backtest-pitfalls-fig01.webp %}
 
 - 什么是过拟合
 
@@ -62,6 +67,8 @@ categories: 交易
 - 检测方法
 
 - 九、检测回测可信度的”5 步清单”
+
+{% asset_img backtest-pitfalls-fig02.webp %}
 
 - 步骤 1：样本量
 
@@ -490,3 +497,4 @@ categories: 交易
 - 回测的 7 个致命陷阱（本篇）
 
 把这 4 篇按顺序读完，你会拥有完整的”散户量化交易”框架。
+

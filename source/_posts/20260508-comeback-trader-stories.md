@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 比特币]
 categories: 交易
 ---
 
+{% asset_img comeback-trader-stories-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/comeback-trader-stories/
 
 - 一、为什么大多数大亏散户回不来
@@ -14,6 +17,8 @@ categories: 交易
 - 能回来的 10% 都做了什么
 
 - 二、故事 1：A 股满仓被强平的故事
+
+{% asset_img comeback-trader-stories-fig01.webp %}
 
 - 背景
 
@@ -572,3 +577,4 @@ categories: 交易
 - 反败为胜：3 个散户从大亏到回血（本篇）
 
 把这 3 篇连起来，你拥有了完整的”复盘 + 重建知识库”。
+

@@ -5,11 +5,18 @@ tags: [交易, 交易心理, 投资]
 categories: 交易
 ---
 
+{% asset_img analyst-cognitive-bias-checklist-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/analyst-cognitive-bias-checklist/
 
 - 引子：目标价精确到分，误差却大到离谱
 
+{% asset_img analyst-cognitive-bias-checklist-fig01.webp %}
+
 - 一、认知偏差：大脑的默认设置在污染专业判断
+
+{% asset_img analyst-cognitive-bias-checklist-fig02.webp %}
 
 - 近因偏误：把最近一段斜率，画成永恒的直线
 
@@ -18,6 +25,8 @@ categories: 交易
 - 过度自信：把模型的精度，误当成预测的准度
 
 - 二、方法论误用：偏差怎么在建模步骤里落地生根
+
+{% asset_img analyst-cognitive-bias-checklist-fig03.webp %}
 
 - 无脑外推增长率
 
@@ -31,6 +40,8 @@ categories: 交易
 
 - 三、结构性激励扭曲：说到底，这是一个职业生存问题
 
+{% asset_img analyst-cognitive-bias-checklist-fig04.webp %}
+
 - 从众性发布，规避个人职业风险
 
 - 投行业务关系带来的利益冲突
@@ -38,6 +49,8 @@ categories: 交易
 - 管理层「管理」过的业绩指引被过度采信
 
 - 交叉验证清单：读研报时该问的十一个问题
+
+{% asset_img analyst-cognitive-bias-checklist-fig05.webp %}
 
 - 写在最后
 
@@ -166,3 +179,4 @@ categories: 交易
 专业不是不会犯错的保证，专业只是提供了一套更复杂的语言，把同样的认知偏差包装得更不容易被识破。识破它，靠的不是比对方更专业，而是知道该往哪里看。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

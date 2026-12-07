@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理, 突破]
 categories: 交易
 ---
 
+{% asset_img 80-20-rule-trading-edge-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/80-20-rule-trading-edge/
 
 - 引子
 
+{% asset_img article-052-fig01.webp %}
+
 - 二八法则的底层逻辑：市场是零和游戏，而且是负和
+
+{% asset_img article-052-fig02.webp %}
 
 - 80%的人在做什么：一份精准画像
 
+{% asset_img article-052-fig03.webp %}
+
 - 站到大众对面：不是反向操作，而是信息和情绪上的独立
+
+{% asset_img article-052-fig04.webp %}
 
 - 为什么站到大众对面这么难：人性设计的陷阱
 
+{% asset_img article-052-fig05.webp %}
+
 - 总结
+
+{% asset_img article-052-fig11.webp %}
 
 交易市场永远有80%的人亏钱，20%的人盈利。这不是随机分布，不是运气使然，更不是阴谋论。这是市场结构的必然结果。今天要讲的，是这个结构的底层逻辑，以及”站到大众对面”到底意味着什么，它的答案，和大多数人想的不一样。
 
@@ -190,3 +205,4 @@ categories: 交易
 - 预测思维VS策略思维：散户与职业交易者的根本区别
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

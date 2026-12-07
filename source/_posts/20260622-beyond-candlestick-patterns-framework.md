@@ -5,11 +5,18 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img beyond-candlestick-patterns-framework-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/beyond-candlestick-patterns-framework/
 
 - 引子：为什么会画形态的人，大多数还是亏钱？
 
+{% asset_img beyond-candlestick-patterns-framework-fig01.webp %}
+
 - 第一支柱：思维转变，从”赌单笔”到”建系统”
+
+{% asset_img beyond-candlestick-patterns-framework-fig02.webp %}
 
 - 错误的执念：追求每一笔都对
 
@@ -17,17 +24,27 @@ categories: 交易
 
 - 核心心法：过程优于结果
 
+{% asset_img beyond-candlestick-patterns-framework-fig03.webp %}
+
 - 第二支柱：系统构建，四步搭起你的交易框架
+
+{% asset_img beyond-candlestick-patterns-framework-fig04.webp %}
 
 - 第一步：定义你的优势，少而精的 setup
 
 - 第二步：明确失效条件，先想清楚”何时证明我错了”
 
+{% asset_img beyond-candlestick-patterns-framework-fig05.webp %}
+
 - 第三步：基于波动性动态管理风险，ATR 仓位法
 
 - 第四步：建立交易日志，用数据驱动复盘
 
+{% asset_img beyond-candlestick-patterns-framework-fig06.webp %}
+
 - 第三支柱：核心纪律，把系统变成肌肉记忆
+
+{% asset_img beyond-candlestick-patterns-framework-fig07.webp %}
 
 - 纪律一：情绪控制，区分”计划交易”和”冲动交易”
 
@@ -35,7 +52,11 @@ categories: 交易
 
 - 纪律三：持续迭代，靠复盘不断识别和强化优势
 
+{% asset_img beyond-candlestick-patterns-framework-fig08.webp %}
+
 - 把三大支柱拼起来：一张完整的地图
+
+{% asset_img beyond-candlestick-patterns-framework-fig09.webp %}
 
 - 纪律是最终的护城河
 
@@ -338,3 +359,4 @@ journal 能为你做这些事：
 - 真人教练：不只是工具，还有真人教练陪你复盘、盯你执行，在你又想乱点手的时候拉你一把。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

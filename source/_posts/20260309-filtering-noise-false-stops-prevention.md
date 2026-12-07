@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 外汇]
 categories: 交易
 ---
 
+{% asset_img filtering-noise-false-stops-prevention-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/filtering-noise-false-stops-prevention/
 
 - 引子
 
+{% asset_img article-220-fig01.webp %}
+
 - 一、什么是毛刺：价格的短暂失控
+
+{% asset_img article-220-fig02.webp %}
 
 - 二、假止损的三种常见成因
 
+{% asset_img article-220-fig03.webp %}
+
 - 三、技术解决方案一：止损放在关键位”之外”加缓冲
+
+{% asset_img article-220-fig04.webp %}
 
 - 四、技术解决方案二：用”收盘价止损”代替”即时价止损”
 
+{% asset_img article-220-fig05.webp %}
+
 - 五、两种方案如何配合使用
 
+{% asset_img article-220-fig06.webp %}
+
 - 六、一些容易忽视的细节
+
+{% asset_img article-220-fig07.webp %}
 
 - 总结
 
@@ -346,3 +363,4 @@ ATR 缓冲解决的是”位置问题”：止损放在哪里，才不容易被�
 - 做市商如何猎杀你的止损：市场微观结构入门
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

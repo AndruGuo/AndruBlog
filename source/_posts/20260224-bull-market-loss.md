@@ -5,15 +5,22 @@ tags: [交易, 杠杆, 资金管理, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img bull-market-loss-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bull-market-loss/
 
 - 一、锚定效应：你的大脑在骗你
+
+{% asset_img bull-market-loss-fig01.webp %}
 
 - 熊市记忆 → 恐惧主导
 
 - 牛市记忆 → 贪婪主导
 
 - 二、张三的完整故事：从2块到爆仓
+
+{% asset_img bull-market-loss-fig02.webp %}
 
 - 三、核心问题：情绪交易 = 注定亏损
 
@@ -23,11 +30,15 @@ categories: 交易
 
 - 场景一：上涨趋势回调买入
 
+{% asset_img bull-market-loss-fig04.webp %}
+
 - 场景二：上涨趋势末期离场
 
 - 五、山腰买入 vs 山顶追高
 
 - 山腰买入（回调入场）
+
+{% asset_img bull-market-loss-fig05.webp %}
 
 - 山顶追高（FOMO入场）
 
@@ -94,6 +105,8 @@ categories: 交易
 跌到100块的时候，张三做了一个致命的决定：抵押房子补仓。 “均价摊低了，只要涨回来就能回本。”
 
 最终价格跌到10块。张三爆仓。
+
+{% asset_img bull-market-loss-fig03.webp %}
 
 从2块涨到1000块的过程中，张三一块钱都没赚到。最后反而赔光了所有积蓄外加房子。
 
@@ -191,6 +204,8 @@ categories: 交易
 
 视频没展开的部分，再好的规则，如果仓位管理有问题，照样会爆。
 
+{% asset_img bull-market-loss-fig06.webp %}
+
 铁律一：单笔亏损不超过总资金的2%。 如果你有10万本金，单笔交易的最大亏损不超过2000元。
 
 铁律二：不要在亏损的基础上加仓。 张三最大的错误就是在亏损时抵押房子补仓。亏损加仓 = 越陷越深。
@@ -230,3 +245,4 @@ categories: 交易
 评论区聊聊：你在牛市中亏过钱吗？最痛的一次是什么时候？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

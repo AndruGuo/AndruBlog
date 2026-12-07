@@ -5,13 +5,20 @@ tags: [交易, 止损, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img define-normal-drawdown-before-holding-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/define-normal-drawdown-before-holding/
 
 - 引子：拿不住单子，问题可能出在更早的地方
 
+{% asset_img define-normal-drawdown-before-holding-fig01.webp %}
+
 - 什么是正常的回撤：先拿出标准来定义它
 
 - 一个恋爱关系的比喻：正常的小任性和真正的性格缺陷
+
+{% asset_img define-normal-drawdown-before-holding-fig02.webp %}
 
 - 提前定义，还是临场判断：两种持仓体验的巨大差别
 
@@ -19,11 +26,17 @@ categories: 交易
 
 - 一个场景对比：同样20%的浮盈回撤，两种不同的应对
 
+{% asset_img define-normal-drawdown-before-holding-fig03.webp %}
+
 - 几种常见的定义方式：均线、形态、支撑压力位
+
+{% asset_img define-normal-drawdown-before-holding-fig04.webp %}
 
 - 定义清楚之后，还要真正接受它
 
 - 把定义写下来，而不是记在脑子里
+
+{% asset_img define-normal-drawdown-before-holding-fig05.webp %}
 
 - 与常见的持仓纪律讨论有什么不同
 
@@ -116,3 +129,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己过去有多少次离场，其实是因为没有提前定义好正常回撤的标准而临时慌乱做出的决定，光靠回忆是不够的，需要一份真实的交易数据反馈。
+

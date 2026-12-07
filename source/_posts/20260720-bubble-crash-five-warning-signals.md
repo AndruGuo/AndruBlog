@@ -5,31 +5,48 @@ tags: [交易, 杠杆, 合约, 美股]
 categories: 交易
 ---
 
+{% asset_img bubble-crash-five-warning-signals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bubble-crash-five-warning-signals/
 
 - 引子
 
+{% asset_img bubble-crash-five-warning-signals-fig01.webp %}
+
 - 要素一：杠杆持续堆叠，放大收益也放大亏损
+
+{% asset_img bubble-crash-five-warning-signals-fig03.webp %}
 
 - 打分标准
 
 - 要素二：分散化恰恰在最需要它的时候失效
 
+{% asset_img bubble-crash-five-warning-signals-fig04.webp %}
+
 - 打分标准
 
 - 要素三：风险通过难以预判的渠道跨市场传染
+
+{% asset_img bubble-crash-five-warning-signals-fig05.webp %}
 
 - 打分标准
 
 - 要素四：政策与央行响应总是滞后且校准不足
 
+{% asset_img bubble-crash-five-warning-signals-fig06.webp %}
+
 - 打分标准
 
 - 要素五：监管永远在为上一场危机做准备
 
+{% asset_img bubble-crash-five-warning-signals-fig07.webp %}
+
 - 打分标准
 
 - 写在最后
+
+{% asset_img bubble-crash-five-warning-signals-fig08.webp %}
 
 每一次泡沫崩盘之前，市场都以为这次不一样。但事后复盘会发现，崩溃前留下的痕迹惊人地相似：杠杆越堆越高、分散化在最需要的时候失效、风险从谁也想不到的渠道传染开来、政策总是慢半拍、监管永远在为上一场危机布防。今天整理一套五要素诊断框架，不是用来预测顶点，而是给你一把尺子，量出当下你关注的板块或资产，到底走到了泡沫周期的哪一步。
 
@@ -44,6 +61,8 @@ categories: 交易
 这篇文章不打算讲某一次泡沫的完整故事，而是把历史上反复出现的共性，提炼成五个可以直接拿来打分的要素。你可以把它套在你现在关注的任何一个板块或资产上，杠杆资金规模、分散化是否失效、传染渠道有没有出现、政策响应是不是滞后、监管有没有盲区，逐条打分，就能大致判断当下处在泡沫周期的哪个阶段。
 
 先看一眼这个框架的全貌。
+
+{% asset_img bubble-crash-five-warning-signals-fig02.webp %}
 
 这五个要素不是相互独立的，它们更像是同一个失控过程的五个侧面。杠杆把风险做大，分散化的失灵让风险无处可藏，传染把局部问题变成系统性问题，政策的滞后给了风险继续膨胀的时间窗口，监管的盲区则让整个过程在早期无人喊停。五个要素一起出现，泡沫离破裂就不远了。
 
@@ -148,3 +167,4 @@ categories: 交易
 风险管理从来不是等到崩盘那天才开始的动作，而是提前建立起一套能让你在狂热中保持清醒的检查机制。这套五要素框架，就是想帮你做到这一点，配合前面提到的杠杆悖论、相关性分析、极端行情下的系统性风险以及黑天鹅风险应对，可以搭建出一套相对完整的宏观风险识别体系。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。市场有风险，决策需独立判断，入市需谨慎。
+

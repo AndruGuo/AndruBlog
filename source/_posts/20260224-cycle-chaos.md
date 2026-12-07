@@ -5,11 +5,18 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img cycle-chaos-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/cycle-chaos/
 
 - 一、你的”顺势交易”其实是逆势
 
+{% asset_img cycle-chaos-fig01.webp %}
+
 - 二、第一步：确定你的操作周期
+
+{% asset_img cycle-chaos-fig02.webp %}
 
 - 按看盘频率选择
 
@@ -28,6 +35,8 @@ categories: 交易
 - 反过来也成立
 
 - 五、三步总结：超越80%的散户
+
+{% asset_img cycle-chaos-fig05.webp %}
 
 - 六、震荡陷阱：规则失效的时候
 
@@ -89,6 +98,8 @@ categories: 交易
 
 公式极其简单：战略周期 = 操作周期 x 4
 
+{% asset_img cycle-chaos-fig03.webp %}
+
 ### 为什么是四倍？
 
 四倍关系能保证两个周期之间形成最有效的信号联动。
@@ -116,6 +127,8 @@ categories: 交易
 什么意思？
 
 如果你的战略周期（比如4小时图）显示的是明确的下跌趋势，那么在操作周期（1小时图）上出现的所有看涨信号，全部都是陷阱。
+
+{% asset_img cycle-chaos-fig04.webp %}
 
 ### 实战案例
 
@@ -148,6 +161,8 @@ categories: 交易
 如果你的战略周期本身方向不明，进入了横盘震荡，三步法会失效。
 
 为什么？
+
+{% asset_img cycle-chaos-fig06.webp %}
 
 三步法的核心是”顺大逆小”，顺着大周期的方向，在小周期找逆向回调的结束点。但如果大周期本身就在一个区间里来回晃，它一会儿像涨一会儿像跌。
 
@@ -210,3 +225,4 @@ categories: 交易
 评论区聊聊：你的多周期系统建好了吗？用什么周期组合在做交易？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

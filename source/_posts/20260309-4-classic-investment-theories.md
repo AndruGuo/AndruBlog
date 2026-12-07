@@ -5,23 +5,40 @@ tags: [交易, K线, 支撑阻力, 投资]
 categories: 交易
 ---
 
+{% asset_img 4-classic-investment-theories-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/4-classic-investment-theories/
 
 - 引子：四种理论的起点都是同一个问题
 
 - 有效市场假说：最让散户沮丧的理论
 
+{% asset_img 4-classic-investment-theories-fig01.webp %}
+
 - 随机漫步理论：市场是醉汉走路？
+
+{% asset_img 4-classic-investment-theories-fig02.webp %}
 
 - 技术分析理论：争议最大，实践者最多
 
+{% asset_img 4-classic-investment-theories-fig03.webp %}
+
 - 行为金融学：最接近现实的视角
+
+{% asset_img 4-classic-investment-theories-fig04.webp %}
 
 - 四种理论的核心矛盾
 
+{% asset_img 4-classic-investment-theories-fig05.webp %}
+
 - 交易者的实用结论
 
+{% asset_img 4-classic-investment-theories-fig01.webp %}
+
 - 为什么行为金融学是目前最有用的视角
+
+{% asset_img 4-classic-investment-theories-fig02.webp %}
 
 - 总结
 
@@ -326,3 +343,4 @@ EMH关注的是”信息是否被充分消化”，随机漫步关注的是”�
 - 为什么市场不可预测却有人稳定盈利
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

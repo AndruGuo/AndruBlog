@@ -5,23 +5,42 @@ tags: [交易, K线, 杠杆, 止损]
 categories: 交易
 ---
 
+{% asset_img boom-bust-zero-trading-journey-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/boom-bust-zero-trading-journey/
 
 - 引子
 
+{% asset_img article-036-fig01.webp %}
+
 - 起点：5万块，加杠杆，然后行情来了
+
+{% asset_img article-036-fig02.webp %}
 
 - 膨胀期：180万，我觉得自己”悟了”
 
+{% asset_img article-036-fig03.webp %}
+
 - 回落期：第一次大回撤，然后我试图”补回来”
+
+{% asset_img article-036-fig04.webp %}
 
 - 归零时刻：那最后一笔，我当时在想什么
 
+{% asset_img article-036-fig05.webp %}
+
 - 复盘：三个造成归零的根本原因
+
+{% asset_img article-036-fig06.webp %}
 
 - 教训：钱赚得越快，风险通常积累得越快
 
+{% asset_img article-036-fig07.webp %}
+
 - 总结
+
+{% asset_img article-036-fig08.webp %}
 
 这不是编出来的故事。这是我认识的一个人的真实经历，他同意让我把它写出来，希望有人能从他走过的弯路里学到东西。5万本金，不到一年，账户最高到了180万，然后归零。这中间发生了什么，他在每个关键节点是怎么想的，这才是这个故事真正有价值的地方。
 
@@ -224,3 +243,4 @@ categories: 交易
 - 不设止损就等于在等待爆仓
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

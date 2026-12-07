@@ -5,19 +5,34 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img dual-system-spot-left-futures-right-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/dual-system-spot-left-futures-right/
 
 - 引子：为什么”选边站”是一个假问题
 
+{% asset_img dual-system-spot-left-futures-right-fig01.webp %}
+
 - 为什么现货天生适合左侧
+
+{% asset_img dual-system-spot-left-futures-right-fig02.webp %}
 
 - 为什么合约必须坚持右侧
 
+{% asset_img dual-system-spot-left-futures-right-fig03.webp %}
+
 - 两套系统为什么不是”左右互搏”
+
+{% asset_img dual-system-spot-left-futures-right-fig04.webp %}
 
 - 常见的翻车场景：思维串台
 
+{% asset_img dual-system-spot-left-futures-right-fig05.webp %}
+
 - 落地清单：怎么把两套系统真正跑起来
+
+{% asset_img dual-system-spot-left-futures-right-fig06.webp %}
 
 - 写在最后
 
@@ -100,3 +115,4 @@ categories: 交易
 如果你现在的账户里现货和合约的操作逻辑经常打架，不妨先停下来，把两笔资金彻底划分开，再分别给它们写一套独立的规则。系统跑起来之后，你会发现，所谓”选边站”的困惑，本来就是一个不需要回答的假问题。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

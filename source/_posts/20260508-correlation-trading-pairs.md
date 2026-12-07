@@ -5,6 +5,9 @@ tags: [交易, 美股, 黄金]
 categories: 交易
 ---
 
+{% asset_img correlation-trading-pairs-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/correlation-trading-pairs/
 
 - 一、为什么相关性这么重要
@@ -14,6 +17,8 @@ categories: 交易
 - 利用相关性的价值
 
 - 二、7 大经典联动关系
+
+{% asset_img correlation-trading-pairs-fig01.webp %}
 
 - 联动 1：美元 vs 黄金（强负相关）
 
@@ -482,3 +487,4 @@ categories: 交易
 - 品种相关性分析（本篇）
 
 把这 3 篇连起来，你拥有了完整的”宏观联动知识库”。
+

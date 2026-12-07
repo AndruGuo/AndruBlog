@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img extreme-market-systemic-risk-strategies-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/extreme-market-systemic-risk-strategies/
 
 - 引子
@@ -212,3 +215,4 @@ categories: 交易
 - 这3种行情我绝对不做
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

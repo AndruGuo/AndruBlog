@@ -5,27 +5,42 @@ tags: [交易, K线, 止损, 均线]
 categories: 交易
 ---
 
+{% asset_img 5-human-weaknesses-of-losing-traders-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/5-human-weaknesses-of-losing-traders/
 
 - 引子：为什么学了那么多，还是亏钱？
 
+{% asset_img 5-human-weaknesses-of-losing-traders-fig01.webp %}
+
 - 弱点一：玩票心态，术有余而道不足
+
+{% asset_img 5-human-weaknesses-of-losing-traders-fig02.webp %}
 
 - 解药
 
 - 弱点二：耍小聪明，以为”知道”就等于”做到”
 
+{% asset_img 5-human-weaknesses-of-losing-traders-fig03.webp %}
+
 - 解药
 
 - 弱点三：嫌麻烦，舒适圈就是亏损圈
+
+{% asset_img 5-human-weaknesses-of-losing-traders-fig04.webp %}
 
 - 解药
 
 - 弱点四：急性子，没有耐心就没有利润
 
+{% asset_img 5-human-weaknesses-of-losing-traders-fig05.webp %}
+
 - 解药
 
 - 弱点五：底层能力不足，最扎心的真相
+
+{% asset_img 5-human-weaknesses-of-losing-traders-fig06.webp %}
 
 - 学习能力
 
@@ -43,7 +58,11 @@ categories: 交易
 
 - 反过来看：盈利交易者的5个特征
 
+{% asset_img 5-human-weaknesses-of-losing-traders-fig07.webp %}
+
 - 自检清单：你中了几条？
+
+{% asset_img 5-human-weaknesses-of-losing-traders-fig08.webp %}
 
 很多亏损交易者都有一个幻觉：我之所以亏钱，是因为还没找到那个”对的方法”。只要找到一个好策略、一个好指标、一个好老师，一切就会好起来。但真相是，亏损的根源往往不在技术层面，而在人性层面。技术不行可以学，策略不好可以换，但人性弱点不改，换什么系统都白搭。今天拆解亏损交易者身上最常见的5个人性弱点。最后一条可能会扎心，但如果你能正视它，它就是你翻盘的起点。
 
@@ -342,3 +361,4 @@ categories: 交易
 交易做不好的人有很多种。有的是技术不行，有的是心态不行，有的是运气不好。但最根本的那一批人，是底子没打好就急着上战场。先磨刀，再砍柴。这个顺序不能反。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

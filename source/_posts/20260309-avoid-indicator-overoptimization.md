@@ -5,6 +5,9 @@ tags: [交易, K线, 均线, MACD]
 categories: 交易
 ---
 
+{% asset_img avoid-indicator-overoptimization-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/avoid-indicator-overoptimization/
 
 - 引子
@@ -255,6 +258,9 @@ MACD看的是两条均线之间的差值变化。KD看的是当前价格相对�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img spotting-indicator-failure-thumb.webp %}
+
 指标失效有四种可预判的场景
 
 行情类型切换、极端行情、流动性变差、周期不匹配。其中第一种占了大半，也是唯一能靠事前判断避开的。发现失效之后该做的是降仓位，不是换指标。
+

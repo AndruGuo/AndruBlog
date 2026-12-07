@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 期货, 外汇]
 categories: 交易
 ---
 
+{% asset_img chanlun-vs-pa-comparison-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/chanlun-vs-pa-comparison/
 
 - 一、两大体系的本质
@@ -14,6 +17,8 @@ categories: 交易
 - PA 的本质
 
 - 二、6 个维度的精确对比
+
+{% asset_img chanlun-vs-pa-comparison-fig01.webp %}
 
 - 维度 1：精确性
 
@@ -38,6 +43,8 @@ categories: 交易
 - 相通 4：都强调机构行为
 
 - 四、互补性：1+1 > 2
+
+{% asset_img chanlun-vs-pa-comparison-fig02.webp %}
 
 - 缠论提供”在哪里看”
 
@@ -416,3 +423,4 @@ PA 的优势：
 - 缠论 vs PA：殊途同归（本篇）
 
 把这 4 篇 + PA 系列 结合，你拥有了”东西方技术分析”的完整工具箱。
+

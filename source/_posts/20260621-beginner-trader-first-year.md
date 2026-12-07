@@ -5,27 +5,50 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img beginner-trader-first-year-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/beginner-trader-first-year/
 
 - 引子：第一年，你最该怕的不是不赚钱，是亏光
 
+{% asset_img beginner-trader-first-year-fig01.webp %}
+
 - 第一年第一坑：重仓，把全部身家压在一两笔上
+
+{% asset_img beginner-trader-first-year-fig02.webp %}
 
 - 第一年第二坑：不止损，一笔扛单就能毁掉整年
 
+{% asset_img beginner-trader-first-year-fig03.webp %}
+
 - 第一年第三坑：频繁交易，手停不下来等于持续放血
+
+{% asset_img beginner-trader-first-year-fig04.webp %}
 
 - 第一年第四坑：到处学方法，今天追这个明天追那个
 
+{% asset_img beginner-trader-first-year-fig05.webp %}
+
 - 第一年第五坑：赚一点就飘，亏一点就慌
+
+{% asset_img beginner-trader-first-year-fig06.webp %}
 
 - 第一年最该把精力放在哪：活着、复盘、专注一个方法
 
+{% asset_img beginner-trader-first-year-fig07.webp %}
+
 - 为什么第一年养成的习惯，决定了你能走多远
+
+{% asset_img beginner-trader-first-year-fig08.webp %}
 
 - 第一年最该死磕的两件事：复盘习惯和纪律
 
+{% asset_img beginner-trader-first-year-fig09.webp %}
+
 - 第一年怎么把这套东西立起来：一个直接上手的工具
+
+{% asset_img beginner-trader-first-year-fig10.webp %}
 
 - 写在最后
 
@@ -228,3 +251,4 @@ categories: 交易
 第一年走稳了，后面的路才走得长。
 
 本文为交易教育 / 复盘学习内容，不构成任何投资建议，不承诺任何收益。交易有风险，入市需谨慎。
+

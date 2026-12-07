@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 外汇, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img cash-reserve-structural-risk-control-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/cash-reserve-structural-risk-control/
 
 - 引子：一笔钱，为什么可以放六十年不动
 
+{% asset_img cash-reserve-structural-risk-control-fig01.webp %}
+
 - 不用杠杆：一条听起来很朴素、却决定生死的纪律
+
+{% asset_img cash-reserve-structural-risk-control-fig02.webp %}
 
 - 不做业绩汇报：没有人能在恐慌时逼你交出这笔钱
 
+{% asset_img cash-reserve-structural-risk-control-fig03.webp %}
+
 - 巨额现金储备：不是没找到项目，是在等裂缝出现
+
+{% asset_img cash-reserve-structural-risk-control-fig04.webp %}
 
 - 远离华尔街：物理距离带来的决策独立性
 
+{% asset_img cash-reserve-structural-risk-control-fig05.webp %}
+
 - 从格雷厄姆到芒格：结构给出的不是答案，是时间
 
+{% asset_img cash-reserve-structural-risk-control-fig06.webp %}
+
 - 一张资金结构自查表：把巴菲特的四个选择翻译成你能用的清单
+
+{% asset_img cash-reserve-structural-risk-control-fig07.webp %}
 
 - 写在最后
 
@@ -128,3 +145,4 @@ categories: 交易
 对普通交易者来说，这条经验不需要你去研究他买了哪只股票，甚至不需要你认同他的选股方法论。它只要求你回答一个更基础的问题：你的账户结构，有没有给自己留出重新开始的空间。这个问题的答案，往往比任何一套具体的交易系统都更能决定你的账户能活多久。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

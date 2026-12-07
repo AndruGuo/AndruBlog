@@ -5,21 +5,38 @@ tags: [交易, 黄金, 复盘, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img entry-timing-certainty-profit-tradeoff-curve-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/entry-timing-certainty-profit-tradeoff-curve/
 
 - 引子
 
+{% asset_img entry-timing-certainty-profit-tradeoff-curve-fig01.webp %}
+
 - 1 最左侧的「望念区」：想象力最丰富，代价也最惨烈
+
+{% asset_img entry-timing-certainty-profit-tradeoff-curve-fig02.webp %}
 
 - 2 曲线的另一端：等到「望信区」，代价是利润空间的持续流失
 
+{% asset_img entry-timing-certainty-profit-tradeoff-curve-fig03.webp %}
+
 - 3 真正值得追求的，是曲线中段那个临界点
+
+{% asset_img entry-timing-certainty-profit-tradeoff-curve-fig04.webp %}
 
 - 4 打磨这个判断能力，靠的是细节复盘，不是天赋
 
+{% asset_img entry-timing-certainty-profit-tradeoff-curve-fig05.webp %}
+
 - 5 一个容易被忽略的补充：临界点会因市场环境整体漂移
 
+{% asset_img entry-timing-certainty-profit-tradeoff-curve-fig06.webp %}
+
 - 6 把这套框架写进复盘表格里
+
+{% asset_img entry-timing-certainty-profit-tradeoff-curve-fig07.webp %}
 
 - 写在最后
 
@@ -110,3 +127,4 @@ categories: 交易
 时机这件事说到底没有标准答案，每一次进场都是在不完整的信息里做出的一次概率押注，这条曲线提供的不是一个万能公式，而是一个帮助思考更清晰的坐标系，让原本模糊的犹豫和冲动，多一分可以被理性拆解的空间。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

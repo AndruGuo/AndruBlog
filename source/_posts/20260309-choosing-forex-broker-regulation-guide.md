@@ -5,17 +5,30 @@ tags: [交易, 外汇]
 categories: 交易
 ---
 
+{% asset_img choosing-forex-broker-regulation-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/choosing-forex-broker-regulation-guide/
 
 - 引子
 
+{% asset_img article-224-fig01.webp %}
+
 - 监管存在的意义：不是形式，是保命线
+
+{% asset_img article-224-fig02.webp %}
 
 - 主要监管机构对比：牌照不一样，保护力度差很远
 
+{% asset_img article-224-fig03.webp %}
+
 - 判断平台是否正规的5个检查点
 
+{% asset_img article-224-fig04.webp %}
+
 - 红线清单：这5个迹象出现，立刻远离
+
+{% asset_img article-224-fig05.webp %}
 
 - 总结
 
@@ -244,3 +257,4 @@ ASIC 的验证地址：connectonline.asic.gov.au CySEC：www.cysec.gov.cy/en-GB/
 - 不设置止损就等于在等待爆仓
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

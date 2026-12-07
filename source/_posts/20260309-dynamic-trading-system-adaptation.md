@@ -5,6 +5,9 @@ tags: [交易, 止损, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img dynamic-trading-system-adaptation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/dynamic-trading-system-adaptation/
 
 - 引子
@@ -350,3 +353,4 @@ categories: 交易
 - 小周期看多大周期看空怎么办
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

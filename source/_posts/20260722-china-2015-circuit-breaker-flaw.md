@@ -5,19 +5,32 @@ tags: [交易, 杠杆, 期货, 美股]
 categories: 交易
 ---
 
+{% asset_img china-2015-circuit-breaker-flaw-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/china-2015-circuit-breaker-flaw/
 
 - 引子：一场只跑了4天的实验
 
+{% asset_img china-2015-circuit-breaker-flaw-fig01.webp %}
+
 - 熔断机制是什么：借鉴美股经验的应急方案
+
+{% asset_img china-2015-circuit-breaker-flaw-fig02.webp %}
 
 - 致命缺陷：磁吸效应到底是什么
 
+{% asset_img china-2015-circuit-breaker-flaw-fig03.webp %}
+
 - 四个交易日：机制是怎样在现实中失灵的
+
+{% asset_img china-2015-circuit-breaker-flaw-fig04.webp %}
 
 - 为什么抢跑是理性行为，而不是情绪失控
 
 - 磁吸效应不是孤例：反身性无处不在
+
+{% asset_img china-2015-circuit-breaker-flaw-fig05.webp %}
 
 - 更普遍的启示：风控工具本身也需要压力测试
 
@@ -130,3 +143,4 @@ categories: 交易
 规则想要防止的事情，有时候恰恰是被规则自己的存在给提前引爆的。设计任何风控机制之前，先想清楚市场会怎么反过来利用这条规则，这比规则本身设计得多精巧更重要。
 
 以上内容基于公开历史事实整理与个人分析，不构成任何投资建议。交易有风险，入市需谨慎。
+

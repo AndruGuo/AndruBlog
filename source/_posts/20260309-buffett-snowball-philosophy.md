@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 期货]
 categories: 交易
 ---
 
+{% asset_img buffett-snowball-philosophy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/buffett-snowball-philosophy/
 
 - 引子
@@ -168,3 +171,4 @@ categories: 交易
 - 4种超经典投资理论：你应该相信哪一种
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

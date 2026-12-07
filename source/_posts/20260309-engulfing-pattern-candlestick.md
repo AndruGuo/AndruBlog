@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, 复盘]
 categories: 交易
 ---
 
+{% asset_img engulfing-pattern-candlestick-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/engulfing-pattern-candlestick/
 
 - 一、先把基础搞清楚：吞没到底在说什么
@@ -191,14 +194,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-reversal-candles-thumb.webp %}
+
 三种反转K线
 
 单K、双K、三K 只是同一件事在不同周期上的呈现。小周期的双K反转，合并起来就是大周期的单K反转。所以不用背三套判据，理解「先顺势冲、再被完全推回来」这一件事就够。
+
+{% asset_img three-types-of-inside-bars-thumb.webp %}
 
 内包线的三种类型
 
 单根内包、多根内包、假内包。它是唯一一个止损天然就近的形态，因为母线的区间本来就窄。同样的风险金额，能做的仓位比吞没形态大好几倍。
 
+{% asset_img trend-bars-vs-nontrend-bars-thumb.webp %}
+
 趋势K线与非趋势K线
 
 判据只看实体和影线的比例，但重叠程度是最被低估的那一条。趋势K线可以构成非趋势的区间，非趋势K线也能呈现趋势运动，所以不能只看单根形状，要看它们组合起来的结构。
+

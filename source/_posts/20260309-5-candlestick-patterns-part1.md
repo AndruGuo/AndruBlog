@@ -5,11 +5,16 @@ tags: [交易, K线, 图表形态, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img 5-candlestick-patterns-part1-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/5-candlestick-patterns-part1/
 
 - 你盯着K线形态，但行情并不配合你的记忆
 
 - 形态一：锤子线
+
+{% asset_img 5-candlestick-patterns-part1-fig01.webp %}
 
 - 它长什么样
 
@@ -21,6 +26,8 @@ categories: 交易
 
 - 形态二：吞没形态
 
+{% asset_img 5-candlestick-patterns-part1-fig02.webp %}
+
 - 它长什么样
 
 - 它是怎么”长出来”的
@@ -30,6 +37,8 @@ categories: 交易
 - 失效场景：吞没形态的陷阱
 
 - 形态三：十字星
+
+{% asset_img 5-candlestick-patterns-part1-fig03.webp %}
 
 - 它长什么样
 
@@ -231,14 +240,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img after-a-large-candle-thumb.webp %}
+
 大K线之后的三种走法
 
 一根实体特别长的K线，代表力量的集中释放。它之后只有三种走法，而它自己的中点、开盘价、最低点，会成为后续最实用的三条参考线。
+
+{% asset_img eight-candlestick-signals-thumb.webp %}
 
 八个K线信号就够了
 
 锤子线、射击之星、阳包阴、阴包阳、早晨之星、黄昏之星、十字星、大实体。剩下的形态多数是这八个的变体，而它们全部的价值在于给你一个能量化风险的止损位。
 
+{% asset_img merging-multiple-candles-thumb.webp %}
+
 多根K线合并起来看
 
 取几根里的最高最低价，第一根的开盘和最后一根的收盘。更重要的推论是：K线形态是周期的函数，本身没有绝对含义。所以形态要在你的操作周期上看，看不清就往上合并。
+

@@ -5,17 +5,26 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img after-breakout-entry-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/after-breakout-entry/
 
 - 三种进场怎么比：同一个止损，同一个离场
 
 - 宁德时代 2024 年 9 月：回踩单挂了 10 根，价格没回来
 
+{% asset_img after-breakout-entry-fig01.webp %}
+
 - 越线深的突破：一半等不到回踩，等到了的回踩进最好
+
+{% asset_img after-breakout-entry-fig03.webp %}
 
 - 追突破碰上假突破，亏多少
 
 - A股、币圈、期货各一次：同一个止损，结果不一样
+
+{% asset_img after-breakout-entry-fig02.webp %}
 
 - 扣手续费以后，结论变不变
 
@@ -62,6 +71,8 @@ categories: 交易
 - ③ 等回踩：回踩单挂在 196.55，从 9 月 27 日挂到 10 月 17 日，最低只到 211.67，没成交。到 2026 年 10 月 27 日样本截止，再没回到这个价。
 
 这次是挑出来的。2,974 次判定有效的突破里，10 根内没等到回踩的 738 次，两根确认进场平均拿到 0.70R，也有三成是亏的；等到回踩的 2,236 次，两根确认进只有 0.06R。
+
+{% asset_img after-breakout-entry-fig04.webp %}
 
 ## 越线深的突破：一半等不到回踩，等到了的回踩进最好
 
@@ -136,3 +147,4 @@ categories: 交易
 系列目录：裸K交易系统 上一篇：假突破怎么判断：2 根K线内收盘收回就算假，越线越浅越危险 下一篇：信号K线是什么：K线买入信号猜不准下一根，它定的是进场价和止损价
 
 本文只讲方法与机制，不构成任何投资建议。
+

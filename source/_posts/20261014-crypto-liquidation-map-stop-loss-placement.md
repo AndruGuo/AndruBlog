@@ -5,17 +5,26 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img crypto-liquidation-map-stop-loss-placement-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/crypto-liquidation-map-stop-loss-placement/
 
 - 引子：同一个价位，为什么总是在你止损之后才反转
 
+{% asset_img crypto-liquidation-map-stop-loss-placement-fig01.webp %}
+
 - 清算地图到底是什么
+
+{% asset_img crypto-liquidation-map-stop-loss-placement-fig02.webp %}
 
 - 为什么它只是估算，不是事实
 
 - 三个最容易放错止损的位置
 
 - 四步流程：怎么用清算地图检查你的止损
+
+{% asset_img crypto-liquidation-map-stop-loss-placement-fig03.webp %}
 
 - 第一步：先按结构定止损，不看清算地图
 
@@ -31,11 +40,15 @@ categories: 交易
 
 - 做空怎么镜像：方向反过来，逻辑不变
 
+{% asset_img crypto-liquidation-map-stop-loss-placement-fig04.webp %}
+
 - 缓冲多大合适：不同交易周期的参考
 
 - 几个常被问到的问题
 
 - 常见的五种误用
+
+{% asset_img crypto-liquidation-map-stop-loss-placement-fig05.webp %}
 
 - 一个现实的提醒：别指望止损永远不被扫
 
@@ -198,3 +211,4 @@ categories: 交易
 很多人明明知道应该先定止损、再算仓位，却在盘中一看到清算地图上一片红就改计划，一看到价格扫过去就想追。这类「看到图就手痒」的冲动，和工具好不好没有关系，和你管不管得住手有关系。
 
 免责声明：本文仅为交易知识分享，不构成任何投资建议。文中价格和仓位数字均为虚构演示，用于说明计算方法，不代表对任何真实行情的判断。清算地图是基于假设的估算，不同平台结果差异较大，不能作为交易信号。合约交易杠杆高、风险大，可能损失全部本金，入市须谨慎。
+

@@ -5,17 +5,28 @@ tags: [交易, 仓位管理, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img btc-bull-or-bear-market-six-indicators-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/btc-bull-or-bear-market-six-indicators/
 
 - 引子：同一天，两个人对牛熊的判断完全相反
 
+{% asset_img btc-bull-or-bear-market-six-indicators-fig01.webp %}
+
 - 指标一：价格与200日均线的位置和方向
 
+{% asset_img btc-bull-or-bear-market-six-indicators-fig02.webp %}
+
 - 指标二：周线市场结构，高点和低点的方向
+
+{% asset_img btc-bull-or-bear-market-six-indicators-fig03.webp %}
 
 - 指标三：200周均线，长期价值的下沿
 
 - 指标四：MVRV Z-Score，市场整体盈亏的估值尺
+
+{% asset_img btc-bull-or-bear-market-six-indicators-fig04.webp %}
 
 - 指标五：稳定币供应，场外资金的水位
 
@@ -23,11 +34,15 @@ categories: 交易
 
 - 把六个指标合成一个结论：投票表
 
+{% asset_img btc-bull-or-bear-market-six-indicators-fig05.webp %}
+
 - 一个投票的例子
 
 - 一张周期参照表：历史上的拐点长什么样
 
 - 判断出来之后怎么用：对应的仓位和策略
+
+{% asset_img btc-bull-or-bear-market-six-indicators-fig06.webp %}
 
 - 票数分歧时怎么读：三种典型的分歧形态
 
@@ -212,3 +227,4 @@ MVRV是市值与已实现市值的比率。已实现市值，是把每一枚币�
 每周更新一次，不少于4票才下结论，不在看到结果之后再改规则。这样用，投票表会比大多数人的感觉靠谱得多。
 
 免责声明：本文仅为交易知识分享，不构成任何投资建议。文中例子为虚构演示，不代表对任何真实行情的判断，各指标在不同市场环境下可能失效，相关数据请以数据平台和交易所的最新披露为准。加密货币波动剧烈，交易有风险，入市须谨慎。
+

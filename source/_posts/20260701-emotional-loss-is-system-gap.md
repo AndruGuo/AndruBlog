@@ -5,29 +5,46 @@ tags: [交易, 均线, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img emotional-loss-is-system-gap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/emotional-loss-is-system-gap/
 
 - 引子：情绪只是表象，系统缺失才是病灶
 
+{% asset_img emotional-loss-is-system-gap-fig01.webp %}
+
 - 追高不是管不住手，而是你从没定义过入场标准
+
+{% asset_img emotional-loss-is-system-gap-fig02.webp %}
 
 - 缺的是什么
 
 - 提前止盈不是害怕，而是你没写下止盈的具体条件
 
+{% asset_img emotional-loss-is-system-gap-fig03.webp %}
+
 - 缺的是什么
 
 - 不敢加仓不是怯懦，而是你没有加仓的触发规则
+
+{% asset_img emotional-loss-is-system-gap-fig04.webp %}
 
 - 缺的是什么
 
 - 风控上限缺失，是压垮前面三条规则的最后一根稻草
 
+{% asset_img emotional-loss-is-system-gap-fig05.webp %}
+
 - 缺的是什么
 
 - 为什么练心态不如建系统
 
+{% asset_img emotional-loss-is-system-gap-fig06.webp %}
+
 - 把四类规则合并成一张自查清单
+
+{% asset_img emotional-loss-is-system-gap-fig07.webp %}
 
 - 写在最后
 
@@ -207,14 +224,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-cognitive-biases-thumb.webp %}
+
 四个会直接变成亏损的认知偏误
 
 确认偏误、损失厌恶、近因效应、赌徒谬误。它们都在临场判断的时候起作用，所以通用的对抗方法是把决策提前。而最有效的单一动作是减小仓位。
+
+{% asset_img line-between-trading-and-gambling-thumb.webp %}
 
 交易和赌博的分界线
 
 形式上看不出区别，区别全在看不见的地方：有没有正期望、风险是否固定、能不能重复。最简单的检验是下单前能不能立刻说出「这一单最多亏多少」，说「看情况」的就是在赌。
 
+{% asset_img overnight-and-weekend-risk-thumb.webp %}
+
 隔夜与周末的仓位怎么定
 
 收盘前问三个问题：有没有已知事件、当前是盈是亏、止损在不在安全距离。日内 100%、隔夜 60-70%、周末 50%、重大事件前 30% 或清仓。
+

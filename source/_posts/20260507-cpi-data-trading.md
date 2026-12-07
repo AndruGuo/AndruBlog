@@ -5,6 +5,9 @@ tags: [交易, 黄金, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img cpi-data-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/cpi-data-trading/
 
 - 一、CPI 是什么，为什么重要
@@ -14,6 +17,8 @@ categories: 交易
 - 为什么 CPI 影响金融市场
 
 - 二、CPI 通胀数据的 5 大解读维度
+
+{% asset_img cpi-data-trading-fig01.webp %}
 
 - 维度 1：总体 CPI（Headline CPI）
 
@@ -400,3 +405,4 @@ CPI 不只是新闻，是金融市场每月最重要的事件驱动机会之一�
 把 CPI 做精，你会比 90% 的散户更有”宏观感知”。
 
 宏观系列下一篇：美元周期与全球资产联动：3 个核心规律。美元周期是全球资金流向的指挥棒。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 期货, 交易心理]
 categories: 交易
 ---
 
+{% asset_img finance-investing-speculating-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/finance-investing-speculating-trading/
 
 - 一、四个词，四件完全不同的事
@@ -248,3 +251,4 @@ categories: 交易
 - 建立自己的投资兵器谱：熟练应用金融工具的正确方式（T 系列）
 
 - 什么是财务自由和被动收入：不被财富神话骗的清醒认知（T 系列）
+

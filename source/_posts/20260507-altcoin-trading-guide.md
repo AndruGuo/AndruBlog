@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 合约, 山寨币]
 categories: 交易
 ---
 
+{% asset_img altcoin-trading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/altcoin-trading-guide/
 
 - 一、4 类山寨币：本质区别
@@ -18,6 +21,8 @@ categories: 交易
 - 类别 4：MEME 币
 
 - 二、5 个识别强庄/控盘的链上信号
+
+{% asset_img altcoin-trading-guide-fig01.webp %}
 
 - 信号 1：持仓集中度
 
@@ -44,6 +49,8 @@ categories: 交易
 - 坑 6：迷恋”创新概念”
 
 - 四、山寨币交易的 4 阶段策略
+
+{% asset_img altcoin-trading-guide-fig02.webp %}
 
 - 阶段 1：研究（最重要）
 
@@ -462,3 +469,4 @@ categories: 交易
 铁律：山寨币总仓位 ≤ 加密总资金 30%。70% 仍然要在 BTC + ETH。
 
 加密系列下一篇：DeFi 入门完整指南：去中心化金融的交易机会。DeFi 是加密里最有真实业务的赛道。
+

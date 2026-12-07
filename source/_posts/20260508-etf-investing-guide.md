@@ -5,6 +5,9 @@ tags: [交易, 黄金, 趋势交易, 流动性]
 categories: 交易
 ---
 
+{% asset_img etf-investing-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/etf-investing-guide/
 
 - 一、ETF 的本质
@@ -14,6 +17,8 @@ categories: 交易
 - ETF vs 个股
 
 - 二、5 大类型 ETF（含指数基金分类）
+
+{% asset_img etf-investing-guide-fig01.webp %}
 
 - 类型 1：指数 ETF（最经典）
 
@@ -510,3 +515,4 @@ ETF 是散户最被低估的赚钱工具。
 - ETF 投资完全指南（本篇）
 
 把这 3 篇连起来，你拥有了完整的”长期主义投资知识库”。
+

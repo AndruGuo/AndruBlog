@@ -5,21 +5,38 @@ tags: [交易, 支撑阻力, 投资]
 categories: 交易
 ---
 
+{% asset_img buffett-investment-philosophy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/buffett-investment-philosophy/
 
 - 引子：为什么抄巴菲特的作业，大多数人还是亏？
 
+{% asset_img buffett-investment-philosophy-fig01.webp %}
+
 - 基石一：价值投资，买的是公司不是代码
+
+{% asset_img buffett-investment-philosophy-fig02.webp %}
 
 - 基石二：安全边际，给自己的判断留出余地
 
+{% asset_img buffett-investment-philosophy-fig03.webp %}
+
 - 基石三：能力圈，只赚自己看得懂的钱
+
+{% asset_img buffett-investment-philosophy-fig04.webp %}
 
 - 基石四：长期持有，让时间替你赚钱
 
+{% asset_img buffett-investment-philosophy-fig05.webp %}
+
 - 四块基石如何组装成一台机器
 
+{% asset_img buffett-investment-philosophy-fig06.webp %}
+
 - 把巴菲特哲学翻译成普通人能用的三步
+
+{% asset_img buffett-investment-philosophy-fig07.webp %}
 
 - 第一步：诚实地画出你的能力圈
 
@@ -28,6 +45,8 @@ categories: 交易
 - 第三步：买入后闭眼，让时间工作
 
 - 写在最后
+
+{% asset_img buffett-investment-philosophy-fig08.webp %}
 
 几乎每个进入市场的人都听过巴菲特的名字，也都能背出几句他的金句：别人贪婪我恐惧、买股票就是买公司、用普通的价格买伟大的公司。但能背金句的人成千上万，真正赚到钱的没几个。问题不在于你知不知道这些话，而在于你有没有把它们拼成一套能落地的决策系统。巴菲特的投资哲学不是四句口号的简单堆砌，而是价值投资、安全边际、能力圈、长期持有这四块基石相互咬合的整体。今天我们把这套系统拆开，看看每一块到底在解决什么问题，以及它们之间是怎么彼此支撑的。
 
@@ -228,3 +247,4 @@ categories: 交易
 财富不是聪明人赚走的，是有纪律的人攒下的。这或许就是巴菲特投资哲学留给所有普通人最珍贵的那句话。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。市场有风险，投资需谨慎。
+

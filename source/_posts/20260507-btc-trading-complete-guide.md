@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img btc-trading-complete-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/btc-trading-complete-guide/
 
 - 一、BTC 的 7 个独有特征
@@ -24,6 +27,8 @@ categories: 交易
 - 特征 7：周期性极强
 
 - 二、4 大持仓周期策略
+
+{% asset_img btc-trading-complete-guide-fig01.webp %}
 
 - 策略 1：日内交易（持仓 < 1 天）
 
@@ -48,6 +53,8 @@ categories: 交易
 - 指标 5：稳定币供应量（Stablecoin Supply）
 
 - 四、5 个散户必踩的加密交易坑
+
+{% asset_img btc-trading-complete-guide-fig02.webp %}
 
 - 坑 1：高杠杆永续
 
@@ -558,3 +565,4 @@ BTC 是金融市场最迷人也最危险的资产。
 把这套框架内化为本能，你会发现：BTC 不是赌博，是有规则可循的高胜率市场。
 
 加密系列下一篇：ETH 与 Layer 2：以太坊生态投资框架。BTC 是数字黄金，ETH 是数字石油。两者的投资逻辑完全不同。
+

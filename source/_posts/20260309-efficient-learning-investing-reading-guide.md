@@ -5,23 +5,40 @@ tags: [交易, K线, ICT, SMC]
 categories: 交易
 ---
 
+{% asset_img efficient-learning-investing-reading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/efficient-learning-investing-reading-guide/
 
 - 引子
 
+{% asset_img article-194-fig01.webp %}
+
 - 大多数人的投资学习方式，为什么效果极差
+
+{% asset_img article-194-fig01.webp %}
 
 - 错误一：广而不精，你什么都知道一点，但没有核心
 
+{% asset_img article-194-fig01.webp %}
+
 - 错误二：学而不验，理论学了一堆，从未认真测试过
+
+{% asset_img article-194-fig01.webp %}
 
 - 错误三：跳过基础，地基歪了，楼建得越高越危险
 
+{% asset_img article-194-fig01.webp %}
+
 - 高效学习的正确路径：三步框架
+
+{% asset_img article-194-fig01.webp %}
 
 - 阅读书籍的正确方式
 
 - 总结
+
+{% asset_img article-194-fig01.webp %}
 
 
 
@@ -296,3 +313,4 @@ categories: 交易
 - 六步搭建你的第一套交易系统
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

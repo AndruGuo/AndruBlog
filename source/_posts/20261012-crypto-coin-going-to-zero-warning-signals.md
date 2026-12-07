@@ -5,15 +5,24 @@ tags: [交易, K线, 流动性, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img crypto-coin-going-to-zero-warning-signals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/crypto-coin-going-to-zero-warning-signals/
 
 - 引子：跌90%不是归零，归零也不是慢慢跌到的
 
+{% asset_img crypto-coin-going-to-zero-warning-signals-fig01.webp %}
+
 - 信号一：流动性枯竭，盘口薄到你卖不出去
+
+{% asset_img crypto-coin-going-to-zero-warning-signals-fig02.webp %}
 
 - 信号二：交易所下架或贴上风险标签
 
 - 信号三：项目方消失
+
+{% asset_img crypto-coin-going-to-zero-warning-signals-fig03.webp %}
 
 - 信号四：持币高度集中，且大户往交易所转
 
@@ -21,13 +30,19 @@ categories: 交易
 
 - 信号六：支撑机制失效，托底的东西没了
 
+{% asset_img crypto-coin-going-to-zero-warning-signals-fig04.webp %}
+
 - 信号七：链上活跃持续萎缩，叙事已经死了
 
 - 把七个信号合成一套处理办法
 
+{% asset_img crypto-coin-going-to-zero-warning-signals-fig05.webp %}
+
 - 一次虚构的走查：七个信号怎么打分
 
 - 最难的部分：你看见了信号，为什么还是不卖
+
+{% asset_img crypto-coin-going-to-zero-warning-signals-fig06.webp %}
 
 - 写在最后
 
@@ -187,6 +202,9 @@ LUNA和FTT就是两个典型。LUNA靠与UST的铸销联动，UST脱锚后两者
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-ways-to-trail-a-stop-thumb.webp %}
+
 移动止损的三种跟法
 
 按结构跟最贴、按 ATR 跟居中、按均线跟最宽松。它一定会让你在最高点之下出场，这是设计如此不是缺陷。接受这一点，就不会因为回吐而去改规则。
+

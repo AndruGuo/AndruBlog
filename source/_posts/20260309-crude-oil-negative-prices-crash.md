@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 合约, 期货]
 categories: 交易
 ---
 
+{% asset_img crude-oil-negative-prices-crash-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/crude-oil-negative-prices-crash/
 
 - 引子
 
+{% asset_img article-146-fig01.webp %}
+
 - 三股力量同时压垮了原油市场
+
+{% asset_img article-146-fig02.webp %}
 
 - 负价格是怎么形成的：期货交割机制的铁律
 
+{% asset_img article-146-fig03.webp %}
+
 - 散户是怎么亏钱的：工具选错比方向错更致命
+
+{% asset_img article-146-fig04.webp %}
 
 - 极端市场事件的本质：结构性风险的集中释放
 
+{% asset_img article-146-fig05.webp %}
+
 - 真正的教训：你需要在极端事件中做的三件事
 
+{% asset_img article-146-fig01.webp %}
+
 - 总结
+
+{% asset_img article-146-fig07.webp %}
 
 
 
@@ -254,3 +271,4 @@ WTI原油5月合约在2020年4月21日到期。这意味着，所有在4月20日
 - 如何防范黑天鹅风险：交易系统中的极端事件应对
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

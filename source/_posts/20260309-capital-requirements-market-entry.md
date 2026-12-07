@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img capital-requirements-market-entry-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/capital-requirements-market-entry/
 
 - 引子
@@ -302,3 +305,4 @@ A股特殊在于没有杠杆（融资融券另算），风险可控性更好。
 - 连续止损：压垮交易者的最后一根稻草
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

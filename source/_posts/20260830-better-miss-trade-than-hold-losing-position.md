@@ -5,25 +5,42 @@ tags: [交易, 止损, 仓位管理, 外汇]
 categories: 交易
 ---
 
+{% asset_img better-miss-trade-than-hold-losing-position-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/better-miss-trade-than-hold-losing-position/
 
 - 引子
 
+{% asset_img better-miss-trade-than-hold-losing-position-fig01.webp %}
+
 - 踏空的代价是零，扛单的代价是复利式的
 
+{% asset_img better-miss-trade-than-hold-losing-position-fig02.webp %}
+
 - 扛单的本质，是进场之前没想清楚能不能出去
+
+{% asset_img better-miss-trade-than-hold-losing-position-fig03.webp %}
 
 - 解药
 
 - 宁可点位差一点，也不要在不确定时提前进场
 
+{% asset_img better-miss-trade-than-hold-losing-position-fig04.webp %}
+
 - 时间和注意力，才是被扛单真正吃掉的东西
+
+{% asset_img better-miss-trade-than-hold-losing-position-fig05.webp %}
 
 - 解药
 
 - 高频操作者体会最深，但这条纪律人人都用得上
 
+{% asset_img better-miss-trade-than-hold-losing-position-fig06.webp %}
+
 - 把这条纪律变成规则，而不是靠临场意志力
+
+{% asset_img better-miss-trade-than-hold-losing-position-fig07.webp %}
 
 - 写在最后
 
@@ -138,3 +155,4 @@ categories: 交易
 成熟的交易者不是抓住机会最多的那个，而是知道该放弃哪些机会的那个。这一点在成熟交易者知道该错过什么里说得很清楚，放弃的能力和进场的能力同样重要。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

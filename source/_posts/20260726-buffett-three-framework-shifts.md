@@ -5,19 +5,32 @@ tags: [交易, 投资]
 categories: 交易
 ---
 
+{% asset_img buffett-three-framework-shifts-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/buffett-three-framework-shifts/
 
 - 引子
 
 - 第一次换框架：从捡烟蒂到用合理价格买伟大公司
 
+{% asset_img buffett-three-framework-shifts-fig01.webp %}
+
 - 第二次换框架的前提：承认旧框架的容量已经不够
+
+{% asset_img buffett-three-framework-shifts-fig02.webp %}
 
 - 第三次换框架：2016年买苹果，跨越坚持了几十年的边界
 
+{% asset_img buffett-three-framework-shifts-fig03.webp %}
+
 - 三次转变的共同点：都发生在旧框架还赚钱的时候
 
+{% asset_img buffett-three-framework-shifts-fig04.webp %}
+
 - 普通交易者怎么练这个能力：定期给自己的方法做体检
+
+{% asset_img buffett-three-framework-shifts-fig05.webp %}
 
 - 写在最后
 
@@ -90,3 +103,4 @@ categories: 交易
 三次框架转变横跨了他投资生涯的大半个世纪，中间没有一次是被逼到墙角才做出的选择。这或许才是巴菲特留给普通交易者最难复制、也最值得长期练习的一课：真正的竞争优势，不只是选对了方法，更是始终保有主动质疑自己方法的能力，哪怕这套方法眼下还在源源不断地赚钱，这份清醒，比任何一条具体的选股公式都更接近他真正的护城河。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议，历史人物案例仅作方法论说明，不代表相似情形一定重演。交易有风险，入市需谨慎。
+

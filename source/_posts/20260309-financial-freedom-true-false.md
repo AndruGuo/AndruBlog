@@ -5,6 +5,9 @@ tags: [交易, 投资]
 categories: 交易
 ---
 
+{% asset_img financial-freedom-true-false-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/financial-freedom-true-false/
 
 - 一、4%法则：一套经过验证的退休公式
@@ -286,3 +289,4 @@ categories: 交易
 ## 风险提示
 
 本文内容仅供参考和学习，不构成任何投资建议。文中提及的历史数据和测算仅为说明规律，实际投资回报存在不确定性。金融市场存在风险，投资需谨慎。
+

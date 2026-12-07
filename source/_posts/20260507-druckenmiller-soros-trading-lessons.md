@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 投资]
 categories: 交易
 ---
 
+{% asset_img druckenmiller-soros-trading-lessons-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/druckenmiller-soros-trading-lessons/
 
 - 一、谁是斯坦利·朱肯米勒
@@ -16,6 +19,8 @@ categories: 交易
 - 个人交易记录
 
 - 二、教训 1：仓位集中，而非分散
+
+{% asset_img druckenmiller-soros-trading-lessons-fig01.webp %}
 
 - Druckenmiller 的反常识哲学
 
@@ -398,3 +403,4 @@ Druckenmiller 的特征：
 这就是顶级交易员留给我们的真正遗产。
 
 和 李佛摩教训 + 海龟法则 + 顶级交易员 5 个共同特质 结合起来读，你会拥有最完整的”交易传奇知识库”。
+

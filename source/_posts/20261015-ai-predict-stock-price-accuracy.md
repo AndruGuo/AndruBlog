@@ -5,19 +5,30 @@ tags: [交易, K线, 交易心理, 回测]
 categories: 交易
 ---
 
+{% asset_img ai-predict-stock-price-accuracy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ai-predict-stock-price-accuracy/
 
 - 引子：同一个模型，为什么写代码很准，预测涨跌很飘
 
+{% asset_img ai-predict-stock-price-accuracy-fig01.webp %}
+
 - 原因一：价格里的信号占比太低
+
+{% asset_img ai-predict-stock-price-accuracy-fig02.webp %}
 
 - 原因二：预测一旦被大量使用，就会改变价格
 
 - 原因三：模型的训练数据，可能已经包含了答案
 
+{% asset_img ai-predict-stock-price-accuracy-fig03.webp %}
+
 - 原因四：模型看不到实时信息，也不了解你
 
 - 一些公开的AI交易实验说明了什么
+
+{% asset_img ai-predict-stock-price-accuracy-fig04.webp %}
 
 - 五个问题：看到一条AI预测，怎么当场判断
 
@@ -130,3 +141,4 @@ AI是一个好用的工具，用在整理、复盘、写代码上，价值是实
 很多人使用AI荐股，最后的卡点并不是模型不够准，而是自己有没有能力执行并复盘。如果你想知道自己在下单时有多容易冲动，可以先做个自测。
 
 免责声明：本文仅为交易知识分享，不构成任何投资建议。文中所提公开实验和研究仅用于说明观点，数据以原始来源为准，不代表对任何模型或产品的评价。市场有风险，交易需谨慎。
+

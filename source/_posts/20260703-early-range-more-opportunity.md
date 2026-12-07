@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img early-range-more-opportunity-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/early-range-more-opportunity/
 
 - 引子：同一个箱体，两种命运
 
+{% asset_img early-range-more-opportunity-fig01.webp %}
+
 - 震荡区间的四个阶段：从没人在意到人尽皆知
+
+{% asset_img early-range-more-opportunity-fig02.webp %}
 
 - 为什么早期风险最小：参与者少，分歧大，还没被验证
 
+{% asset_img early-range-more-opportunity-fig03.webp %}
+
 - 为什么共识期之后最危险：假突破、集体止损、踩踏效应
+
+{% asset_img early-range-more-opportunity-fig04.webp %}
 
 - 一套”拥挤度自测框架”：判断你是不是正在做一个太拥挤的震荡
 
+{% asset_img early-range-more-opportunity-fig05.webp %}
+
 - 具体怎么操作：早期小仓位试错，拥挤期降仓或者干脆不做
 
+{% asset_img early-range-more-opportunity-fig06.webp %}
+
 - 中场休息：为什么这套判断力，最终要落到复盘上
+
+{% asset_img early-range-more-opportunity-fig07.webp %}
 
 - 写在最后
 
@@ -138,3 +155,4 @@ categories: 交易
 机会的黄金窗口，从来不在人尽皆知的后期，而在没人注意的早期。这句话说起来简单，难的是每次面对一个”看起来已经很明显”的机会时，能提醒自己多问一句：这里现在，到底还有多少人没进来，又有多少人已经挤在这里了。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

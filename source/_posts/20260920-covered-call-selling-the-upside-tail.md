@@ -5,9 +5,14 @@ tags: [交易, 合约]
 categories: 交易
 ---
 
+{% asset_img covered-call-selling-the-upside-tail-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/covered-call-selling-the-upside-tail/
 
 - 先把账摊开：一张表看清备兑到底换掉了什么
+
+{% asset_img covered-call-selling-the-upside-tail-fig01.webp %}
 
 - 真正的胜负分界线不在 105，在 106.66
 
@@ -20,6 +25,8 @@ categories: 交易
 - 高胜率为什么让人上瘾：和卖 put 是同一个机制
 
 - 被行权那一次：算清楚要多少个月才补得回来
+
+{% asset_img covered-call-selling-the-upside-tail-fig02.webp %}
 
 - 十二个月滚下来会怎样：一个说清假设的模型推演
 
@@ -174,3 +181,4 @@ categories: 交易
 如果你是刚接触期权的人，建议先把期权交易入门和买期权付的钱分成三份读一遍，把权利金的构成和时间价值的来源搞清楚，再回头看这篇的结构。如果你正在考虑把备兑做成一个常规动作，那在下单之前先过一遍什么时候根本不该碰期权里的五个排除条件。
 
 本文所有数字为 Black-Scholes 理论值，参数为标的 100 元、行权价 105、30 天到期、无风险利率 4%、隐含波动率 30%，不含股息。多期推演部分为模型模拟，不是历史回测，假设已在文中列出。内容仅供学习参考，不构成任何投资建议，市场有风险，决策请自行负责。
+

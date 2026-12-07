@@ -5,19 +5,34 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img admitting-you-are-wrong-is-part-of-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/admitting-you-are-wrong-is-part-of-trading/
 
 - 引子：硬扛的那一次，代价是什么
 
+{% asset_img admitting-you-are-wrong-is-part-of-trading-fig01.webp %}
+
 - 为什么承认自己错了，比技术止损更难
+
+{% asset_img admitting-you-are-wrong-is-part-of-trading-fig02.webp %}
 
 - 一个案例：亏损接近八成，依然公开止损
 
+{% asset_img admitting-you-are-wrong-is-part-of-trading-fig03.webp %}
+
 - “证明自己对”心理的根源：自我和判断绑在了一起
+
+{% asset_img admitting-you-are-wrong-is-part-of-trading-fig04.webp %}
 
 - 怎么把”我错了”变成一件轻松的事
 
+{% asset_img admitting-you-are-wrong-is-part-of-trading-fig05.webp %}
+
 - 建立一套属于自己的”认错仪式”
+
+{% asset_img admitting-you-are-wrong-is-part-of-trading-fig06.webp %}
 
 - 写在最后
 
@@ -88,3 +103,4 @@ categories: 交易
 如果你也想认真梳理一下，自己过去有多少笔交易是因为不愿意认错而硬扛出来的亏损，把这些场景系统地记录下来，会是重新建立认错习惯很好的起点。
 
 免责声明：本文内容仅供学习交流，属于交易教育与复盘工具范畴，不构成任何投资建议。交易有风险，入市需谨慎。所有交易决策应基于个人独立判断，并在充分了解风险的前提下进行。
+

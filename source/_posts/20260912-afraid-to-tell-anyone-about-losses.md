@@ -5,6 +5,9 @@ tags: [交易, 图表形态]
 categories: 交易
 ---
 
+{% asset_img afraid-to-tell-anyone-about-losses-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/afraid-to-tell-anyone-about-losses/
 
 - 一、四条判据
@@ -63,6 +66,8 @@ categories: 交易
 
 隐瞒会延长，因为它有复利：为了维护第一个说法需要第二个说法，两个说法之间要保持一致又需要第三个。判断方法是回想三个月前和现在，需要小心的场合是变多了还是不变。变多就是隐瞒在长。
 
+{% asset_img afraid-to-tell-anyone-about-losses-fig01.webp %}
+
 ## 四、如果判出来是隐瞒，缺的通常不是勇气
 
 判成隐瞒之后，常见的下一步是责备自己不够坦诚。这个方向通常没有用，因为真正缺的是另一样东西。
@@ -115,6 +120,8 @@ categories: 交易
 
 这四个字段的原始数据来自逐笔记录，记哪些字段在日复盘要记的七个数据那篇里。没有记录的话，这一节做不了，所以记录是前置条件。
 
+{% asset_img afraid-to-tell-anyone-about-losses-fig02.webp %}
+
 ## 七、什么时候这已经不是「不敢说」
 
 有一组情况超出了这篇的范围，需要单独识别。
@@ -141,14 +148,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-money-losing-habits-thumb.webp %}
+
 四个亏钱习惯
 
 频繁交易、扛单、追高、换方法。四个的根源都是想控制结果，但交易里结果控制不了，能控制的只有过程。四个改法的共同点也一样：把决策变成规则，不靠意志力。
+
+{% asset_img system-one-and-system-two-thumb.webp %}
 
 系统一与系统二
 
 两道题答错和聪明程度无关，难的是意识到需要动笔算。系统二很懒，它倾向于直接接受系统一给出的答案，以逃避繁重的思考。交易里对应的是：看到熟悉形态，手已经点了下单，完全跳过了「这个位置合不合适」。
 
+{% asset_img what-to-do-after-a-losing-streak-thumb.webp %}
+
 连亏之后怎么办
 
 先分清是正常波动、执行走样还是环境切换，三种的处理完全不同。但无论哪一种，第一步都是减仓到四分之一，因为仓位小到不在乎单笔结果时，判断质量会立刻回升。
+

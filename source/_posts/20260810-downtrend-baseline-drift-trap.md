@@ -5,21 +5,38 @@ tags: [交易, 止损, 均线, 交易心理]
 categories: 交易
 ---
 
+{% asset_img downtrend-baseline-drift-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/downtrend-baseline-drift-trap/
 
 - 引子：反弹到那个点我就走，这句话你说过几次
 
+{% asset_img downtrend-baseline-drift-trap-fig01.webp %}
+
 - 底线漂移到底是怎么发生的
+
+{% asset_img downtrend-baseline-drift-trap-fig02.webp %}
 
 - 反弹不是反转，两个字之差，结果天差地别
 
+{% asset_img downtrend-baseline-drift-trap-fig03.webp %}
+
 - 用均线给下跌途中下一个客观定义，别再靠感觉判断
+
+{% asset_img downtrend-baseline-drift-trap-fig04.webp %}
 
 - 长线短线两套规则，别用一套逻辑应对两种完全不同的游戏
 
+{% asset_img downtrend-baseline-drift-trap-fig05.webp %}
+
 - 什么时候才是真正的进场窗口，人性极度悲观的三个客观信号
 
+{% asset_img downtrend-baseline-drift-trap-fig06.webp %}
+
 - 自检清单：下次行情下跌，你该怎么做
+
+{% asset_img downtrend-baseline-drift-trap-fig07.webp %}
 
 下跌行情里最容易毁掉一个账户的，往往不是那根最凶的阴线，而是你心里那条不断往下挪的线。你原本想的是跌到某个位置就离场，可价格一路下滑，你的心理预期也跟着一路下滑，从跌百分之十就走，变成跌百分之二十再说，再变成反弹一点就走。这条线一直在漂移，从来没有真正被执行过。这位交易者把这种现象叫做底线漂移，它是下跌途中最隐蔽的心理陷阱，比杀跌本身更容易吃掉你的本金和耐心。
 
@@ -134,3 +151,4 @@ categories: 交易
 下跌途中最考验人的，从来不是行情本身，而是你有没有能力守住一条早就写好的线。守得住，你才配得上后面那段可能翻倍的行情。守不住，你连反弹的第一口汤都喝不到。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

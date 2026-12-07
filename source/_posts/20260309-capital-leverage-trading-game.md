@@ -5,19 +5,34 @@ tags: [交易, K线, 交易心理, 筹码]
 categories: 交易
 ---
 
+{% asset_img capital-leverage-trading-game-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/capital-leverage-trading-game/
 
 - 引子
 
+{% asset_img article-048-fig01.webp %}
+
 - 筹码思维的本质
+
+{% asset_img article-048-fig02.webp %}
 
 - 筹码管理的3个核心原则
 
+{% asset_img article-048-fig03.webp %}
+
 - 「一次押注」思维 vs 筹码思维：两种结局
+
+{% asset_img article-048-fig04.webp %}
 
 - 如何建立筹码思维的实操体系
 
+{% asset_img article-048-fig05.webp %}
+
 - 总结
+
+{% asset_img article-048-fig06.webp %}
 
 
 
@@ -244,3 +259,4 @@ categories: 交易
 - 凯利公式：被神话的资金管理核武器
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

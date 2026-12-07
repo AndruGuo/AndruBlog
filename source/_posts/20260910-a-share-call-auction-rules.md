@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 成交量]
 categories: 交易
 ---
 
+{% asset_img a-share-call-auction-rules-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/a-share-call-auction-rules/
 
 - 三个时段，三套规则
@@ -65,6 +68,8 @@ categories: 交易
 
 9:25 到 9:30 这五分钟不接受新的申报（可以接受撤单指令但实际已无意义），你只能等着 9:30 连续竞价开始。
 
+{% asset_img a-share-call-auction-rules-fig01.webp %}
+
 ## 9:20 之后能看出的五个信号
 
 看竞价不是为了预测涨跌，是为了判断「今天这只票有没有资金关注」。五个可读的信号：
@@ -109,6 +114,8 @@ categories: 交易
 
 注意深市和沪市在这里曾有差异，具体以交易所现行规则为准。
 
+{% asset_img a-share-call-auction-rules-fig02.webp %}
+
 ## 还有一个时段很多人不知道：盘后固定价格交易
 
 科创板和创业板在 15:00 之后还有一个交易时段：15:05 到 15:30 的盘后固定价格交易。
@@ -142,3 +149,4 @@ categories: 交易
 把打开竞价页面的时间从九点十五推迟到九点二十二，你会发现市场突然「诚实」了很多。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易规则以交易所最新公告为准。交易有风险，入市须谨慎。
+

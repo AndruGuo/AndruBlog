@@ -5,21 +5,32 @@ tags: [交易, 止损, 图表形态, 交易心理]
 categories: 交易
 ---
 
+{% asset_img 2b-false-breakout-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/2b-false-breakout/
 
 - 一、你的止损单，是主力的提款机
 
+{% asset_img 2b-false-breakout-fig01.webp %}
+
 - 二、什么是2B形态：跌破再拉回
+
+{% asset_img 2b-false-breakout-fig02.webp %}
 
 - 三、站在主力的角度：四步操盘术
 
 - 第一步：初心
+
+{% asset_img 2b-false-breakout-fig03.webp %}
 
 - 第二步：试探
 
 - 第三步：玩心机
 
 - 第四步：收工
+
+{% asset_img 2b-false-breakout-fig04.webp %}
 
 - 四、多周期视角：一根锤子线的真相
 
@@ -38,6 +49,8 @@ categories: 交易
 - 前提三：确认后再进场
 
 - 七、为什么大部分人知道2B但还是亏钱
+
+{% asset_img 2b-false-breakout-fig07.webp %}
 
 - 实操清单
 
@@ -113,6 +126,8 @@ categories: 交易
 
 这就是2B的完整过程。只看大周期你看不到细节；只看小周期你看不到全局。多周期配合，才能看透主力的手法。
 
+{% asset_img 2b-false-breakout-fig05.webp %}
+
 ## 五、实战中怎么识别2B形态
 
 视频里只简单提了实战识别，这里补充得更细致。
@@ -136,6 +151,8 @@ categories: 交易
 - 目标位：可以参考前期高点或用盈亏比3:1来设定
 
 2B形态的盈亏比通常在3:1左右。也就是说，对一次赚3份，错一次亏1份。成功率不算高（40-50%），但因为盈亏比够高，长期做下来是正期望值。
+
+{% asset_img 2b-false-breakout-fig06.webp %}
 
 ## 六、视频没展开的：2B法则的使用前提
 
@@ -188,3 +205,4 @@ A股市场：有涨跌停限制，2B的表现和期货不完全一样。最常�
 评论区聊聊：你有过被假突破精准收割的经历吗？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

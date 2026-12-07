@@ -5,17 +5,30 @@ tags: [交易, SMC, 复盘, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img dont-short-the-top-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/dont-short-the-top/
 
 - 引子：那个让你倾家荡产的念头
 
+{% asset_img dont-short-the-top-fig01.webp %}
+
 - 摸顶做空，错的不是方向，是位置
+
+{% asset_img dont-short-the-top-fig02.webp %}
 
 - 换个角度：你最多损失”本不属于你的利润”
 
+{% asset_img dont-short-the-top-fig03.webp %}
+
 - 散户被忽略的王牌：你能一键全平，大资金不能
 
+{% asset_img dont-short-the-top-fig04.webp %}
+
 - 怎么克制”想抓最高点”的心魔
+
+{% asset_img dont-short-the-top-fig05.webp %}
 
 - 钩子一：想证明自己比市场聪明
 
@@ -27,7 +40,11 @@ categories: 交易
 
 - 一套可以直接用的”看空后市”操作清单
 
+{% asset_img dont-short-the-top-fig06.webp %}
+
 - 写在最后：把对顶的执念，换成对生存的敬畏
+
+{% asset_img dont-short-the-top-fig07.webp %}
 
 涨了一大波，你心里那个声音又冒出来了：这么高了，该到顶了吧，要不空一把？这个念头几乎每个散户都有过。涨得越凶，摸顶做空的冲动越强，仿佛抓住那个最高点反手做空，就能赚一笔聪明钱。但真相很残酷：摸顶做空是在逆着趋势硬扛，反转还没来，你可能已经被一轮又一轮的新高扫出场。这篇文章想跟你掰开揉碎讲清楚一件事：你真正该做的不是赌它见顶去做空，而是看到顶部信号就止盈离场。这两件事看起来都跟顶部有关，本质却天差地别。
 
@@ -242,3 +259,4 @@ categories: 交易
 - 真人教练：在你又想上头的时候，有人拉你一把
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

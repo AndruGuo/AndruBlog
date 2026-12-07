@@ -5,23 +5,40 @@ tags: [交易, 交易心理, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img conviction-not-optimism-trading-survival-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/conviction-not-optimism-trading-survival/
 
 - 引子：一个记者问出的反直觉答案
 
+{% asset_img conviction-not-optimism-trading-survival-fig01.webp %}
+
 - 信念和乐观，差的是对现实的态度
+
+{% asset_img conviction-not-optimism-trading-survival-fig02.webp %}
 
 - 交易市场里那些”信心满满”的人
 
+{% asset_img conviction-not-optimism-trading-survival-fig03.webp %}
+
 - 真正有信念的人，是怎么看待市场的
 
+{% asset_img conviction-not-optimism-trading-survival-fig04.webp %}
+
 - 两种心态在具体行情里的分野
+
+{% asset_img conviction-not-optimism-trading-survival-fig07.webp %}
 
 - 两个常见的误解，提前说清楚
 
 - 为什么信心满满反而容易先离场
 
+{% asset_img conviction-not-optimism-trading-survival-fig05.webp %}
+
 - 怎么把这种心态用在实际交易中
+
+{% asset_img conviction-not-optimism-trading-survival-fig06.webp %}
 
 - 一份简单的自问清单
 
@@ -142,3 +159,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己在交易中到底有没有管住自己的手，光靠感觉判断是不够的，需要一份真实的数据反馈。
+

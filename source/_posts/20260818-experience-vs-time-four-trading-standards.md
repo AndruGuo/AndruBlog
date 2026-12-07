@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理, 外汇]
 categories: 交易
 ---
 
+{% asset_img experience-vs-time-four-trading-standards-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/experience-vs-time-four-trading-standards/
 
 - 引子
 
+{% asset_img experience-vs-time-four-trading-standards-fig01.webp %}
+
 - 标准一：敬畏心，见过风浪之后的克制
+
+{% asset_img experience-vs-time-four-trading-standards-fig02.webp %}
 
 - 标准二：不二过，同一个坑不掉第二次
 
+{% asset_img experience-vs-time-four-trading-standards-fig03.webp %}
+
 - 标准三：知取舍，知道自己该聚焦哪里
+
+{% asset_img experience-vs-time-four-trading-standards-fig04.webp %}
 
 - 标准四：系统化的解决方案，不是打补丁而是建体系
 
+{% asset_img experience-vs-time-four-trading-standards-fig05.webp %}
+
 - 标准五：如何系统性地积累真经验，而不是被动等时间堆出来
 
+{% asset_img experience-vs-time-four-trading-standards-fig06.webp %}
+
 - 写在最后
+
+{% asset_img experience-vs-time-four-trading-standards-fig08.webp %}
 
 交易圈里经常有一种默认的排序逻辑：谁做的年头长，谁说话就更有分量。交易了七八年的人，天然被认为比只做了三年的人更懂行情。路肖南在一次分享里戳破了这个幻觉，他说时间等于经历，但是不等于经验，经验是什么呢，是你之前的问题现在不成为问题。这句话值得每一个把年限当资历的交易者认真读几遍。今天就沿着这个思路，拆解判断真正交易经验的四个标准。
 
@@ -99,6 +116,8 @@ categories: 交易
 
 前面四个标准更多是用来自查和识别的，看完之后一个更实际的问题浮现出来：如果时间本身不产生经验，那怎么才能主动地、更高效地积累出真正的经验，而不是被动地等年限堆上去，指望有一天自然开窍。
 
+{% asset_img experience-vs-time-four-trading-standards-fig07.webp %}
+
 路肖南在讲这个话题的时候，用了一个很贴切的类比：学英语从看着课本翻译到脱口而出的过程。刚开始学一门语言，听到一句话要先在脑子里翻译成母语，理解之后再组织语言回应，整个过程又慢又费劲。练习到一定阶段之后，很多常用的表达不再需要翻译这道中间工序了，听到就能直接反应。这个从翻译到脱口而出的过程，中间隔着大量刻意的重复练习，语言学习管这个过程叫内化，知识变成潜意识里的习惯之前，都要经历一个刻意练习的窄边界逐渐拓宽的过程。
 
 交易规则的内化是同一个道理。一个新手学到不能追涨杀跌这条规则，一开始需要在每次准备下单前主动提醒自己，这个提醒的动作本身就很消耗注意力，而且经常来不及，行情一急就把规则抛到脑后了。这就是窄边界阶段，能够想起并遵守规则的场景非常有限。随着刻意练习的积累，这条规则慢慢从需要主动提醒，变成看到某种价格走势就本能地不去追，边界一点点拓宽。到最后，遵守这条规则不再需要任何主动的心理建设，它已经变成潜意识里的习惯动作，就像母语使用者不需要在脑子里翻译就能直接说话一样。
@@ -126,3 +145,4 @@ categories: 交易
 如果想更客观地了解自己在交易执行上到底处于哪个阶段，而不是凭感觉自我评估，可以用一个简单的小工具先测一测。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

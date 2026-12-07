@@ -5,23 +5,42 @@ tags: [交易, 复盘]
 categories: 交易
 ---
 
+{% asset_img do-you-need-trade-journal-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/do-you-need-trade-journal/
 
 - 引子：为什么”交易日记有用吗”这个问题，这么多人在问
 
+{% asset_img do-you-need-trade-journal-fig01.webp %}
+
 - 先承认：很多人的交易日记，确实是白写
+
+{% asset_img do-you-need-trade-journal-fig02.webp %}
 
 - 有用的交易日记，第一个作用：让你看见自己反复犯的坏习惯
 
+{% asset_img do-you-need-trade-journal-fig03.webp %}
+
 - 第二个作用：把”我感觉”变成”数据说”
+
+{% asset_img do-you-need-trade-journal-fig04.webp %}
 
 - 第三个作用：帮你攒下一套属于自己的”交易词汇库”
 
+{% asset_img do-you-need-trade-journal-fig05.webp %}
+
 - 第四个作用：低谷期，它是你唯一能回去找原因的地方
+
+{% asset_img do-you-need-trade-journal-fig06.webp %}
 
 - 写了三年，我的真实体会：它没让我暴富，但它让我活下来了
 
+{% asset_img do-you-need-trade-journal-fig07.webp %}
+
 - 有用的交易日记 vs 没用的：差距全在这五条
+
+{% asset_img do-you-need-trade-journal-fig01.webp %}
 
 - 写在最后
 
@@ -207,14 +226,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img a-complete-review-system-thumb.webp %}
+
 复盘的三个层级
 
 每笔两分钟填五列，每月两小时走四步，每年看四件事。最有价值的是三种分类统计：按进场理由、按时段、按情绪。它们分别告诉你该砍掉什么机会、什么时段不做、要处理哪个偏误。
+
+{% asset_img how-to-track-your-win-rate-thumb.webp %}
 
 怎么统计自己的胜率
 
 先把口径定死，样本至少 30 笔。三种分类统计的价值远高于总胜率：按进场理由、按时段、按执行评分。统计的目的是找出该砍掉什么，不是给自己打分。
 
+{% asset_img reviewing-a-winning-trade-thumb.webp %}
+
 复盘一笔盈利单
 
 赚钱不等于做对。复盘时最该问的是：这一单赚钱是因为执行到位，还是因为运气好。如果没设止损但赚了，那不是成功案例，是侥幸，记成功案例会让你重复同样的做法。
+

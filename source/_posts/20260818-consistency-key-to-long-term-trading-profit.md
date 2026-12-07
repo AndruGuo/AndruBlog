@@ -5,19 +5,34 @@ tags: [交易, 仓位管理, 外汇, 复盘]
 categories: 交易
 ---
 
+{% asset_img consistency-key-to-long-term-trading-profit-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/consistency-key-to-long-term-trading-profit/
 
 - 引子
 
+{% asset_img consistency-key-to-long-term-trading-profit-fig01.webp %}
+
 - 三笔交易，一份写在半年前的计划
+
+{% asset_img consistency-key-to-long-term-trading-profit-fig02.webp %}
 
 - 持续性为什么比技术分析更稀缺
 
+{% asset_img consistency-key-to-long-term-trading-profit-fig03.webp %}
+
 - 短期波动如何摧毁一个本来正确的计划
+
+{% asset_img consistency-key-to-long-term-trading-profit-fig04.webp %}
 
 - 搭建一个能撑住数月的执行框架
 
+{% asset_img consistency-key-to-long-term-trading-profit-fig05.webp %}
+
 - 持续性自检清单
+
+{% asset_img consistency-key-to-long-term-trading-profit-fig06.webp %}
 
 - 写在最后
 
@@ -130,3 +145,4 @@ categories: 交易
 如果你手上正好有一份想清楚但还没完全执行完的计划，不妨先把它写下来，划清楚放弃的边界，然后给自己一个不因为短期波动就轻易改变的承诺。持续性这件事，说起来容易做起来难，但它恰恰是少数几件，只要愿意去练习就能持续积累的交易能力之一。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

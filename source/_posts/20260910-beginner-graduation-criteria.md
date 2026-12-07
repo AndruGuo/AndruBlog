@@ -5,6 +5,9 @@ tags: [交易, 止损, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img beginner-graduation-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/beginner-graduation-criteria/
 
 - 一、五条标准一次列全
@@ -34,6 +37,8 @@ categories: 交易
 ## 一、五条标准一次列全
 
 五条之间没有权重，也没有折算。第二条 89% 就是不达标，不能拿第一条的 150 笔去抵。
+
+{% asset_img beginner-graduation-criteria-fig01.webp %}
 
 ## 二、逐条说清楚
 
@@ -99,6 +104,8 @@ categories: 交易
 
 五条全绿之后，下一个阶段的问题是能不能加大资金，那有另外一套门槛，见什么条件下可以加大交易资金。这两套标准是配套的：没毕业就加资金，等于把学费按倍数交。
 
+{% asset_img beginner-graduation-criteria-fig02.webp %}
+
 ## 写在最后
 
 这五条标准最不讨喜的地方在于：它们全部和赚钱无关。
@@ -115,6 +122,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-stages-of-traders-thumb.webp %}
+
 交易者的四个阶段
 
 活下来 → 做稳定 → 提效率 → 做减法。多数人的问题是跳过前两个阶段，一开始就研究怎么提高收益，结果在第一阶段就出局。判断自己在哪一阶段，看最近三个月的最大回撤。
+

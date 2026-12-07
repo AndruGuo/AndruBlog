@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img crypto-contract-trading-beginner-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/crypto-contract-trading-beginner/
 
 - 永续合约的四大核心机制（新手开单前必懂）
@@ -29,6 +32,8 @@ categories: 交易
 
 买比特币现货，你拥有真实资产，只要不卖就不会被迫离场；开永续合约，你拿的是保证金撬动的价差协议。开出第一单前，先吃透下面四个直接决定账户生死的开关：
 
+{% asset_img crypto-contract-trading-beginner-fig02.webp %}
+
 - 双向交易与无到期日：看涨开多、看跌开空，而且不像传统季月期货那样到期强制交割，理论上只要不触发强平就能持续持有。
 
 - 逐仓模式：每笔仓位只绑定单独划拨的保证金，万一遭遇极端插针穿仓，最大亏损被物理隔离在这一单里，绝不牵连合约账户里的其余资金（强烈推荐新手默认逐仓）；
@@ -45,6 +50,8 @@ categories: 交易
 
 注：上表 3x–50x 按主流币首档 0.5% 维持保证金率、100x 按 0.4% 演示；各交易所分档维持保证金阶梯及资金费率结算间隔（极端行情可能缩至 4h/1h）会动态调整，下单前以合约规格页实时参数为准。
 
+{% asset_img crypto-contract-trading-beginner-fig01.webp %}
+
 拿一笔 100U 开 10 倍逐仓（名义 1,000U）直观感受：
 
 - 标的不动：保证金 100U；
@@ -60,6 +67,8 @@ categories: 交易
 ## 新手首单防爆仓 4 条底线清单
 
 合约交易没有捷径，前三个月唯一的目标不是翻倍，而是用小资金跑通流程且绝不爆仓：
+
+{% asset_img crypto-contract-trading-beginner-fig03.webp %}
 
 - 只用小资金（100U–500U）+ 逐仓 + 3–5 倍试跑：第一阶段先把开仓、挂止损、改止盈、平仓全流程练熟，绝不拿大额积蓄交学费，且只做 BTC、ETH 等盘口极深的主流币，避开流动性差、易剧烈插针的山寨币合约。
 
@@ -89,6 +98,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img funding-rate-and-liquidation-price-thumb.webp %}
+
 资金费率与强平价
 
 资金费率在多空之间转移，按仓位名义价值计费，极端读数不预示方向但预示波动，第一反应应该是降杠杆而不是反手。强平价会随权益变化而移动，加仓之后一定要重新看一眼。永远不要把强平价当成止损位。
+

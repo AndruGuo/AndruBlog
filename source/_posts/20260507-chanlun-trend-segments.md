@@ -5,6 +5,9 @@ tags: [交易, 止损, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img chanlun-trend-segments-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/chanlun-trend-segments/
 
 - 一、笔和段的本质区别
@@ -17,6 +20,8 @@ categories: 交易
 
 - 二、走势段的 3 步划分法
 
+{% asset_img chanlun-trend-segments-fig01.webp %}
+
 - 步骤 1：先标注所有笔
 
 - 步骤 2：找”特征序列”
@@ -26,6 +31,8 @@ categories: 交易
 - 简化版（散户实战）
 
 - 三、笔段嵌套关系
+
+{% asset_img chanlun-trend-segments-fig02.webp %}
 
 - 多级别嵌套
 
@@ -330,3 +337,4 @@ categories: 交易
 把段的划分练到本能，你能看到大多数散户看不到的”级别”。
 
 缠论系列下一篇：缠论 vs PA 价格行为：殊途同归的两套体系。两套体系的核心思想其实高度相通。
+

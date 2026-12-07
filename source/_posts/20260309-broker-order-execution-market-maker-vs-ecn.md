@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img broker-order-execution-market-maker-vs-ecn-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/broker-order-execution-market-maker-vs-ecn/
 
 - 引子
@@ -210,3 +213,4 @@ ECN/STP 是你的通道，靠佣金和薄溢价盈利，没有对手方利益冲
 - 你算过自己的交易成本吗
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

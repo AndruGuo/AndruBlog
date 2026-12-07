@@ -5,13 +5,20 @@ tags: [交易, 止损, 图表形态, 期货]
 categories: 交易
 ---
 
+{% asset_img conviction-beats-analysis-holding-positions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/conviction-beats-analysis-holding-positions/
 
 - 引子：越分析，越拿不住
 
+{% asset_img conviction-beats-analysis-holding-positions-fig01.webp %}
+
 - 为什么反复分析反而会摧毁持仓能力
 
 - 持仓靠理性，更要靠信念
+
+{% asset_img conviction-beats-analysis-holding-positions-fig02.webp %}
 
 - 狭路相逢勇者胜：关键时刻的一句话
 
@@ -19,11 +26,17 @@ categories: 交易
 
 - 一个真实场景还原：三次切换周期，三次提前离场
 
+{% asset_img conviction-beats-analysis-holding-positions-fig03.webp %}
+
 - 建立信念不是盲目自信：怎么区分执行纪律和固执己见
 
 - 这跟死扛不止损完全是两回事
 
+{% asset_img conviction-beats-analysis-holding-positions-fig04.webp %}
+
 - 提前设定一条查看周期的硬性规则
+
+{% asset_img conviction-beats-analysis-holding-positions-fig05.webp %}
 
 - 与常见的持仓纪律讨论有什么不同
 
@@ -116,3 +129,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己有多少次离场，其实是被临时切换的周期吓退的，而不是真正触及了止损止盈条件，光靠回忆是不够的，需要一份真实的交易数据反馈。
+

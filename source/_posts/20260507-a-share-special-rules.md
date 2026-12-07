@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 美股, A股]
 categories: 交易
 ---
 
+{% asset_img a-share-special-rules-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/a-share-special-rules/
 
 - 一、为什么 A 股需要”专门策略”
@@ -12,6 +15,8 @@ categories: 交易
 - A 股 vs 美股：5 大核心差异
 
 - 二、A 股 T+1 与涨跌停的 5 大特性规则
+
+{% asset_img a-share-special-rules-fig01.webp %}
 
 - 规则 1：T+1 制度
 
@@ -388,3 +393,4 @@ A 股不是美股的”中文版”，是完全不同的市场。
 把 A 股做精，你会理解中国资本市场的”逻辑”。
 
 A 股系列下一篇：北上资金跟踪与机构动向：散户的 5 个判断方法。北上资金是 A 股最重要的”风向标”。
+

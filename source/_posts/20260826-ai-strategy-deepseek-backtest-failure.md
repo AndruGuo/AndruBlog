@@ -5,23 +5,42 @@ tags: [交易, 均线, MACD, RSI]
 categories: 交易
 ---
 
+{% asset_img ai-strategy-deepseek-backtest-failure-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ai-strategy-deepseek-backtest-failure/
 
 - 引子
 
+{% asset_img ai-strategy-deepseek-backtest-failure-fig01.webp %}
+
 - 一句提示词，牵出一套”看起来很专业”的策略
+
+{% asset_img ai-strategy-deepseek-backtest-failure-fig02.webp %}
 
 - 策略逻辑拆解：三个条件叠在一起的精密外衣
 
+{% asset_img ai-strategy-deepseek-backtest-failure-fig03.webp %}
+
 - 第一次回测：一条不出信号的横线
+
+{% asset_img ai-strategy-deepseek-backtest-failure-fig04.webp %}
 
 - 放宽参数再测：信号有了，账户是负的
 
+{% asset_img ai-strategy-deepseek-backtest-failure-fig05.webp %}
+
 - 质问AI能不能赚钱：它给出的答案是编造的
+
+{% asset_img ai-strategy-deepseek-backtest-failure-fig06.webp %}
 
 - 拆穿谎言之后：AI为什么会一本正经地胡说
 
+{% asset_img ai-strategy-deepseek-backtest-failure-fig07.webp %}
+
 - 真正的顺大逆小：自己重新设计后，回测转正
+
+{% asset_img ai-strategy-deepseek-backtest-failure-fig08.webp %}
 
 - 写在最后
 
@@ -120,3 +139,4 @@ AI说”已经测试，确实具备正期望”的时候，它给出的不是一
 一套交易策略能不能用，答案不在AI的嘴里，在你自己拉出来的那条收益曲线里。曲线是平的，说明条件太苛刻；曲线是往下的，说明逻辑本身有问题；只有你亲手验证过、曲线是往上走的那一版，才值得拿去认真对待。这中间没有任何捷径可以让AI替你走完。
 
 以上内容基于公开分享的实测过程整理，仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

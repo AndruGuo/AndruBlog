@@ -5,19 +5,34 @@ tags: [交易, 止损, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img backtesting-real-purpose-trader-mistakes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/backtesting-real-purpose-trader-mistakes/
 
 - 引子
 
+{% asset_img article-170-fig01.webp %}
+
 - 复盘的第一个真正作用：验证系统的统计稳定性
+
+{% asset_img article-170-fig02.webp %}
 
 - 复盘的第二个真正作用：发现高概率的优势区间
 
+{% asset_img article-170-fig03.webp %}
+
 - 复盘的第三个真正作用：训练情绪识别能力
+
+{% asset_img article-170-fig04.webp %}
 
 - 复盘的四个常见误区：你可能一个都没跳出去
 
+{% asset_img article-170-fig05.webp %}
+
 - 一套可以落地的复盘框架
+
+{% asset_img article-170-fig01.webp %}
 
 - 总结
 
@@ -258,3 +273,4 @@ categories: 交易
 有问题欢迎在评论区交流，我会逐条回复。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,15 +5,26 @@ tags: [交易, 合约, 复盘, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img dont-fight-better-traders-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/dont-fight-better-traders/
 
 - 引子：你以为你在交易，其实你在被收割
 
+{% asset_img dont-fight-better-traders-fig01.webp %}
+
 - 先搞懂：什么是零和博弈，什么是正和博弈
+
+{% asset_img dont-fight-better-traders-fig02.webp %}
 
 - 零和战场里，对面坐的是什么人
 
+{% asset_img dont-fight-better-traders-fig03.webp %}
+
 - 普通人挤进去，会发生三件事
+
+{% asset_img dont-fight-better-traders-fig04.webp %}
 
 - 第一件：被慢慢掏空
 
@@ -22,6 +33,8 @@ categories: 交易
 - 第三件：染一身坏毛病
 
 - 聪明的做法：选正和，而不是选零和
+
+{% asset_img dont-fight-better-traders-fig05.webp %}
 
 - 做趋势，而不是做对赌
 
@@ -33,7 +46,11 @@ categories: 交易
 
 - 如何判断：这个战场我到底该不该进
 
+{% asset_img dont-fight-better-traders-fig06.webp %}
+
 - 最反直觉的本事：不参与
+
+{% asset_img dont-fight-better-traders-fig07.webp %}
 
 - 写在最后：选对战场，比拼命努力重要一百倍
 
@@ -232,3 +249,4 @@ categories: 交易
 我们做了一个专门帮交易者复盘、看清自己的工具：给你的交易打纪律分，自动揪出你藏在盈亏背后的坏习惯，生成一份”AI坏习惯病历”，再用戒断疗程帮你一点点改掉那些在错误战场里染上的毛病，还有真人教练陪你一起守住能力圈。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

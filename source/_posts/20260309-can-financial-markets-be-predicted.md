@@ -5,6 +5,9 @@ tags: [交易, 比特币, 黄金, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img can-financial-markets-be-predicted-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/can-financial-markets-be-predicted/
 
 - 引子：每个人都想预测市场，但你说的”预测”是什么意思？
@@ -276,3 +279,4 @@ A和B说的是两件完全不同的事，但在争论里，他们总是互相否
 - 交易世界中的概率与因果
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

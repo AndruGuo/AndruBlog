@@ -5,23 +5,42 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img complete-trading-system-framework-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/complete-trading-system-framework/
 
 - 引子
 
+{% asset_img article-304-fig01.webp %}
+
 - 系统的总体框架
+
+{% asset_img article-304-fig02.webp %}
 
 - 市场筛选：我只在这些条件下分析
 
+{% asset_img article-304-fig03.webp %}
+
 - 入场条件：三步到位
+
+{% asset_img article-304-fig04.webp %}
 
 - 止损和仓位：这两件事决定你能不能活下去
 
+{% asset_img article-304-fig05.webp %}
+
 - 出场逻辑：不预设目标，跟趋势走到底
+
+{% asset_img article-304-fig06.webp %}
 
 - 系统背后的核心认知
 
+{% asset_img article-304-fig07.webp %}
+
 - 系统的局限性和适用场景
+
+{% asset_img article-304-fig08.webp %}
 
 - 总结
 
@@ -294,3 +313,4 @@ categories: 交易
 - 我的趋势交易原则：系统化跟趋势赚钱的规则
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

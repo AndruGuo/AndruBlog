@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 期货]
 categories: 交易
 ---
 
+{% asset_img double-top-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/double-top-criteria/
 
 - 五条判据一次列完
@@ -34,6 +37,8 @@ categories: 交易
 ## 五条判据一次列完
 
 五条全中才动手。下面把每条的数字是怎么来的说清楚。
+
+{% asset_img double-top-criteria-fig01.webp %}
 
 ## 判据一：两个顶的高度差不超过 3%
 
@@ -103,6 +108,8 @@ categories: 交易
 
 第四种：跌破颈线后两根 K 线内收回。 破了，然后拉回颈线上方。处理方式是立刻承认形态失败并离场，不要等它「再跌一次」。做空的人被迫回补往往会推出一段强势上涨，这时候扛单的代价特别大。
 
+{% asset_img double-top-criteria-fig02.webp %}
+
 ## 成立之后：目标位、止损、和它的近亲
 
 目标位：顶部到颈线的垂直距离，从跌破点向下投影一次。建议到达目标位的 60% 到 70% 就开始分批减，不要等满。
@@ -127,14 +134,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img drawing-neckline-double-top-bottom-thumb.webp %}
+
 双顶双底的颈线怎么画
 
 有多个候选高点时宁高勿低，画低了会提前进场，画高了最多晚进一点。目标位从颈线起算不是从进场价起算，这是最常被算错的地方。
+
+{% asset_img four-head-shoulders-variants-thumb.webp %}
 
 头肩形态的四种变体
 
 标准型、斜颈线、复合型、失败型。斜颈线才是实战里最常见的，标准型反而最少见。不变的核心判据只有三条：中间最低、右肩不创新低、量能左大右小。
 
+{% asset_img relative-strength-instrument-selection-thumb.webp %}
+
 强弱对比选品种
 
 看同一段时间的相对表现：回调深度、创新高的先后、比值曲线。回调时的表现比上涨时更能说明问题，因为上涨可以是普涨。最容易犯的错是看到跌得多就想抄底，但强弱是有惯性的。
+

@@ -5,19 +5,34 @@ tags: [交易, 交易心理]
 categories: 交易
 ---
 
+{% asset_img chasing-trend-reference-point-effect-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/chasing-trend-reference-point-effect/
 
 - 引子：同一个价格，两种截然不同的感受
 
+{% asset_img chasing-trend-reference-point-effect-fig01.webp %}
+
 - 什么是参照点效应：你的判断永远相对于某个锚点
+
+{% asset_img chasing-trend-reference-point-effect-fig02.webp %}
 
 - 这个本能如何直接导致”高抛低吸”成为默认反应
 
+{% asset_img chasing-trend-reference-point-effect-fig03.webp %}
+
 - 想摆脱这个本能，需要切换参照系本身
+
+{% asset_img chasing-trend-reference-point-effect-fig04.webp %}
 
 - 有限注意力如何加剧这个陷阱
 
+{% asset_img chasing-trend-reference-point-effect-fig05.webp %}
+
 - 一个具体的自检方法：给自己的参照点做个体检
+
+{% asset_img chasing-trend-reference-point-effect-fig06.webp %}
 
 - 写在最后
 
@@ -106,3 +121,4 @@ categories: 交易
 参照点效应之所以难对付，是因为它运作得太快、太自动，快到你几乎意识不到自己正在被它左右。想要真正摆脱它，第一步不是逼自己无视内心的不适去硬追高点，而是先看清楚自己此刻用的是哪一套参照系，再有意识地把它切换到更贴近未来概率、而不是历史价格的那一套。这个切换需要反复练习，但一旦真正建立起来，你会发现追涨杀跌这四个字，不再天然等于情绪失控，它也可以是一套经过深思熟虑的顺势逻辑。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

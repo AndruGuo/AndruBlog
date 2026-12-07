@@ -5,19 +5,30 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img financial-news-title-traps-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/financial-news-title-traps/
 
 - 引子：一份真实的成交数据，两条截然相反的标题
 
+{% asset_img financial-news-title-traps-fig01.webp %}
+
 - 虚假精确因果：把几十上百个因素，压缩成一句「因为」
+
+{% asset_img financial-news-title-traps-fig02.webp %}
 
 - 怎么识别
 
 - 时间陷阱：「创52周新高」在牛市里是统计常态，不是重大事件
 
+{% asset_img financial-news-title-traps-fig03.webp %}
+
 - 怎么识别
 
 - 情感化用词：标题里的「暴跌」「崩盘」，正文里的诚实限定语去哪了
+
+{% asset_img financial-news-title-traps-fig04.webp %}
 
 - 怎么识别
 
@@ -25,9 +36,13 @@ categories: 交易
 
 - 基点还是百分比：同一个数字，两种观感
 
+{% asset_img financial-news-title-traps-fig05.webp %}
+
 - 怎么识别
 
 - 选择性时间窗口：同一段走势，两个方向相反的合法叙事
+
+{% asset_img financial-news-title-traps-fig06.webp %}
 
 - 怎么识别
 
@@ -37,9 +52,13 @@ categories: 交易
 
 - 量级不同，词汇同强度：小公司利润翻倍和大公司个位数增长，标题一样兴奋
 
+{% asset_img financial-news-title-traps-fig07.webp %}
+
 - 怎么识别
 
 - 写在最后：养成三句反问的习惯
+
+{% asset_img financial-news-title-traps-fig08.webp %}
 
 大多数财经新闻不撒谎。它们只是在真实的基础上，选择性地告诉你一部分事实。一条标题、一个百分比、一个对比基准，背后都藏着一次选择，选择告诉你什么、不告诉你什么、用什么方式告诉你。这篇文章不教你分辨真假新闻，因为绝大多数你看到的财经新闻都是真的。它教你的是另一件事：怎么拆解一条真实新闻背后的呈现手法，看到标题和数字的时候，习惯性反问一句，这个说法换一种方式讲，会不会变成完全相反的意思。
 
@@ -184,3 +203,4 @@ categories: 交易
 真正的媒介素养，不是学会怀疑一切，而是学会在相信一件事之前，多问一句它是从哪个角度被讲出来的。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

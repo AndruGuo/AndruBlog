@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img bear-market-psychological-drag-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bear-market-psychological-drag/
 
 - 引子：你以为自己怕的是下跌，其实怕的是看不到头
 
+{% asset_img bear-market-psychological-drag-fig01.webp %}
+
 - 牛市让人兴奋，熊市让人麻木，这是两种完全不同的情绪机制
+
+{% asset_img bear-market-psychological-drag-fig02.webp %}
 
 - 熊市里的”拖”，具体表现在三个地方
 
+{% asset_img bear-market-psychological-drag-fig03.webp %}
+
 - 时间成本本身就是一种隐形亏损
+
+{% asset_img bear-market-psychological-drag-fig04.webp %}
 
 - “拖”如何一步步瓦解交易纪律
 
+{% asset_img bear-market-psychological-drag-fig05.webp %}
+
 - 应对”拖”的具体方法：管理心理资源，而不是预测底部
 
+{% asset_img bear-market-psychological-drag-fig06.webp %}
+
 - 一个容易被忽略的信号：什么时候意味着”拖”要结束了
+
+{% asset_img bear-market-psychological-drag-fig07.webp %}
 
 - 写在最后
 
@@ -106,3 +123,4 @@ categories: 交易
 如果你正处在这样一场看不到头的震荡里，先别急着去猜测底部什么时候出现，也别急着怀疑自己一直以来坚持的纪律是不是错了。试着把注意力从每天的价格波动上挪开，转移到管理自己的心理资源上，减少无意义的高频盯盘，拉长复盘的周期，给自己一个更现实的时间预期。熬过这场消耗战的人，最后靠的往往不是判断力有多强，而是在最疲惫的那段时间里，还留有多少纪律可以执行。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

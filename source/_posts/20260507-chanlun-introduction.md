@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img chanlun-introduction-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/chanlun-introduction/
 
 - 一、缠论是什么：先理清来历
@@ -14,6 +17,8 @@ categories: 交易
 - 缠论的核心思想
 
 - 二、缠论的 5 个核心概念
+
+{% asset_img chanlun-introduction-fig01.webp %}
 
 - 概念 1：笔（Bi）
 
@@ -34,6 +39,8 @@ categories: 交易
 - 缠论的劣势
 
 - 四、散户能用的 3 个缠论实战起点
+
+{% asset_img chanlun-introduction-fig02.webp %}
 
 - 起点 1：分型 + 笔的简化版
 
@@ -452,3 +459,4 @@ categories: 交易
 不适合：想快速上手的新手。
 
 缠论系列下一篇：缠论三类买卖点：精确入场的核心工具。三类买卖点是缠论实战中最常用的入场工具。
+

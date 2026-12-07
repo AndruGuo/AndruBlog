@@ -5,21 +5,38 @@ tags: [交易, 均线, 趋势交易, 震荡]
 categories: 交易
 ---
 
+{% asset_img ema200-trend-divider-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ema200-trend-divider/
 
 - 一、EMA200 到底是什么，为什么是它
 
+{% asset_img ema200-trend-divider-fig01.webp %}
+
 - 二、铁律：EMA200 是环境，不是信号
+
+{% asset_img ema200-trend-divider-fig02.webp %}
 
 - 三、用法一：震荡顺势，反弹测压不破就加仓
 
+{% asset_img ema200-trend-divider-fig03.webp %}
+
 - 四、用法二：放量破线，多空格局转换
+
+{% asset_img ema200-trend-divider-fig04.webp %}
 
 - 五、EMA200 不能单打独斗，要和短期均线配合
 
+{% asset_img ema200-trend-divider-fig05.webp %}
+
 - 六、用 EMA200 过滤逆势交易，这才是它最大的价值
 
+{% asset_img ema200-trend-divider-fig06.webp %}
+
 - 七、几个常见误区，别踩坑
+
+{% asset_img ema200-trend-divider-fig07.webp %}
 
 - 写在最后
 
@@ -228,3 +245,4 @@ EMA200 是技术分析里最朴素、也最被低估的一根线。它不花哨�
 技术指标有成百上千个，但能帮你分清多空、管住逆势冲动的，EMA200 一根就够了。把它用对，比你再多学十个花哨指标都管用。先定环境，再找位置，最后扣扳机，顺序不能乱。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。市场有风险，交易需谨慎。任何技术工具都有其局限，EMA200 也不例外，请结合自身的资金管理和风险承受能力使用。
+

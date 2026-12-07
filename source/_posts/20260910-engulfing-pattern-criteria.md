@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 图表形态, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img engulfing-pattern-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/engulfing-pattern-criteria/
 
 - 六个条件一次列完
@@ -32,6 +35,8 @@ categories: 交易
 ## 六个条件一次列完
 
 条件一和条件二是所有人都知道的，条件三到条件六才是决定成败的部分。
+
+{% asset_img engulfing-pattern-criteria-fig01.webp %}
 
 ## 条件一：实体完全包含，影线可以不管
 
@@ -97,6 +102,8 @@ categories: 交易
 
 止损位就放在吞没形态两根 K 线的最低价下方（看跌吞没则是最高价上方）。这是形态失效的位置，位置明确、幅度可算。
 
+{% asset_img engulfing-pattern-criteria-fig02.webp %}
+
 ## 四种最常见的误判
 
 第一种：勉强包住。 第二根实体只比第一根长 5% 到 10%，肉眼看着是包住了。条件三挡掉。这类形态在日线上极其常见，是吞没信号泛滥的主因。
@@ -133,14 +140,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img triple-filter-entry-thumb.webp %}
+
 三重过滤进场法
 
 环境 → 位置 → 信号，从粗到细，一层不过就停。这个顺序的价值在于先做成本低的判断，反过来的话，你会花很多时间分析一个环境根本不对的机会。
+
+{% asset_img why-second-entry-beats-first-thumb.webp %}
 
 二次进场为什么比第一次好
 
 阻力变薄了、看空的人少了、耐心的资金还在。而且止损位更明确：第一次时你不知道回落会到哪，第二次时那个低点已经画出来了。但红利只在第二次，三次以上就说明争夺太激烈。
 
+{% asset_img wick-spike-and-volume-burst-thumb.webp %}
+
 插针、爆量与急涨急跌
 
 插针的含义取决于它落在什么位置，爆量的含义取决于它出现在趋势的哪一段。共同的处理原则是不在当根动作，等三根确认。
+

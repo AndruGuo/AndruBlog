@@ -5,13 +5,22 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img financial-freedom-reality-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/financial-freedom-reality/
 
 - 一、财务自由的精确定义：一个数学条件
 
+{% asset_img article-098-fig01.webp %}
+
 - 二、被动收入的真实结构：前期主动投入换来的自动化
 
+{% asset_img article-098-fig02.webp %}
+
 - 三、4种真实的被动收入来源
+
+{% asset_img article-098-fig03.webp %}
 
 - 资产收益：股息与租金
 
@@ -23,7 +32,11 @@ categories: 交易
 
 - 四、为什么交易收入不算被动收入
 
+{% asset_img article-098-fig04.webp %}
+
 - 五、实现财务自由的真实路径
+
+{% asset_img article-098-fig05.webp %}
 
 - 提升主动收入：这是启动资金的来源
 
@@ -238,3 +251,4 @@ A账户里的钱更多，但每个月还是在消耗本金。B的资产规模更
 ## 风险提示
 
 本文内容仅供参考和学习，不构成任何投资建议。金融市场存在风险，投资需谨慎，请根据自身情况独立做出决策。
+

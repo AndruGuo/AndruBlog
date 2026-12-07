@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 突破]
 categories: 交易
 ---
 
+{% asset_img breakout-vs-pullback-entry-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/breakout-vs-pullback-entry/
 
 - 引子：为什么追突破的人，总在给主力送钱？
 
+{% asset_img breakout-vs-pullback-entry-fig01.webp %}
+
 - 突破为什么是诱饵：假突破的运作逻辑
+
+{% asset_img breakout-vs-pullback-entry-fig02.webp %}
 
 - 回踩才是买点：你用什么换了什么
 
+{% asset_img breakout-vs-pullback-entry-fig03.webp %}
+
 - 第一步判断：什么样的突破才算”有效突破”
+
+{% asset_img breakout-vs-pullback-entry-fig04.webp %}
 
 - 第二步判断：回踩到哪里，才算”确认”
 
+{% asset_img breakout-vs-pullback-entry-fig05.webp %}
+
 - 第三步判断：回踩不成立，怎么干脆放弃
 
+{% asset_img breakout-vs-pullback-entry-fig06.webp %}
+
 - 把判断变成可执行的流程
+
+{% asset_img breakout-vs-pullback-entry-fig07.webp %}
 
 - 写在最后
 
@@ -199,14 +216,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img large-bars-in-range-are-traps-thumb.webp %}
+
 区间里的长 K 线是个陷阱
 
 区间里的长实体在短时间内消耗掉了那一侧的大部分压力，它更多预示区间延续，而不是突破。另一种情况是买盘暂时退场造成的真空，判据是大跌配小量。在区间边界，宁可要挤压，不要要长实体。
+
+{% asset_img pattern-failure-reverse-opportunity-thumb.webp %}
 
 形态失败的反向机会
 
 三股力量叠加：按形态做的人被套、方向正确的人加仓、观望的人转向。越经典的形态，失败时的反向力量越强，因为它吸引了最多的人按它做。所以形态图上要标三个位置，不是两个。
 
+{% asset_img po3-premium-discount-zones-thumb.webp %}
+
 PO3 三阶段与溢价折价区
 
 积累、操纵、派发。操纵那一步是向目标的反方向做一次假突破，把止损和追单一起收进来。配合均衡点划出的溢价折价区，规则简单到有点粗糙，但挡掉的正是最常犯的那个错。
+

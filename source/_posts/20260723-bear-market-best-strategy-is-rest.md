@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img bear-market-best-strategy-is-rest-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bear-market-best-strategy-is-rest/
 
 - 引子：熊市不是简单的反向牛市
 
+{% asset_img bear-market-best-strategy-is-rest-fig01.webp %}
+
 - 为什么CTA顺势追单在熊市里特别容易被打止损
+
+{% asset_img bear-market-best-strategy-is-rest-fig02.webp %}
 
 - 做多为什么更难：反弹力度在持续衰减
 
+{% asset_img bear-market-best-strategy-is-rest-fig03.webp %}
+
 - 做空为什么也难：波动率下降，利润变薄
+
+{% asset_img bear-market-best-strategy-is-rest-fig04.webp %}
 
 - “休息”为什么是一种正式的仓位，而不是懒惰
 
+{% asset_img bear-market-best-strategy-is-rest-fig05.webp %}
+
 - 什么信号出现，才值得重新进场
+
+{% asset_img bear-market-best-strategy-is-rest-fig06.webp %}
 
 - 写在最后
 
@@ -88,3 +103,4 @@ categories: 交易
 关于震荡行情里止损纪律容易被侵蚀的具体机制，清算指标为什么骗人这篇文章从另一个角度做过拆解，可以结合起来看熊市里数据表面呈现和实际结构之间的落差。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

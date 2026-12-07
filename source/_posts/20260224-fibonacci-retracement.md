@@ -5,9 +5,14 @@ tags: [交易, 止损, MACD, 黄金]
 categories: 交易
 ---
 
+{% asset_img fibonacci-retracement-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/fibonacci-retracement/
 
 - 一、斐波那契到底是什么？先破一个迷信
+
+{% asset_img fibonacci-retracement-fig01.webp %}
 
 - 二、怎么画：方向画反了，一切都白搭
 
@@ -16,6 +21,8 @@ categories: 交易
 - 下跌趋势的画法
 
 - 常见错误
+
+{% asset_img fibonacci-retracement-fig02.webp %}
 
 - 三、0.382到0.618：真正的关键区间
 
@@ -27,6 +34,8 @@ categories: 交易
 
 - 五、实战三步曲：趋势 + 位置 + 信号
 
+{% asset_img fibonacci-retracement-fig04.webp %}
+
 - 第一步：定趋势
 
 - 第二步：找位置
@@ -36,6 +45,8 @@ categories: 交易
 - 补充：止损怎么设？
 
 - 六、斐波那契与其他工具的组合
+
+{% asset_img fibonacci-retracement-fig05.webp %}
 
 - 组合一：斐波那契 + 水平支撑/阻力
 
@@ -102,6 +113,8 @@ categories: 交易
 - 回调超过0.618：太深了，说明趋势力量可能已经在减弱，甚至可能已经反转了。
 
 - 回调到0.382~0.618之间：恰到好处。趋势还在，只是正常呼吸。
+
+{% asset_img fibonacci-retracement-fig03.webp %}
 
 统计数据支撑：在强趋势行情中，大约60-70%的有效回调都发生在0.382~0.618区间。这不是精确数字，但足以说明这个区间的实战价值远高于其他位置。
 
@@ -207,6 +220,8 @@ categories: 交易
 
 螺丝钉松了，机器可以修。但如果你只有螺丝钉没有机器，修什么都白搭。
 
+{% asset_img fibonacci-retracement-fig06.webp %}
+
 趋势判断、关键位分析、K线形态确认、仓位管理、止损止盈，这些加在一起才是一个完整的系统。斐波那契只是其中的”找位置”那一环。
 
 斐波那契只是系统的一环。别把工具当圣杯。系统完整才有复利。
@@ -230,3 +245,4 @@ categories: 交易
 评论区聊聊：你之前用斐波那契亏过钱吗？踩了哪个坑？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

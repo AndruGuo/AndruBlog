@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 美股]
 categories: 交易
 ---
 
+{% asset_img broker-platform-selection-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/broker-platform-selection/
 
 - 一、为什么平台选择这么重要
@@ -12,6 +15,8 @@ categories: 交易
 - 残酷的成本计算
 
 - 二、券商和交易平台选择的 5 大评估维度
+
+{% asset_img broker-platform-selection-fig01.webp %}
 
 - 维度 1：费用结构
 
@@ -590,3 +595,4 @@ categories: 交易
 - 券商和交易平台选择（本篇）
 
 把这 2 篇连起来，你拥有了完整的”散户工具组合”。
+

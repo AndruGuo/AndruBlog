@@ -5,23 +5,42 @@ tags: [交易, K线, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img 6-books-trading-foundation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/6-books-trading-foundation/
 
 - 引子
 
+{% asset_img 6-books-trading-foundation-fig01.webp %}
+
 - 第一本：《随机漫步的傻瓜》，在交易之前，先搞清楚什么是概率
+
+{% asset_img 6-books-trading-foundation-fig02.webp %}
 
 - 第二本：《股票大作手回忆录》，理解市场最有力的方式，是通过一个人的失败
 
+{% asset_img 6-books-trading-foundation-fig03.webp %}
+
 - 第三本：《日本蜡烛图技术》，K线的权威解读，不是用来预测，而是用来读市场语言
+
+{% asset_img 6-books-trading-foundation-fig04.webp %}
 
 - 第四本：《海龟交易法则》，趋势跟随不是神话，而是一套可以复制的系统
 
+{% asset_img 6-books-trading-foundation-fig05.webp %}
+
 - 第五本：《通向金融王国的自由之路》，交易系统的方法论圣经
+
+{% asset_img 6-books-trading-foundation-fig06.webp %}
 
 - 第六本：《交易心理分析》，技术没问题，为什么还是亏？答案在这里
 
+{% asset_img 6-books-trading-foundation-fig07.webp %}
+
 - 阅读顺序：按交易阶段来，不要随机读
+
+{% asset_img 6-books-trading-foundation-fig08.webp %}
 
 - 总结
 
@@ -226,3 +245,4 @@ K线图是日本江户时代的米商发明的，距今约300年。它之所以�
 - 胜率和盈亏比的平衡艺术
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

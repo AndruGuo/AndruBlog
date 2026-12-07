@@ -5,21 +5,36 @@ tags: [交易, 止损, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img biggest-bet-before-total-loss-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/biggest-bet-before-total-loss/
 
 - 引子
 
 - 崩溃前的信号：加仓力度远超以往任何一次
 
+{% asset_img biggest-bet-before-total-loss-fig01.webp %}
+
 - 心理机制：我等于我的系统，系统不能倒
+
+{% asset_img biggest-bet-before-total-loss-fig02.webp %}
 
 - 为什么是”扩大操作”而不是”认赔离场”
 
+{% asset_img biggest-bet-before-total-loss-fig03.webp %}
+
 - 自查清单：五个信号说明你正在被系统吞掉
+
+{% asset_img biggest-bet-before-total-loss-fig04.webp %}
 
 - 把自查清单用到日常交易里
 
+{% asset_img biggest-bet-before-total-loss-fig05.webp %}
+
 - 止损位摆在哪里，往往比要不要止损更关键
+
+{% asset_img biggest-bet-before-total-loss-fig06.webp %}
 
 - 写在最后
 
@@ -120,3 +135,4 @@ categories: 交易
 最后八分钟没有让管金生赢回任何东西，反而让他失去了本来还有机会保住的一部分。真正决定一个交易者能走多远的，往往不是他判断对了多少次，而是在判断错的那些时刻，他有没有一套不依赖当下意志力的机制，能把自己从”证明我是对的”这个陷阱里拉出来。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议，历史案例不代表相似情形一定重演。交易有风险，入市需谨慎。
+

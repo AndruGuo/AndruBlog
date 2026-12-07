@@ -5,9 +5,14 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img demo-to-live-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/demo-to-live-criteria/
 
 - 一、四个指标一览
+
+{% asset_img demo-to-live-criteria-fig01.webp %}
 
 - 二、指标一：样本量至少 100 笔
 
@@ -95,6 +100,8 @@ categories: 交易
 
 只能接受 10% 回撤，单笔风险就压到 0.5%。本金该定多少才配得上这个比例，见第一笔交易资金投多少。
 
+{% asset_img demo-to-live-criteria-fig02.webp %}
+
 ## 六、三种典型的假达标
 
 假达标一：期望值很高但执行率只有 70%。 常见于「计划止损但实际扛单，扛回来了」。这类样本的期望值是虚的，因为扛单赢的那几笔在实盘上迟早换成一次大亏。识别方法：把所有偏离笔剔除，只用合规笔重算期望值，通常会掉到零附近。
@@ -127,6 +134,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img demo-vs-live-account-thumb.webp %}
+
 模拟盘和实盘的差别
 
 模拟盘验证方法逻辑，实盘验证你能不能执行它。这是两个完全不同的问题，而后者往往才是瓶颈。所以三十笔验证完逻辑就该切实盘，用小到不在乎的仓位。
+

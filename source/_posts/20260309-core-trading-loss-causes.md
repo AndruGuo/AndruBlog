@@ -5,17 +5,30 @@ tags: [交易, 外汇, 交易心理, 新手入门]
 categories: 交易
 ---
 
+{% asset_img core-trading-loss-causes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/core-trading-loss-causes/
 
 - 引子：15年里的2000个对话
 
+{% asset_img article-090-fig01.webp %}
+
 - 结论一：没有系统，靠直觉做决策
+
+{% asset_img article-090-fig02.webp %}
 
 - 结论二：知道道理，做不到，知行合一是一道真实的墙
 
+{% asset_img article-090-fig03.webp %}
+
 - 结论三：把短期结果当反馈，反馈机制的根本性错误
 
+{% asset_img article-090-fig04.webp %}
+
 - 结尾：不是市场太复杂，是框架用错了
+
+{% asset_img article-090-fig05.webp %}
 
 
 
@@ -272,3 +285,4 @@ categories: 交易
 - 放弃确定性：从找百分百机会到概率博弈的思维跃迁
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

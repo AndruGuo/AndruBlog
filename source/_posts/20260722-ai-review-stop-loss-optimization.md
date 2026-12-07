@@ -5,17 +5,28 @@ tags: [交易, 止损, 图表形态, 黄金]
 categories: 交易
 ---
 
+{% asset_img ai-review-stop-loss-optimization-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ai-review-stop-loss-optimization/
 
 - 引子
 
 - 单点止损止盈的隐藏漏洞是什么
 
+{% asset_img ai-review-stop-loss-optimization-fig01.webp %}
+
 - GPT复盘对话还原：它是怎么发现这个问题的
+
+{% asset_img ai-review-stop-loss-optimization-fig02.webp %}
 
 - 分批止损止盈具体怎么设
 
+{% asset_img ai-review-stop-loss-optimization-fig03.webp %}
+
 - 结构止损怎么设，以及两种思路怎么配合用
+
+{% asset_img ai-review-stop-loss-optimization-fig04.webp %}
 
 - 写在最后
 
@@ -134,3 +145,4 @@ AI复盘不是替你做判断，是帮你把「这次运气好」和「这套方
 如果你也想试试这种复盘方式，不需要多复杂的工具，把交易截图和入场理由原样描述清楚，让AI专门挑执行层面的毛病，而不是问它对错，效果会好很多。关于用AI辅助交易还有哪些具体工具和用法，可以参考AI辅助交易工具介绍这篇，如果你对用AI训练出一个了解自己交易风格的分身更感兴趣，也可以看看训练属于自己的AI交易分身这篇的思路。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

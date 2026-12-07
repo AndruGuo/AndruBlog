@@ -5,19 +5,34 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img caveman-reversal-scalping-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/caveman-reversal-scalping/
 
 - 引子：为什么”失败的突破”是最好的反转信号
 
+{% asset_img caveman-reversal-scalping-fig01.webp %}
+
 - 战法核心：信号K和触发K，两根K线讲一个故事
+
+{% asset_img caveman-reversal-scalping-fig02.webp %}
 
 - 看跌Caveman：在失败的向上突破后做空
 
+{% asset_img caveman-reversal-scalping-fig03.webp %}
+
 - 看涨Caveman：在失败的向下突破后做多
+
+{% asset_img caveman-reversal-scalping-fig04.webp %}
 
 - 背景为王：同样的形态，位置决定一切
 
+{% asset_img caveman-reversal-scalping-fig05.webp %}
+
 - 把战法变成一套可执行的检查清单
+
+{% asset_img caveman-reversal-scalping-fig06.webp %}
 
 - 写在最后
 
@@ -218,3 +233,4 @@ Caveman战法的本质，不是一个神奇的K线组合，而是一套关于”
 同一个概念在中文里有两种译法：供需区和供求区，指的是同一件事， 英文都是 supply and demand zone。SMC 体系里叫订单块（Order Block），也高度重合。
 
 有一本专门讲怎么判断区域质量的资料主张：离开区间的力度和距离毫无意义， 真正的判据是价格回到该区域所花的时间。这个说法推翻了大半主流教程的判据， 值得你用自己的数据验证一遍，见《供求交易区》。
+

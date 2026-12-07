@@ -5,19 +5,34 @@ tags: [交易, 止损, 期货, A股]
 categories: 交易
 ---
 
+{% asset_img a-share-3-differences-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/a-share-3-differences/
 
 - 引子：你的交易经验可能帮了倒忙
 
+{% asset_img a-share-3-differences-fig01.webp %}
+
 - 第一点：T+1交割，你当天买的，当天不能卖
+
+{% asset_img a-share-3-differences-fig02.webp %}
 
 - 第二点：涨跌停板机制，每天10%的上限，催生了一套独特的博弈
 
+{% asset_img a-share-3-differences-fig03.webp %}
+
 - 第三点：散户主导加政策敏感，这里的价格由情绪说了算
+
+{% asset_img a-share-3-differences-fig04.webp %}
 
 - 对你的交易策略意味着什么
 
+{% asset_img a-share-3-differences-fig05.webp %}
+
 - 总结
+
+{% asset_img a-share-3-differences-fig06.webp %}
 
 做外汇或期货的人，偶尔会想进A股试试水。毕竟都是金融市场，图表看起来大差不差，交易逻辑应该相通，对吗？错得很彻底。A股有三个底层规则，是外汇期货市场里根本不存在的东西，这三个规则会让你的交易习惯直接失效，让你以为对的判断变成亏钱的操作。进去之前，这三点必须搞清楚。
 
@@ -240,3 +255,4 @@ T+1意味着：你必须以持有至少一天为前提做计划，日内交易�
 - 技术面VS基本面：90%基本面交易者不知道的陷阱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

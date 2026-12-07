@@ -5,19 +5,32 @@ tags: [交易, 杠杆, 合约, 外汇]
 categories: 交易
 ---
 
+{% asset_img domestic-forex-trading-legal-offshore-platform-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/domestic-forex-trading-legal-offshore-platform/
 
 - 引子：同一个词，三件不同的事
 
+{% asset_img domestic-forex-trading-legal-offshore-platform-fig01.webp %}
+
 - 情形一：银行购汇结汇，合法，但它不是炒汇通道
 
+{% asset_img domestic-forex-trading-legal-offshore-platform-fig02.webp %}
+
 - 情形二：通过境外平台做外汇保证金，问题出在「面向境内」
+
+{% asset_img domestic-forex-trading-legal-offshore-platform-fig03.webp %}
 
 - 2026年的新动向：整治对象扩大到招揽和资金通道
 
 - 情形三：境内机构提供的杠杆外汇，直接是非法
 
+{% asset_img domestic-forex-trading-legal-offshore-platform-fig04.webp %}
+
 - 判断一个外汇产品是否合法，先问这四个问题
+
+{% asset_img domestic-forex-trading-legal-offshore-platform-fig05.webp %}
 
 - 常见的四种说法，各自哪里不对
 
@@ -106,3 +119,4 @@ categories: 交易
 这篇文章只回答合法性，不教任何规避监管的做法。涉及具体资金和个案，请咨询持牌律师，并以国家外汇管理局和相关监管部门的最新公告为准。
 
 免责声明：本文仅为知识分享，不构成法律意见或投资建议。文中涉及的监管规则截至2026年10月，政策可能调整，请以国家外汇管理局、中国人民银行、中国证监会等部门的最新公告为准。外汇及杠杆交易风险极高，可能损失全部本金。
+

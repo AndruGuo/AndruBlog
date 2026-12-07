@@ -5,19 +5,34 @@ tags: [交易, 交易心理, 新手入门]
 categories: 交易
 ---
 
+{% asset_img chanlun-absolute-theory-human-interpreter-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/chanlun-absolute-theory-human-interpreter/
 
 - 引子：一句”绝对”，藏着比技术定义更值得琢磨的东西
 
+{% asset_img chanlun-absolute-theory-human-interpreter-fig01.webp %}
+
 - 理论越绝对，就越能脱离创造者本人独立存在
+
+{% asset_img chanlun-absolute-theory-human-interpreter-fig02.webp %}
 
 - 形式化程度和实际适用边界，是两件完全不同的事
 
+{% asset_img chanlun-absolute-theory-human-interpreter-fig03.webp %}
+
 - 判断一套体系是否可靠，要看创造者是否坦诚承认边界
+
+{% asset_img chanlun-absolute-theory-human-interpreter-fig04.webp %}
 
 - 普通交易者自己身上的绝对化陷阱，可能比想象中更常见
 
+{% asset_img chanlun-absolute-theory-human-interpreter-fig05.webp %}
+
 - 一个具体的检验清单：怎么区分坦诚的边界和自欺的绝对
+
+{% asset_img chanlun-absolute-theory-human-interpreter-fig06.webp %}
 
 - 写在最后
 
@@ -92,3 +107,4 @@ categories: 交易
 延伸阅读：如果你想从技术定义入手系统学习缠论，可以先读缠论入门：笔线段中枢基础概念。如果你对缠中说禅这个人本身如何把实战直觉提炼成可传授系统更感兴趣，可以读从操盘手到理论家：如何把十几年实战直觉提炼成一套可传授的系统。想了解不同周期判断如何相互印证，也可以参考多周期分析的终极框架。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

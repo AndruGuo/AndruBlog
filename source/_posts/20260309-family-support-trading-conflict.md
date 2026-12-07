@@ -5,19 +5,32 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img family-support-trading-conflict-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/family-support-trading-conflict/
 
 - 引子
 
 - 家人反对的3种类型：你面对的是哪一种
 
+{% asset_img article-244-fig01.webp %}
+
 - 为什么”说服”几乎从来不管用
+
+{% asset_img article-244-fig02.webp %}
 
 - 不要把”家人支持”当作认真做交易的前提
 
+{% asset_img article-244-fig03.webp %}
+
 - 如何在家庭环境中创造最小摩擦的交易条件
 
+{% asset_img article-244-fig04.webp %}
+
 - 如果矛盾已经很深，该怎么处理
+
+{% asset_img article-244-fig05.webp %}
 
 - 总结
 
@@ -202,3 +215,4 @@ categories: 交易
 - 交易道理都明白就是做不到怎么办
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

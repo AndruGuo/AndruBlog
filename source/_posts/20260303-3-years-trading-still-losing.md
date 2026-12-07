@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img 3-years-trading-still-losing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/3-years-trading-still-losing/
 
 - 努力，但没有系统：这才是亏钱的真正原因
@@ -13,9 +16,15 @@ categories: 交易
 
 - 这个成长计划覆盖哪些市场
 
+{% asset_img 3-years-trading-still-losing-fig02.webp %}
+
 - 五个阶段，一步步建立你自己的系统
 
+{% asset_img 3-years-trading-still-losing-fig03.webp %}
+
 - 配套资源
+
+{% asset_img 3-years-trading-still-losing-fig04.webp %}
 
 - 真实案例
 
@@ -46,6 +55,8 @@ categories: 交易
 一套交易框架不是靠拼凑零散内容搭起来的。它需要每个环节都有你自己的标准答案：什么结构可以做、进场条件是什么、止损放哪里、什么时候退出、每笔押多少。缺一块都不算完整。
 
 A股也好、黄金也好、美股也好，跑通了之后你会发现逻辑是相通的：都是在找供需失衡的位置，看结构的方向，用价格行为来确认。工具换了，思路没变。你要做的，是把这套思路变成你自己的东西，而不是永远借用别人的。
+
+{% asset_img 3-years-trading-still-losing-fig01.webp %}
 
 ## 关于我
 
@@ -131,6 +142,8 @@ A股也好、黄金也好、美股也好，跑通了之后你会发现逻辑是�
 
 不是每个人都适合现在进来。还在找快速信号、还想着有人帮你做决策的，现在不合适，等你准备好了再来聊。
 
+{% asset_img 3-years-trading-still-losing-fig05.webp %}
+
 如果这篇文章说中了你的状态，点个「在看」，可能也帮到了其他还在原地转圈的人。
 
 往期精选：
@@ -142,3 +155,4 @@ A股也好、黄金也好、美股也好，跑通了之后你会发现逻辑是�
 - 连续止损：压垮交易者的最后一根稻草
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。所有交易均有风险，入市需谨慎，自负盈亏。
+

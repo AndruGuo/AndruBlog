@@ -5,21 +5,38 @@ tags: [交易, 支撑阻力, 成交量]
 categories: 交易
 ---
 
+{% asset_img dark-pools-market-fragmentation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/dark-pools-market-fragmentation/
 
 - 引子：一笔你永远看不到挂单的成交
 
+{% asset_img dark-pools-market-fragmentation-fig01.webp %}
+
 - 机构的真实困境：大单为什么不能直接挂出来
+
+{% asset_img dark-pools-market-fragmentation-fig02.webp %}
 
 - 暗池到底是什么：一个不公开挂单信息的撮合场所
 
+{% asset_img dark-pools-market-fragmentation-fig03.webp %}
+
 - 同一笔大单的两条路径：成本差在哪里
+
+{% asset_img dark-pools-market-fragmentation-fig04.webp %}
 
 - 结构性矛盾：成交量分流之后，价格还完整吗
 
+{% asset_img dark-pools-market-fragmentation-fig05.webp %}
+
 - 对盘口判断意味着什么：可见深度与真实意图
 
+{% asset_img dark-pools-market-fragmentation-fig06.webp %}
+
 - 散户的间接接触：你的订单去了哪里
+
+{% asset_img dark-pools-market-fragmentation-fig07.webp %}
 
 - 监管与交易所的双向博弈
 
@@ -233,6 +250,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img market-participant-structure-thumb.webp %}
+
 市场里的三类参与者
 
 趋势跟随者放大趋势，均值回归者提供流动性，被动资金按规则买卖。三类的力量对比决定了当前的市场性格，这解释了为什么同一套方法在不同时期效果差很多。
+

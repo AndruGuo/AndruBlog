@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img false-breakout-identification-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/false-breakout-identification/
 
 - 引子：假突破为什么那么难规避
@@ -178,3 +181,4 @@ categories: 交易
 - [往期文章占位3]
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

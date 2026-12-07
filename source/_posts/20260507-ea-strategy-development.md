@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img ea-strategy-development-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ea-strategy-development/
 
 - 一、EA 是什么：先把概念讲清
@@ -16,6 +19,8 @@ categories: 交易
 - MT4 vs MT5
 
 - 二、EA 自动化策略开发的 5 个阶段
+
+{% asset_img ea-strategy-development-fig01.webp %}
 
 - 阶段 1：想法（Idea）
 
@@ -456,3 +461,4 @@ EA 是外汇量化的标准工具，但90% 的现成 EA 不值得买。
 最佳路径：用 AI 辅助开发自己的 EA，胜过买现成的。
 
 量化系列下一篇：回测的常见陷阱：为什么回测好的策略实盘亏。回测是量化最重要也最容易被骗的环节。
+

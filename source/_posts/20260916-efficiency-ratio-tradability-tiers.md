@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 突破]
 categories: 交易
 ---
 
+{% asset_img efficiency-ratio-tradability-tiers-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/efficiency-ratio-tradability-tiers/
 
 - 一、「行情不好」为什么没法执行
@@ -20,6 +23,8 @@ categories: 交易
 - 和波动率 N 值那篇正好相反
 
 - 六、三档门槛和对应动作
+
+{% asset_img efficiency-ratio-tradability-tiers-fig02.webp %}
 
 - 七、另外三个判据
 
@@ -62,6 +67,8 @@ categories: 交易
 区间 2021 年 1 月到 2026 年 9 月，日线，取数日 2026 年 9 月 16 日。
 
 数据源：EURUSD、XAUUSD（GC=F）、BTCUSD、标普500 取自 yfinance，沪深300 取自腾讯日 K 前复权接口。
+
+{% asset_img efficiency-ratio-tradability-tiers-fig01.webp %}
 
 三条读数要单独拎出来。
 
@@ -195,6 +202,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img designing-your-own-setup-thumb.webp %}
+
 怎么设计自己的战法
 
 从现成的框架改，不要从零发明。一次只改一个变量，跑三十笔对比。一套战法必须能回答五个问题，其中最容易被忽略的是「什么情况下它会失效」。
+

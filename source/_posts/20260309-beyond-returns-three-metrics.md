@@ -5,17 +5,30 @@ tags: [交易, 资金管理, 止损, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img beyond-returns-three-metrics-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/beyond-returns-three-metrics/
 
 - 引子
 
+{% asset_img article-136-fig01.webp %}
+
 - 指标1：最大回撤，你的系统有多脆
+
+{% asset_img article-136-fig02.webp %}
 
 - 指标2：盈亏比一致性，你的执行有多稳
 
+{% asset_img article-136-fig03.webp %}
+
 - 指标3：系统依从率，你的技术水平真正在哪里
 
+{% asset_img article-136-fig04.webp %}
+
 - 在日常复盘中追踪这三个指标
+
+{% asset_img article-136-fig05.webp %}
 
 - 总结
 
@@ -294,3 +307,4 @@ categories: 交易
 有问题欢迎在评论区交流，我会逐条回复。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

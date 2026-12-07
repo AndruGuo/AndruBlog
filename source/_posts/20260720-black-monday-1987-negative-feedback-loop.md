@@ -5,21 +5,36 @@ tags: [交易, 止损, 期货, 美股]
 categories: 交易
 ---
 
+{% asset_img black-monday-1987-negative-feedback-loop-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/black-monday-1987-negative-feedback-loop/
 
 - 引子：一天蒸发22.6%的那天，到底发生了什么
 
 - 表面看是崩盘，底层看是一套算法在自我实现
 
+{% asset_img black-monday-1987-negative-feedback-loop-fig01.webp %}
+
 - 什么是「投资组合保险」：一套试图消灭亏损的算法
+
+{% asset_img black-monday-1987-negative-feedback-loop-fig02.webp %}
 
 - 当所有人共用同一套规则：从”保险”变成”踩踏”
 
+{% asset_img black-monday-1987-negative-feedback-loop-fig03.webp %}
+
 - 这套机制不是特例：从1987到今天反复出现的同一个结构
+
+{% asset_img black-monday-1987-negative-feedback-loop-fig04.webp %}
 
 - 给普通交易者的启示：你的止损，会不会和别人的堆在一起
 
+{% asset_img black-monday-1987-negative-feedback-loop-fig05.webp %}
+
 - 反馈循环不是”坏人作恶”，而是系统结构的产物
+
+{% asset_img black-monday-1987-negative-feedback-loop-fig06.webp %}
 
 - 写在最后
 
@@ -118,3 +133,4 @@ categories: 交易
 机械化的止损或对冲规则，本身不是安全的保证。当它和很多人同步触发的时候，规则本身就可能变成风险的来源，而不是风险的解药。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。历史案例仅用于说明市场结构性风险，不代表对未来市场走势的预测，交易有风险，入市需谨慎。
+

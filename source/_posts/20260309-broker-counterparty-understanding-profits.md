@@ -5,6 +5,9 @@ tags: [交易, 外汇, 流动性]
 categories: 交易
 ---
 
+{% asset_img broker-counterparty-understanding-profits-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/broker-counterparty-understanding-profits/
 
 - 引子：你一直在问错问题
@@ -194,3 +197,4 @@ ECN/STP平台解决了利益冲突的问题，但引入了流动性成本的考�
 - 外汇出入金有哪些坑：这些细节决定你的钱能不能回来
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

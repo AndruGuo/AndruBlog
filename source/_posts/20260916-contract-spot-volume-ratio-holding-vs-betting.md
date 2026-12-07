@@ -5,9 +5,14 @@ tags: [交易, 杠杆, 合约, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img contract-spot-volume-ratio-holding-vs-betting-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/contract-spot-volume-ratio-holding-vs-betting/
 
 - 引子：一句听起来很顺的判断，我去查了
+
+{% asset_img contract-spot-volume-ratio-holding-vs-betting-fig01.webp %}
 
 - 判据一：合约成交额除以现货成交额
 
@@ -18,6 +23,8 @@ categories: 交易
 - 判据三：链上数据里的持有型证据
 
 - 判据四：把自己的账户拉出来
+
+{% asset_img contract-spot-volume-ratio-holding-vs-betting-fig02.webp %}
 
 - 对照组：一个真持有的市场长什么样
 
@@ -176,3 +183,4 @@ categories: 交易
 这套判据只说明需求怎么构成，不说明价格往哪走。把这句话和前面所有数字放在一起记，才不会把一个结构指标用成一个方向信号。
 
 本文所有数据取自币安公开行情接口 quoteVolume 字段，取数日 2026 年 9 月 16 日，为单日快照。文中内容仅供交易方法论参考，不构成任何投资建议，市场有风险，决策请自行判断。
+

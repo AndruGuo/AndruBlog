@@ -5,23 +5,42 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img extended-hours-trading-gap-risk-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/extended-hours-trading-gap-risk/
 
 - 引子：同一个代码，两个市场
 
+{% asset_img extended-hours-trading-gap-risk-fig01.webp %}
+
 - 买卖价差的量级差异：从几个基点到几个百分点
+
+{% asset_img extended-hours-trading-gap-risk-fig02.webp %}
 
 - 同一笔订单，两个时段的价格冲击完全不是一个量级
 
+{% asset_img extended-hours-trading-gap-risk-fig03.webp %}
+
 - 市价单在延长时段等于交出一张空白支票
+
+{% asset_img extended-hours-trading-gap-risk-fig04.webp %}
 
 - 重大消息为什么总在盘后公布
 
+{% asset_img extended-hours-trading-gap-risk-fig05.webp %}
+
 - 跳空的时候，止损单不会按你设定的价格保护你
+
+{% asset_img extended-hours-trading-gap-risk-fig06.webp %}
 
 - 什么时候延长时段交易是合理的，什么时候必须避开
 
+{% asset_img extended-hours-trading-gap-risk-fig07.webp %}
+
 - 把跳空风险明确算进仓位管理
+
+{% asset_img extended-hours-trading-gap-risk-fig08.webp %}
 
 - 写在最后
 
@@ -180,3 +199,4 @@ categories: 交易
 能接受，就下。不能接受，就把仓位改小，或者干脆不做。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

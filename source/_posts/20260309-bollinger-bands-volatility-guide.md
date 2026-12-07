@@ -5,6 +5,9 @@ tags: [交易, 均线, 回测, 突破]
 categories: 交易
 ---
 
+{% asset_img bollinger-bands-volatility-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bollinger-bands-volatility-guide/
 
 - 一、布林带的精确构成：它在数学上到底测量什么
@@ -65,6 +68,8 @@ categories: 交易
 
 如下图所示，用标准 SMA(20) ± 2σ 与 Bandwidth 真实演算一段典型走势，可以一眼看清市场波动率「收口蓄势 → 开口扩张 → 沿上轨骑行 → 回踩中轨延续」的完整循环：
 
+{% asset_img bollinger-bands-volatility-guide-fig01.webp %}
+
 请重点观察图中标注的两个核心阴影阶段与随后的中轨回踩节点：
 
 - 阶段 A · 极度收口（Squeeze）：价格窄幅横盘整理，下方 Bandwidth 带宽曲线跌至低谷（图中 1.7%）。此时市场像被压紧的弹簧，只预告「大波动将至」，不预告涨跌方向，交易者应停止在窄箱体内频繁折腾，改为高度警戒等待方向选择（详见《交易员训练手册》波动压缩、扩张与交易空间）。
@@ -77,6 +82,8 @@ categories: 交易
 
 离开市场状态谈布林带没有任何意义。打开图表先看中轨斜率与带宽走势，再套入对应剧本：
 
+{% asset_img bollinger-bands-volatility-guide-fig02.webp %}
+
 ## 四、如何判定真突破与假突破：四维过滤清单
 
 布林带收口后经常会出现「先向上假破一下诱多，随后迅速折返向下暴跌」的扫损动作（John Bollinger 将其称为 Head Fake 假动作）。单靠一根 K 线碰到外轨绝不足以下单，必须叠加下面四重过滤：
@@ -88,6 +95,8 @@ categories: 交易
 - 叠加动量指标辨别强弱与背离：收口期配合RSI 指标观察动能倾向（突破上轨时 RSI 站稳 50–60 以上且未出现顶背离更稳健）；在趋势末端，留意经典的「布林带 W 底 / M 顶」结构：第一只脚跌破下轨后反弹，第二只脚创价格新低却稳稳收在下轨之内（同时伴随 RSI 或MACD 底背离），往往比单次触轨反转可靠得多。
 
 - 提前写死止损位置与单笔风险上限：做收口突破顺势单，止损通常设在突破 K 线另一端、箱体中轴或反向结构外侧；一旦价格重新跌回中轨另一侧并破坏结构，立刻执行退出纪律，控制好单笔最大回撤（参考亏损回本数学红线）。
+
+{% asset_img bollinger-bands-volatility-guide-fig03.webp %}
 
 ## 五、常见问题（FAQ）
 
@@ -111,10 +120,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img bollinger-vs-sar-thumb.webp %}
+
 布林带和 SAR 怎么选
 
 布林带判断现在是什么状态，SAR 在趋势确立后跟踪出场，不是二选一，是用在不同环节。但两者有同一个前提：先判断行情类型，再决定用不用。
 
+{% asset_img mean-reversion-midline-setup-thumb.webp %}
+
 中轨回归战法
 
 价格偏离中轨太远会回归，这是均值回归最朴素的逻辑，胜率不错但盈亏比只有 1:1。最大的风险是趋势行情里的沿轨运行，那时候每一次触及上轨做空都是错的。
+

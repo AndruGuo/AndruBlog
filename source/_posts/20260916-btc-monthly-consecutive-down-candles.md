@@ -5,11 +5,16 @@ tags: [交易, 比特币, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img btc-monthly-consecutive-down-candles-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/btc-monthly-consecutive-down-candles/
 
 - 一、先把口径钉死，否则后面每个数字都能吵起来
 
 - 二、152根月线的完整连阴档案
+
+{% asset_img btc-monthly-consecutive-down-candles-fig01.webp %}
 
 - 三、「近五六年没有四连阴」这句核对下来成立
 
@@ -18,6 +23,8 @@ categories: 交易
 - 五、被「近五六年」这个窗口挡在外面的那段六连阴
 
 - 六、核心：连阴根数是三个变量里信息量最低的那个
+
+{% asset_img btc-monthly-consecutive-down-candles-fig02.webp %}
 
 - 七、三条不能外推的边界
 
@@ -172,3 +179,4 @@ categories: 交易
 而这份统计本身也有它的天花板：样本量是个位数，口径换一个数据源就可能微调，市场结构在样本期内已经换过几轮。它适合当注意力提示，不适合当决策依据。如果你想自己复核这份数据，用任意一个提供比特币月线的数据源，按「月内首日到月末」的口径重数一遍，对不上的月份大概率就是那几根涨跌幅卡在正负1%以内的临界月。
 
 免责声明：本文内容仅供学习交流，属于交易教育与复盘工具范畴，不构成任何投资建议。交易有风险，入市需谨慎。所有交易决策应基于个人独立判断，并在充分了解风险的前提下进行。
+

@@ -5,11 +5,18 @@ tags: [交易, K线, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img 20-rules-of-professional-traders-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/20-rules-of-professional-traders/
 
 - 引子：规则人人都懂，守住的没几个
 
+{% asset_img 20-rules-of-professional-traders-fig01.webp %}
+
 - 第一类：纪律执行，规则的价值在于”无条件”
+
+{% asset_img 20-rules-of-professional-traders-fig02.webp %}
 
 - 坚守纪律，连续亏损也照样执行
 
@@ -19,7 +26,11 @@ categories: 交易
 
 - 别想着回本，拒绝复仇交易
 
+{% asset_img 20-rules-of-professional-traders-fig03.webp %}
+
 - 第二类：独立思考，你的判断必须是你自己的
+
+{% asset_img 20-rules-of-professional-traders-fig04.webp %}
 
 - 远离人群和论坛
 
@@ -27,15 +38,21 @@ categories: 交易
 
 - 工具不会替你思考
 
+{% asset_img 20-rules-of-professional-traders-fig05.webp %}
+
 - 相信你培养出来的直觉
 
 - 建立属于你自己的交易风格
 
 - 第三类：风险心态，钱和亏损决定你的天花板
 
+{% asset_img 20-rules-of-professional-traders-fig06.webp %}
+
 - 抛弃打工人的薪水心态
 
 - 平仓之前，利润不属于你
+
+{% asset_img 20-rules-of-professional-traders-fig07.webp %}
 
 - 不要对任何标的动感情
 
@@ -43,15 +60,23 @@ categories: 交易
 
 - 第四类：简单专注，做减法回归本质
 
+{% asset_img 20-rules-of-professional-traders-fig08.webp %}
+
 - 忘掉圣杯，没有什么神奇秘方
 
 - 拥抱简单，专注于价格行为
 
 - 警惕交易成瘾，为刺激而交易就错了
 
+{% asset_img 20-rules-of-professional-traders-fig09.webp %}
+
 - 把规则刻进骨子里：知道之后，怎么做到
 
+{% asset_img 20-rules-of-professional-traders-fig10.webp %}
+
 - 自检清单：这20条，你守住了几条？
+
+{% asset_img 20-rules-of-professional-traders-fig11.webp %}
 
 几乎每个散户都问过同一个问题：职业交易员到底比我多知道什么？是不是藏着一套我没见过的秘密系统？答案可能让你失望。他们用的工具、看的K线、读的指标，和你的没什么两样。差距不在”知道什么”，在”遵守什么”。他们厉害的地方，不是掌握了更多规则，而是把那些早就知道的规则，年复一年地守住。这篇文章把职业交易员普遍遵循的20条规则梳理成四类讲透：纪律执行、独立思考、风险心态、简单专注。读完你大概率会发现，你缺的从来就不是规则本身。
 
@@ -326,3 +351,4 @@ categories: 交易
 这是一套交易复盘工具：用纪律分量化你的执行力，用AI揪出你的坏习惯病历，用戒断疗程帮你把”管不住手”的毛病一点点改掉，还有真人教练陪你盯着。前面这20条规则，它会一条条帮你盯着落地。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

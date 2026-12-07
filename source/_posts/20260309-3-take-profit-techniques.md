@@ -5,11 +5,18 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img 3-take-profit-techniques-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/3-take-profit-techniques/
 
 - 引子
 
+{% asset_img 3-take-profit-techniques-fig01.webp %}
+
 - 技巧一：分批止盈
+
+{% asset_img 3-take-profit-techniques-fig02.webp %}
 
 - 怎么分批？
 
@@ -18,6 +25,8 @@ categories: 交易
 - 实战示例
 
 - 技巧二：ATR倍数止盈
+
+{% asset_img 3-take-profit-techniques-fig03.webp %}
 
 - ATR是什么，怎么看？
 
@@ -33,6 +42,8 @@ categories: 交易
 
 - 技巧三：保本止损移位+自由持有
 
+{% asset_img 3-take-profit-techniques-fig04.webp %}
+
 - 为什么叫”自由持有”？
 
 - 执行步骤
@@ -45,6 +56,8 @@ categories: 交易
 
 - 如何选择适合你的技巧
 
+{% asset_img 3-take-profit-techniques-fig05.webp %}
+
 - 根据你的交易经验
 
 - 根据你的交易风格
@@ -56,6 +69,8 @@ categories: 交易
 - 不要在同一笔交易里混用多种规则
 
 - 总结
+
+{% asset_img 3-take-profit-techniques-fig06.webp %}
 
 
 
@@ -421,10 +436,15 @@ ATR止盈最合适，保守一点用1到1.5倍ATR。震荡市的特点是价格�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img complete-take-profit-framework-thumb.webp %}
+
 止盈的三种方法与分批位置
 
 固定目标配震荡，移动止损配趋势，分批止盈是折中也是最常用的。关键在于三个出场位置要在进场之前就写下来，事后决定容易被情绪影响。
 
+{% asset_img four-stops-four-targets-thumb.webp %}
+
 四种止损与四种止盈
 
 止损里逻辑最硬的是关键点，止盈里长期优势最大的是跟踪止损。新手应该用「关键点止损加固定盈亏比」这个组合，因为两个都在进场时就确定了，中途不需要判断。持仓中的临时决策几乎都是情绪驱动的。
+

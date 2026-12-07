@@ -5,6 +5,9 @@ tags: [交易, 止损, 均线, 突破]
 categories: 交易
 ---
 
+{% asset_img bollinger-bands-how-to-use-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bollinger-bands-how-to-use/
 
 - 一、布林带的三条线
@@ -34,6 +37,8 @@ categories: 交易
 标准差越大，布林带越宽，代表市场波动越大；标准差越小，布林带越窄，代表市场波动越小。
 
 这是布林带的核心：它测量的是波动率，不是方向。
+
+{% asset_img bollinger-bands-how-to-use-fig1.webp %}
 
 ## 二、用法一：带宽收口，行情待发信号
 
@@ -107,6 +112,8 @@ categories: 交易
 
 配合MACD：收口阶段用MACD确认方向，当布林带开始扩口，MACD也出现金叉（看多）或死叉（看空），两者共振时可信度更高。
 
+{% asset_img bollinger-bands-how-to-use-fig2.webp %}
+
 ## 六、布林带失效的场景
 
 跳空缺口行情：重大消息面驱动的跳空，价格可以直接越过上下轨，布林带来不及反应。这种情况下，布林带的统计规律暂时失效。
@@ -127,14 +134,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img bollinger-vs-sar-thumb.webp %}
+
 布林带和 SAR 怎么选
 
 布林带判断现在是什么状态，SAR 在趋势确立后跟踪出场，不是二选一，是用在不同环节。但两者有同一个前提：先判断行情类型，再决定用不用。
+
+{% asset_img continuation-patterns-overview-thumb.webp %}
 
 四种上涨中继形态
 
 旗形、上升三角、矩形、楔形。判据都是两条：回撤不超过一半、整理期缩量。但位置决定含义，同一个三角形在中途是整理，在末端可能是顶部。
 
+{% asset_img four-market-phases-thumb.webp %}
+
 市场的四个阶段循环
 
 筑底、上升、筑顶、下降。第二和第四是趋势阶段方法明确，第一和第三是转换阶段，多数亏损发生在这里。一个实用的建议是只做趋势阶段，转换期空仓。
+

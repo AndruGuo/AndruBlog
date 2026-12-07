@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, A股]
 categories: 交易
 ---
 
+{% asset_img a-share-limit-up-trading-rules-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/a-share-limit-up-trading-rules/
 
 - 一、四个判据：什么样的板能碰
@@ -91,6 +94,8 @@ categories: 交易
 
 一字板和缩量板通常更强（没人卖，所以量小）。放巨量涨停要警惕，尤其是在连板之后放量，往往意味着有资金在涨停价出货。
 
+{% asset_img a-share-limit-up-trading-rules-fig01.webp %}
+
 ## 二、五条硬规则
 
 判据是看单只票，规则是管你自己。
@@ -139,6 +144,8 @@ categories: 交易
 
 没有次日卖出规则就打板，等于买彩票。
 
+{% asset_img a-share-limit-up-trading-rules-fig02.webp %}
+
 ## 三、新手为什么不该碰打板
 
 前面两节是方法，这一节是诚实的部分。
@@ -178,3 +185,4 @@ categories: 交易
 A股 其他制度规则可以看龙虎榜怎么看和集合竞价怎么看。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中阈值为经验参考。打板风险极高，交易有风险，入市须谨慎。
+

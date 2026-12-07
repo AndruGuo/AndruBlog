@@ -5,6 +5,9 @@ tags: [交易, K线, 杠杆]
 categories: 交易
 ---
 
+{% asset_img claude-code-video-factory-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/claude-code-video-factory/
 
 - 先说结论：这不是一篇 AI 安利文
@@ -240,3 +243,4 @@ AI 不会取代人，但会取代不会用 AI 的人。
 有问题欢迎在评论区交流，我会逐条回复。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

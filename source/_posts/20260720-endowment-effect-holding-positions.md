@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img endowment-effect-holding-positions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/endowment-effect-holding-positions/
 
 - 引子：那只你舍不得卖的杯子
 
+{% asset_img endowment-effect-holding-positions-fig01.webp %}
+
 - 马克杯实验：一个价格差，暴露了拥有权的力量
+
+{% asset_img endowment-effect-holding-positions-fig02.webp %}
 
 - 禀赋效应不是锚定，也不是心理账户
 
+{% asset_img endowment-effect-holding-positions-fig03.webp %}
+
 - 「拿了很久」为什么会扭曲客观判断
+
+{% asset_img endowment-effect-holding-positions-fig04.webp %}
 
 - 交易场景里禀赋效应的三种典型表现
 
+{% asset_img endowment-effect-holding-positions-fig05.webp %}
+
 - 归零测试：把情感从判断里剥离出来
+
+{% asset_img endowment-effect-holding-positions-fig06.webp %}
 
 - 写在最后
 
@@ -134,3 +149,4 @@ categories: 交易
 ## 延伸阅读
 
 禀赋效应和损失厌恶是同一组研究的产物，作者丹尼尔·卡尼曼因此获得 2002 年诺贝尔经济学奖。 他把这些研究写成了**《思考，快与慢》**（繁体版《快思慢想》）， 其中的前景理论那几章，直接解释了为什么人在亏损区间会变得偏好风险。 书评见《思考，快与慢》。
+

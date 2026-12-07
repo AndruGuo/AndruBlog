@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 交易心理, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img finding-support-resistance-levels-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/finding-support-resistance-levels/
 
 - 引子
@@ -291,14 +294,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img key-level-tiers-and-width-thumb.webp %}
+
 关键位分级：只做三分以上的
 
 图上能标出十几个位置，全都关注等于都不关注。用五个维度打分，只在三分以上的位置动手，同时记住一件反直觉的事：测试次数越多的位置，越接近失守。
+
+{% asset_img reading-turnover-footprints-thumb.webp %}
 
 换手的痕迹怎么读
 
 密集区、真空带、换手后突破，三种表现的用法完全不同。密集区当阻力，真空带当加速区。判断关键位强弱时，「换手充不充分」比「被测试过几次」更本质。
 
+{% asset_img support-resistance-flip-thumb.webp %}
+
 支撑与阻力会互相变身
 
 一个价位被有效突破之后，它的角色就反过来了。原来的阻力变支撑，原来的支撑变阻力。这不是玄学，是那批人的处境真的变了。
+

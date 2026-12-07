@@ -5,21 +5,36 @@ tags: [交易, 交易心理, 新手入门]
 categories: 交易
 ---
 
+{% asset_img chan-zhongshuo-from-trader-to-theorist-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/chan-zhongshuo-from-trader-to-theorist/
 
 - 引子
 
 - 直觉是怎么来的：反复实战压缩进潜意识的模式识别
 
+{% asset_img chan-zhongshuo-from-trader-to-theorist-fig01.webp %}
+
 - 从直觉到系统，中间缺的是刻意的抽象化
+
+{% asset_img chan-zhongshuo-from-trader-to-theorist-fig02.webp %}
 
 - 普通交易者怎么用这个方法，把自己的经验变成系统
 
+{% asset_img chan-zhongshuo-from-trader-to-theorist-fig03.webp %}
+
 - 抽象化不是万能的，它也会遗漏直觉里的东西
+
+{% asset_img chan-zhongshuo-from-trader-to-theorist-fig04.webp %}
 
 - 一个完整走一遍抽象化流程的具体例子
 
+{% asset_img chan-zhongshuo-from-trader-to-theorist-fig05.webp %}
+
 - 抽象出来的规则怎么验证是不是真的有效，而不是自我感动
+
+{% asset_img chan-zhongshuo-from-trader-to-theorist-fig06.webp %}
 
 - 写在最后
 
@@ -106,3 +121,4 @@ categories: 交易
 这件事最难的地方，从来不是找不到值得拆解的经验，而是拆解的过程本身很枯燥，逼自己回到几个月前的某一笔交易，逐根K线重新还原当时的判断依据，远不如凭感觉下单来得痛快。大多数人写交易日记只记录结果，赚了多少、亏了多少，却很少记录到能支撑抽象化的那个颗粒度，具体是哪根K线、哪个成交量特征触发了当时的判断。这也是为什么真正走完这套流程的人始终是少数，不是因为方法有多复杂，而是因为愿意为一份说不清道不明的直觉，花时间把它拆解到能写进文档的程度，本身就是一种稀缺的耐心。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议，历史人物案例仅作方法论说明，不代表相似情形一定重演。交易有风险，入市需谨慎。
+

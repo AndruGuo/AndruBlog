@@ -5,21 +5,38 @@ tags: [交易, 止损, 黄金, 外汇]
 categories: 交易
 ---
 
+{% asset_img debt-trading-non-negotiable-limit-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/debt-trading-non-negotiable-limit/
 
 - 引子
 
+{% asset_img debt-trading-non-negotiable-limit-fig01.webp %}
+
 - 他没有回避自己走过的弯路
+
+{% asset_img debt-trading-non-negotiable-limit-fig02.webp %}
 
 - 7000元月薪，2600元房贷，剩下的都在还利息
 
+{% asset_img debt-trading-non-negotiable-limit-fig03.webp %}
+
 - 25万元这条线是怎么算出来的
+
+{% asset_img debt-trading-non-negotiable-limit-fig04.webp %}
 
 - 上限思维和止损纪律，本质是同一件事
 
+{% asset_img debt-trading-non-negotiable-limit-fig05.webp %}
+
 - 负债交易最先崩掉的，是心态而不是账户
 
+{% asset_img debt-trading-non-negotiable-limit-fig06.webp %}
+
 - 如果你已经在这条路上，怎么给自己划线
+
+{% asset_img debt-trading-non-negotiable-limit-fig07.webp %}
 
 - 透支的不只是钱，还有时间
 
@@ -148,3 +165,4 @@ categories: 交易
 如果你正处在负债交易的边缘，或者已经在这条路上走了一段，不妨停下来问自己一个问题：我有没有一条像25万元那样具体、明确、写下来的线？如果没有，现在就是划这条线最好的时机，不是等到已经越界之后才追悔莫及。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

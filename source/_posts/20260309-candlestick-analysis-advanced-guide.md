@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, 交易心理]
 categories: 交易
 ---
 
+{% asset_img candlestick-analysis-advanced-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/candlestick-analysis-advanced-guide/
 
 - 引子：你学的K线知识，可能从一开始就走错了方向
@@ -219,14 +222,21 @@ K线技术的学习是有一个终点的。不是「形态背完就学完了」�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img outside-bar-engulfing-amplified-thumb.webp %}
+
 外包线：吞没的放大版
 
 一根吃掉前面几根的全部范围，吃掉的根数决定强度。和吞没最大的区别在判据：吞没看实体，外包看最高最低价。要求严格得多，所以频率低但可靠度高。
+
+{% asset_img pin-bar-complete-system-thumb.webp %}
 
 Pin Bar 完整系统
 
 四条判据里最容易被忽略的是「影线要穿出前几根的范围」。Pin Bar 的本质是一次失败的测试，而失败的测试往往比成功的推进更有信息量。但位置决定它值不值钱。
 
+{% asset_img same-pattern-five-locations-thumb.webp %}
+
 同一形态在五个位置的含义
 
 五张图里那根锤子线的形状一模一样，是同一段数据画的。差别只在它前面的走势，而含义从「最有价值」到「含义反转」跨度极大。所以判断顺序永远是先位置后形态。
+

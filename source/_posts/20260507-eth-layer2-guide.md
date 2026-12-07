@@ -5,6 +5,9 @@ tags: [交易, 比特币, 以太坊, 合约]
 categories: 交易
 ---
 
+{% asset_img eth-layer2-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/eth-layer2-guide/
 
 - 一、ETH vs BTC：本质差异
@@ -14,6 +17,8 @@ categories: 交易
 - ETH 的 3 大价值驱动
 
 - 二、Layer 2：为什么是必需的
+
+{% asset_img eth-layer2-guide-fig01.webp %}
 
 - 以太坊主网的瓶颈
 
@@ -30,6 +35,8 @@ categories: 交易
 - zkSync Era
 
 - 四、ETH 生态投资策略：4 个层次
+
+{% asset_img eth-layer2-guide-fig02.webp %}
 
 - 层次 1：ETH 主网（保守）
 
@@ -484,3 +491,4 @@ ETH 是加密圈最复杂、最有趣的资产。它既是货币也是燃料，�
 把这套框架内化为本能，你会成为加密圈里少数真正”懂 ETH”的人。
 
 加密系列下一篇：山寨币交易完整指南：识别强庄 + 控盘陷阱。山寨币才是真正的提款机，但不是给散户的，是给庄家的。
+

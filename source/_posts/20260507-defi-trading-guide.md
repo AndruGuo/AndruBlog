@@ -5,6 +5,9 @@ tags: [交易, 资金管理, 以太坊, 合约]
 categories: 交易
 ---
 
+{% asset_img defi-trading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/defi-trading-guide/
 
 - 一、什么是 DeFi：本质讲清
@@ -14,6 +17,8 @@ categories: 交易
 - 为什么 DeFi 有真实价值
 
 - 二、DeFi 的 5 大核心赛道
+
+{% asset_img defi-trading-guide-fig01.webp %}
 
 - 赛道 1：DEX（去中心化交易所）
 
@@ -34,6 +39,8 @@ categories: 交易
 - 估值参考
 
 - 四、DeFi 投资 vs 普通山寨币投资
+
+{% asset_img defi-trading-guide-fig02.webp %}
 
 - 五、散户做 DeFi 的 5 个常见坑
 
@@ -500,3 +507,4 @@ DeFi 是加密圈里**最接近”价值投资”**的赛道。
 把这套框架做成投资习惯，DeFi 会成为你加密资产里最稳健的部分。
 
 加密系列下一篇：加密永续合约：杠杆机制 + 资金费率。理解永续合约是加密交易最重要的进阶课。
+

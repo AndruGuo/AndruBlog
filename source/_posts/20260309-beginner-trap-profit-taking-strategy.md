@@ -5,19 +5,34 @@ tags: [交易, 比特币, 交易心理, 新手入门]
 categories: 交易
 ---
 
+{% asset_img beginner-trap-profit-taking-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/beginner-trap-profit-taking-strategy/
 
 - 引子：一个真实的进场时机
 
+{% asset_img article-248-fig01.webp %}
+
 - 新手陷阱一：在已经涨了500%的时候追高买入
+
+{% asset_img article-248-fig02.webp %}
 
 - 新手陷阱二：不设止盈，“还会继续涨”的心理
 
+{% asset_img article-248-fig03.webp %}
+
 - 新手陷阱三：追跌补仓，越套越深
+
+{% asset_img article-248-fig04.webp %}
 
 - 止盈的艺术：极端热点行情的出场方法
 
+{% asset_img article-248-fig05.webp %}
+
 - 总结
+
+{% asset_img article-248-fig06.webp %}
 
 2025年1月，川普刚当选总统的那几天，一枚名叫TRUMP的加密货币在48小时内暴涨超过500%。所有人都在讨论，所有人都在追。这正是市场最危险的时刻，不是因为行情不好，而是因为散户在这种时刻犯的错，几乎是被规律性地重复。今天要讲的不是怎么买川普币，而是这种极端热点行情下，新手是怎么把本来能赚到的钱，一步一步还给市场的。
 
@@ -296,3 +311,4 @@ meme coin是击鼓传花游戏。最终有人会接到最后一棒，没有人�
 - 市场最狠的惩罚：错误地赚到钱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

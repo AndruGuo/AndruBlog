@@ -5,21 +5,38 @@ tags: [交易, 流动性, 投资]
 categories: 交易
 ---
 
+{% asset_img buyback-dilution-split-decoded-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/buyback-dilution-split-decoded/
 
 - 引子：公告写的是动作，没写的是后果
 
+{% asset_img buyback-dilution-split-decoded-fig01.webp %}
+
 - 增发新股：钱进来了，但你的那一份变小了
+
+{% asset_img buyback-dilution-split-decoded-fig02.webp %}
 
 - 判断增发的唯一标准：新钱的回报能不能盖住摊薄
 
+{% asset_img buyback-dilution-split-decoded-fig03.webp %}
+
 - 股票回购：每股收益上升，不代表公司变好了
+
+{% asset_img buyback-dilution-split-decoded-fig04.webp %}
 
 - 高位回购与低位回购：一道资本配置能力的分水岭
 
+{% asset_img buyback-dilution-split-decoded-fig05.webp %}
+
 - 拆股与合股：数字游戏，但合股是一声警报
 
+{% asset_img buyback-dilution-split-decoded-fig06.webp %}
+
 - 一张判断表：拿到公告之后按顺序问下去
+
+{% asset_img buyback-dilution-split-decoded-fig07.webp %}
 
 - 写在最后
 
@@ -202,3 +219,4 @@ categories: 交易
 公告只提供动作，不提供答案。答案在你自己的算盘上。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。投资有风险，入市需谨慎。
+

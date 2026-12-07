@@ -5,23 +5,40 @@ tags: [交易, 外汇, 支撑阻力, 投资]
 categories: 交易
 ---
 
+{% asset_img asian-financial-crisis-balance-sheet-mismatch-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/asian-financial-crisis-balance-sheet-mismatch/
 
 - 引子：一个被无限透支的汇率承诺
 
+{% asset_img asian-financial-crisis-balance-sheet-mismatch-fig01.webp %}
+
 - 借美元放贷本币：一门看起来稳赚不赔的生意
+
+{% asset_img asian-financial-crisis-balance-sheet-mismatch-fig02.webp %}
 
 - 泰铢失守：导火索是怎么点着的
 
 - 资产负债表怎么在几周内从健康翻转成资不抵债
 
+{% asset_img asian-financial-crisis-balance-sheet-mismatch-fig03.webp %}
+
 - 死亡螺旋：贬值、破产、撤资，三件事互相喂养
+
+{% asset_img asian-financial-crisis-balance-sheet-mismatch-fig04.webp %}
 
 - 传导有多快：从曼谷到首尔只用了半年
 
+{% asset_img asian-financial-crisis-balance-sheet-mismatch-fig05.webp %}
+
 - 它和墨西哥比索危机的错配，根本不是一回事
 
+{% asset_img asian-financial-crisis-balance-sheet-mismatch-fig06.webp %}
+
 - 写给交易者：你的账户里也可能藏着同一种错配
+
+{% asset_img asian-financial-crisis-balance-sheet-mismatch-fig07.webp %}
 
 - 写在最后
 
@@ -142,3 +159,4 @@ categories: 交易
 这套分析框架的价值，不在于让你能背出1997年发生了什么，而在于让你在看到任何一份资产负债表，无论是一个国家的、一家企业的，还是你自己交易账户的，能多问一句：它的资产和负债，是不是建立在同一种货币、同一个周期假设之上。如果不是，那么无论账面上过去赚了多少年，这份看起来稳健的结构，都可能只是在等一次汇率或周期的翻转。
 
 以上内容基于1997年亚洲金融危机的公开历史资料整理分析，仅代表个人观察与思考，不构成任何投资建议。历史案例不代表未来市场表现，交易有风险，入市需谨慎。
+

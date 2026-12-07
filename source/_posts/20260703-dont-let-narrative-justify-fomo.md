@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img dont-let-narrative-justify-fomo-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/dont-let-narrative-justify-fomo/
 
 - 引子：那套”长线逻辑”，是什么时候冒出来的？
 
+{% asset_img dont-let-narrative-justify-fomo-fig01.webp %}
+
 - 先有结论，后找叙事：一个每天都在发生的心理陷阱
+
+{% asset_img dont-let-narrative-justify-fomo-fig02.webp %}
 
 - 为什么情绪高点的长线故事特别有迷惑性
 
+{% asset_img dont-let-narrative-justify-fomo-fig03.webp %}
+
 - 一个简单的区分方法：这套逻辑，涨之前你有没有讲过
+
+{% asset_img dont-let-narrative-justify-fomo-fig04.webp %}
 
 - 中段插播：怎么才能看清自己当下到底是理性判断还是情绪冲动
 
+{% asset_img dont-let-narrative-justify-fomo-fig05.webp %}
+
 - 情绪降温后再分批建仓，为什么几乎总是更划算
 
+{% asset_img dont-let-narrative-justify-fomo-fig06.webp %}
+
 - 分批建仓的具体做法：把决策拆成时间的朋友
+
+{% asset_img dont-let-narrative-justify-fomo-fig07.webp %}
 
 - 写在最后
 
@@ -130,3 +147,4 @@ categories: 交易
 答案其实很简单：真正的长线逻辑，涨之前你就该讲过；如果这套逻辑只在价格已经涨了一大段之后才冒出来，它大概率不是逻辑，是情绪的伪装。而当你能识破这层伪装，愿意在情绪降温之后再理性地分批建仓，你会发现，更低的机会几乎总会再来。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

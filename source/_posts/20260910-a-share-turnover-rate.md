@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 突破, 成交量]
 categories: 交易
 ---
 
+{% asset_img a-share-turnover-rate-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/a-share-turnover-rate/
 
 - 一、先把算法搞对
@@ -60,6 +63,8 @@ categories: 交易
 这是一套经验分档，不同市值和板块会有偏移，但方向是对的：
 
 这套分档只是起点，单独用它做决策必然出错。 下面这一节才是关键。
+
+{% asset_img a-share-turnover-rate-fig01.webp %}
 
 ## 三、同一个数字，位置不同含义相反
 
@@ -119,6 +124,8 @@ categories: 交易
 
 这个阶段的换手率数据基本没有参考价值，不要拿它和成熟股票做对比。
 
+{% asset_img a-share-turnover-rate-fig02.webp %}
+
 ## 五、换手率的两个实际用法
 
 不要用它来选股，用它来做这两件事：
@@ -155,14 +162,21 @@ A股 其他基础指标和规则，可以看A股大盘复盘怎么做和龙虎�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img opening-range-breakout-system-thumb.webp %}
+
 开盘区间突破系统
 
 前 15 到 30 分钟的最高最低价构成当天的框架，收盘突破边界才算。区间宽度本身是重要信息：太窄可能是震荡日，太宽说明波动剧烈仓位要减。这套系统的价值在于它几乎不需要判断。
+
+{% asset_img range-trading-full-workflow-thumb.webp %}
 
 震荡区间战法完整流程
 
 确认震荡 → 画边界 → 只在带子里等信号 → 企稳才进 → 止损放带子外 → 到对面减半。最容易被忽略的是测试次数：第四次以上要准备做突破而不是做反弹。
 
+{% asset_img relative-strength-instrument-selection-thumb.webp %}
+
 强弱对比选品种
 
 看同一段时间的相对表现：回调深度、创新高的先后、比值曲线。回调时的表现比上涨时更能说明问题，因为上涨可以是普涨。最容易犯的错是看到跌得多就想抄底，但强弱是有惯性的。
+

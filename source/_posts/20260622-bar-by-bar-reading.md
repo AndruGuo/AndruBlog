@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img bar-by-bar-reading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/bar-by-bar-reading/
 
 - 一、第一步：先定环境，分清 SOM 与 LOM
@@ -49,6 +52,8 @@ Al Brooks 在价格行为体系中把市场环境高度抽象为两类成交机�
 
 光讲定义太抽象，我们用一段包含精确 OHLC 坐标的连续 8 根 K 线，逐根计算 CLV、实体占比与重叠率，完整走一遍机构力量从多头控场切换到空头破位的轨迹：
 
+{% asset_img bar-by-bar-reading-fig01.webp %}
+
 把这 8 根连起来读，你会发现反转绝不是 B8 砸下来那一瞬间才发生的：
 
 - B1 到 B3 的 CLV 全在 0.89 以上、重叠率不到 20%，这期间任何去摸顶做空的人都会被趋势碾碎；
@@ -65,7 +70,11 @@ Al Brooks 在价格行为体系中把市场环境高度抽象为两类成交机�
 
 把前两步合成一张三步决策链：先定 SOM 还是 LOM → 再看当前这根 K 线是强化了原环境还是发出了衰竭信号 → 最后决定执行哪类动作（顺势加仓、收紧止损、反手观察，还是原地不动）。
 
+{% asset_img bar-by-bar-reading-fig02.webp %}
+
 为了把「环境决定含义」刻进骨子里，对比完全相同的同一根十字星（实体占比 < 10%、CLV ≈ 0.50）出现在三种不同位置时的截然不同结局：
+
+{% asset_img bar-by-bar-reading-fig03.webp %}
 
 关于十字星、内外包 K 线（Inside Bar / Outside Bar）与信号 K 线质量甄别，可延伸阅读 12 种常见 K 线形态图解、Pin Bar 形态怎么看才有效 以及 糟糕的信号 K 线为什么不能做。
 
@@ -85,14 +94,21 @@ Al Brooks 在价格行为体系中把市场环境高度抽象为两类成交机�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img pattern-failure-transformation-chain-thumb.webp %}
+
 形态失败的转变链
 
 每一个形态失败之后都会变成另一个形态。知道它会变成什么，比知道它叫什么重要得多。整条链的方向是重叠越来越多，终点通常是交易区间。越往链条后面走，仓位应该越小。
+
+{% asset_img three-push-wedge-reversal-thumb.webp %}
 
 三推楔形反转
 
 核心不是机械地数三段，是看推动在不在变弱。同一个形态在趋势末端是反转、在中途是复杂回调、在区间边界是折返，区别只在于它出现在哪里。
 
+{% asset_img two-playbooks-inside-a-range-thumb.webp %}
+
 区间内的两套打法
 
 做边界胜率高但盈亏比低，做突破反过来。两套不能混着用，要事先选定一套。而区间里风险回报比最好的其实是第三种：做假突破的反向。
+

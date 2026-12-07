@@ -5,21 +5,38 @@ tags: [交易, 交易心理, 突破, 新手入门]
 categories: 交易
 ---
 
+{% asset_img dont-switch-systems-after-losses-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/dont-switch-systems-after-losses/
 
 - 引子：你不是在找系统，你是在逃避亏损
 
+{% asset_img dont-switch-systems-after-losses-fig01.webp %}
+
 - 任何能赚钱的系统，都有连亏期
+
+{% asset_img dont-switch-systems-after-losses-fig02.webp %}
 
 - 频繁换系统的人，永远攒不够样本
 
+{% asset_img dont-switch-systems-after-losses-fig03.webp %}
+
 - 真失效 vs 正常回撤：怎么科学地区分
+
+{% asset_img dont-switch-systems-after-losses-fig04.webp %}
 
 - 连亏期到底该做什么
 
+{% asset_img dont-switch-systems-after-losses-fig05.webp %}
+
 - 你换的不是系统，是逃避亏损的痛
 
+{% asset_img dont-switch-systems-after-losses-fig06.webp %}
+
 - 写在最后：稳住，是这门生意里最难也最值钱的能力
+
+{% asset_img dont-switch-systems-after-losses-fig07.webp %}
 
 很多散户的账户曲线之所以一直走平甚至下滑，不是因为他们没找到能赚钱的方法，而是因为他们换得太快了。一套打法用了三笔，亏了两笔，就开始怀疑：是不是这个系统不行？是不是该换一套了？然后真的换了。换完用几笔，又亏了，再换。一年下来换了七八套系统，每一套都没用满一个月。今天要讲的，就是这个让无数新手在原地打转、永远攒不够样本的隐形杀手：连亏两三笔就急着换打法。它比追涨杀跌更隐蔽，因为它披着”勤奋”和”反思”的外衣，但本质上，它是在用一个又一个新系统，逃避同一种亏损的痛。
 
@@ -246,3 +263,4 @@ categories: 交易
 如果你也总是在连亏后忍不住想换打法，那你最该升级的不是系统，是你”管不住手”的那个瞬间。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

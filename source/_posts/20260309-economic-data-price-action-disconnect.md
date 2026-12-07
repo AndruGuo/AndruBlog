@@ -5,6 +5,9 @@ tags: [交易, 美股, 黄金, 外汇]
 categories: 交易
 ---
 
+{% asset_img economic-data-price-action-disconnect-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/economic-data-price-action-disconnect/
 
 - 引子
@@ -222,3 +225,4 @@ categories: 交易
 - 交易系统的底层逻辑：为什么有系统才能持续盈利
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

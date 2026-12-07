@@ -5,19 +5,34 @@ tags: [交易, 投资]
 categories: 交易
 ---
 
+{% asset_img audit-report-going-concern-warning-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/audit-report-going-concern-warning/
 
 - 引子：被忽略的一页，藏着全年报最诚实的判断
 
+{% asset_img audit-report-going-concern-warning-fig01.webp %}
+
 - 审计意见分几个层级，越往后越少见也越吓人
+
+{% asset_img audit-report-going-concern-warning-fig02.webp %}
 
 - 干净意见不等于财务健康，这是最容易被误读的一点
 
+{% asset_img audit-report-going-concern-warning-fig03.webp %}
+
 - 持续经营疑虑：审计师主动敲响的警钟
+
+{% asset_img audit-report-going-concern-warning-fig04.webp %}
 
 - 审计独立性本身：三个可以观察的治理信号
 
+{% asset_img audit-report-going-concern-warning-fig05.webp %}
+
 - 怎么用起来：养成先翻审计意见页的习惯
+
+{% asset_img audit-report-going-concern-warning-fig06.webp %}
 
 - 写在最后
 
@@ -124,3 +139,4 @@ categories: 交易
 普通投资者要做的，不是变成会计专业人士，而是养成一个简单的习惯：拿到一份年报，先翻到审计意见那一页，花上五分钟，读一遍层级、看一眼有没有持续经营疑虑段落、扫一眼关键审计事项。这五分钟，往往比后面几个小时抠财务数字更能帮你提前发现风险已经堆到了什么程度。类似的财务风险预警框架和财报数字之外的图表操纵手法，本质上都在讲同一件事：信号往往就摆在最容易被跳过的地方，愿不愿意多花五分钟去读它，是普通投资者和专业投资者之间一个真实存在的差距。就像收益率曲线倒挂这类宏观警示信号一样，审计意见也是那种平时看起来毫无波澜、一旦异常就极具信息量的信号，值得被纳入日常的风险扫描清单。
 
 以上内容仅代表个人观察与思考，基于审计准则和公司治理领域的通用常识整理，不构成任何投资建议。审计意见仅反映财务报表编制层面的专业判断，不构成对公司经营前景的保证，投资决策请结合自身研究独立判断，交易和投资均有风险，入市需谨慎。
+

@@ -5,25 +5,42 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img amd-model-asia-london-ny-session-script-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/amd-model-asia-london-ny-session-script/
 
 - 引子：一句调侃背后的完整剧本
 
+{% asset_img amd-model-asia-london-ny-session-script-fig01.webp %}
+
 - 一、亚洲时段：积累，大多为震荡，收集筹码
+
+{% asset_img amd-model-asia-london-ny-session-script-fig02.webp %}
 
 - 亚洲时段的实操含义
 
 - 二、伦敦时段：操纵，突破亚盘高低点，猎取流动性
 
+{% asset_img amd-model-asia-london-ny-session-script-fig03.webp %}
+
 - 伦敦时段的实操含义
 
 - 三、纽约时段：派发，反转或扩张，真正的方向在这里展开
 
+{% asset_img amd-model-asia-london-ny-session-script-fig04.webp %}
+
 - 四、把AMD模型用起来：三个具体的实操提醒
+
+{% asset_img amd-model-asia-london-ny-session-script-fig05.webp %}
 
 - 五、一个完整的24小时案例：把三个阶段串起来看
 
+{% asset_img amd-model-asia-london-ny-session-script-fig06.webp %}
+
 - 六、用AMD模型容易踩的三个坑
+
+{% asset_img amd-model-asia-london-ny-session-script-fig07.webp %}
 
 - 写在最后
 
@@ -127,14 +144,21 @@ AMD模型讲的不是什么神秘的内幕消息，而是一个基于流动性�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img crypto-sessions-and-weekend-effect-thumb.webp %}
+
 加密的时段节奏与周末效应
 
 市场不休息，但交易的人要睡觉，所以流动性跟着三个大洲的作息起伏。周末成交量掉到地量、插针频繁、形成的结构周一常被推翻。一个能直接用的节奏是：周末标出窄幅区间上下沿，周一等量能回来再看它往哪边突破。
+
+{% asset_img pd-intraday-zoning-thumb.webp %}
 
 PD 日内分区法
 
 把一段行情对半分，均衡点上方只找空，下方只找多，中间不做。它挡掉的正是最常见的那个亏损：方向判断对了，但在这段行情最贵的位置进场。均衡点的好处是很难因为画法不同而得出相反结论。
 
+{% asset_img using-the-four-sessions-thumb.webp %}
+
 四个交易时段怎么用
 
 四个时段对应四批交易员，每一批进场时，上一批的止损就是他们的对手盘。所以时段交界处最容易出假突破。亚洲盘攒区间、伦敦盘取一侧、纽约上午走真行情，是最常见的一种节奏。
+

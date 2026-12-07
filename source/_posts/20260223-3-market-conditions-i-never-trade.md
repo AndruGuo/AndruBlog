@@ -5,11 +5,18 @@ tags: [交易, K线, 止损, 突破]
 categories: 交易
 ---
 
+{% asset_img 3-market-conditions-i-never-trade-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/3-market-conditions-i-never-trade/
 
 - 先搞清一个概念：不做 ≠ 反手做
 
+{% asset_img 3-market-conditions-i-never-trade-fig01.webp %}
+
 - 第一种：没有力度的破位
+
+{% asset_img 3-market-conditions-i-never-trade-fig02.webp %}
 
 - 什么叫”破位”？
 
@@ -21,6 +28,8 @@ categories: 交易
 
 - 第二种：调整不充分的提前破位
 
+{% asset_img 3-market-conditions-i-never-trade-fig03.webp %}
+
 - 什么叫”调整不充分”？
 
 - 为什么调整不充分的破位危险？
@@ -28,6 +37,8 @@ categories: 交易
 - 怎么判断调整是否充分？
 
 - 第三种：运行途中的行情，最常见的”追”
+
+{% asset_img 3-market-conditions-i-never-trade-fig04.webp %}
 
 - 运行途中追进去会怎样？
 
@@ -39,7 +50,11 @@ categories: 交易
 
 - 总结：不做的智慧
 
+{% asset_img 3-market-conditions-i-never-trade-fig05.webp %}
+
 - 实操建议：建立你的”不做清单”
+
+{% asset_img 3-market-conditions-i-never-trade-fig06.webp %}
 
 做交易最难的不是”什么时候做”，而是”什么时候不做”。很多交易者亏损的根本原因不是方法不好，而是什么行情都想参与，管不住手，见到机会就追。但专业交易者恰恰相反，他们的第一课不是学”做哪一段行情”，而是先明确”绝对不做哪些行情”。今天就拆解3种最具欺骗性的行情类型，看起来像机会，追进去大概率被埋。
 
@@ -238,3 +253,4 @@ K线大小：破位那一根（或前后几根）K线是否明显大于之前的
 交易做减法的起点，不是学更多技术，而是先列出你不做的行情清单。砍掉垃圾交易，剩下的就是精华。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img continuation-patterns-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/continuation-patterns-guide/
 
 - 一、5 个核心持续形态
@@ -20,6 +23,8 @@ categories: 交易
 - 形态 5：杯柄形态（Cup and Handle）
 
 - 二、持续形态的入场公式
+
+{% asset_img continuation-patterns-guide-fig01.webp %}
 
 - 完整流程
 
@@ -257,6 +262,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img eight-consolidation-patterns-entries-thumb.webp %}
+
 八种整理形态的开单点
 
 整理形态本身不指示方向，方向来自它前面那一段趋势。旗形必须有旗杆，三角旗和三角形的区别只有这一条。杯柄的进场点是突破柄，不是突破杯口。
+

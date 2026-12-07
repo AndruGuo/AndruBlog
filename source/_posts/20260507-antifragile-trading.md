@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 回测]
 categories: 交易
 ---
 
+{% asset_img antifragile-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/antifragile-trading/
 
 - 一、什么是”反脆弱”
@@ -14,6 +17,8 @@ categories: 交易
 - 在交易里的应用
 
 - 二、4 种脆弱的散户行为
+
+{% asset_img antifragile-trading-fig01.webp %}
 
 - 脆弱行为 1：高杠杆 + 集中持仓
 
@@ -434,3 +439,4 @@ categories: 交易
 这就是反脆弱的真正价值。
 
 哲学系列下一篇：投资本质：从复利到时间复利的认知升级。理解投资的本质比学任何技巧都重要。
+

@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img day-trading-seven-years-self-control-confession-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/day-trading-seven-years-self-control-confession/
 
 - 引子：赚到手发麻，也亏到心态碎掉
 
+{% asset_img day-trading-seven-years-self-control-confession-fig01.webp %}
+
 - 七八年里反复出现的同一种循环
+
+{% asset_img day-trading-seven-years-self-control-confession-fig02.webp %}
 
 - 为什么这是性格问题，而不是技术问题
 
+{% asset_img day-trading-seven-years-self-control-confession-fig03.webp %}
+
 - 承认自制力不够之后，能靠哪些外部机制补上
+
+{% asset_img day-trading-seven-years-self-control-confession-fig04.webp %}
 
 - 认识自己是什么性格的交易者，比学更多技术更重要
 
+{% asset_img day-trading-seven-years-self-control-confession-fig05.webp %}
+
 - 五、如果你也怀疑自己是自制力不够的类型
+
+{% asset_img day-trading-seven-years-self-control-confession-fig06.webp %}
 
 - 写在最后
 
@@ -128,3 +143,4 @@ categories: 交易
 交易做到最后，拼的不是谁懂的指标更多，而是谁更早、更诚实地认清自己是个什么样的人，然后停止和自己的性格死磕，转而去设计一套能和这个性格共存的机制。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

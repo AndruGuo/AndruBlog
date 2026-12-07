@@ -5,23 +5,42 @@ tags: [交易, 止损, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img becoming-professional-price-action-trader-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/becoming-professional-price-action-trader/
 
 - 先想清楚：你要走向哪里
 
+{% asset_img becoming-professional-price-action-trader-fig01.webp %}
+
 - 核心模型：螺旋式上升，不是直线冲刺
+
+{% asset_img becoming-professional-price-action-trader-fig02.webp %}
 
 - 阶段一：基础，把地基铺到足够厚
 
+{% asset_img becoming-professional-price-action-trader-fig03.webp %}
+
 - 阶段二：理论深化，把点连成网
+
+{% asset_img becoming-professional-price-action-trader-fig04.webp %}
 
 - 阶段三：技能发展，从”会看”到”会做”
 
+{% asset_img becoming-professional-price-action-trader-fig05.webp %}
+
 - 阶段四：实践优化，把交易变成一门生意
+
+{% asset_img becoming-professional-price-action-trader-fig06.webp %}
 
 - 三个绕不开的难点
 
+{% asset_img becoming-professional-price-action-trader-fig07.webp %}
+
 - 把进步追踪起来：螺旋上升的隐形引擎
+
+{% asset_img becoming-professional-price-action-trader-fig08.webp %}
 
 - 时间预期：诚实地说，要多久？
 
@@ -325,14 +344,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-rules-for-limit-orders-thumb.webp %}
+
 挂单交易的五条纪律
 
 挂单的价值在于把决策和执行分开，决策在冷静时做，执行交给系统。五条纪律里最重要的是「挂单同时设好止损」和「重大事件前撤单」，它们防的是你不在场时发生的意外。
+
+{% asset_img overnight-and-weekend-risk-thumb.webp %}
 
 隔夜与周末的仓位怎么定
 
 收盘前问三个问题：有没有已知事件、当前是盈是亏、止损在不在安全距离。日内 100%、隔夜 60-70%、周末 50%、重大事件前 30% 或清仓。
 
+{% asset_img setting-stage-goals-thumb.webp %}
+
 阶段性目标怎么定
 
 第一年不亏光，第二年做稳定，第三年才谈收益。前两年不该定收益目标，因为它会倒逼频率和仓位，而且收益本来就不是你能直接控制的。该定的是执行率这类过程目标。
+

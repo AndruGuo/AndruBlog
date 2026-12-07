@@ -5,19 +5,32 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img correct-technical-analysis-usage-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/correct-technical-analysis-usage/
 
 - 引子
 
+{% asset_img article-322-fig01.webp %}
+
 - 错误一：孤立使用指标，不管市场状态
+
+{% asset_img article-322-fig02.webp %}
 
 - 错误二：把每一个信号都当成交易机会
 
+{% asset_img article-322-fig03.webp %}
+
 - 错误三：回测优化参数，然后用来实盘
+
+{% asset_img article-322-fig04.webp %}
 
 - 技术分析效果倍增的系统框架
 
 - 总结
+
+{% asset_img article-322-fig07.webp %}
 
 
 
@@ -135,6 +148,8 @@ MACD指标同理。MACD的计算原理本质上用到了均线，所以逻辑是
 
 最危险的不是没有系统，而是有一个在回测里完美但在实盘里崩溃的系统，因为它让你对错误的东西产生了信念。
 
+{% asset_img article-322-fig05.webp %}
+
 ## 技术分析效果倍增的系统框架
 
 以上三种错误都指向同一个核心问题：把技术指标当成决策的全部，而不是当成辅助判断的工具。
@@ -178,6 +193,8 @@ MACD指标同理。MACD的计算原理本质上用到了均线，所以逻辑是
 然后再看目标：如果按照合理的目标位计算，这笔交易的盈亏比是多少？如果盈亏比不达标，这笔交易直接跳过，不管信号看起来有多完美。
 
 这个顺序非常重要：先算清楚输，再想能赢多少，最后才决定做不做。大多数散户是反过来的：先想能赚多少，然后才想到”哦对，我应该设个止损”。
+
+{% asset_img article-322-fig06.webp %}
 
 把三步整合在一起
 
@@ -226,3 +243,4 @@ Lester在他的视频里展示了几笔真实交易：美股市场上接近5倍�
 - 分析思维vs交易思维：为什么你分析对了还亏钱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

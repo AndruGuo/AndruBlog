@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img design-complete-trading-system-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/design-complete-trading-system/
 
 - 一、六个部件与缺件症状
@@ -34,6 +37,8 @@ categories: 交易
 ## 一、六个部件与缺件症状
 
 这张表就是全文的骨架。六个部件的顺序不能调换，因为后一个依赖前一个：没有确定的标的和周期，入场条件无法统计；没有出场规则，仓位算不出来；没有记录，熔断线定不了。
+
+{% asset_img design-complete-trading-system-fig01.webp %}
 
 ## 二、部件一：标的与周期
 
@@ -105,6 +110,8 @@ categories: 交易
 
 缺了它会怎样：你会在状态最差的时候做最重要的决定。连亏五笔之后改规则，改的方向一定是收紧，收紧之后正常的回调都会把你洗出去，然后你再改回来。这个来回本身比原来的连亏亏得多。
 
+{% asset_img design-complete-trading-system-fig02.webp %}
+
 ## 八、六个部件之外的东西不算系统
 
 有几样东西经常被当成系统的一部分，但它们不是。
@@ -140,3 +147,4 @@ categories: 交易
 系统真正的作用不是让你多赚，是让你的结果可以被解释。可以被解释，才谈得上被改进。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中的数值标准需结合个人资金规模和品种特性调整。交易有风险，入市须谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img build-rules-in-three-months-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/build-rules-in-three-months/
 
 - 一、四个阶段的施工顺序
@@ -58,6 +61,8 @@ categories: 交易
 ## 一、四个阶段的施工顺序
 
 顺序不能调换的原因：第二阶段的出场规则决定了第三阶段入场条件的评价口径（同一个入场信号，配不同的出场规则，好坏结论可以完全相反）；第四阶段的熔断线必须来自前三个阶段积累的真实回撤数据，抄别人的数字等于没设。
+
+{% asset_img build-rules-in-three-months-fig01.webp %}
 
 ## 二、第一阶段：先建容器（第 1 到 3 周）
 
@@ -151,6 +156,8 @@ categories: 交易
 
 抄来的数字不算通过。这三个数字是你和你自己的打法之间的合同，别人的合同对你无效。
 
+{% asset_img build-rules-in-three-months-fig02.webp %}
+
 ## 六、每周的时间投入
 
 三个月不需要辞职，需要的是稳定投入。
@@ -195,14 +202,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img build-your-own-pattern-library-thumb.webp %}
+
 建立自己的形态库
 
 每个形态记五项：判据、进场点、止损位、目标算法、失效条件。再配三张截图，其中失败案例最有价值。每季度统计一次，期望值为负的直接删掉，最终留三到五种。
+
+{% asset_img four-stages-of-traders-thumb.webp %}
 
 交易者的四个阶段
 
 活下来 → 做稳定 → 提效率 → 做减法。多数人的问题是跳过前两个阶段，一开始就研究怎么提高收益，结果在第一阶段就出局。判断自己在哪一阶段，看最近三个月的最大回撤。
 
+{% asset_img iterating-your-trading-system-thumb.webp %}
+
 交易系统怎么迭代
 
 一套完整的系统有五个组成，多数人只有进场规则那一块。改系统只有三种正当理由，而且一次只改一个变量。真正的迭代是同一套方法不断做减法，不是不断换方法。
+

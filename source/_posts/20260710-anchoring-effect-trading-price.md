@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img anchoring-effect-trading-price-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/anchoring-effect-trading-price/
 
 - 引子：那个你一直在等的价格，可能永远不会回来了
 
+{% asset_img anchoring-effect-trading-price-fig01.webp %}
+
 - 什么是锚定效应：你大脑里那个甩不掉的价格标签
+
+{% asset_img anchoring-effect-trading-price-fig02.webp %}
 
 - 表现一：死等一个「更便宜」的价格，等成了彻底踏空
 
+{% asset_img anchoring-effect-trading-price-fig03.webp %}
+
 - 表现二：「这个价格太贵了不可能再涨」，旧锚点如何冻结你的判断
+
+{% asset_img anchoring-effect-trading-price-fig04.webp %}
 
 - 表现三：死扛套牢仓位，「迟早能回到我买入的价格」
 
+{% asset_img anchoring-effect-trading-price-fig05.webp %}
+
 - 为什么锚点这么难甩掉：三个心理机制在联手作案
 
+{% asset_img anchoring-effect-trading-price-fig06.webp %}
+
 - 怎么破解：每次决策只看当下的结构，忘掉历史价格
+
+{% asset_img anchoring-effect-trading-price-fig07.webp %}
 
 - 锚定效应留下的痕迹，只有靠复盘才能真正看见
 
@@ -190,3 +207,4 @@ categories: 交易
 锚定效应出自丹尼尔·卡尼曼的研究，他把几十年的成果整理成了一本书： 《思考，快与慢》（繁体版译作《快思慢想》）。书里除了锚定效应， 还系统讲了损失厌恶、可得性偏差、事后诸葛偏差，每一条都能直接解释交易者的具体行为。 书评见《思考，快与慢》。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

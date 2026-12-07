@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img false-breakout-time-window-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/false-breakout-time-window/
 
 - 一、三档时间窗口
@@ -40,6 +43,8 @@ categories: 交易
 ## 一、三档时间窗口
 
 三档的划分标准只有一个变量：根数。但在数根数之前，必须先统一「回来」这个动作怎么算。
+
+{% asset_img false-breakout-time-window-fig01.webp %}
 
 ## 二、回来这个动作怎么判定
 
@@ -111,6 +116,8 @@ categories: 交易
 
 这不是假突破，这是新信息造成的重定价。 技术层面的突破判定建立在「没有新增信息」的隐含前提上。有重大公告的情况下，应该按新的基准重新评估，而不是回头质疑那次突破的真假。
 
+{% asset_img false-breakout-time-window-fig02.webp %}
+
 ## 六、跨周期怎么换算根数
 
 三档的根数是按周期算的，不是按自然时间算的，换周期直接换根数就行。
@@ -157,14 +164,21 @@ A股涨跌停板行情不适用。一字板期间价格被规则锁住，无法�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img breakout-pullback-rebreak-thumb.webp %}
+
 突破、回调、再突破
 
 急速突破看起来最强但往往走不远，因为短时间消耗了太多动能而且止损没地方放。回调这一步既清理了浮躁资金，又检验了边界是否已经变成支撑。代价是会错过最强的那一波，这个成本要认。
+
+{% asset_img failed-breakout-reversal-thumb.webp %}
 
 失败的突破怎么反手
 
 三股力量叠在一起：追突破的人被套、做空的人加仓、观望的人转空。所以形态失败之后往往比形态成功时走得更快。而且止损位极其明确，就是假突破的最高点。
 
+{% asset_img fake-breakout-liquidity-hunt-thumb.webp %}
+
 假突破的本质是流动性猎杀
 
 关键位下方堆积着大量止损单和挂单，形成流动性池。价格被吸引过去把它们吃掉，再回到原来的位置。识别假突破的核心是收盘价和量能，不是影线走到了哪里。
+
