@@ -39,6 +39,7 @@ def main():
     old = {}
     if os.path.exists(MANIFEST) and not force:
         old = json.load(open(MANIFEST))
+    new_manifest = dict(old)  # 成功即记账的清单
     new, uploaded, deleted, failed = {}, 0, 0, 0
     for dp, _, fns in os.walk(root):
         for fn in fns:
@@ -51,15 +52,18 @@ def main():
             if old.get(rel) == md5:
                 continue  # 未变化，跳过（省写入）
             ct = MIME.get(os.path.splitext(fn)[1].lower(), 'application/octet-stream')
-            if kv_put(key, data, ct): uploaded += 1; print('UP', rel)
-            else: failed += 1; print('FAIL', rel)
+            if kv_put(key, data, ct):
+                uploaded += 1; print('UP', rel)
+                new_manifest[rel] = md5  # 成功即记账，避免下次重复上传
+            else:
+                failed += 1; print('FAIL', rel)
     # 删除远端已不存在的文件（也消耗写入额度，同样只删真消失的）
     for rel in list(old.keys()):
         if rel not in new:
             key = 'blog/' + urllib.parse.quote(rel)
             if kv_delete(key): deleted += 1; print('DEL', rel)
-    if not failed:
-        json.dump(new, open(MANIFEST, 'w'))
+    # 无论有无失败都写清单：失败的下次只补失败的（省每日写入额度）
+    json.dump(new_manifest, open(MANIFEST, 'w'))
     print(f'完成：上传 {uploaded}，删除 {deleted}，跳过 {len(new) - uploaded}，失败 {failed}')
 
 if __name__ == '__main__':
