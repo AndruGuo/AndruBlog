@@ -104,11 +104,7 @@ deploy:
   branch: master
 
 # Search  搜索页面
-search:
-  path: search.xml
-  field: post
-  format: html
-  limit: 10000
+# search.xml 已停用（29MB 超 Pages 限制），搜索改走 /api/search（D1，见 body-end.njk + api-search.js）
 
 # 设置博客单词统计
 symbols_count_time:
