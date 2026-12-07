@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img how-compounding-gets-interrupted-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/how-compounding-gets-interrupted/
 
 - 先算一道你从没认真算过的账
@@ -51,6 +54,8 @@ categories: 交易
 
 做对4次，最后账户涨到了258%。
 
+{% asset_img how-compounding-gets-interrupted-fig01.webp %}
+
 这两道题之间的差距，不在胜率，在那一次没有止损的大错误。
 
 交易者A的错误不是做错了，是犯了一次灾难性错误：用90%的账户去赌一次他以为胜算很高的行情。
@@ -76,6 +81,8 @@ categories: 交易
 这就是为什么很多人交易了5年、8年，账户还是在原地打转，甚至越来越小。
 
 他们不是没有赚过钱，他们每次赚了都被那一次大错误给归零了。
+
+{% asset_img how-compounding-gets-interrupted-fig02.webp %}
 
 复利的本质不是「每次都赚」，而是「从不允许自己崩溃」。
 
@@ -109,6 +116,8 @@ categories: 交易
 
 但你已经没有机会等到那一天了。
 
+{% asset_img how-compounding-gets-interrupted-fig03.webp %}
+
 更致命的是，这种操作模式往往被你自己「验证」过。
 
 你第一次扛单，扛回来了，赚了。第二次，也扛回来了。第三次、第四次……你开始以为「扛单是我的风格」，甚至开始蔑视止损。
@@ -135,6 +144,8 @@ categories: 交易
 
 两次失误，之前5次的努力全部蒸发。
 
+{% asset_img how-compounding-gets-interrupted-fig04.webp %}
+
 胜率高不代表可以重仓。
 
 任何连续成功都不代表下一次还会成功。市场不欠你钱，之前赚了多少跟下一次能不能赚钱毫无关系。
@@ -157,6 +168,8 @@ categories: 交易
 
 而且因为超仓，这次亏的比以往任何一次都多。
 
+{% asset_img how-compounding-gets-interrupted-fig05.webp %}
+
 行为金融学有一个词叫「损失厌恶」：人对亏损的痛苦，是同等盈利带来快感的2.5倍。
 
 这意味着什么？当你亏了30%，你所感受到的痛苦，需要76%的盈利才能中和。
@@ -178,6 +191,8 @@ categories: 交易
 但那些高收益的基金经理，大多数最后坟头草都不知道几米高了，因为他们在某一年犯了一个大错误，账户清零，基金清盘，职业生涯结束。
 
 巴菲特呢？几十年如一日，从不让任何一次押注毁掉整个游戏。
+
+{% asset_img how-compounding-gets-interrupted-fig06.webp %}
 
 他甚至亲口说过，投资只有两条规则：
 
@@ -227,6 +242,8 @@ categories: 交易
 
 规则是在你冷静的时候制定的，是为了保护情绪最差时候的你。一旦你开始「这次例外」，规则就形同虚设了。
 
+{% asset_img how-compounding-gets-interrupted-fig07.webp %}
+
 注意：这5条都不是技术问题，都是执行和心理问题。
 
 这意味着什么？技术再好，这5条你犯了任何一条，账户早晚归零。
@@ -253,6 +270,8 @@ categories: 交易
 
 大脑在兴奋状态下极其容易高估胜算、低估风险。5%的上限，不是基于任何技术分析，是基于对人性弱点的认识。
 
+{% asset_img how-compounding-gets-interrupted-fig08.webp %}
+
 单笔5%的上限意味着什么？意味着你要连续爆亏20笔才能让账户缩水到起点的36%。
 
 在实际操作中，这几乎不可能发生，因为在第5笔、第10笔亏损之后，你会停下来反思，找到问题，调整策略。
@@ -272,6 +291,8 @@ categories: 交易
 - 提取出来的钱，绝对不再投入（这是你已经「赢得」的部分）
 
 这个机制的作用：把复利的果实锁定成真实财富，而不是一直挂在账户里等待回撤。
+
+{% asset_img how-compounding-gets-interrupted-fig09.webp %}
 
 复利不是让钱一直在账户里转，是让你先把赚到的变成真正的钱。
 
@@ -312,3 +333,4 @@ categories: 交易
 - 止损的3种方法：从到了就砍到结构性止损
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

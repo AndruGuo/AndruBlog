@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 外汇, 流动性]
 categories: 交易
 ---
 
+{% asset_img forex-trading-introduction-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/forex-trading-introduction/
 
 - 一、6 大主流货币对：选对品种 = 赢一半
@@ -16,6 +19,8 @@ categories: 交易
 - 商品货币 vs 避险货币
 
 - 二、4 个全球交易时段：时段选错胜率减半
+
+{% asset_img forex-trading-introduction-fig01.webp %}
 
 - 时段 1：亚洲盘（北京时间 8:00-17:00）
 
@@ -40,6 +45,8 @@ categories: 交易
 - 差异 5：双向交易
 
 - 四、外汇散户最常犯的 5 个错误
+
+{% asset_img forex-trading-introduction-fig02.webp %}
 
 - 错误 1：高杠杆 + 重仓
 
@@ -504,3 +511,4 @@ EUR/USD 在伦敦/纽约盘做。USD/JPY 在亚洲/纽约盘做。时段错配 =
 **做对这 5 件事，6 个月后你会发现：**外汇并不可怕，可怕的是不懂规则就上手。
 
 外汇商品系列下一篇：黄金交易完全指南：避险/保值/技术分析。黄金是外汇市场最特殊的品种，避险属性 + 商品属性 + 货币属性合一。这一篇讲透黄金的独特玩法。
+

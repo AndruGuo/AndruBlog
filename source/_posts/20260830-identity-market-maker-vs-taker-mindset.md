@@ -5,23 +5,42 @@ tags: [交易, 流动性]
 categories: 交易
 ---
 
+{% asset_img identity-market-maker-vs-taker-mindset-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/identity-market-maker-vs-taker-mindset/
 
 - 引子：赌场里最稳的从来不是那个传奇
 
+{% asset_img identity-market-maker-vs-taker-mindset-fig01.webp %}
+
 - 市场的对立面不是买卖双方，是流动性的提供者和消耗者
+
+{% asset_img identity-market-maker-vs-taker-mindset-fig02.webp %}
 
 - 赌场模型：稳定赚钱的从来不是牌桌上的人
 
+{% asset_img identity-market-maker-vs-taker-mindset-fig03.webp %}
+
 - 系统再好，打牌人的身份也会拖垮你
+
+{% asset_img identity-market-maker-vs-taker-mindset-fig04.webp %}
 
 - 发牌人的报价逻辑：他们敢在哪里挂单，不敢在哪里挂单
 
+{% asset_img identity-market-maker-vs-taker-mindset-fig05.webp %}
+
 - 从打牌人视角切到发牌人视角，具体要改哪些动作
+
+{% asset_img identity-market-maker-vs-taker-mindset-fig06.webp %}
 
 - 一个常见误解：身份认知不是道德评判
 
+{% asset_img identity-market-maker-vs-taker-mindset-fig07.webp %}
+
 - 自检：你的每一笔交易，是打牌人的动作，还是发牌人的动作
+
+{% asset_img identity-market-maker-vs-taker-mindset-fig08.webp %}
 
 - 写在最后
 
@@ -149,6 +168,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img market-participant-structure-thumb.webp %}
+
 市场里的三类参与者
 
 趋势跟随者放大趋势，均值回归者提供流动性，被动资金按规则买卖。三类的力量对比决定了当前的市场性格，这解释了为什么同一套方法在不同时期效果差很多。
+

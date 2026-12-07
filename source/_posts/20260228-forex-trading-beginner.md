@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img forex-trading-beginner-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/forex-trading-beginner/
 
 - 一、外汇交易是什么
@@ -65,6 +68,8 @@ categories: 交易
 
 听起来很美，但这也意味着：市场只要反向走动1%，你的本金就可能归零。杠杆放大利润，同样放大亏损。仓位管理是外汇交易最核心的生存技能，没有之一。
 
+{% asset_img forex-trading-beginner-fig1.webp %}
+
 ## 三、新手最常踩的4个坑
 
 ### 坑1：把杠杆当成倍增器
@@ -92,6 +97,8 @@ categories: 交易
 今天做欧美，明天做英镑，后天做日元，大后天去做澳元。每个货币对都有自己的波动特性、交易时段、对应的基本面驱动因素。换来换去，等于永远在零基础。
 
 建议新手只做 EUR/USD 和 GBP/USD 这两个货币对，彻底研究透了再考虑扩展。
+
+{% asset_img forex-trading-beginner-fig2.webp %}
 
 ## 四、外汇交易入门真正要学的3件事
 
@@ -158,3 +165,4 @@ EUR/USD 是全球流动性最好的货币对，走势相对干净。4小时图�
 能在外汇市场活下去的人，不是分析最准的那个，而是亏得起、扛得住、规则执行最一致的那个。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

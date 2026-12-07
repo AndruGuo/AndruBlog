@@ -5,11 +5,16 @@ tags: [交易, 图表形态, 美股, 黄金]
 categories: 交易
 ---
 
+{% asset_img intraday-golden-2-hours-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/intraday-golden-2-hours/
 
 - 一、先看一组数据：市场到底在什么时候动
 
 - 二、为什么是 2 小时？流动性才是真正的答案
+
+{% asset_img intraday-golden-2-hours-fig01.webp %}
 
 - 黄金时段的市场状态
 
@@ -26,6 +31,8 @@ categories: 交易
 - 加密货币市场
 
 - 四、20 年老手的”2 小时交易日”框架
+
+{% asset_img intraday-golden-2-hours-fig02.webp %}
 
 - 第 1 段：5 分钟心态校准
 
@@ -44,6 +51,8 @@ categories: 交易
 - 规则 3：30 分钟无信号铁律
 
 - 六、一个常见反驳：那如果错过黄金时段呢？
+
+{% asset_img intraday-golden-2-hours-fig03.webp %}
 
 - 方案 1：选择匹配你时区的市场
 
@@ -381,10 +390,15 @@ A 股市场的振幅分布：
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img choosing-your-timeframe-thumb.webp %}
+
 交易周期怎么选
 
 日内、波段、主要趋势。短线技术要求高，长线心理要求高，很多人选周期时只考虑了技术。锁定周期比选对周期更重要：进场用四小时、持仓盯十五分钟，结果是方向判断完全正确但拿不住。持仓时把小周期关掉。
 
+{% asset_img structuring-your-trading-week-thumb.webp %}
+
 一周交易怎么安排
 
 周日二十分钟定框架，每天盘前三分钟、盘后五分钟。大部分工作应该在盘后完成，盘中只需要对照执行。一周做几笔要按方法算，不是按时间填满。
+

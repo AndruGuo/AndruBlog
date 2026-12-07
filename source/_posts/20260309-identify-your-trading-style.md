@@ -5,19 +5,32 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img identify-your-trading-style-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/identify-your-trading-style/
 
 - 引子：大多数人搭系统，从一开始就走错了方向
 
+{% asset_img article-060-fig01.webp %}
+
 - 为什么”风格”是搭系统的第零步
+
+{% asset_img article-060-fig02.webp %}
 
 - 交易风格的四个核心维度
 
+{% asset_img article-060-fig03.webp %}
+
 - 如何真实评估自己适合哪种风格
+
+{% asset_img article-060-fig04.webp %}
 
 - 风格确定后，系统搭建才有方向
 
 - 关于风格切换的一个警告
+
+{% asset_img article-060-fig06.webp %}
 
 - 总结
 
@@ -213,6 +226,8 @@ RSI超卖就买。MACD金叉就买。价格触碰到布林带下轨就买。Pin 
 
 交易系统不是一套通用工具，而是一套为特定风格量身定制的规则体系。风格是骨架，系统是血肉。
 
+{% asset_img article-060-fig05.webp %}
+
 确定了风格之后，搭建系统就有了清晰的方向。
 
 不同的风格，需要完全不同的工具组合和规则设计。我举几个例子，帮你建立直觉。
@@ -311,6 +326,9 @@ RSI超卖就买。MACD金叉就买。价格触碰到布林带下轨就买。Pin 
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-entries-major-reversal-thumb.webp %}
+
 主要趋势反转的三种入场
 
 趋势线被突破、原极值测试失败、逆势突破成立，三步缺一不可。只走完前两步的大概率变成区间。同样一个头肩顶，出现在回调末期比出现在明确趋势中值得做得多，很多人识别的是图形，忽略的是图形所处的位置。
+

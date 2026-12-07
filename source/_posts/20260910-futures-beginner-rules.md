@@ -5,9 +5,14 @@ tags: [交易, 杠杆, 合约, 期货]
 categories: 交易
 ---
 
+{% asset_img futures-beginner-rules-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/futures-beginner-rules/
 
 - 一、五条机制速览表
+
+{% asset_img futures-beginner-rules-fig01.webp %}
 
 - 二、保证金交易：杠杆是被动的，不是你选的
 
@@ -91,6 +96,8 @@ categories: 交易
 
 追保和强平是两件事，有先后关系也有时间窗口。这一块是期货新手最大的恐惧点，追保和强平的区别里给了完整的触发算法和三种情形。
 
+{% asset_img futures-beginner-rules-fig02.webp %}
+
 ## 七、这五条机制推出的三条硬规则
 
 看完机制，落到操作上只剩三句话。
@@ -118,3 +125,4 @@ categories: 交易
 站内期货交易入门是一份更偏概览的介绍。本篇只讲机制：和股票根本不同的那几条。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

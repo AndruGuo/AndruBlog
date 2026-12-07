@@ -5,13 +5,20 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img inside-outside-bar-ioi-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/inside-outside-bar-ioi/
 
 - 先把定义说死：只比最高价和最低价
 
+{% asset_img inside-outside-bar-ioi-fig01.webp %}
+
 - 内包线：市场在等，不是在往某一边蓄力
 
 - 外包线：一根K线里的小区间
+
+{% asset_img inside-outside-bar-ioi-fig02.webp %}
 
 - ioi 与 oo：挤成一团的平手
 
@@ -146,14 +153,21 @@ ioi 和 oo 依旧是突破模式，读法和内包一样：买单挂在信号K�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img barbed-wire-pattern-thumb.webp %}
+
 铁丝网形态
 
 三根以上大部分重叠、至少含一根十字星、整体很窄。这不是蓄力，是没有共识，所以在这里进场无论哪个方向都会被反复扫。和盘整最直接的区分：你能不能画出清晰的上下边界。
+
+{% asset_img climax-reversal-final-flag-thumb.webp %}
 
 高潮反转与末端旗形
 
 高潮反转没有测试过程，止损远到几乎没法做；末端旗形和中继旗形形态完全一样，事前分不出来。这两种最实际的用法是减仓，不是反手，因为在趋势末段赌方向的代价特别贵。
 
+{% asset_img five-entry-signals-thumb.webp %}
+
 五类入场信号
 
 五种信号只有一个共同点：等一根顺势的阳线出现，然后跟上。记住「阴线回调到关键位，出现强势阳线才做多」这一句，五种情况都覆盖了。盘中进还是收盘进都行，关键是入场方式、止损、仓位三者一致。
+

@@ -5,11 +5,16 @@ tags: [交易, 止损, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img harmonic-butterfly-crab-pattern-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/harmonic-butterfly-crab-pattern/
 
 - 一、回到一个核心问题：为什么有些突破立刻反转？
 
 - 二、蝴蝶谐波：D 点小幅突破 X，PRZ 反转区
+
+{% asset_img harmonic-butterfly-crab-pattern-fig01.webp %}
 
 - 蝴蝶的灵魂：AB = 0.786
 
@@ -19,6 +24,8 @@ categories: 交易
 
 - 三、螃蟹谐波：D 点深度突破 X 的极端版
 
+{% asset_img harmonic-butterfly-crab-pattern-fig02.webp %}
+
 - 螃蟹为什么”腿”那么长
 
 - 螃蟹的入场和止损铁律
@@ -26,6 +33,8 @@ categories: 交易
 - 四、深海蟹：B 点更深的螃蟹变种
 
 - 五、蝴蝶 vs 螃蟹：3秒分辨法
+
+{% asset_img harmonic-butterfly-crab-pattern-fig03.webp %}
 
 - 第1个数字：AB 回撤多少
 
@@ -263,14 +272,21 @@ PRZ 内有两个共振点：
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img large-bars-in-range-are-traps-thumb.webp %}
+
 区间里的长 K 线是个陷阱
 
 区间里的长实体在短时间内消耗掉了那一侧的大部分压力，它更多预示区间延续，而不是突破。另一种情况是买盘暂时退场造成的真空，判据是大跌配小量。在区间边界，宁可要挤压，不要要长实体。
+
+{% asset_img pattern-failure-reverse-opportunity-thumb.webp %}
 
 形态失败的反向机会
 
 三股力量叠加：按形态做的人被套、方向正确的人加仓、观望的人转向。越经典的形态，失败时的反向力量越强，因为它吸引了最多的人按它做。所以形态图上要标三个位置，不是两个。
 
+{% asset_img three-uses-of-channels-thumb.webp %}
+
 通道的画法与三种用法
 
 通道是趋势线加一条平行复制。下轨做多、上轨止盈、中轨当参考，三种用法覆盖了一段趋势里的绝大部分操作。要单独处理的只有沿轨运行和跌破下轨两种情况。
+

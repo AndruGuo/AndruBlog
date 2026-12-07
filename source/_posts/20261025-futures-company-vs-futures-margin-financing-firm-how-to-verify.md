@@ -5,11 +5,18 @@ tags: [交易, 杠杆, 合约, 期货]
 categories: 交易
 ---
 
+{% asset_img futures-company-vs-futures-margin-financing-firm-how-to-verify-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/futures-company-vs-futures-margin-financing-firm-how-to-verify/
 
 - 引子：为什么区分它们这么难
 
+{% asset_img futures-company-vs-futures-margin-financing-firm-how-to-verify-fig01.webp %}
+
 - 动作一：到官方渠道核对机构名称
+
+{% asset_img futures-company-vs-futures-margin-financing-firm-how-to-verify-fig02.webp %}
 
 - 动作二：核对官网域名和App下载渠道
 
@@ -17,9 +24,13 @@ categories: 交易
 
 - 动作四：开户后自己登录查询系统核对
 
+{% asset_img futures-company-vs-futures-margin-financing-firm-how-to-verify-fig03.webp %}
+
 - 动作五：看对方有没有代客操作和出借杠杆
 
 - 配资为什么有问题
+
+{% asset_img futures-company-vs-futures-margin-financing-firm-how-to-verify-fig04.webp %}
 
 - 一张实操核验清单（五个动作加两项补充）
 
@@ -133,6 +144,8 @@ categories: 交易
 
 交易层面。 配资方通常设置一个强平线，比如亏损达到本金的某个比例就自动平仓。在杠杆很高的期货上，一次波动就可能触发，站内快到追保线了补钱还是砍仓算过保证金不足时的代价，在配资场景里你连选择权都没有。
 
+{% asset_img futures-company-vs-futures-margin-financing-firm-how-to-verify-fig05.webp %}
+
 ## 一张实操核验清单（五个动作加两项补充）
 
 只要第3步和第5步有一个答案不对，建议先停下来。
@@ -172,3 +185,4 @@ categories: 交易
 如果你是新手，还没开过期货账户，建议先读站内期货新手的基本规则和期货杠杆上限的设定，把规则、保证金和风险边界弄明白，再选择渠道。
 
 免责声明：本文仅为知识分享，不构成投资建议或法律意见。文中涉及的监管要求、处罚案例和查询渠道截至2026年10月，具体办理流程、网站入口和最新名单，请以中国证监会、中国期货业协会、中国期货市场监控中心和期货公司官网的最新发布为准。期货交易杠杆高、风险大，可能导致本金全部损失，投资需谨慎。
+

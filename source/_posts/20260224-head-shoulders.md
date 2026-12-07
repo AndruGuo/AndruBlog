@@ -5,13 +5,20 @@ tags: [交易, K线, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img head-shoulders-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/head-shoulders/
 
 - 一、经典结构：左肩、头部、右肩、颈线
 
+{% asset_img head-shoulders-fig01.webp %}
+
 - 为什么叫”力道衰竭”
 
 - 二、力道衰竭在K线上的具体表现
+
+{% asset_img head-shoulders-fig02.webp %}
 
 - 信号一：上影线越来越长
 
@@ -23,9 +30,13 @@ categories: 交易
 
 - 三、成交量递减，最重要的验证信号
 
+{% asset_img head-shoulders-fig03.webp %}
+
 - 为什么成交量这么关键
 
 - 四、三种变形结构
+
+{% asset_img head-shoulders-fig04.webp %}
 
 - 变形一：上升通道型
 
@@ -35,9 +46,13 @@ categories: 交易
 
 - 五、颈线突破 = 形态成立
 
+{% asset_img head-shoulders-fig05.webp %}
+
 - 出场目标的测量
 
 - 六、入场策略：激进 vs 稳健
+
+{% asset_img head-shoulders-fig06.webp %}
 
 - 左侧入场（激进派）
 
@@ -45,11 +60,15 @@ categories: 交易
 
 - 七、头肩底，完美的镜像
 
+{% asset_img head-shoulders-fig07.webp %}
+
 - 头肩底的成交量模式
 
 - 头肩顶和头肩底的可靠性差异
 
 - 八、不同时间框架的可靠性
+
+{% asset_img head-shoulders-fig08.webp %}
 
 - 九、常见的五大错误
 
@@ -311,6 +330,8 @@ K线不会说话，但上影线的长度、实体的大小、冲高的速度、�
 
 虽然有”头顶到颈线距离”的标准测量方法，但实际走势经常会因为中途遇到强支撑而提前结束。不要死守目标价不止盈，如果价格在目标位之前出现了明显的反转信号（放量大阳线、V字反弹等），该止盈就止盈。
 
+{% asset_img head-shoulders-fig09.webp %}
+
 ## 十、如何提前用成交量确认形态
 
 这是视频没有展开的进阶内容。
@@ -362,3 +383,4 @@ OBV是一个简单的累计成交量指标。如果价格创了新高但OBV没�
 评论区聊聊：你在实战中遇到过头肩顶吗？是在什么品种、什么时间框架上看到的？欢迎分享你的交易经历。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

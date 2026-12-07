@@ -5,21 +5,38 @@ tags: [交易, 资金管理, 仓位管理, 比特币]
 categories: 交易
 ---
 
+{% asset_img four-year-cycle-myth-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/four-year-cycle-myth/
 
 - 引子：那只被喂了一千天的火鸡
 
+{% asset_img four-year-cycle-myth-fig01.webp %}
+
 - 第一个真相：你手里的样本，少得可怜
+
+{% asset_img four-year-cycle-myth-fig02.webp %}
 
 - 第二个真相：市场结构在变，刻舟求剑必然落空
 
+{% asset_img four-year-cycle-myth-fig03.webp %}
+
 - 第三个真相：人人都知道的规律，必然会失效
+
+{% asset_img four-year-cycle-myth-fig05.webp %}
 
 - 第四个真相：机构也只是更大的韭菜
 
+{% asset_img four-year-cycle-myth-fig06.webp %}
+
 - 中段小结：与其赌周期重演，不如靠纪律活下来
 
+{% asset_img four-year-cycle-myth-fig07.webp %}
+
 - 那么，周期到底该怎么用？
+
+{% asset_img four-year-cycle-myth-fig08.webp %}
 
 - 第一，把周期降级为”参考”，而不是”结论”
 
@@ -29,7 +46,11 @@ categories: 交易
 
 - 纪律不是靠意志硬扛，是靠系统练出来的
 
+{% asset_img four-year-cycle-myth-fig09.webp %}
+
 - 写在最后：放下信仰，拿起纪律
+
+{% asset_img four-year-cycle-myth-fig10.webp %}
 
 每一轮行情，都会有人把四年周期当圣经念。比特币减半、牛熊轮回、几年一个轮回，这些话被反复传颂，好像只要记住节奏，就能踩准每个顶和底。我想说点不那么好听的：把”周期一定重演”当信仰的人，正在排队等着被收割。我不否定周期。我反对的是一种思维方式：拿过去三四轮历史，去赌未来必然如此。周期可以当参考，但不该当信仰。
 
@@ -90,6 +111,8 @@ categories: 交易
 参与者变了，资金体量变了，定价机制变了，连推动价格的逻辑都变了。这种情况下还指望它复刻十年前那个小盘子时代的节奏，活脱脱是刻舟求剑：船早走远了，他还在当初刻记号的地方下水捞剑。
 
 我写过一篇交易优势为什么会失效，里面的逻辑在这儿同样成立：任何一个有效的模式，一旦它依赖的市场环境变了，它就失效。周期也是一种模式，没有豁免权。
+
+{% asset_img four-year-cycle-myth-fig04.webp %}
 
 有人会反驳：机构来了，不是更稳定、更可预测吗？
 
@@ -240,3 +263,4 @@ journal 是一款专为交易者打造的复盘工具，它能帮你：
 别再做那只没有日记的火鸡。与其赌周期会不会重演，不如靠纪律和复盘，让自己活到下一个周期。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。市场有风险，交易需谨慎。
+

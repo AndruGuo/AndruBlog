@@ -5,6 +5,9 @@ tags: [交易, 交易心理, 投资]
 categories: 交易
 ---
 
+{% asset_img investor-insights-personal-investing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/investor-insights-personal-investing/
 
 - 一、“做正确的事”：不是口号，是框架
@@ -178,3 +181,4 @@ categories: 交易
 - 解读巴菲特滚雪球：从15年交易经历出发看他的投资哲学（T 系列）
 
 - 4种超经典投资理论：你应该相信哪一种（T 系列）
+

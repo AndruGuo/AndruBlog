@@ -5,31 +5,52 @@ tags: [交易, K线, 均线, MACD]
 categories: 交易
 ---
 
+{% asset_img four-fatal-mistakes-losing-money-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/four-fatal-mistakes-losing-money/
 
 - 引子：为什么努力学了那么多，炒股还是总亏？
 
+{% asset_img four-fatal-mistakes-losing-money-fig01.webp %}
+
 - 致命伤一：盲目跟风，张口就问”买什么代码”
+
+{% asset_img four-fatal-mistakes-losing-money-fig02.webp %}
 
 - 解药
 
 - 致命伤二：频繁盯盘，把短期波动当成了全世界
 
+{% asset_img four-fatal-mistakes-losing-money-fig03.webp %}
+
 - 解药
 
 - 致命伤三：缺乏纪律与执行力，计划写在纸上，手却管不住
+
+{% asset_img four-fatal-mistakes-losing-money-fig04.webp %}
 
 - 解药
 
 - 致命伤四：未掌握市场时机，在最差的时候盲目入场
 
+{% asset_img four-fatal-mistakes-losing-money-fig05.webp %}
+
 - 一套散户能用的均线判断法
+
+{% asset_img four-fatal-mistakes-losing-money-fig06.webp %}
 
 - 中场停一下：这四个致命伤，本质是同一个病
 
+{% asset_img four-fatal-mistakes-losing-money-fig07.webp %}
+
 - 核心心法：投入一万小时，为每一个决定负责
 
+{% asset_img four-fatal-mistakes-losing-money-cover.webp %}
+
 - 自检清单：四大致命伤你中了几条？
+
+{% asset_img four-fatal-mistakes-losing-money-fig08.webp %}
 
 - 与其继续凭感觉炒，不如先测一下自己到底差在哪
 
@@ -248,3 +269,4 @@ categories: 交易
 - 戒断疗程 + 真人教练：针对你最严重的那条坏习惯，给出可执行的戒断计划，需要时还有真人陪跑。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。股市有风险，入市需谨慎。
+

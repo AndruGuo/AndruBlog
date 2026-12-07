@@ -5,11 +5,18 @@ tags: [交易, 止损, 支撑阻力, 投资]
 categories: 交易
 ---
 
+{% asset_img investing-speculation-gambling-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/investing-speculation-gambling/
 
 - 引子：一个让人难堪的问题
 
+{% asset_img investing-speculation-gambling-fig01.webp %}
+
 - 先把三个词的定义说清楚
+
+{% asset_img investing-speculation-gambling-fig02.webp %}
 
 - 投资是什么
 
@@ -18,6 +25,8 @@ categories: 交易
 - 赌博是什么
 
 - 五个维度，把三者彻底分开
+
+{% asset_img investing-speculation-gambling-fig03.webp %}
 
 - 维度一：实现方式（你靠什么赚钱）
 
@@ -31,7 +40,11 @@ categories: 交易
 
 - 中场：很多人以为在交易，其实在赌
 
+{% asset_img investing-speculation-gambling-fig04.webp %}
+
 - 三种最危险的”身份错位”
+
+{% asset_img investing-speculation-gambling-fig05.webp %}
 
 - 错位一：想投资，却在做投机
 
@@ -41,6 +54,8 @@ categories: 交易
 
 - 三个标准，诚实自检你在做哪一种
 
+{% asset_img investing-speculation-gambling-fig06.webp %}
+
 - 标准一：你有没有系统性的分析依据？
 
 - 标准二：你的收益和风险是否匹配？
@@ -49,7 +64,11 @@ categories: 交易
 
 - 投机不是脏字，赌博才是
 
+{% asset_img investing-speculation-gambling-fig07.webp %}
+
 - 总结：你在投资，还是在赌？
+
+{% asset_img investing-speculation-gambling-fig08.webp %}
 
 - 想知道你到底在投资还是在赌？让数据告诉你
 
@@ -302,3 +321,4 @@ categories: 交易
 别再用”投资”的名义骗自己了。诚实面对账户，才是翻盘的起点。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。市场有风险，入市需谨慎。
+

@@ -5,21 +5,38 @@ tags: [交易, K线, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img front-factors-vs-back-factors-framework-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/front-factors-vs-back-factors-framework/
 
 - 引子：你紧盯的东西，可能根本不重要
 
+{% asset_img front-factors-vs-back-factors-framework-fig01.webp %}
+
 - 一、前置因素和后置因素：两种完全不同的关注点
+
+{% asset_img front-factors-vs-back-factors-framework-fig02.webp %}
 
 - 二、一个真实的量化对比：A组和B组
 
+{% asset_img front-factors-vs-back-factors-framework-fig03.webp %}
+
 - 三、规则越松，账户里「市场」的贡献就越大
+
+{% asset_img front-factors-vs-back-factors-framework-fig04.webp %}
 
 - 四、为什么你曾经赚回来的钱又亏回去了
 
+{% asset_img front-factors-vs-back-factors-framework-fig05.webp %}
+
 - 五、从盯盘面，到盯账户：怎么把关注点切换过来
 
+{% asset_img front-factors-vs-back-factors-framework-fig06.webp %}
+
 - 六、两个常见的误区
+
+{% asset_img front-factors-vs-back-factors-framework-fig07.webp %}
 
 - 写在最后
 
@@ -144,3 +161,4 @@ A组用30%的最大连续回撤换回了30%的回报，B组用18%的最大连续
 前置因素决定了你今天要不要出手，后置因素决定了你明年还在不在牌桌上。两者都重要，但只有后者才是那个真正决定你能走多远的东西。把关注点从盘面移到账户，从这一笔移到这一年，你会发现很多曾经困惑的问题，答案其实一直都在那份被你忽略的后置数据里。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

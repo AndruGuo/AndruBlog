@@ -5,9 +5,14 @@ tags: [交易, 资金管理, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img floating-profit-is-holding-qualification-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/floating-profit-is-holding-qualification/
 
 - 引子：一句你可能听过很多遍，却从没细想过的话
+
+{% asset_img floating-profit-is-holding-qualification-fig01.webp %}
 
 - 「我再等等」这句话里，藏着一个从没被审视过的假设
 
@@ -15,13 +20,23 @@ categories: 交易
 
 - 浮盈到底在给你发什么许可
 
+{% asset_img floating-profit-is-holding-qualification-fig02.webp %}
+
 - 场景对比：同样浮亏，两个交易者，两种资格判断
+
+{% asset_img floating-profit-is-holding-qualification-fig03.webp %}
 
 - 把「资格框架」变成一套可执行的自查流程
 
+{% asset_img floating-profit-is-holding-qualification-fig04.webp %}
+
 - 三个常见的反驳，以及它们为什么站不住脚
 
+{% asset_img floating-profit-is-holding-qualification-fig05.webp %}
+
 - 从「资格」框架回看你的止损系统
+
+{% asset_img floating-profit-is-holding-qualification-fig06.webp %}
 
 - 这套框架和常见的浮盈加仓、摊平摆脱是两回事
 
@@ -114,3 +129,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己在浮亏时到底是在冷静执行规则，还是在无意识地透支一份并不存在的持仓资格，光靠回忆是不够的，需要一份真实的交易数据反馈。
+

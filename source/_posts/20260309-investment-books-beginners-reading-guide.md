@@ -5,6 +5,9 @@ tags: [交易, 期货, A股, 外汇]
 categories: 交易
 ---
 
+{% asset_img investment-books-beginners-reading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/investment-books-beginners-reading-guide/
 
 - 引子
@@ -214,3 +217,4 @@ categories: 交易
 - 从韭菜到稳定盈利的六个真相
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

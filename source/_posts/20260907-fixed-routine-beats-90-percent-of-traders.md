@@ -5,17 +5,30 @@ tags: [交易, 交易心理, 趋势交易, 震荡]
 categories: 交易
 ---
 
+{% asset_img fixed-routine-beats-90-percent-of-traders-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/fixed-routine-beats-90-percent-of-traders/
 
 - 引子：一个反常识的门槛
 
+{% asset_img fixed-routine-beats-90-percent-of-traders-fig01.webp %}
+
 - 为什么”入门”之后反而不容易再亏钱
+
+{% asset_img fixed-routine-beats-90-percent-of-traders-fig02.webp %}
 
 - 定字诀第一层：把分析规则和分析流程定下来
 
+{% asset_img fixed-routine-beats-90-percent-of-traders-fig03.webp %}
+
 - 定字诀第二层：把交易习惯也定下来，细到看盘时间和电脑屏幕
 
+{% asset_img fixed-routine-beats-90-percent-of-traders-fig04.webp %}
+
 - 东一榔头西一棒子：大部分人真正的问题
+
+{% asset_img fixed-routine-beats-90-percent-of-traders-fig05.webp %}
 
 - 为什么大部分人做不到”定”
 
@@ -108,3 +121,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己最近的交易，到底是在稳定执行同一套规则，还是仍然东一榔头西一棒子，光靠感觉判断是不够的，需要一份真实的数据反馈。
+

@@ -5,11 +5,18 @@ tags: [交易, 杠杆, 止损, 合约]
 categories: 交易
 ---
 
+{% asset_img forex-pip-value-calculation-how-much-per-pip-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/forex-pip-value-calculation-how-much-per-pip/
 
 - 引子：为什么要先搞清楚点值
 
+{% asset_img forex-pip-value-calculation-how-much-per-pip-fig01.webp %}
+
 - 先把三个基础概念说清楚
+
+{% asset_img forex-pip-value-calculation-how-much-per-pip-fig02.webp %}
 
 - 公式只有一条
 
@@ -25,11 +32,15 @@ categories: 交易
 
 - 如果你的账户不是美元
 
+{% asset_img forex-pip-value-calculation-how-much-per-pip-fig03.webp %}
+
 - 黄金和其他品种：点的定义不能照搬
 
 - 点值有什么用：三个实际场景
 
 - 场景一：把点差算成钱
+
+{% asset_img forex-pip-value-calculation-how-much-per-pip-fig04.webp %}
 
 - 场景二：由止损倒推手数
 
@@ -40,6 +51,8 @@ categories: 交易
 - 五个常见错误
 
 - 一个开仓前的五步检查
+
+{% asset_img forex-pip-value-calculation-how-much-per-pip-fig05.webp %}
 
 - 写在最后
 
@@ -216,3 +229,4 @@ categories: 交易
 算出点值之后，三件事变得清楚：点差到底多少钱，止损到底亏多少钱，该开几手才符合你的风险计划。杠杆不改变点值，改变的是保证金。黄金等品种里「一点」的定义因平台而异，开仓前必须核对合约规格。
 
 免责声明：本文仅为知识分享，不构成投资建议。文中的汇率均为举例用的假设数字，不代表当前行情，合约规模、最小变动单位和手数规格以你所使用平台的合约详情为准。外汇保证金交易杠杆高、风险大，可能导致本金全部损失，投资需谨慎。
+

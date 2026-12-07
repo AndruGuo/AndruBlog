@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img how-to-draw-valid-trendline-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/how-to-draw-valid-trendline/
 
 - 一、五条规则先摆在这里
@@ -30,6 +33,8 @@ categories: 交易
 ## 一、五条规则先摆在这里
 
 这五条的顺序不能乱。先定连什么价，才谈得上几个点；先定几个点，才谈得上刺破算不算。 多数人的画线之所以随意，是因为他们从第三条开始想。
+
+{% asset_img how-to-draw-valid-trendline-fig01.webp %}
 
 ## 二、规则一：连收盘价还是连最低价
 
@@ -99,6 +104,8 @@ ATR 版本：单根K线的最低价刺破趋势线，但刺破幅度小于 0.5 �
 
 价格沿着线横向摩擦超过 8 根K线没有明显反弹。这说明这条线已经不再有支撑功能，它变成了一条被磨平的线，继续用它只会给出虚假的安全感。
 
+{% asset_img how-to-draw-valid-trendline-fig02.webp %}
+
 ## 七、这套规则什么时候不适用
 
 任何规则都有边界，写出来比假装万能有用。
@@ -137,14 +144,21 @@ ATR 版本：单根K线的最低价刺破趋势线，但刺破幅度小于 0.5 �
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img how-to-mark-key-levels-thumb.webp %}
+
 关键水平位怎么标
 
 只在价格形成新的趋势极值时标，其余时候一条都不加。线一多，任何价格附近都能找到一条，这个工具就彻底失效了。而且要画区不画线，穿进区里是测试，穿过整个区才是突破。
+
+{% asset_img island-reversal-and-vacuum-zone-thumb.webp %}
 
 岛型反转与真空带
 
 两个方向相反的跳空把一段价格孤立成岛，岛上买入的人全部被套。第二个缺口出现就是信号，止损放岛的最高点，位置极其明确。连续交易的品种用真空带代替缺口，逻辑一样。
 
+{% asset_img is-the-pullback-complete-thumb.webp %}
+
 回调到位怎么判断
 
 深度看是三成、五成还是七成八，另外三个维度是时间、量能、结构。结构那一条最硬：前低没破就还是回调。进场要等位置、量能、企稳信号三个同时出现。
+

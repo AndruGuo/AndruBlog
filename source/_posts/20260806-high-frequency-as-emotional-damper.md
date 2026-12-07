@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img high-frequency-as-emotional-damper-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/high-frequency-as-emotional-damper/
 
 - 引子：两条几乎重合的曲线，两种截然相反的结论
 
+{% asset_img high-frequency-as-emotional-damper-fig01.webp %}
+
 - 阻尼器：轻仓高频不是在赚钱，是在给重仓冲动泄压
+
+{% asset_img high-frequency-as-emotional-damper-fig02.webp %}
 
 - 盘感侦查：小单是每天必须做的市场触觉训练
 
+{% asset_img high-frequency-as-emotional-damper-fig03.webp %}
+
 - 扎心的真相：账户的大头利润，仍然来自极少数重仓
+
+{% asset_img high-frequency-as-emotional-damper-fig04.webp %}
 
 - 自检：算一算你的前5%仓位贡献了多少盈亏
 
+{% asset_img high-frequency-as-emotional-damper-fig05.webp %}
+
 - 结构性诈骗这个说法，错在哪里，又对在哪里
 
+{% asset_img high-frequency-as-emotional-damper-fig06.webp %}
+
 - 写在最后
+
+{% asset_img high-frequency-as-emotional-damper-fig07.webp %}
 
 一位交易员写了篇长文，断言日内高频交易是「结构性诈骗」，结论是每周做十次以上交易只有一个结局：毁灭。另一位交易员站出来反驳：他平均每周下单十几次，收益曲线却和对方几乎同步上升。他没有说高频也能赚钱，而是把轻仓高频重新定义成三件跟利润无关的事：给重仓冲动装阻尼器、给盘感做日常侦查、承认账户的大头利润仍来自极少数重仓。这篇文章还原这场交锋，并给出一个可以自查的数字：你交易记录里仓位最大的前百分之五，贡献了你多少盈亏。
 
@@ -114,3 +131,4 @@ categories: 交易
 如果你现在每周也在做十几单，不用急着给自己贴上「过度交易」或者「我这是在训练手感」的标签。把交易记录导出来，做一次前面那个百分之五的计算，数字不会说谎。它能帮你分清楚，你的高频到底是那道阻尼器，还是阻尼器已经失灵，变成了冲动本身。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

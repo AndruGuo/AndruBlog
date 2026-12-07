@@ -5,6 +5,9 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img human-weakness-trading-2-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/human-weakness-trading-2/
 
 - 引子
@@ -216,3 +219,4 @@ FOMO是一种非常有效的决策扭曲机制。它把”是否需要这个东�
 - 羊群效应：你的交易决策真的是你自己做的吗
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

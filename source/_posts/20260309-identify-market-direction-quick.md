@@ -5,6 +5,9 @@ tags: [交易, K线, 均线, MACD]
 categories: 交易
 ---
 
+{% asset_img identify-market-direction-quick-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/identify-market-direction-quick/
 
 - 引子
@@ -371,10 +374,15 @@ MACD 柱子变红，做多。MACD 柱子变绿，做空。或者 RSI 上穿 50 �
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img who-places-orders-at-key-levels-thumb.webp %}
+
 谁在关键位挂单
 
 被套的人、踏空的人、止损单、突破单。阻力位上方堆的是买单，支撑位下方堆的是卖单，这就是「突破之后加速」和「跌破之后急跌」的完整解释。
 
+{% asset_img which-way-consolidation-breaks-thumb.webp %}
+
 盘整之后往哪个方向突破
 
 进入盘整前的方向最可靠，其次是边界形状，量能分布只作辅助。但更好的做法是把这三条用来决定仓位，不用来决定方向，两个方向的方案都写好，价格走哪边执行哪个。
+

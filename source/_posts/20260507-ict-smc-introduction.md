@@ -5,17 +5,24 @@ tags: [交易, 杠杆, 止损, ICT]
 categories: 交易
 ---
 
+{% asset_img ict-smc-introduction-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ict-smc-introduction/
 
 - 一、先把 ICT 和 SMC 两个词搞清楚
 
 - 二、市场的两种世界观
 
+{% asset_img ict-smc-introduction-fig01.webp %}
+
 - 传统技术分析的世界观
 
 - ICT/SMC 的世界观
 
 - 三、流动性 = 止损池：颠覆你认知的核心概念
+
+{% asset_img ict-smc-introduction-fig02.webp %}
 
 - 散户对”流动性”的理解
 
@@ -24,6 +31,8 @@ categories: 交易
 - 一个具体的视觉化
 
 - 四、机构的 4 阶段猎杀流程：以特斯拉案例为例
+
+{% asset_img ict-smc-introduction-fig03.webp %}
 
 - 阶段 1：打窝（Accumulation）
 
@@ -34,6 +43,8 @@ categories: 交易
 - 阶段 4：分派出货（Distribution）
 
 - 五、4 条让你从被猎转为跟猎的规则
+
+{% asset_img ict-smc-introduction-fig04.webp %}
 
 - 规则 1：永远不要把止损放在”明显的支撑/阻力”下方
 
@@ -405,14 +416,21 @@ ICT/SMC 系列下一篇：流动性扫荡完全指南：机构如何”猎杀”
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img ict-three-step-entry-thumb.webp %}
+
 ICT 核心入场三步
 
 取走流动性、打破结构、回到失衡区挂单。三步缺一步就不做。止损放在取流动性那根的极值之外，目标去找另一侧的流动性。它的底层是假突破加二次进场，价值在于把条件绑死。
+
+{% asset_img reading-crypto-with-order-flow-thumb.webp %}
 
 用订单流读一段加密行情
 
 二十四小时连续没有跳空、流动性分布极不均匀、杠杆让止损特别密集，这三点让加密市场把订单流的痕迹放大了。插针取流动性、位移打破结构、回到失衡区挂单，三步缺一不可。但资金费率极端时整套结构分析都失效。
 
+{% asset_img what-order-flow-reads-thumb.webp %}
+
 订单流在读什么
 
 它换掉了那个问题。不问价格会往哪走，问这个位置堆着谁的单子、被触发之后谁在接。第一个要掌握的词是流动性，它指的是止损集中区，不是传统的支撑阻力。
+

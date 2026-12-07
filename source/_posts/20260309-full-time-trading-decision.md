@@ -5,6 +5,9 @@ tags: [交易, 外汇, 交易心理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img full-time-trading-decision-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/full-time-trading-decision/
 
 - 引子
@@ -240,3 +243,4 @@ categories: 交易
 - 交易心态剖析：90%心态问题的根源
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

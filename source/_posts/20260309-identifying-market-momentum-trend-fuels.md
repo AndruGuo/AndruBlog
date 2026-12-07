@@ -5,21 +5,38 @@ tags: [交易, K线, MACD, RSI]
 categories: 交易
 ---
 
+{% asset_img identifying-market-momentum-trend-fuels-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/identifying-market-momentum-trend-fuels/
 
 - 引子
 
+{% asset_img article-216-fig01.webp %}
+
 - 动能的本质：趋势的燃料
+
+{% asset_img article-216-fig02.webp %}
 
 - 强动能的具体表现
 
+{% asset_img article-216-fig03.webp %}
+
 - 动能衰减的信号
+
+{% asset_img article-216-fig04.webp %}
 
 - 实战应用：动能判断如何指导买卖决策
 
+{% asset_img article-216-fig05.webp %}
+
 - 最容易犯的错：把震荡当动能
 
+{% asset_img article-216-fig06.webp %}
+
 - 一个容易被忽略的维度：动能的对称性
+
+{% asset_img article-216-fig07.webp %}
 
 - 总结
 
@@ -260,3 +277,4 @@ K线实体的大小，是动能最直接的视觉表达。实体大，说明收�
 - 趋势不反转就不清仓：高手持仓的唯一法则
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,21 +5,38 @@ tags: [交易, K线, 趋势交易, 震荡]
 categories: 交易
 ---
 
+{% asset_img identify-pump-and-dump-schemes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/identify-pump-and-dump-schemes/
 
 - 引子：那根让人上头的直线
 
+{% asset_img identify-pump-and-dump-schemes-fig01.webp %}
+
 - 为什么”越顺越可疑”是一条反直觉的铁律
+
+{% asset_img identify-pump-and-dump-schemes-fig02.webp %}
 
 - 速通盘的第一个信号：换手率异常
 
+{% asset_img identify-pump-and-dump-schemes-fig03.webp %}
+
 - 速通盘的第二个信号：缺乏基本面支撑
+
+{% asset_img identify-pump-and-dump-schemes-fig04.webp %}
 
 - 速通盘的第三个信号：社群突然爆发式营销
 
+{% asset_img identify-pump-and-dump-schemes-fig05.webp %}
+
 - 速通盘的第四个信号：价格曲线毫无回调痕迹
 
+{% asset_img identify-pump-and-dump-schemes-fig06.webp %}
+
 - 建立你自己的不碰清单
+
+{% asset_img identify-pump-and-dump-schemes-fig07.webp %}
 
 - 为什么”越顺越可疑”值得被当成一条铁律记住
 
@@ -176,3 +193,4 @@ categories: 交易
 如果你想系统建立自己的交易纪律框架，也可以进一步阅读站内关于虚假突破识别的内容，把识别庄盘和识别假突破这两套认知放在一起理解，会让你的风险识别体系更完整。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。加密货币及部分小盘股票波动剧烈，风险极高，入市前请充分了解标的背景并独立判断，交易有风险，决策需谨慎。
+

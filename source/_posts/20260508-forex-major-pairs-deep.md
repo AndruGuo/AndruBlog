@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 外汇, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img forex-major-pairs-deep-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/forex-major-pairs-deep/
 
 - 一、为什么聚焦 7 大主要货币对
@@ -14,6 +17,8 @@ categories: 交易
 - 散户为什么不应碰小币种
 
 - 二、7 大主要货币对实战拆解
+
+{% asset_img forex-major-pairs-deep-fig01.webp %}
 
 - 1. EUR/USD（欧美）
 
@@ -568,3 +573,4 @@ categories: 交易
 - 外汇 7 大主要货币对（本篇）
 
 把这 2 篇连起来，你拥有了完整的”外汇实战知识库”。
+

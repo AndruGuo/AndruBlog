@@ -5,19 +5,34 @@ tags: [交易, 止损, 流动性, 新手入门]
 categories: 交易
 ---
 
+{% asset_img gap-must-fill-myth-debunked-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/gap-must-fill-myth-debunked/
 
 - 引子
 
+{% asset_img gap-must-fill-myth-debunked-fig01.webp %}
+
 - 1 为什么「缺口必补」永远不会出错
+
+{% asset_img gap-must-fill-myth-debunked-fig02.webp %}
 
 - 2 一个真实案例：99次都对了，第100次就能让你倾家荡产
 
+{% asset_img gap-must-fill-myth-debunked-fig03.webp %}
+
 - 3 胜率高，不代表一切：被忽略的盈亏比
+
+{% asset_img gap-must-fill-myth-debunked-fig04.webp %}
 
 - 4 如果一定要用缺口做交易依据，正确的用法是什么
 
+{% asset_img gap-must-fill-myth-debunked-fig05.webp %}
+
 - 5 「缺口必补」不是孤例，交易圈里还有一批类似的正确废话
+
+{% asset_img gap-must-fill-myth-debunked-fig06.webp %}
 
 - 写在最后
 
@@ -96,3 +111,4 @@ FVG价值缺口这类大阳线里的”流动性真相”提供了另一种理�
 一句永远不会出错的话，往往也是一句给不出任何有效信息的话。胜率再高，也需要有对应的盈亏比结构去支撑，否则一次意外，就足以吞掉此前所有的积累。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

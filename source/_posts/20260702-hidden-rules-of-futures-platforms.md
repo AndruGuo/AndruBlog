@@ -5,29 +5,46 @@ tags: [交易, K线, 杠杆, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img hidden-rules-of-futures-platforms-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/hidden-rules-of-futures-platforms/
 
 - 引子：你以为你懂杠杆，其实你只看懂了价格
 
+{% asset_img hidden-rules-of-futures-platforms-fig01.webp %}
+
 - 提前爆仓机制：你以为的强平价，不是平台真正执行的那个价
+
+{% asset_img hidden-rules-of-futures-platforms-fig02.webp %}
 
 - 开仓前你应该做的事
 
 - 强平委托价与实际成交价：合约市场里，平仓单不是”保证成交”
 
+{% asset_img hidden-rules-of-futures-platforms-fig03.webp %}
+
 - 开仓前你应该做的事
 
 - 异常交易判定：你可能已经被系统标记，自己却完全不知道
+
+{% asset_img hidden-rules-of-futures-platforms-fig04.webp %}
 
 - 开仓前你应该做的事
 
 - 强制减仓制度：极端行情下，赚钱的一方也可能被平台强行平仓
 
+{% asset_img hidden-rules-of-futures-platforms-fig05.webp %}
+
 - 开仓前你应该做的事
 
 - 反过来看：开仓前必须做完的规则功课清单
 
+{% asset_img hidden-rules-of-futures-platforms-fig06.webp %}
+
 - 自检清单：这几条规则，你之前知道吗？
+
+{% asset_img hidden-rules-of-futures-platforms-fig07.webp %}
 
 - 写在最后
 
@@ -178,3 +195,4 @@ categories: 交易
 这篇文章讲的4条规则，不是要吓退你不去做合约交易，而是希望你带着更完整的认知进场。杠杆是一把双刃剑，你能不能用好它，不只取决于你的技术水平，也取决于你对游戏规则的理解程度。规则读得越透，你能提前规避的坑就越多。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。合约、期货杠杆交易风险极高，不同平台的具体规则以其官方公告和用户协议为准，入市前请务必仔细阅读并核实，交易有风险，入市需谨慎。
+

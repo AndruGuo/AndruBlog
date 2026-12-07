@@ -5,11 +5,18 @@ tags: [交易, 图表形态, 以太坊, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img harmonic-ab-cd-pattern-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/harmonic-ab-cd-pattern/
 
 - 一、你以为难的，其实是谐波最简单的部分
 
+{% asset_img harmonic-ab-cd-pattern-fig01.webp %}
+
 - 二、AB=CD 是什么：四点验证的最简结构
+
+{% asset_img harmonic-ab-cd-pattern-fig02.webp %}
 
 - 看涨 AB=CD 和看跌 AB=CD
 
@@ -25,7 +32,11 @@ categories: 交易
 
 - 四、实战案例：以太坊四小时图的看跌 AB=CD
 
+{% asset_img harmonic-ab-cd-pattern-fig03.webp %}
+
 - 五、入场前必过的三道关
+
+{% asset_img harmonic-ab-cd-pattern-fig04.webp %}
 
 - 第一关：行情是震荡还是趋势？
 
@@ -277,14 +288,21 @@ AB=CD 出自 Scott Carney 的 The Harmonic Trader，中译本叫《和谐交易�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-push-pattern-thumb.webp %}
+
 三推形态
 
 三个依次抬高的高点，但每一推的幅度和量能都在递减。它是衰竭形态不是延续形态，看到三个抬高的高点就以为趋势很强，那是把它读反了。
+
+{% asset_img three-triangle-variants-thumb.webp %}
 
 三角形的三种变体
 
 上升三角偏多、下降三角偏空、对称三角不预设方向。共同的关键是时间窗口：走到三分之二处还不突破，有效性就开始下降，走到尖端才动的力度往往不足。
 
+{% asset_img three-uses-of-channels-thumb.webp %}
+
 通道的画法与三种用法
 
 通道是趋势线加一条平行复制。下轨做多、上轨止盈、中轨当参考，三种用法覆盖了一段趋势里的绝大部分操作。要单独处理的只有沿轨运行和跌破下轨两种情况。
+

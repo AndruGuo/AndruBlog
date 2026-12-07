@@ -5,23 +5,42 @@ tags: [交易, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img high-rr-vs-win-rate-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/high-rr-vs-win-rate/
 
 - 引子：两个都很努力却都不赚钱的人
 
+{% asset_img high-rr-vs-win-rate-fig01.webp %}
+
 - 一、先把四个概念掰扯清楚
+
+{% asset_img high-rr-vs-win-rate-fig02.webp %}
 
 - 二、期望值公式：交易里最该背下来的一个算式
 
+{% asset_img high-rr-vs-win-rate-fig03.webp %}
+
 - 三、为什么高赔率必然伴随低胜率：鱼和熊掌
+
+{% asset_img high-rr-vs-win-rate-fig04.webp %}
 
 - 四、怎么算出你自己系统的期望值
 
+{% asset_img high-rr-vs-win-rate-fig05.webp %}
+
 - 五、找到适合你性格的平衡点
+
+{% asset_img high-rr-vs-win-rate-fig06.webp %}
 
 - 六、几个最常见的致命误区
 
+{% asset_img high-rr-vs-win-rate-fig07.webp %}
+
 - 七、把期望值思维变成日常习惯
+
+{% asset_img high-rr-vs-win-rate-fig08.webp %}
 
 - 写在最后
 
@@ -311,6 +330,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img why-high-win-rate-blows-up-thumb.webp %}
+
 高胜率为什么会爆仓
 
 高胜率是靠加宽止损换来的，你用「每次亏得更多」换了「亏的次数更少」，而市场只在乎总额。四成胜率配 3 倍盈亏比，期望值高于六成胜率配 1.48 倍。高胜率那条曲线最危险的地方，是它在崩掉之前看起来是最好的那条。
+

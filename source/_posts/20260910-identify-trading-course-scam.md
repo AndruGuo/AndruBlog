@@ -5,9 +5,14 @@ tags: [交易, 图表形态, 期货, A股]
 categories: 交易
 ---
 
+{% asset_img identify-trading-course-scam-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/identify-trading-course-scam/
 
 - 六条判据一览
+
+{% asset_img identify-trading-course-scam-fig01.webp %}
 
 - 判据一：交割单，不是持仓截图
 
@@ -109,6 +114,8 @@ A股卖出的费用是有固定公式的：印花税按成交金额的 0.05% 单
 
 这条的逻辑不是「好课就该能退」，而是敢写退款条款说明他预期退款率低。不敢写的，通常是知道退款率会很高。
 
+{% asset_img identify-trading-course-scam-fig02.webp %}
+
 ## 三种容易误伤的情况
 
 这套判据会漏掉一些真正的好老师，提前说清楚。
@@ -153,14 +160,21 @@ A股卖出的费用是有固定公式的：印花税按成交金额的 0.05% 单
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img breaking-bad-trading-habits-thumb.webp %}
+
 打破坏习惯的方法
 
 靠意志力没用，因为意志力是消耗品，而坏习惯往往在你最累的时候发作。有效的办法是物理化规则、设置障碍、用替换代替禁止。一次只改一个，改满一个月再换下一个。
+
+{% asset_img five-rules-for-limit-orders-thumb.webp %}
 
 挂单交易的五条纪律
 
 挂单的价值在于把决策和执行分开，决策在冷静时做，执行交给系统。五条纪律里最重要的是「挂单同时设好止损」和「重大事件前撤单」，它们防的是你不在场时发生的意外。
 
+{% asset_img index-vs-single-stock-thumb.webp %}
+
 指数和个股哪个好做
 
 对纯技术交易者来说指数通常更好做，因为技术分析的有效性依赖共识，而指数的参与者最多。但选品种最重要的还是流动性，在冷门品种上省下的机会往往被滑点吃掉。
+

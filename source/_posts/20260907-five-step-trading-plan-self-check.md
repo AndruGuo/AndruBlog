@@ -5,19 +5,32 @@ tags: [交易, 止损, 交易心理, 投资]
 categories: 交易
 ---
 
+{% asset_img five-step-trading-plan-self-check-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/five-step-trading-plan-self-check/
 
 - 引子：三条标准，判断你是不是韭菜
 
+{% asset_img five-step-trading-plan-self-check-fig01.webp %}
+
 - 为什么这三条行为本质上是把决策权外包出去
+
+{% asset_img five-step-trading-plan-self-check-fig02.webp %}
 
 - 第一步：筛选自己的机会池
 
 - 第二步：写下清晰的入场条件，贴在电脑旁边
 
+{% asset_img five-step-trading-plan-self-check-fig04.webp %}
+
 - 第三步和第四步：给每一单设止损，单笔风险不超过账户的2%
 
+{% asset_img five-step-trading-plan-self-check-fig05.webp %}
+
 - 第五步：严格执行，杜绝随手交易
+
+{% asset_img five-step-trading-plan-self-check-fig06.webp %}
 
 - 把五步骤串起来看，它其实是一个闭环
 
@@ -124,3 +137,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己最近的交易里，到底有几笔是真正按计划执行的，还是随手交易，光靠回忆是不够的，需要一份真实的数据反馈。
+

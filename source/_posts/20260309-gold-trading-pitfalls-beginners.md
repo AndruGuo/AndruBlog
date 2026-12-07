@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img gold-trading-pitfalls-beginners-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/gold-trading-pitfalls-beginners/
 
 - 引子：黄金的安全感是个错觉
@@ -248,3 +251,4 @@ categories: 交易
 - 非农数据交易策略：该不该做数据行情
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

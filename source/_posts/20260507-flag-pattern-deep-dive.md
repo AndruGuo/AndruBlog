@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img flag-pattern-deep-dive-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/flag-pattern-deep-dive/
 
 - 一、旗形的精确定义
@@ -14,6 +17,8 @@ categories: 交易
 - 旗形 vs 三角形 vs 矩形
 
 - 二、5 类典型旗形变体
+
+{% asset_img flag-pattern-deep-dive-fig01.webp %}
 
 - 变体 1：标准看涨旗形（Bullish Flag）
 
@@ -27,6 +32,8 @@ categories: 交易
 
 - 三、3 个让胜率从 50% 提升到 70% 的过滤条件
 
+{% asset_img flag-pattern-deep-dive-fig02.webp %}
+
 - 过滤 1：旗杆必须有”决定性”
 
 - 过滤 2：旗面必须有”反向倾斜”
@@ -34,6 +41,8 @@ categories: 交易
 - 过滤 3：突破必须有”放量确认”
 
 - 四、旗形交易的完整入场公式
+
+{% asset_img flag-pattern-deep-dive-fig03.webp %}
 
 - 入场公式
 
@@ -491,10 +500,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img eight-consolidation-patterns-entries-thumb.webp %}
+
 八种整理形态的开单点
 
 整理形态本身不指示方向，方向来自它前面那一段趋势。旗形必须有旗杆，三角旗和三角形的区别只有这一条。杯柄的进场点是突破柄，不是突破杯口。
 
+{% asset_img flag-vs-pennant-thumb.webp %}
+
 旗形与三角旗的区别
 
 旗形的回撤走平行通道，三角旗的回撤是收敛的，但判据和目标位算法完全相同。最容易被忽略的判据是「必须有旗杆」，慢悠悠涨上来的整理不算旗形。
+

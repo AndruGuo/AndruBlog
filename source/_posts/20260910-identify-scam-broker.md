@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 图表形态, 合约]
 categories: 交易
 ---
 
+{% asset_img identify-scam-broker-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/identify-scam-broker/
 
 - 七个信号一览
@@ -34,6 +37,8 @@ categories: 交易
 ## 七个信号一览
 
 信号二是七条里最强的单条信号，命中即可结束。
+
+{% asset_img identify-scam-broker-fig01.webp %}
 
 ## 信号一：监管牌照要去监管官网反查，不看它网站上的图片
 
@@ -115,6 +120,8 @@ categories: 交易
 
 出金慢不等于跑路。 跨境结算、银行合规审查、反洗钱风控都会造成延迟，节假日尤其明显。判断标准不是慢，是有没有给出明确时限、之前有没有正常出过金、以及慢的同时有没有伴随其他信号。单独一次延迟，先按流程催，别急着定性。
 
+{% asset_img identify-scam-broker-fig02.webp %}
+
 ## 开户前的半小时核查顺序
 
 按这个顺序做，能在最短时间内把风险最高的情况筛掉：
@@ -130,3 +137,4 @@ categories: 交易
 如果不幸已经踩上了，怎么处理写在平台跑路了怎么办那篇里，那篇的重点是固定证据和报案流程，越早做越有意义。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

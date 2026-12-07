@@ -5,11 +5,16 @@ tags: [交易, 止损, ICT, SMC]
 categories: 交易
 ---
 
+{% asset_img fvg-fair-value-gap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/fvg-fair-value-gap/
 
 - 一、先纠正一个广为流传的错误说法
 
 - 二、用订单簿视角重建大阳线
+
+{% asset_img fvg-fair-value-gap-fig01.webp %}
 
 - 假设的市场状态
 
@@ -29,6 +34,8 @@ categories: 交易
 
 - 四、为什么价格会回来”补”FVG
 
+{% asset_img fvg-fair-value-gap-fig02.webp %}
+
 - 原因 1：未成交的限价单
 
 - 原因 2：流动性的”再平衡”机制
@@ -45,6 +52,8 @@ categories: 交易
 
 - 六、3 种”假 FVG”识别
 
+{% asset_img fvg-fair-value-gap-fig03.webp %}
+
 - 假 FVG 1：消息驱动型
 
 - 假 FVG 2：低流动性时段形成的
@@ -52,6 +61,8 @@ categories: 交易
 - 假 FVG 3：被多次穿透的
 
 - 七、FVG 和其他 ICT 概念的协同
+
+{% asset_img fvg-fair-value-gap-fig04.webp %}
 
 - 协同 1：FVG + 订单块
 
@@ -381,14 +392,21 @@ ICT/SMC 系列下一篇：Volume Profile / VPOC：找到机构主战场。Volume
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img breaker-blocks-and-imbalance-thumb.webp %}
+
 破坏块与失衡区
 
 失衡区是三根 K 线夹出的一段没被充分交易的价格，会像磁铁一样吸引价格回来。破坏块是被跌穿之后翻面的订单块，需求区变成供应区。两者叠在结构信号上才有用，单独看都只是一个价格区域。
+
+{% asset_img ict-three-step-entry-thumb.webp %}
 
 ICT 核心入场三步
 
 取走流动性、打破结构、回到失衡区挂单。三步缺一步就不做。止损放在取流动性那根的极值之外，目标去找另一侧的流动性。它的底层是假突破加二次进场，价值在于把条件绑死。
 
+{% asset_img po3-premium-discount-zones-thumb.webp %}
+
 PO3 三阶段与溢价折价区
 
 积累、操纵、派发。操纵那一步是向目标的反方向做一次假突破，把止损和追单一起收进来。配合均衡点划出的溢价折价区，规则简单到有点粗糙，但挡掉的正是最常犯的那个错。
+

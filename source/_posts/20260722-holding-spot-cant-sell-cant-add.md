@@ -5,17 +5,30 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img holding-spot-cant-sell-cant-add-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/holding-spot-cant-sell-cant-add/
 
 - 引子
 
+{% asset_img holding-spot-cant-sell-cant-add-fig01.webp %}
+
 - 这种两难到底是什么感觉：一个没有出口的选择题
+
+{% asset_img holding-spot-cant-sell-cant-add-fig02.webp %}
 
 - 为什么这种悬置比明确的止损决策更磨人
 
+{% asset_img holding-spot-cant-sell-cant-add-fig03.webp %}
+
 - 用规则前置化解决卖不卖的纠结
 
+{% asset_img holding-spot-cant-sell-cant-add-fig04.webp %}
+
 - 用底仓机动仓分层解决补不补的纠结
+
+{% asset_img holding-spot-cant-sell-cant-add-fig05.webp %}
 
 - 写在最后
 
@@ -118,3 +131,4 @@ categories: 交易
 看清自己每一次决策背后的情绪波动，是走出这种悬置状态的第一步。很多人之所以反复卡在同一种纠结里，是因为从来没有系统地回看过自己过去的持仓决策，哪些是提前规划好的，哪些只是临场的情绪反应。
 
 免责声明：本文内容仅供学习交流，属于交易教育与复盘工具范畴，不构成任何投资建议。交易有风险，入市需谨慎。所有交易决策应基于个人独立判断，并在充分了解风险的前提下进行。
+

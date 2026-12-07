@@ -5,17 +5,28 @@ tags: [交易, 仓位管理, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img grid-trading-risk-assessment-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/grid-trading-risk-assessment/
 
 - 引子
 
 - 一、网格交易的底层逻辑：它在赌什么
 
+{% asset_img article-415-fig01.webp %}
+
 - 二、网格唯一有效的条件：震荡市
+
+{% asset_img article-415-fig02.webp %}
 
 - 三、三个真实风险：你以为在赚差价，其实在扛方向
 
+{% asset_img article-415-fig03.webp %}
+
 - 四、最常见的认知误区：套利的假象
+
+{% asset_img article-415-fig04.webp %}
 
 - 五、总结：网格策略的正确定位
 
@@ -148,3 +159,4 @@ categories: 交易
 如果这篇文章对你有帮助，欢迎转发给同样在思考这个问题的人。
 
 本文仅供交易学习与思考，不构成任何投资建议。市场有风险，决策需谨慎。
+

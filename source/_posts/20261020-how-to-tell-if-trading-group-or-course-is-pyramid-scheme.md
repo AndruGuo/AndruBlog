@@ -5,19 +5,34 @@ tags: [交易, 新手入门, 投资]
 categories: 交易
 ---
 
+{% asset_img how-to-tell-if-trading-group-or-course-is-pyramid-scheme-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/how-to-tell-if-trading-group-or-course-is-pyramid-scheme/
 
 - 引子：为什么交易圈比别的行业更容易被包装成传销
 
+{% asset_img how-to-tell-if-trading-group-or-course-is-pyramid-scheme-fig01.webp %}
+
 - 先分清：行政上的传销和刑法上的传销，是两个门槛
+
+{% asset_img how-to-tell-if-trading-group-or-course-is-pyramid-scheme-fig02.webp %}
 
 - 第一问：你的收入，是按卖出去的东西算，还是按拉来的人算
 
+{% asset_img how-to-tell-if-trading-group-or-course-is-pyramid-scheme-fig03.webp %}
+
 - 第二问：加入资格是不是要先交钱
+
+{% asset_img how-to-tell-if-trading-group-or-course-is-pyramid-scheme-fig04.webp %}
 
 - 第三问：往上往下一共有几层，多少人
 
+{% asset_img how-to-tell-if-trading-group-or-course-is-pyramid-scheme-fig05.webp %}
+
 - 交易圈里最常见的三种包装
+
+{% asset_img how-to-tell-if-trading-group-or-course-is-pyramid-scheme-fig06.webp %}
 
 - 团队计酬：条例列为传销，刑法意见又区别对待
 
@@ -202,3 +217,4 @@ categories: 交易
 传销这件事的本质，是把「你相信自己能赚钱」变成「你去让别人也相信」。能让人在交易里亏钱的，往往不是行情，而是在行情之外，被别人的话术带着走了一步又一步。如果你想知道自己在盘中和盘外有多容易被周围的声音推着做决定，可以先量一量自己的冲动程度。
 
 免责声明：本文仅为知识分享，不构成投资建议或法律意见。文中的法规条文、司法文件和案件信息来自公开资料，截至2026年10月，《禁止传销条例》修订稿尚在征求意见阶段，正式规则以国务院公报、最高人民法院和市场监管总局官网的最新发布为准。投资有风险，决策需谨慎。
+

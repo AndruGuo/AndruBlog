@@ -5,19 +5,34 @@ tags: [交易, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img holding-positions-discipline-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/holding-positions-discipline-guide/
 
 - 引子
 
+{% asset_img article-208-fig01.webp %}
+
 - 拿不住单的三种根本原因
+
+{% asset_img article-208-fig02.webp %}
 
 - 解决方案一：仓位轻到心理可以承受回撤
 
+{% asset_img article-208-fig03.webp %}
+
 - 解决方案二：入场前就定好出场规则，执行时不再思考
+
+{% asset_img article-208-fig04.webp %}
 
 - 解决方案三：减少盯盘频率
 
+{% asset_img article-208-fig05.webp %}
+
 - 实操：建立你的持仓检查清单
+
+{% asset_img article-208-fig06.webp %}
 
 - 总结
 
@@ -302,3 +317,4 @@ categories: 交易
 - 推保护策略：让浮盈变成真金白银的动态止损术
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, K线, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img gold-swing-trading-review-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/gold-swing-trading-review/
 
 - 引子
@@ -332,3 +335,4 @@ categories: 交易
 - 趋势不反转就不清仓：高手持仓的唯一法则
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

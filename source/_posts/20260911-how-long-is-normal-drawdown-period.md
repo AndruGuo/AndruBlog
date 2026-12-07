@@ -5,6 +5,9 @@ tags: [交易, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img how-long-is-normal-drawdown-period-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/how-long-is-normal-drawdown-period/
 
 - 一、回撤期的长度公式：深度除以期望
@@ -53,6 +56,8 @@ categories: 交易
 
 取 1.4 作为默认值：+0.2R 的系统填平 8R，理论 40 笔，实际按 56 笔预算。
 
+{% asset_img how-long-is-normal-drawdown-period-fig01.webp %}
+
 ## 三、笔数换成时间：按你的交易频率查
 
 56 笔要做多久，完全取决于交易周期。这一步是多数人对回撤期长度估错的根源：日内交易者的三个月和周线交易者的三个月，笔数能差二十倍。
@@ -93,6 +98,8 @@ categories: 交易
 
 两条界线都没触发，那么这段回撤在统计上就是一段正常的回撤期，剩下的只是笔数还没跑够。
 
+{% asset_img how-long-is-normal-drawdown-period-fig02.webp %}
+
 ## 六、三个会把这套算法算废的错误
 
 错误一：用历史全样本的期望值代入。
@@ -126,3 +133,4 @@ categories: 交易
 还有一件事值得记住：按上面的算法，一个交易者一辈子能经历的完整回撤期其实没有几次。每一次都不是要熬过去的麻烦，是你这套系统为数不多的几次真实体检。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中笔数与时间估算基于固定单笔风险和稳定期望值的假设，实际结果会因品种和市场环境不同而变化。交易有风险，入市须谨慎。
+

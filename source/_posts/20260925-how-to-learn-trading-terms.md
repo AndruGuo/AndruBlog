@@ -5,13 +5,20 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img how-to-learn-trading-terms-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/how-to-learn-trading-terms/
 
 - 一、为什么背下来的术语用不上
 
 - 二、每个词问四个问题
 
+{% asset_img how-to-learn-trading-terms-fig01.webp %}
+
 - 三、最容易混的七对词，成对学
+
+{% asset_img how-to-learn-trading-terms-fig02.webp %}
 
 - 四、再拆四个常被说错的词
 
@@ -122,3 +129,4 @@ TradeLearn 的交易术语词典是我们整理的，450 条，分 13 类：
 从今天开始，每学一个新词，问完那四个问题，再找一笔交易把它填进去。
 
 本文为投资者教育内容，不构成投资建议。术语在不同市场、不同机构的口径可能不同，以监管机构、交易所及相关机构的现行规定为准。
+

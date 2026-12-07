@@ -5,6 +5,9 @@ tags: [交易, 交易心理, 投资]
 categories: 交易
 ---
 
+{% asset_img herd-mentality-market-losses-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/herd-mentality-market-losses/
 
 - 引子
@@ -242,3 +245,4 @@ categories: 交易
 - 关注了100个大佬为什么还是亏成狗
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

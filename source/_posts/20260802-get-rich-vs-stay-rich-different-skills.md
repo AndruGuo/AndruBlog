@@ -5,21 +5,38 @@ tags: [交易, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img get-rich-vs-stay-rich-different-skills-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/get-rich-vs-stay-rich-different-skills/
 
 - 引子：账户曲线的形状会骗人
 
+{% asset_img get-rich-vs-stay-rich-different-skills-fig01.webp %}
+
 - 致富靠的是敢，守富靠的是怕
+
+{% asset_img get-rich-vs-stay-rich-different-skills-fig02.webp %}
 
 - 我自己那条线上的分水岭
 
+{% asset_img get-rich-vs-stay-rich-different-skills-fig03.webp %}
+
 - 为什么这个转折点几乎没人能主动察觉
+
+{% asset_img get-rich-vs-stay-rich-different-skills-fig04.webp %}
 
 - 一条冷冰冰的判断标准
 
+{% asset_img get-rich-vs-stay-rich-different-skills-fig05.webp %}
+
 - 守富阶段的配套动作：把5成仓当满仓看
 
+{% asset_img get-rich-vs-stay-rich-different-skills-fig06.webp %}
+
 - 自查清单：你现在到底在哪个阶段
+
+{% asset_img get-rich-vs-stay-rich-different-skills-fig07.webp %}
 
 - 写在最后
 
@@ -232,3 +249,4 @@ categories: 交易
 从今天开始，你只需要做一件事：**去算那个比值。**用你单次最大可能损失，除以你过去三年的全部积累。算出来那个数字，会比任何人的建议都更诚实地告诉你，你现在应该敢，还是应该怕。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

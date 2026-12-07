@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img how-to-tell-family-about-losses-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/how-to-tell-family-about-losses/
 
 - 一、三条触发线
@@ -69,6 +72,8 @@ categories: 交易
 
 这三个动作的共同点是：它们都为了维护上一个说法，而不是为了解决问题。一旦出现，问题的主体就从交易亏损转成了掩盖行为，后者的修复成本高得多。
 
+{% asset_img how-to-tell-family-about-losses-fig01.webp %}
+
 ## 五、三条都没触发时，可以不临时交代
 
 不给这一节的话，前面就变成了单向的道德要求。
@@ -113,6 +118,8 @@ categories: 交易
 
 动作三，接受一段时间内不能加资金。 这一条比前两条更难，但它是唯一能证明前两条不是形式的东西。
 
+{% asset_img how-to-tell-family-about-losses-fig02.webp %}
+
 ## 写在最后
 
 把三条线放在一起看，会发现它们都不在讨论诚实。
@@ -122,3 +129,4 @@ categories: 交易
 在这个框架下，「要不要说」的答案不取决于你的性格或者关系状态，取决于三条线过了几条。过了就说，没过就按节奏汇报。这样安排的好处是，你不需要每次都重新做一遍这个艰难的决定。
 
 本文内容仅供教育和参考用途，不构成任何投资建议，也不构成法律意见。涉及夫妻共同财产与共同债务认定的具体问题，请咨询专业人士。交易有风险，入市须谨慎。
+

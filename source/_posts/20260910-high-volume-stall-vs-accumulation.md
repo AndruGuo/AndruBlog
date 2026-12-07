@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img high-volume-stall-vs-accumulation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/high-volume-stall-vs-accumulation/
 
 - 一、放量滞涨为什么出货和吸筹都说得通
@@ -95,6 +98,8 @@ categories: 交易
 
 换手率的分档标准和不同流通盘下的读法，换手率怎么看那篇讲得比较完整。
 
+{% asset_img high-volume-stall-vs-accumulation-fig01.webp %}
+
 ### 维度五：时间跨度
 
 这一条是前四条的总纲。
@@ -137,6 +142,8 @@ categories: 交易
 
 已经持仓且亏损：这种情况下的高位放量滞涨基本没有讨论价值，你的成本区在上面，任何一种解释都不改变当前处境。仓位处置该怎么定，是另一个问题，和这里的信号判断无关。
 
+{% asset_img high-volume-stall-vs-accumulation-fig02.webp %}
+
 ## 写在最后
 
 吸筹和出货这两个词，本身带着一种「有人在操控一切」的想象。实际情况通常更朴素：任何一笔大额买入或卖出，都必须找到足够的对手盘，而找对手盘这件事会在图上留下痕迹。
@@ -153,14 +160,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-footprints-of-large-orders-thumb.webp %}
+
 大单在图上的四种痕迹
 
 吸单、冰山单、扫单、派发。不需要假设背后是谁，重要的是那个价位有真实的供需。最常见的误判是把流动性不足造成的异常当成大单痕迹。
+
+{% asset_img four-signs-of-accumulation-thumb.webp %}
 
 吸筹的四个K线特征
 
 横盘时间长、下跌缩量、反复打压不破、量能重心上移。但这套判断的主观成分不小，同样一张图说是吸筹也行说是无人问津也行。正确用法是只标记不预判，等突破再动手。
 
+{% asset_img four-signs-of-distribution-thumb.webp %}
+
 派发的四个K线特征
 
 高位放量滞涨、上涨量能递减、连续长上影、反复冲高回落。和吸筹最容易区分的一点是量能：横盘加缩量偏吸筹，横盘加放量偏派发。而且派发判断错的后果更严重，看到就该减仓。
+

@@ -5,23 +5,42 @@ tags: [交易, 止损, 图表形态, 复盘]
 categories: 交易
 ---
 
+{% asset_img how-to-review-trades-properly-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/how-to-review-trades-properly/
 
 - 引子：为什么大多数人的复盘，写了等于白写
 
+{% asset_img how-to-review-trades-properly-fig01.webp %}
+
 - 想清楚一件事：复盘到底是为了什么
+
+{% asset_img how-to-review-trades-properly-fig02.webp %}
 
 - 每一笔交易，到底该记哪些字段
 
+{% asset_img how-to-review-trades-properly-fig03.webp %}
+
 - 一句话总结复盘心法：先记事实，再审行为，最后下结论
+
+{% asset_img how-to-review-trades-properly-fig04.webp %}
 
 - 周期性复盘：把单笔串成线，规律才会浮出来
 
+{% asset_img how-to-review-trades-properly-fig05.webp %}
+
 - 一份能直接用的复盘模板长什么样
+
+{% asset_img how-to-review-trades-properly-fig06.webp %}
 
 - 复盘的天花板，是把它做成一面自动照妖镜
 
+{% asset_img how-to-review-trades-properly-fig07.webp %}
+
 - 复盘最难的地方，从来不是方法，是坚持
+
+{% asset_img how-to-review-trades-properly-fig08.webp %}
 
 - 写在最后
 
@@ -208,3 +227,4 @@ categories: 交易
 别再写那种写了等于白写的流水账了。从你的下一笔交易开始，老实回答三个问题：我守规矩了吗、我当时什么心态、我犯了哪条。坚持两周，你会第一次真正看清自己。
 
 本文为交易教育 / 复盘学习内容，不构成任何投资建议，不承诺任何收益。交易有风险，入市需谨慎。
+

@@ -5,21 +5,38 @@ tags: [交易, 交易心理, 震荡]
 categories: 交易
 ---
 
+{% asset_img fomo-chasing-highs-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/fomo-chasing-highs/
 
 - 引子：你不是手贱，你是被绑架了
 
+{% asset_img fomo-chasing-highs-fig01.webp %}
+
 - FOMO到底是什么：害怕错过，是人类最古老的本能
+
+{% asset_img fomo-chasing-highs-fig02.webp %}
 
 - 为什么等你”感觉不能错过”时，行情已经走完大半
 
+{% asset_img fomo-chasing-highs-fig03.webp %}
+
 - 追高=接最后一棒：你在替谁站岗？
+
+{% asset_img fomo-chasing-highs-fig04.webp %}
 
 - 关键分水岭：健康回调（机会）vs 末端冲刺（陷阱）
 
+{% asset_img fomo-chasing-highs-fig05.webp %}
+
 - 戒断FOMO：三句话刻进脑子里
 
+{% asset_img fomo-chasing-highs-fig06.webp %}
+
 - 为什么光靠”忍”戒不掉FOMO
+
+{% asset_img fomo-chasing-highs-fig07.webp %}
 
 - 写在最后
 
@@ -296,3 +313,4 @@ FOMO追高这件事，从头到尾捋了一遍。
 戒掉FOMO没有捷径，但有方法。方法的第一步，永远是先看见。
 
 免责声明：本文仅为交易教育与复盘方法的分享，所有内容均为作者个人观点与经验总结，不构成任何投资建议。市场有风险，交易需谨慎，任何交易决策及其后果均由您本人承担。交易复盘日记是一款交易教育与复盘工具，旨在帮助交易者认识并改善自身行为习惯，不提供任何买卖信号或投资指导。
+

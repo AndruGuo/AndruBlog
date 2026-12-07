@@ -5,21 +5,38 @@ tags: [交易, K线, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img found-a-market-edge-be-careful-scaling-up-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/found-a-market-edge-be-careful-scaling-up/
 
 - 引子：那个让人兴奋的发现
 
+{% asset_img found-a-market-edge-be-careful-scaling-up-fig01.webp %}
+
 - 两种常见的收场，都不理想
+
+{% asset_img found-a-market-edge-be-careful-scaling-up-fig02.webp %}
 
 - 为什么你发现的”秘密”大概率不是秘密
 
+{% asset_img found-a-market-edge-be-careful-scaling-up-fig03.webp %}
+
 - 加大资金前，先问自己几个问题
+
+{% asset_img found-a-market-edge-be-careful-scaling-up-fig04.webp %}
 
 - 一个常见的具体场景：数据发布前的试探性波动
 
+{% asset_img found-a-market-edge-be-careful-scaling-up-fig07.webp %}
+
 - 回测好看，不等于实盘能用
 
+{% asset_img found-a-market-edge-be-careful-scaling-up-fig05.webp %}
+
 - 即便规律真的成立，放大资金也要循序渐进
+
+{% asset_img found-a-market-edge-be-careful-scaling-up-fig06.webp %}
 
 - 写在最后
 
@@ -102,3 +119,4 @@ categories: 交易
 下次再有这种”我好像发现了市场BUG”的冲动出现时，不妨先花几分钟上网搜索一下，看看有没有类似的讨论，而不是急着把资金规模放大。如果搜索之后确实没找到类似的公开讨论，也不要立刻自信满满，先老老实实把样本量、逻辑合理性、回测陷阱这几道关过一遍，稳扎稳打地验证，比一步到位地下注，更符合这个已经被研究了几百年的市场留给普通人的实际空间。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
+

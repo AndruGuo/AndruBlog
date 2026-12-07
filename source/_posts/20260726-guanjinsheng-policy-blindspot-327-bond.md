@@ -5,19 +5,32 @@ tags: [交易, 仓位管理, 合约, 复盘]
 categories: 交易
 ---
 
+{% asset_img guanjinsheng-policy-blindspot-327-bond-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/guanjinsheng-policy-blindspot-327-bond/
 
 - 引子
 
 - 强逻辑推导，漏掉了一个不该漏的检查项
 
+{% asset_img guanjinsheng-policy-blindspot-327-bond-fig01.webp %}
+
 - 为什么”规则会不会被改写”这一格，总是最容易被留空
+
+{% asset_img guanjinsheng-policy-blindspot-327-bond-fig02.webp %}
 
 - 给强逻辑交易加一道独立检查项：这条逻辑靠谁兜底
 
+{% asset_img guanjinsheng-policy-blindspot-327-bond-fig03.webp %}
+
 - 这道检查项不改变你的判断，只改变你的仓位
 
+{% asset_img guanjinsheng-policy-blindspot-327-bond-fig04.webp %}
+
 - 把这道检查项写进交易前的固定流程
+
+{% asset_img guanjinsheng-policy-blindspot-327-bond-fig05.webp %}
 
 - 写在最后
 
@@ -94,3 +107,4 @@ categories: 交易
 更重要的是，这道检查项训练的是一种和技术分析、基本面分析完全不同的能力，它要求你在做出一个判断之后，主动去想象权力结构本身可能发生的变化，而不是假设规则永远公平、永远稳定。这种能力没有办法通过看更多的图表、算更精确的模型来获得，只能靠反复提醒自己：任何一场博弈，除了要判断谁的分析更对，还要判断谁握着改写规则的权力，这两件事从来不是同一回事，混在一起看，才是最容易致命的地方。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议，历史案例不代表相似情形一定重演。交易有风险，入市需谨慎。
+

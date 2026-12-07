@@ -5,17 +5,30 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img integrating-technical-tools-trading-system-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/integrating-technical-tools-trading-system/
 
 - 引子
 
+{% asset_img article-202-fig01.webp %}
+
 - 工具堆砌 vs 系统整合：本质差异在哪里
+
+{% asset_img article-202-fig02.webp %}
 
 - 整合第一步：给每个工具分配角色
 
+{% asset_img article-202-fig03.webp %}
+
 - 整合第二步：定义工具之间的优先级和逻辑关系
 
+{% asset_img article-202-fig04.webp %}
+
 - 实操：用三个工具搭建一个最简单的完整系统
+
+{% asset_img article-202-fig05.webp %}
 
 - 总结
 
@@ -368,3 +381,4 @@ K线形态（入场信号）：在支撑区附近出现Pin Bar，且收盘价回
 - 六步搭建交易系统：从韭菜到系统化交易者
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

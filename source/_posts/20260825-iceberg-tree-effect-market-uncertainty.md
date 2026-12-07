@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, SMC, 复盘]
 categories: 交易
 ---
 
+{% asset_img iceberg-tree-effect-market-uncertainty-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/iceberg-tree-effect-market-uncertainty/
 
 - 引子
 
+{% asset_img iceberg-tree-effect-market-uncertainty-fig01.webp %}
+
 - 1 冰山原理：你能看到的，永远只是一角
+
+{% asset_img iceberg-tree-effect-market-uncertainty-fig02.webp %}
 
 - 2 树形原理：从叶子能找到树干，从树干找不出叶子
 
+{% asset_img iceberg-tree-effect-market-uncertainty-fig03.webp %}
+
 - 3 巨变效应：越多人靠一个模式赚钱，这个模式就越危险
+
+{% asset_img iceberg-tree-effect-market-uncertainty-fig04.webp %}
 
 - 4 一个具体的例子：同一段行情，两套截然不同的复盘
 
+{% asset_img iceberg-tree-effect-market-uncertainty-fig06.webp %}
+
 - 5 三者叠加：这就是专业交易员不相信预测的真正原因
 
+{% asset_img iceberg-tree-effect-market-uncertainty-fig05.webp %}
+
 - 6 接受算不准之后，具体应该做什么
+
+{% asset_img iceberg-tree-effect-market-uncertainty-fig07.webp %}
 
 - 写在最后
 
@@ -98,3 +115,4 @@ categories: 交易
 冰山原理提醒你信息永远不完整，树形原理提醒你未来永远有分叉，巨变效应提醒你有效的模式也有保质期。三个思想实验单独拿出来看都不算复杂，但把它们同时装进脑子里，再去看待每一次开仓决策，态度会完全不一样：不再执着于这一次是不是又猜对了，而是开始关心这套应对不确定性的规则，长期跑下去到底靠不靠谱。这才是从新手走向成熟交易者，真正意义上的分水岭。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

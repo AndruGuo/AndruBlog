@@ -5,6 +5,9 @@ tags: [交易, 止损, 黄金, 外汇]
 categories: 交易
 ---
 
+{% asset_img gold-trading-system-7steps-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/gold-trading-system-7steps/
 
 - 引子：通用系统在黄金上为什么会失效
@@ -308,3 +311,4 @@ CPI通胀数据 每月中旬发布。CPI高于预期，往往引发市场对美�
 - 六步搭建交易系统：从韭菜到系统化交易者
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

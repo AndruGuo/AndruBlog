@@ -5,13 +5,22 @@ tags: [交易, 支撑阻力, 投资]
 categories: 交易
 ---
 
+{% asset_img insider-trading-heard-from-friend-is-it-illegal-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/insider-trading-heard-from-friend-is-it-illegal/
 
 - 引子：为什么「听朋友说的」最容易踩线
 
+{% asset_img insider-trading-heard-from-friend-is-it-illegal-fig01.webp %}
+
 - 第一问：这条消息算不算内幕信息
 
+{% asset_img insider-trading-heard-from-friend-is-it-illegal-fig02.webp %}
+
 - 第二问：告诉你的人，是不是内幕信息知情人
+
+{% asset_img insider-trading-heard-from-friend-is-it-illegal-fig03.webp %}
 
 - 第三问：你算不算「非法获取内幕信息的人」
 
@@ -19,13 +28,19 @@ categories: 交易
 
 - 三档后果：行政、民事、刑事
 
+{% asset_img insider-trading-heard-from-friend-is-it-illegal-fig05.webp %}
+
 - 什么叫「情节严重」：追诉的数字
 
 - 哪些情况不算：司法解释的免责清单
 
 - 一个自查清单：听到消息之后的四步
 
+{% asset_img insider-trading-heard-from-friend-is-it-illegal-fig06.webp %}
+
 - 从交易行为的角度：为什么这类消息值得警惕
+
+{% asset_img insider-trading-heard-from-friend-is-it-illegal-fig07.webp %}
 
 - 写在最后
 
@@ -92,6 +107,8 @@ categories: 交易
 证券法第五十三条第一款原文是：「证券交易内幕信息的知情人和非法获取内幕信息的人，在内幕信息公开前，不得买卖该公司的证券，或者泄露该信息，或者建议他人买卖该证券。」
 
 所以你被追究，通常不是因为你是知情人，而是因为你被认定为「非法获取内幕信息的人」。
+
+{% asset_img insider-trading-heard-from-friend-is-it-illegal-fig04.webp %}
 
 最高人民法院、最高人民检察院《关于办理内幕交易、泄露内幕信息刑事案件具体应用法律若干问题的解释》（法释〔2012〕6号）第二条对「非法获取」写得比较具体，2026年7月24日公布的修改决定（法释〔2026〕13号，2026年7月27日起施行）延续了这个框架。大意是两类：
 
@@ -186,3 +203,4 @@ categories: 交易
 比知道条文更实际的，是对自己交易习惯的看法。很多人听到消息就想买，不是因为想违法，而是忍不住。这种「听到就想动手」的冲动，才是内幕交易、喊单骗局、荐股群共同利用的东西。如果你想先知道自己在消息面前有多难按住手，可以从测一下冲动程度开始。
 
 免责声明：本文仅为知识分享，不构成投资建议或法律意见。文中的法律条文和司法解释内容截至2026年10月，具体条款、项数和数字以全国人大、证监会、最高人民法院和最高人民检察院官网的最新文本为准。涉及具体个案，请咨询持牌律师。投资有风险，决策需谨慎。
+

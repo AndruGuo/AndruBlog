@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img intraday-trend-day-identify-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/intraday-trend-day-identify/
 
 - 一、为什么 80% 的日内散户亏损
@@ -14,6 +17,8 @@ categories: 交易
 - 高胜率日内的核心
 
 - 二、趋势日 vs 震荡日的 6 维特征
+
+{% asset_img intraday-trend-day-identify-fig01.webp %}
 
 - 趋势日特征
 
@@ -506,3 +511,4 @@ categories: 交易
 把这套方法内化，你的日内胜率会从 50% 提升到 60-65%。
 
 短线系列下一篇：开盘 30 分钟的 5 个交易窗口。早盘是日内最重要的黄金时段。
+

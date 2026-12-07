@@ -5,21 +5,38 @@ tags: [交易, 复盘]
 categories: 交易
 ---
 
+{% asset_img gamestop-gamma-squeeze-crowd-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/gamestop-gamma-squeeze-crowd-trading/
 
 - 引子：一场教科书式的逼空，是怎么打响的
 
+{% asset_img gamestop-gamma-squeeze-crowd-trading-fig01.webp %}
+
 - 做空比例超过流通股，机构给自己埋下的雷
+
+{% asset_img gamestop-gamma-squeeze-crowd-trading-fig02.webp %}
 
 - 看涨期权和做市商：被很多人忽略的中间商
 
+{% asset_img gamestop-gamma-squeeze-crowd-trading-fig03.webp %}
+
 - 伽玛挤压核心机制：Delta对冲怎么变成自我强化的循环
+
+{% asset_img gamestop-gamma-squeeze-crowd-trading-fig04.webp %}
 
 - 逼空和伽玛挤压叠加：两台发动机一起轰鸣
 
+{% asset_img gamestop-gamma-squeeze-crowd-trading-fig05.webp %}
+
 - 社群协同拉盘，和传统机构操纵的本质区别
 
+{% asset_img gamestop-gamma-squeeze-crowd-trading-fig06.webp %}
+
 - 类比今天的加密圈：这轮拉升是真挤空，还是接盘游戏
+
+{% asset_img gamestop-gamma-squeeze-crowd-trading-fig07.webp %}
 
 - 事件的余波：狂欢过后，谁真正赚到了钱
 
@@ -140,3 +157,4 @@ GameStop事件常常被简化成一个热血故事：一群散户联手打败了
 理解机制原理的价值，不在于让你去复制这次事件，而在于让你在下一次听到类似叙事的时候，多一份冷静的判断能力，少一份被情绪裹挟着冲进去的冲动。
 
 本文基于2021年GameStop事件的公开历史信息整理分析，仅代表个人观察与思考，不构成任何投资建议，加密货币和股票交易均存在较高风险，入市需谨慎。
+

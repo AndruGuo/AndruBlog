@@ -5,19 +5,34 @@ tags: [交易, 合约, 成交量]
 categories: 交易
 ---
 
+{% asset_img how-my-oi-strategy-died-alpha-lifecycle-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/how-my-oi-strategy-died-alpha-lifecycle/
 
 - 引子：一个几百人的信号群，是怎么开起来的
 
+{% asset_img how-my-oi-strategy-died-alpha-lifecycle-fig01.webp %}
+
 - 三到五分钟的领先，从哪里来
+
+{% asset_img how-my-oi-strategy-died-alpha-lifecycle-fig02.webp %}
 
 - 能力平权：工具把迟钝抹平的那一刻
 
+{% asset_img how-my-oi-strategy-died-alpha-lifecycle-fig03.webp %}
+
 - alpha死亡的四步因果链
+
+{% asset_img how-my-oi-strategy-died-alpha-lifecycle-fig04.webp %}
 
 - 公开会失效吗：这问的是两件不同的事
 
+{% asset_img how-my-oi-strategy-died-alpha-lifecycle-fig05.webp %}
+
 - 策略体检：三个信号判断alpha还剩多少寿命
+
+{% asset_img how-my-oi-strategy-died-alpha-lifecycle-fig06.webp %}
 
 - 写在最后：这不是一篇唱衰策略的文章
 
@@ -99,6 +114,8 @@ categories: 交易
 
 这有点像打竞技场类游戏的PVP赛场，版本越往后，对手越了解上一版本的强势打法，官方或其他玩家会针对性设计克制手段，赛场难度随赛季推进不断上升，上个赛季的必胜套路，这个赛季可能连及格线都摸不到。想在这样的赛场活得久，靠的不是找到一劳永逸的打法，而是持续观察版本变化、微调应对，而不是把某一版本的胜率当成永恒真理供起来。
 
+{% asset_img how-my-oi-strategy-died-alpha-lifecycle-fig07.webp %}
+
 回到实操层面，与其等一套策略彻底失效了才后知后觉，不如养成定期体检的习惯。我自己现在会盯三个具体的信号。
 
 第一，这套方法赖以成立的对手盘迟钝还在不在。如果你的边际来自大部分人不会用某个工具、大部分人不会看某类数据，就定期去检查：这个工具是不是已经变得触手可及，这类数据是不是已经变成了平台默认展示的内容。一旦从少数人能用变成人人可用，警报就该拉响了，不用等到亏钱才反应。
@@ -130,3 +147,4 @@ categories: 交易
 把这份清单存下来，定期拿出来对照一遍。你不需要预测alpha什么时候会死，只需要在它开始出现衰老迹象的时候，比大多数人早一点察觉。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,9 +5,14 @@ tags: [交易, 止损, 图表形态, 交易心理]
 categories: 交易
 ---
 
+{% asset_img intraday-loss-truths-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/intraday-loss-truths/
 
 - 真相 1：你的节奏在被市场劫持
+
+{% asset_img intraday-loss-truths-fig01.webp %}
 
 - 怎么识别节奏被劫持
 
@@ -536,3 +541,4 @@ categories: 交易
 - 短线 vs 日内 vs 波段：选错赛道
 
 - 日内交易亏损的 9 个隐性真相（本篇）
+

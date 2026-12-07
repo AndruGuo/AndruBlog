@@ -5,21 +5,36 @@ tags: [交易, K线, 杠杆, 止损]
 categories: 交易
 ---
 
+{% asset_img four-overlooked-trading-advantages-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/four-overlooked-trading-advantages/
 
 - 引子
 
 - 财务优势：地基不稳，交易大楼盖不高
 
+{% asset_img four-overlooked-trading-advantages-fig01.webp %}
+
 - 信息优势：你能不能比别人早一步、准一步
+
+{% asset_img four-overlooked-trading-advantages-fig02.webp %}
 
 - 时间优势：全职和业余，天然不在同一条起跑线上
 
+{% asset_img four-overlooked-trading-advantages-fig03.webp %}
+
 - 渠道优势：能不能接触到更好的资源，决定了起点的高低
+
+{% asset_img four-overlooked-trading-advantages-fig04.webp %}
 
 - 自我盘点清单
 
+{% asset_img four-overlooked-trading-advantages-fig05.webp %}
+
 - 写在最后
+
+{% asset_img four-overlooked-trading-advantages-fig06.webp %}
 
 大部分人学交易，学的都是技术：怎么画趋势线、怎么判断结构、怎么设止损。这些当然重要，但它们只是交易这件事的一半。另一半，是一系列跟K线毫无关系的客观条件，它们不显眼，不会出现在任何一本技术分析教材里，却实实在在地决定了你能在这个市场里走多远。B站交易博主路肖南在梳理自己总结的十个重要交易优势时，把最后四个单独拿出来讲，因为这四个是最容易被忽视、也是最容易被误判的。它们分别是财务优势、信息优势、时间优势和渠道优势。今天把这四个优势拆开讲清楚，顺便帮你做一次自我盘点。
 
@@ -128,3 +143,4 @@ categories: 交易
 如果你最近一直觉得，自己明明很努力学习技术，交易结果却始终原地踏步，不妨跳出K线图，回头看看这四个维度。答案可能不在图表里，而在图表之外。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

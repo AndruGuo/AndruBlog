@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img five-minute-review-routine-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/five-minute-review-routine/
 
 - 一、五分钟版的全部内容
@@ -65,6 +68,8 @@ categories: 交易
 
 执行率的三档口径：80% 可做实盘、85% 从停手状态恢复、90% 才允许加资金。 每天记一个数，周末看一周均值。
 
+{% asset_img five-minute-review-routine-fig01.webp %}
+
 ## 三、被砍掉的七项和理由
 
 砍什么比留什么更能说明设计逻辑。下面七项在五分钟版里全部不做。
@@ -107,6 +112,8 @@ categories: 交易
 
 连续性为什么是第一位的：记录连续 30 天不断档，是判断自己适不适合做交易的六条硬标准之一，判据见怎么判断自己适不适合做交易。
 
+{% asset_img five-minute-review-routine-fig02.webp %}
+
 ## 六、三个让五分钟变成二十分钟的习惯
 
 习惯一：边填边看行情。 打开复盘表的同时打开行情软件，五分钟必然变成半小时。做法是收盘后先关掉行情软件，再打开复盘表。
@@ -131,14 +138,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img breaking-bad-trading-habits-thumb.webp %}
+
 打破坏习惯的方法
 
 靠意志力没用，因为意志力是消耗品，而坏习惯往往在你最累的时候发作。有效的办法是物理化规则、设置障碍、用替换代替禁止。一次只改一个，改满一个月再换下一个。
+
+{% asset_img how-to-set-up-your-charts-thumb.webp %}
 
 图表怎么配置
 
 主图只放 K 线、两条均线、五条以内的关键位。副图最多两个。配置的目标是减少决策，每一个需要临场判断的地方，都是可能出错的地方。
 
+{% asset_img structuring-your-trading-week-thumb.webp %}
+
 一周交易怎么安排
 
 周日二十分钟定框架，每天盘前三分钟、盘后五分钟。大部分工作应该在盘后完成，盘中只需要对照执行。一周做几笔要按方法算，不是按时间填满。
+

@@ -5,13 +5,20 @@ tags: [交易, 止损, 图表形态, 黄金]
 categories: 交易
 ---
 
+{% asset_img harmonic-gartley-bat-pattern-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/harmonic-gartley-bat-pattern/
 
 - 一、先回到5点谐波的底层结构
 
 - 二、Gartley：经典版5点结构
 
+{% asset_img harmonic-gartley-bat-pattern-fig01.webp %}
+
 - 三、蝙蝠：D点更深，胜率反而更高
+
+{% asset_img harmonic-gartley-bat-pattern-fig02.webp %}
 
 - 为什么 88.6% 是真正的进场位
 
@@ -20,6 +27,8 @@ categories: 交易
 - 四、变异蝙蝠：B点极浅时的特殊情况
 
 - 五、Gartley vs 蝙蝠：5秒分辨法
+
+{% asset_img harmonic-gartley-bat-pattern-fig03.webp %}
 
 - 第1步：先看 B 点，不要先看 D 点
 
@@ -213,14 +222,21 @@ Gartley 和蝙蝠教会你一个谐波交易最关键的认知：形态识别的
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img volume-price-across-four-phases-thumb.webp %}
+
 市场周期四阶段的量价特征
 
 积累、上升、分配、下降。区分它们最有用的两条判据是量能跟不跟方向走和波动是宽是窄。底部区域大家都没兴趣所以窄，顶部区域一批人想跑一批人想接所以宽。
+
+{% asset_img wedge-and-diamond-patterns-thumb.webp %}
 
 楔形与菱形
 
 上升楔形偏空、下降楔形偏多，但位置决定含义，中途是整理、末端是反转。楔形最容易看错，因为两条边都向上，视觉上像是还在涨。菱形实战价值有限，可以跳过。
 
+{% asset_img what-the-close-tells-you-thumb.webp %}
+
 尾盘能看出什么
 
 收在高位说明资金愿意过夜，收在低位说明不愿留仓，收在中间是观望。四种组合里，尾盘方向和当天方向相反的那两种预警价值最高。
+

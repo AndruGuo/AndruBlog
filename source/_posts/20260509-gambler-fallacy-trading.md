@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img gambler-fallacy-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/gambler-fallacy-trading/
 
 - 一、什么是赌徒谬误
@@ -16,6 +19,8 @@ categories: 交易
 - 在交易中的危害
 
 - 二、赌徒谬误的 3 种典型表现
+
+{% asset_img gambler-fallacy-trading-fig01.webp %}
 
 - 表现 1：连续亏损后的”翻本心态”
 
@@ -458,3 +463,4 @@ categories: 交易
 - 赌徒谬误（本篇）
 
 把这 3 篇连起来，你拥有了完整的”交易心理升级知识库”。
+

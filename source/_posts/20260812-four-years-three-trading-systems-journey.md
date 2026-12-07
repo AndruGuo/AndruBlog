@@ -5,23 +5,38 @@ tags: [交易, 止损, ICT, 均线]
 categories: 交易
 ---
 
+{% asset_img four-years-three-trading-systems-journey-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/four-years-three-trading-systems-journey/
 
 - 引子：从两百倍收益到承认两个字很扎心的问题
 
+{% asset_img four-years-three-trading-systems-journey-fig01.webp %}
+
 - 一、第一套系统：均线组合，带来两百倍收益，也带来滞后的代价
+
+{% asset_img four-years-three-trading-systems-journey-fig02.webp %}
 
 - 转型的触发点
 
 - 二、第二套系统：价格行为，理解起来容易，做起来极难
 
+{% asset_img four-years-three-trading-systems-journey-fig03.webp %}
+
 - 为什么这一步没有白走
 
 - 三、第三套系统：ICT，才两周，却已经看到胜率和盈亏比同时提升
 
+{% asset_img four-years-three-trading-systems-journey-fig04.webp %}
+
 - 四、三次转型背后，真正没变的是什么
 
+{% asset_img four-years-three-trading-systems-journey-fig05.webp %}
+
 - 五、如果你也在纠结要不要换系统
+
+{% asset_img four-years-three-trading-systems-journey-fig06.webp %}
 
 - 写在最后
 
@@ -127,6 +142,9 @@ ICT体系相比价格行为，多了一套更明确的结构性框架：流动�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img two-playbooks-inside-a-range-thumb.webp %}
+
 区间内的两套打法
 
 做边界胜率高但盈亏比低，做突破反过来。两套不能混着用，要事先选定一套。而区间里风险回报比最好的其实是第三种：做假突破的反向。
+

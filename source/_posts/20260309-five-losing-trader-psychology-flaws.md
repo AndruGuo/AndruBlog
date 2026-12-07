@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img five-losing-trader-psychology-flaws-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/five-losing-trader-psychology-flaws/
 
 - 引子
 
+{% asset_img article-014-fig01.webp %}
+
 - 弱点一：过度自信，小赚之后，你以为自己看透了市场
+
+{% asset_img article-014-fig02.webp %}
 
 - 弱点二：损失厌恶，为什么你宁愿死扛，也不愿止损
 
+{% asset_img article-014-fig03.webp %}
+
 - 弱点三：羊群效应，“别人都在买”到底意味着什么
+
+{% asset_img article-014-fig04.webp %}
 
 - 弱点四：确认偏误，你只在找支持你想法的证据
 
+{% asset_img article-014-fig05.webp %}
+
 - 弱点五：赌徒谬误，“跌了这么多，不可能再跌了”
 
+{% asset_img article-014-fig06.webp %}
+
 - 总结
+
+{% asset_img article-014-fig07.webp %}
 
 
 
@@ -278,3 +295,4 @@ categories: 交易
 - 止损的底层逻辑：不是亏少一点而是活久一点
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

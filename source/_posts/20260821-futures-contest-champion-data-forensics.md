@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理, 期货]
 categories: 交易
 ---
 
+{% asset_img futures-contest-champion-data-forensics-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/futures-contest-champion-data-forensics/
 
 - 引子
 
+{% asset_img futures-contest-champion-data-forensics-fig01.webp %}
+
 - 1 第一层线索：日内还是隔夜，主观还是量化
+
+{% asset_img futures-contest-champion-data-forensics-fig02.webp %}
 
 - 2 第二层线索：一个异常的盈亏比数据
 
+{% asset_img futures-contest-champion-data-forensics-fig03.webp %}
+
 - 3 真相浮出水面：吃的是流动性失衡，不是价格波动
+
+{% asset_img futures-contest-champion-data-forensics-fig04.webp %}
 
 - 4 交叉验证：只有一个异常数据点，够不够下结论
 
+{% asset_img futures-contest-champion-data-forensics-fig05.webp %}
+
 - 5 130个交易日只输3天，是不是意味着这套打法零风险
 
+{% asset_img futures-contest-champion-data-forensics-fig06.webp %}
+
 - 6 这类交易模式，给普通交易者的三个启示
+
+{% asset_img futures-contest-champion-data-forensics-fig07.webp %}
 
 - 写在最后
 
@@ -102,3 +119,4 @@ categories: 交易
 把注意力放在方法本身而不是某一次结果上，是这类拆解工作最终应该留给普通交易者的启发。这份拆解还留下了一个值得单独提出来的问题：如果这类流动性失衡机会最终会随着参与者增多而被摊薄，那这份公开数据到底还有没有实际的参考价值？答案是有的，但价值不在于「照抄具体操作」，而在于它示范了一种更普遍的能力，也就是对市场微观结构保持敏感、愿意花时间去观察那些容易被忽略的细节。次主力合约的流动性失衡只是这种能力的一个具体应用场景，随着市场结构不断变化，类似性质、但发生在不同场景下的机会会持续出现，比如新品种上市初期、比如某个合约临近交割月换月时段、比如极端行情下部分品种流动性骤然枯竭的时刻。真正能持续从市场里获利的交易者，往往不是掌握了某一个具体的套利技巧，而是掌握了持续发现这类细分机会的观察习惯，这个习惯本身，比任何一次具体的操作记录都更值得普通交易者认真学习。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

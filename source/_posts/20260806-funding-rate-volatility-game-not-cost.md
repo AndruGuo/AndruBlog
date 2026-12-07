@@ -5,21 +5,36 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img funding-rate-volatility-game-not-cost-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/funding-rate-volatility-game-not-cost/
 
 - 引子
 
 - 别急着算这笔费率账：先问自己要拿多久
 
+{% asset_img funding-rate-volatility-game-not-cost-fig01.webp %}
+
 - 费率高不是巧合：它标的是一场更大赔率的游戏
+
+{% asset_img funding-rate-volatility-game-not-cost-fig02.webp %}
 
 - 拿两个真实结构做一次算术验证
 
+{% asset_img funding-rate-volatility-game-not-cost-fig03.webp %}
+
 - 站内那套精算逻辑什么时候依然成立
+
+{% asset_img funding-rate-volatility-game-not-cost-fig04.webp %}
 
 - 真问题不是费率贵不贵，是你在选哪场游戏
 
+{% asset_img funding-rate-volatility-game-not-cost-fig05.webp %}
+
 - 一个经验判断：方向对但利润被费率吃光，几乎不存在
+
+{% asset_img funding-rate-volatility-game-not-cost-fig06.webp %}
 
 - 写在最后
 
@@ -132,3 +147,4 @@ categories: 交易
 先想清楚自己要玩哪场游戏，费率的账自然就会算得清楚。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

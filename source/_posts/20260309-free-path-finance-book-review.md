@@ -5,6 +5,9 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img free-path-finance-book-review-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/free-path-finance-book-review/
 
 - 引子
@@ -184,3 +187,4 @@ R乘数还有另一个作用：它让你能够清晰地识别异常交易。如�
 - 仓位管理：为什么你总是赚小亏大
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

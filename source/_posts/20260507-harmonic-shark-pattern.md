@@ -5,11 +5,16 @@ tags: [交易, 止损, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img harmonic-shark-pattern-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/harmonic-shark-pattern/
 
 - 一、鲨鱼形态的反常识：破位是条件，不是失效
 
 - 二、鲨鱼的 5 点结构：C 点突破 A 是核心条件
+
+{% asset_img harmonic-shark-pattern-fig01.webp %}
 
 - 鲨鱼形态的市场含义
 
@@ -20,6 +25,8 @@ categories: 交易
 - T1 到 T2 之间是”观察等待带”
 
 - 四、止损铁律：1.272 XC
+
+{% asset_img harmonic-shark-pattern-fig02.webp %}
 
 - 止损铁律的实战意义
 
@@ -309,14 +316,21 @@ D 点附近有多条斐波那契线汇聚（XA 的扩展位 + CD 的回撤位 + 
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img volume-price-across-four-phases-thumb.webp %}
+
 市场周期四阶段的量价特征
 
 积累、上升、分配、下降。区分它们最有用的两条判据是量能跟不跟方向走和波动是宽是窄。底部区域大家都没兴趣所以窄，顶部区域一批人想跑一批人想接所以宽。
+
+{% asset_img wedge-and-diamond-patterns-thumb.webp %}
 
 楔形与菱形
 
 上升楔形偏空、下降楔形偏多，但位置决定含义，中途是整理、末端是反转。楔形最容易看错，因为两条边都向上，视觉上像是还在涨。菱形实战价值有限，可以跳过。
 
+{% asset_img what-the-close-tells-you-thumb.webp %}
+
 尾盘能看出什么
 
 收在高位说明资金愿意过夜，收在低位说明不愿留仓，收在中间是观望。四种组合里，尾盘方向和当天方向相反的那两种预警价值最高。
+

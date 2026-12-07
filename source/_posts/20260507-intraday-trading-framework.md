@@ -5,11 +5,16 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img intraday-trading-framework-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/intraday-trading-framework/
 
 - 一、为什么硬技能比软技能重要 10 倍
 
 - 二、硬技能 1-3：技术分析三件套（基础层）
+
+{% asset_img intraday-trading-framework-fig01.webp %}
 
 - 硬技能 1：图表形态识别
 
@@ -27,6 +32,8 @@ categories: 交易
 
 - 四、硬技能 7-9：执行与复盘（升级层）
 
+{% asset_img intraday-trading-framework-fig02.webp %}
+
 - 硬技能 7：平台操作熟练度
 
 - 硬技能 8：定量思维
@@ -34,6 +41,8 @@ categories: 交易
 - 硬技能 9：复盘日志
 
 - 五、9 个硬技能的练习优先级
+
+{% asset_img intraday-trading-framework-fig03.webp %}
 
 - 阶段 1（前 2 个月）：基础生存
 
@@ -44,6 +53,8 @@ categories: 交易
 - 阶段 4（第 7-12 个月）：策略升级
 
 - 六、一份”今天就能开始”的日内交易日程
+
+{% asset_img intraday-trading-framework-fig04.webp %}
 
 - 开盘前 30 分钟（准备）
 
@@ -489,10 +500,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img choosing-your-timeframe-thumb.webp %}
+
 交易周期怎么选
 
 日内、波段、主要趋势。短线技术要求高，长线心理要求高，很多人选周期时只考虑了技术。锁定周期比选对周期更重要：进场用四小时、持仓盯十五分钟，结果是方向判断完全正确但拿不住。持仓时把小周期关掉。
 
+{% asset_img validating-a-new-method-thumb.webp %}
+
 怎么验证一个新方法
 
 想清楚逻辑 → 手工回看 → 极小仓实盘 → 统计 → 逐步放大。第三步验证的不是方法本身，是你能不能执行它，很多方法在回看时很清楚，实盘根本认不出来。
+

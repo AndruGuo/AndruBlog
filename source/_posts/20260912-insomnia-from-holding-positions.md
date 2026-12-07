@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img insomnia-from-holding-positions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/insomnia-from-holding-positions/
 
 - 一、先定义什么叫「睡得着」
@@ -52,6 +55,8 @@ categories: 交易
 换算成隔夜持仓市值会更直观。 单笔风险 0.5%、止损幅度 5% 时，单笔仓位是账户的 10%；同时持有两笔就是 20%。这个 20% 就是你可以带着过夜的持仓市值上限。
 
 单笔风险和仓位的完整换算，每笔交易该用多大仓位那篇给了公式，这里用的是同一套。
+
+{% asset_img insomnia-from-holding-positions-fig01.webp %}
 
 ## 三、为什么这个数比「心理承受能力」好用
 
@@ -115,6 +120,8 @@ categories: 交易
 
 这个动作对复盘型和持续型没有效果，只对仓位型有效。 如果挂完条件单之后仍然睡不着，就说明分类要往第二种或第三种走。
 
+{% asset_img insomnia-from-holding-positions-fig02.webp %}
+
 ## 写在最后
 
 把这篇的算法和常见处理方式对照一下，区别在于方向。
@@ -129,6 +136,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img scaling-with-open-profit-thumb.webp %}
+
 浮盈、加仓与周期切换
 
 浮盈会让人变得大胆，用三个事先写死的数字对冲：一倍风险移成本、两倍风险锁一半、回吐三成减仓。加仓前必须算平均成本和总风险两件事。
+

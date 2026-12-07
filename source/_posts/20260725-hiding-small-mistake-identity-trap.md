@@ -5,21 +5,36 @@ tags: [交易, 止损, 期货, 交易心理]
 categories: 交易
 ---
 
+{% asset_img hiding-small-mistake-identity-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/hiding-small-mistake-identity-trap/
 
 - 引子
 
 - 案例还原：一笔两万英镑的失误，是怎么变成起点的
 
+{% asset_img hiding-small-mistake-identity-trap-fig01.webp %}
+
 - 身份是怎么把人困住的：从「我犯了个小错」到「我不能再犯错」
+
+{% asset_img hiding-small-mistake-identity-trap-fig02.webp %}
 
 - 裁判也是运动员：为什么这类谎言必然会失控式扩张
 
+{% asset_img hiding-small-mistake-identity-trap-fig03.webp %}
+
 - 自查清单：你有没有正在对自己做同样的事
+
+{% asset_img hiding-small-mistake-identity-trap-fig04.webp %}
 
 - 把止损点提前：小额浮亏才是成本最低的退出窗口
 
+{% asset_img hiding-small-mistake-identity-trap-fig05.webp %}
+
 - 反例参照：同一个年代，另一种选择带来的完全不同结局
+
+{% asset_img hiding-small-mistake-identity-trap-fig06.webp %}
 
 - 写在最后
 
@@ -120,3 +135,4 @@ categories: 交易
 真正成熟的交易者，未必是从不犯错的人，而是那种能在错误还只值两万英镑的时候，就诚实地把它摆到台面上处理掉的人。这件事说起来简单，做起来需要的恰恰是放下「我不能犯错」这个身份包袱的勇气。
 
 本文所述历史事件基于公开报道与相关传记资料整理，细节转述仅供参考，具体史实以权威出版物为准。文中方法论部分仅代表个人观察与思考，不构成任何投资建议，交易有风险，入市需谨慎。
+

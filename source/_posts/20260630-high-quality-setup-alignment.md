@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img high-quality-setup-alignment-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/high-quality-setup-alignment/
 
 - 引子：为什么你”每一笔都有理由”，却还是在亏？
 
+{% asset_img high-quality-setup-alignment-fig01.webp %}
+
 - 第一重对齐：趋势方向（你是在顺水推舟，还是逆流而上？）
+
+{% asset_img high-quality-setup-alignment-fig02.webp %}
 
 - 第二重对齐：关键位（你是在重要的地方出手，还是在半空中乱抓？）
 
+{% asset_img high-quality-setup-alignment-fig03.webp %}
+
 - 第三重对齐：信号形态（市场给你递了”确认信”，还是你自己脑补的？）
+
+{% asset_img high-quality-setup-alignment-fig04.webp %}
 
 - 第四重对齐：盈亏比（这笔单子，赢了能赢多少，输了会输多少？）
 
+{% asset_img high-quality-setup-alignment-fig05.webp %}
+
 - 把四重对齐合起来看：什么是A级机会
 
+{% asset_img high-quality-setup-alignment-fig06.webp %}
+
 - 给机会分级：A级、B级、C级，该出手还是该放弃
+
+{% asset_img high-quality-setup-alignment-fig07.webp %}
 
 - 为什么大多数人亏在”只有一个理由就 all in”
 
@@ -256,3 +273,4 @@ A级机会就像公交车，错过这一班，下一班一定会来。市场永�
 宁可错过，不可将就。把这八个字刻进你的交易系统里，比你再学十个指标都管用。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

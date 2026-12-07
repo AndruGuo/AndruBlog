@@ -5,23 +5,42 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img focus-on-majors-not-distractions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/focus-on-majors-not-distractions/
 
 - 引子：你不是没机会，是机会太多
 
+{% asset_img focus-on-majors-not-distractions-fig01.webp %}
+
 - 把注意力当成你的本金来管理
+
+{% asset_img focus-on-majors-not-distractions-fig02.webp %}
 
 - 连核心品种都没赚到钱，分心只是换个姿势亏
 
+{% asset_img focus-on-majors-not-distractions-fig03.webp %}
+
 - 为什么要主动收窄你的交易范围
+
+{% asset_img focus-on-majors-not-distractions-fig04.webp %}
 
 - 能力圈：你只在自己看得懂的地方下注
 
+{% asset_img focus-on-majors-not-distractions-fig05.webp %}
+
 - 独立行情和热点，多半是给后来者准备的接盘位
+
+{% asset_img focus-on-majors-not-distractions-fig06.webp %}
 
 - 少而精的专注，如何同时提升胜率和心态
 
+{% asset_img focus-on-majors-not-distractions-fig07.webp %}
+
 - 写在最后
+
+{% asset_img focus-on-majors-not-distractions-fig08.webp %}
 
 很多散户有个隐秘的幻觉：盯的品种够多、追的热点够全，赚钱的机会就越大。于是一个屏幕开八个窗口，外汇、股票、加密、商品，哪里有动静往哪里冲。结果呢，连自己最熟的那个核心品种都没做明白，精力却早被各种蹭热点的小众标的分光了。这篇想讲一件被严重低估的事：注意力，才是交易里最稀缺的资源。你把注意力放在哪里，财运就长在哪里。看完这篇，你可能会想关掉一半的自选股。
 
@@ -236,3 +255,4 @@ categories: 交易
 把你的注意力，当成你最宝贵的本金来管理。它花在哪里，你的财运就长在哪里。
 
 本文为交易教育内容，不构成任何投资建议。交易有风险，入市需谨慎。
+

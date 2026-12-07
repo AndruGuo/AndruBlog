@@ -5,9 +5,14 @@ tags: [交易, 杠杆, 止损, 合约]
 categories: 交易
 ---
 
+{% asset_img futures-product-for-beginners-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/futures-product-for-beginners/
 
 - 一、四条标准与门槛值
+
+{% asset_img futures-product-for-beginners-fig01.webp %}
 
 - 二、流动性：先看持仓量，再看成交量
 
@@ -93,6 +98,8 @@ categories: 交易
 
 第三类是股指期货和国债期货。这两类有 50 万元的资金门槛以及知识测试、交易经历等适当性要求，具体条件以期货公司和交易所的最新规定为准，而且合约价值超过百万，不是起步阶段该碰的。
 
+{% asset_img futures-product-for-beginners-fig02.webp %}
+
 ## 七、还有两条容易被忽略的提醒
 
 **别同时做超过两个品种。**新手同时盯三个以上品种，结果通常是每个都只看了一半。而且很多品种之间高度相关，豆粕和菜粕、豆油和棕榈油、螺纹钢和热卷，同时做两个相关品种等于把仓位翻倍而自己以为分散了。
@@ -106,3 +113,4 @@ categories: 交易
 先按标准筛，再谈方法。品种选错，方法再对也是白搭。整个入门顺序可以参考期货入门先记住五条机制。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

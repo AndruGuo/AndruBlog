@@ -5,23 +5,42 @@ tags: [交易, K线, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img hh-hl-trend-structure-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/hh-hl-trend-structure/
 
 - 引子：为什么你总是看错趋势方向
 
+{% asset_img hh-hl-trend-structure-fig01.webp %}
+
 - 什么是摆动高点和摆动低点
+
+{% asset_img hh-hl-trend-structure-fig02.webp %}
 
 - HH加HL：多头趋势的结构定义
 
+{% asset_img hh-hl-trend-structure-fig03.webp %}
+
 - LH加LL：空头趋势的结构定义
+
+{% asset_img hh-hl-trend-structure-fig04.webp %}
 
 - 高低点走平：这就是震荡市场
 
+{% asset_img hh-hl-trend-structure-fig05.webp %}
+
 - 一次反弹不算数：趋势真正转多需要满足的三个条件
+
+{% asset_img hh-hl-trend-structure-fig06.webp %}
 
 - 实战操作：怎么用结构做交易决策
 
+{% asset_img hh-hl-trend-structure-fig07.webp %}
+
 - 几个常见的判断误区
+
+{% asset_img hh-hl-trend-structure-fig08.webp %}
 
 - 写在最后
 
@@ -167,14 +186,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img pattern-failure-transformation-chain-thumb.webp %}
+
 形态失败的转变链
 
 每一个形态失败之后都会变成另一个形态。知道它会变成什么，比知道它叫什么重要得多。整条链的方向是重叠越来越多，终点通常是交易区间。越往链条后面走，仓位应该越小。
+
+{% asset_img range-breakout-and-failure-thumb.webp %}
 
 区间突破与突破失败
 
 真突破、突破失败、反复穿越。区间边界是所有人都看得到的位置，所以假突破特别多，判据要比平时更严。而突破失败反而是区间里风险回报比最好的一类机会。
 
+{% asset_img simple-to-complex-pullback-thumb.webp %}
+
 简单回调怎么演变成复杂回调
 
 在第一个时刻，你没有任何办法知道它会不会变复杂，右边还没走出来。所以这不是判断失误，是这套方法固有的成本。能做的是分批进场，以及在三个信号出现时果断切换方法。
+

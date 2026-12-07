@@ -5,21 +5,34 @@ tags: [交易, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img floating-loss-revaluation-buy-equals-hold-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/floating-loss-revaluation-buy-equals-hold/
 
 - 引子
 
+{% asset_img floating-loss-revaluation-buy-equals-hold-fig01.webp %}
+
 - 先把浮亏清零：假装你刚拿到这笔钱
 
+{% asset_img floating-loss-revaluation-buy-equals-hold-fig02.webp %}
+
 - 判据：什么时候该拉响警报
+
+{% asset_img floating-loss-revaluation-buy-equals-hold-fig03.webp %}
 
 - 那个红色数字，正在悄悄替你做决定
 
 - 三步重算动作，写成清单贴在交易软件旁边
 
+{% asset_img floating-loss-revaluation-buy-equals-hold-fig05.webp %}
+
 - 常见的三个借口，以及为什么它们站不住脚
 
 - 砍完仓那一刻的感觉，才是真正的证据
+
+{% asset_img floating-loss-revaluation-buy-equals-hold-fig06.webp %}
 
 - 写在最后
 
@@ -76,6 +89,8 @@ categories: 交易
 ## 那个红色数字，正在悄悄替你做决定
 
 账户界面里减号后面那一串红色数字，其实早就不是你现在拥有的钱，它只是一个记账符号，提醒你这里曾经发生过一笔亏损，仅此而已。你现在真正拥有的，是余额那一栏的数字。
+
+{% asset_img floating-loss-revaluation-buy-equals-hold-fig04.webp %}
 
 为什么要专门拿出一节来讲这个红色数字。因为它是整套扛单心理里最有欺骗性的一环。
 
@@ -134,3 +149,4 @@ categories: 交易
 从今天开始，把这个动作变成一个固定习惯，每次浮亏拉大的时候都做一遍，不管答案是继续拿着还是立刻减仓，老老实实按照答案执行。你会发现，大部分让你彻夜难眠的持仓纠结，其实用这两分钟就能解决。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

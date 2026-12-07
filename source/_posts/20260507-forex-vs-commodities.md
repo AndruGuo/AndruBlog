@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 期货, 黄金]
 categories: 交易
 ---
 
+{% asset_img forex-vs-commodities-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/forex-vs-commodities/
 
 - 一、6 个维度的本质差异
@@ -22,6 +25,8 @@ categories: 交易
 - 维度 6：资金门槛
 
 - 二、不同人格适合不同品种
+
+{% asset_img forex-vs-commodities-fig01.webp %}
 
 - 高焦虑 + 小资金 → 外汇
 
@@ -274,3 +279,4 @@ categories: 交易
 外汇商品系列已完成 4 篇。建议按顺序读完，建立完整品种认知。
 
 下一篇会进入经典形态系列：反转形态、持续形态、形态实战。
+

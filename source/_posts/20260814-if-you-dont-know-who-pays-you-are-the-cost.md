@@ -5,19 +5,32 @@ tags: [交易, 杠杆, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img if-you-dont-know-who-pays-you-are-the-cost-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/if-you-dont-know-who-pays-you-are-the-cost/
 
 - 引子
 
 - 项目方、交易所、做市商、大户，每一方都在赚钱
 
+{% asset_img if-you-dont-know-who-pays-you-are-the-cost-fig01.webp %}
+
 - 骂空头骂多头，本质是在回避一个更难的问题
+
+{% asset_img if-you-dont-know-who-pays-you-are-the-cost-fig02.webp %}
 
 - 满仓梭哈不是问题，说不清楚才是问题
 
+{% asset_img if-you-dont-know-who-pays-you-are-the-cost-fig03.webp %}
+
 - 你的持仓逻辑，就是你在博弈里的身份证
 
+{% asset_img if-you-dont-know-who-pays-you-are-the-cost-fig04.webp %}
+
 - 从争论方向对错，到确认自己是谁
+
+{% asset_img if-you-dont-know-who-pays-you-are-the-cost-fig05.webp %}
 
 - 写在最后
 
@@ -126,3 +139,4 @@ categories: 交易
 如果你满仓梭哈做多，不加杠杆，逻辑清楚，止损明确，那是你自己的选择，市场和事实会证明谁是对的。但如果你连自己的持仓逻辑和风险敞口都说不清楚，那么在这场结构性的零和博弈里，你大概率就是那个正在被赚走的代价。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

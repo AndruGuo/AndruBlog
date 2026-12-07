@@ -5,9 +5,14 @@ tags: [交易, 图表形态, A股, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img identify-main-sector-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/identify-main-sector/
 
 - 一、五个可以数出来的信号
+
+{% asset_img identify-main-sector-fig01.webp %}
 
 - 信号一：涨停家数要看连续性，不是单日数量
 
@@ -137,6 +142,8 @@ categories: 交易
 
 个股层面的四维打分在什么样的涨停板可以追里，整体情绪周期的判断在A股情绪周期怎么判断里。
 
+{% asset_img identify-main-sector-fig02.webp %}
+
 ## 写在最后
 
 数信号是所有人都会做的事，所以它没有超额价值。
@@ -144,3 +151,4 @@ categories: 交易
 有价值的判断发生在大家都在犹豫的那一天：板块跌了，消息还在，但价格开始不配合。那一天的盘面才会告诉你，这轮行情背后到底有没有真金白银。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中阈值为经验参考。题材炒作风险极高，交易有风险，入市须谨慎。
+

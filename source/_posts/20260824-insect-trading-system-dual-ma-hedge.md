@@ -5,23 +5,42 @@ tags: [交易, 资金管理, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img insect-trading-system-dual-ma-hedge-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/insect-trading-system-dual-ma-hedge/
 
 - 引子
 
+{% asset_img insect-trading-system-dual-ma-hedge-fig01.webp %}
+
 - 1 从恐龙到昆虫:为什么活下来比曾经称霸更重要
+
+{% asset_img insect-trading-system-dual-ma-hedge-fig02.webp %}
 
 - 2 系统本身简单到不能再简单:金叉死叉永远持仓反手
 
+{% asset_img insect-trading-system-dual-ma-hedge-fig03.webp %}
+
 - 3 决定系统能不能活下去的不是信号，是仓位
+
+{% asset_img insect-trading-system-dual-ma-hedge-fig04.webp %}
 
 - 4 全品种铺开:分散不是选择题，是必答题
 
+{% asset_img insect-trading-system-dual-ma-hedge-fig05.webp %}
+
 - 5 系统真正怕的:恰到好处的反复假突破
+
+{% asset_img insect-trading-system-dual-ma-hedge-fig06.webp %}
 
 - 6 遇到极端情况怎么办:同一品种多合约二次分散
 
+{% asset_img insect-trading-system-dual-ma-hedge-fig07.webp %}
+
 - 7 为什么越简单的系统活得越久
+
+{% asset_img insect-trading-system-dual-ma-hedge-fig08.webp %}
 
 - 写在最后
 
@@ -114,3 +133,4 @@ categories: 交易
 交易系统的终极目标从来不是在某一段行情里跑赢所有人，而是在足够长的时间维度里，不被任何一种极端行情彻底淘汰出局。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

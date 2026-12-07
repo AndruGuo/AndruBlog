@@ -5,6 +5,9 @@ tags: [交易, K线, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img hammer-candle-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/hammer-candle-criteria/
 
 - 五个条件一次列完
@@ -30,6 +33,8 @@ categories: 交易
 ## 五个条件一次列完
 
 条件四和条件五承担了七成的过滤工作。 只看前三条的人，会在图表上找到一大堆锤子线，然后发现它们绝大多数没用。
+
+{% asset_img hammer-candle-criteria-fig01.webp %}
 
 ## 条件一：下影线至少是实体的 2 倍
 
@@ -103,6 +108,8 @@ categories: 交易
 
 第四种：无量锤子线。 五条形状和位置的条件全满足，但当天成交量还不到 5 日均量。下影线代表「有人在低位买」，没有成交量支撑的话，这个「有人」根本不存在，长下影更可能只是流动性稀薄导致的价格跳动。建议加一条辅助过滤：当日成交量 ≥ 5 日均量的 1.5 倍。 量价怎么配着读，新手看价老手看量那篇有六种形态的对照。
 
+{% asset_img hammer-candle-criteria-fig02.webp %}
+
 ## 锤子线、长下影线、十字星：三者怎么分
 
 这三个概念在多数人脑子里是糊在一起的，实际上边界很清楚：
@@ -133,14 +140,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img triple-filter-entry-thumb.webp %}
+
 三重过滤进场法
 
 环境 → 位置 → 信号，从粗到细，一层不过就停。这个顺序的价值在于先做成本低的判断，反过来的话，你会花很多时间分析一个环境根本不对的机会。
+
+{% asset_img why-second-entry-beats-first-thumb.webp %}
 
 二次进场为什么比第一次好
 
 阻力变薄了、看空的人少了、耐心的资金还在。而且止损位更明确：第一次时你不知道回落会到哪，第二次时那个低点已经画出来了。但红利只在第二次，三次以上就说明争夺太激烈。
 
+{% asset_img wick-spike-and-volume-burst-thumb.webp %}
+
 插针、爆量与急涨急跌
 
 插针的含义取决于它落在什么位置，爆量的含义取决于它出现在趋势的哪一段。共同的处理原则是不在当根动作，等三根确认。
+

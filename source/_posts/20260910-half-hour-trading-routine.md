@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img half-hour-trading-routine-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/half-hour-trading-routine/
 
 - 一、四个时段分工表
@@ -32,6 +35,8 @@ categories: 交易
 合计三十分钟。这张表里唯一可以完全删掉的是午间那三分钟，删掉之后是二十七分钟，流程照样成立。
 
 盘前和盘后为什么不能压，下面两节分别说清楚。
+
+{% asset_img half-hour-trading-routine-fig01.webp %}
 
 ## 二、盘前十二分钟：唯一能慢慢想的时间
 
@@ -81,6 +86,8 @@ categories: 交易
 
 最后那一条最值钱。把自选股的排序改成按代码排，把默认打开的图表周期改成日线，这两个设置改完，盘中的注意力消耗会直接下去一半。
 
+{% asset_img half-hour-trading-routine-fig02.webp %}
+
 ## 六、时间预算决定你能做多长周期
 
 这是这套流程里唯一一条需要算的：你能承担的最小持仓周期，约等于你的检查间隔乘以二十。
@@ -108,3 +115,4 @@ categories: 交易
 时间不够从来不是不能做交易的理由，时间花错地方才是。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中时间分配与周期换算需结合个人作息和品种调整。交易有风险，入市须谨慎。
+

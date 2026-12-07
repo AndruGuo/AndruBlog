@@ -5,6 +5,9 @@ tags: [交易, 图表形态, A股, 突破]
 categories: 交易
 ---
 
+{% asset_img fundamentals-unchanged-still-holding-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/fundamentals-unchanged-still-holding/
 
 - 一、先把三个动作列全
@@ -30,6 +33,8 @@ categories: 交易
 三者互不替代：动作一看已披露的经营结果，动作二看报告之后的新信息，动作三看买入逻辑还在不在。
 
 还有一点要先分清：价格下跌是新信息的一部分，但它不是基本面。亏损单还能不能救给的是通用四判据，这篇只拆其中「入场理由还成立吗」这一条。
+
+{% asset_img fundamentals-unchanged-still-holding-fig01.webp %}
 
 ## 二、动作一：翻最近一份定期报告，只看三个数
 
@@ -79,6 +84,8 @@ categories: 交易
 
 失效场景：题材股、概念股、次新股本来就没有可查的基本面支撑，定价来自预期和资金，这套动作对它们不适用，应直接按技术失效位处理。加密货币和多数商品期货也一样。
 
+{% asset_img fundamentals-unchanged-still-holding-fig02.webp %}
+
 ## 七、把这次变成一条规则
 
 规则：把三个动作写进持仓复核清单，每个报告期做一次，别等亏了才做。A股一年四个报告期，每次 20 分钟，全年一小时。
@@ -92,3 +99,4 @@ categories: 交易
 拆成三个动作你会发现，多数时候真正的答案不是「变了」或「没变」，而是「我从来没查过」。承认这一点比抱着没验证过的理由扛下去值钱。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。财报与公告数据请以交易所指定信息披露渠道为准。交易有风险，入市须谨慎。
+

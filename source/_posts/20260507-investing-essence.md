@@ -5,6 +5,9 @@ tags: [交易, 投资]
 categories: 交易
 ---
 
+{% asset_img investing-essence-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/investing-essence/
 
 - 一、复利：爱因斯坦说的”世界第八奇迹”
@@ -16,6 +19,8 @@ categories: 交易
 - 巴菲特的复利
 
 - 二、时间复利：复利的”真正威力”
+
+{% asset_img investing-essence-fig01.webp %}
 
 - 复利曲线的特征
 
@@ -440,3 +445,4 @@ categories: 交易
 - 投资的本质：从复利到时间复利（本篇）
 
 把这 3 篇 + 之前的 李佛摩 + 海龟 + 顶级交易员特质 + Druckenmiller 结合，你拥有了完整的”交易哲学知识库”。
+

@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 比特币]
 categories: 交易
 ---
 
+{% asset_img gold-trading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/gold-trading-guide/
 
 - 一、黄金的三重属性：为什么这么特殊
@@ -18,6 +21,8 @@ categories: 交易
 - 为什么三重属性让黄金难做
 
 - 二、黄金的 3 个核心驱动因素
+
+{% asset_img gold-trading-guide-fig01.webp %}
 
 - 因素 1：美元指数（DXY）
 
@@ -48,6 +53,8 @@ categories: 交易
 - 时段 4：亚洲盘（北京时间 8:00-15:00）
 
 - 五、散户做黄金的 5 个常见错误
+
+{% asset_img gold-trading-guide-fig02.webp %}
 
 - 错误 1：只看技术面不看基本面
 
@@ -552,3 +559,4 @@ categories: 交易
 把这套框架内化为本能，黄金会变成你账户里的”长期金矿”。
 
 外汇商品系列下一篇：原油交易：WTI vs Brent 的本质区别。原油是另一个特殊品种，WTI 和 Brent 价差就是你的核心机会。
+

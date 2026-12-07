@@ -5,11 +5,18 @@ tags: [交易, 复盘]
 categories: 交易
 ---
 
+{% asset_img how-to-stick-to-trade-journaling-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/how-to-stick-to-trade-journaling/
 
 - 引子：为什么道理你都懂，就是坚持不了
 
+{% asset_img how-to-stick-to-trade-journaling-fig01.webp %}
+
 - 你坚持不下去，是这4个原因
+
+{% asset_img how-to-stick-to-trade-journaling-fig02.webp %}
 
 - 原因一：没有即时反馈，做了像没做
 
@@ -21,11 +28,15 @@ categories: 交易
 
 - 方法一：把门槛降到不可能失败
 
+{% asset_img how-to-stick-to-trade-journaling-fig03.webp %}
+
 - 先从3个字段开始
 
 - 绑定一个固定的触发时间
 
 - 方法二：给自己造出即时反馈和可视进步
+
+{% asset_img how-to-stick-to-trade-journaling-fig04.webp %}
 
 - 给每一次复盘一个即时奖励
 
@@ -33,11 +44,15 @@ categories: 交易
 
 - 方法三：找同伴，把孤独变成监督
 
+{% asset_img how-to-stick-to-trade-journaling-fig05.webp %}
+
 - 一个人走得快，一群人走得远
 
 - 互相复盘，互相督促
 
 - 把3个方法串成一套完整打法
+
+{% asset_img how-to-stick-to-trade-journaling-fig06.webp %}
 
 - 写在最后
 
@@ -264,3 +279,4 @@ categories: 交易
 简单说，你坚持不了的那几个原因，这个工具一个一个帮你拆掉了。它不是让你”更自律”，而是让你”不需要那么自律”也能坚持下来。
 
 免责声明：本文内容仅供交易教育与学习交流，不构成任何投资建议。交易复盘日记是一款交易教育与复盘工具，旨在帮助交易者养成复盘习惯、记录交易，不提供任何买卖信号或投资建议。市场有风险，决策需独立，盈亏请自负。
+

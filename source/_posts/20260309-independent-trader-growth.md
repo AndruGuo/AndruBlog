@@ -5,19 +5,34 @@ tags: [交易, K线, 复盘, 回测]
 categories: 交易
 ---
 
+{% asset_img independent-trader-growth-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/independent-trader-growth/
 
 - 引子
 
+{% asset_img article-068-fig01.webp %}
+
 - 问题的根源：为什么交易学习比其他技能难这么多
+
+{% asset_img article-068-fig02.webp %}
 
 - 第一个机制：交易日志，替代老师的实时反馈
 
+{% asset_img article-068-fig03.webp %}
+
 - 第二个机制：回测验证，替代真实环境的快速反馈
+
+{% asset_img article-068-fig04.webp %}
 
 - 第三个机制：阅读对标，替代师傅的思维指引
 
+{% asset_img article-068-fig05.webp %}
+
 - 成长动力的维持：为什么大多数人坚持不下去
+
+{% asset_img article-068-fig06.webp %}
 
 - 总结
 
@@ -338,3 +353,4 @@ categories: 交易
 - 交易道理都明白就是做不到怎么办
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

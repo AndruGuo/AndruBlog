@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 合约, 期货]
 categories: 交易
 ---
 
+{% asset_img instrument-selection-volume-oi-score-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/instrument-selection-volume-oi-score/
 
 - 引子：市值排行榜是个新手陷阱
 
+{% asset_img instrument-selection-volume-oi-score-fig01.webp %}
+
 - 陷阱一：市值大不代表流动性好，也不代表适合交易
+
+{% asset_img instrument-selection-volume-oi-score-fig02.webp %}
 
 - 两个维度：成交额看动能，持仓量看粘性
 
+{% asset_img instrument-selection-volume-oi-score-fig03.webp %}
+
 - 打分法怎么算：归一化得分公式
+
+{% asset_img instrument-selection-volume-oi-score-fig04.webp %}
 
 - 落地细节：多久复核一次，篮子怎么轮换
 
+{% asset_img instrument-selection-volume-oi-score-fig05.webp %}
+
 - 反过来看：这套打分法真正解决的问题是什么
 
+{% asset_img instrument-selection-volume-oi-score-fig06.webp %}
+
 - 自检清单：你现在是怎么选标的的
+
+{% asset_img instrument-selection-volume-oi-score-fig07.webp %}
 
 - 写在最后
 
@@ -134,3 +151,4 @@ categories: 交易
 这套打分法不复杂，甚至可以说很朴素：两个维度各占一半权重，归一化之后加权求和，取排名前五组成篮子，固定周期复核。它的价值不在于公式本身有多精巧，而在于把选标的这件事变成了一个可以长期重复、可以被验证、不受市值排名和消息面干扰的固定流程。标准定死了，剩下的时间和精力，就可以真正放在方向判断和仓位控制这两件更重要的事情上。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。不同市场、不同交易品种的流动性特征和数据获取方式存在差异，具体打分标准请结合自身交易品种和数据来源做调整，交易有风险，入市需谨慎。
+

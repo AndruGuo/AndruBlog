@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 突破]
 categories: 交易
 ---
 
+{% asset_img gbp-usd-trading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/gbp-usd-trading-guide/
 
 - 一、GBP/USD 的核心驱动因素
@@ -360,3 +363,4 @@ GBP/USD 是外汇市场里机会和风险都大的品种。
 新手建议：先把 EUR/USD 做精，有 6 个月以上经验后再尝试 GBP/USD。
 
 外汇货币对系列下一篇：USD/JPY 完全指南：避险货币代表。日元的避险属性 + 日本央行的特殊政策让 USD/JPY 有独特玩法。
+

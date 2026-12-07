@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img focus-on-yourself-not-others-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/focus-on-yourself-not-others/
 
 - 引子：热闹的群聊，冷清的账户
 
+{% asset_img focus-on-yourself-not-others-fig01.webp %}
+
 - 向外看的瘾：评判别人为什么让人上瘾
+
+{% asset_img focus-on-yourself-not-others-fig02.webp %}
 
 - 心理机制：向外归因是为了逃避直视自己
 
+{% asset_img focus-on-yourself-not-others-fig03.webp %}
+
 - 适者生存：改变不了别人，只能改变自己
+
+{% asset_img focus-on-yourself-not-others-fig04.webp %}
 
 - 注意力转移：从评价别人到打磨系统
 
+{% asset_img focus-on-yourself-not-others-fig05.webp %}
+
 - 情绪内耗的真实代价：你以为在休息，其实在透支
 
+{% asset_img focus-on-yourself-not-others-fig06.webp %}
+
 - 从旁观者到当事人：一个视角的转换
+
+{% asset_img focus-on-yourself-not-others-fig07.webp %}
 
 - 一个可以立刻用的CTA
 
@@ -148,3 +165,4 @@ categories: 交易
 改变不了环境，就改变自己。这条路不轻松，但它是唯一真正走得通的路。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

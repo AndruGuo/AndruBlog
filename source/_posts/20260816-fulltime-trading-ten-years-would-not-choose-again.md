@@ -5,19 +5,32 @@ tags: [交易, 黄金, 外汇, 交易心理]
 categories: 交易
 ---
 
+{% asset_img fulltime-trading-ten-years-would-not-choose-again-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/fulltime-trading-ten-years-would-not-choose-again/
 
 - 引子：一个赢了的人，为什么不想再讲了
 
+{% asset_img fulltime-trading-ten-years-would-not-choose-again-fig01.webp %}
+
 - 打破的叙事：财务自由不等于代价归零
 
+{% asset_img fulltime-trading-ten-years-would-not-choose-again-fig02.webp %}
+
 - 看不见的账单：那些没有写进账户明细的代价
+
+{% asset_img fulltime-trading-ten-years-would-not-choose-again-fig03.webp %}
 
 - 两种视角的差别：事前算利弊，还是事后算代价
 
 - 提前算账：除了资金和技术，还该评估什么
 
+{% asset_img fulltime-trading-ten-years-would-not-choose-again-fig05.webp %}
+
 - 为什么这样的坦白如此罕见
+
+{% asset_img fulltime-trading-ten-years-would-not-choose-again-fig06.webp %}
 
 - 写在最后
 
@@ -130,3 +143,4 @@ categories: 交易
 赢了牌桌，不代表这场牌局本身就值得再打一次。这句话值得每一个正在或者即将走上全职交易道路的人认真想一想。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 合约, 期货, 新手入门]
 categories: 交易
 ---
 
+{% asset_img futures-delivery-day-forced-delivery-retail-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/futures-delivery-day-forced-delivery-retail/
 
 - 引子
@@ -41,6 +44,8 @@ categories: 交易
 
 使用原则：五项里只要有一项落在「风险较高」，就应该把这个合约的持仓当成「需要在限期前处理」，而不是等到最后一天。 第5项最容易被忽视，因为它不写在交易所规则里，而写在你开户时的协议和期货公司的风控通知里。
 
+{% asset_img futures-delivery-day-forced-delivery-retail-fig01.webp %}
+
 ## 二、三个容易混的概念：交割月、最后交易日、交割日
 
 这三个词经常被混着用，但它们指的是三件不同的事。
@@ -65,6 +70,8 @@ categories: 交易
 
 - 由此产生的亏损和手续费由你自己承担。
 
+{% asset_img futures-delivery-day-forced-delivery-retail-fig02.webp %}
+
 ## 四、为什么临近交割月会特别危险
 
 即便不触及强制平仓，临近交割月的合约也有几个独特风险。
@@ -77,6 +84,8 @@ categories: 交易
 
 风险四：夜盘和节假日的衔接。 临近交割月的限期有时刚好落在节假日前后，如果你忘了提前处理，假期中无法交易，复市当天可能就是强平日。可以对照周末不持仓的规则的思路，给节假日单独设置检查点。
 
+{% asset_img futures-delivery-day-forced-delivery-retail-fig03.webp %}
+
 ## 五、个人投资者应该怎么提前处理
 
 处理的核心是把「被规则处理」改成「自己主动处理」。具体做四件事。
@@ -88,6 +97,8 @@ categories: 交易
 第三，关注期货公司的风险提示。 期货公司通常会通过短信、软件弹窗或电话发出提示，把它们当作最后警告，而不是唯一信息来源。
 
 第四，如果想了解交割，用模拟盘跑一遍。 对确实想参与实物交割的法人或有仓单条件的客户，要找期货公司的交割部门了解流程，普通个人账户不要尝试。
+
+{% asset_img futures-delivery-day-forced-delivery-retail-fig04.webp %}
 
 ## 六、一个设定的案例走查
 
@@ -126,3 +137,4 @@ categories: 交易
 不少人亏在这类细节上，不是不懂，而是总觉得「还早」。你有没有过明明知道有个截止日，却一直拖到最后一天的经历？
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中关于交割月限制、持仓规则和强平安排的描述为通用说明，交易所规则、品种细则及期货公司风控要求会不定期调整，请务必以交易所当期公告和你所在期货公司的正式通知为准。文中案例为虚构设定。期货交易杠杆高、风险大，入市须谨慎。
+

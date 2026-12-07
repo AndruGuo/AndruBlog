@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img head-and-shoulders-top-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/head-and-shoulders-top-criteria/
 
 - 判据一：三个高点的相对关系
@@ -50,6 +53,8 @@ categories: 交易
 左肩和右肩的高度可以不等，这一点很多教材讲错。右肩比左肩低是更强的信号，说明反弹力度在衰减。右肩略高于左肩也可以接受，只要没超过头。
 
 三个高点之间必须有清晰的回落，回落幅度太浅（不到前一段涨幅的三分之一）说明多空还没有真正换手，形态基础不牢。
+
+{% asset_img head-and-shoulders-top-criteria-fig01.webp %}
 
 ## 判据二：颈线怎么画
 
@@ -127,6 +132,8 @@ categories: 交易
 
 形态失败之后价格常常会走出一段强势上涨，因为做空的人被迫回补。这一点在识破假突破里有完整的机制拆解。
 
+{% asset_img head-and-shoulders-top-criteria-fig02.webp %}
+
 ## 形态成立之后：目标位和止损
 
 目标位的常规算法是：颈线到头的垂直距离，从跌破点向下投影同样的距离。
@@ -157,14 +164,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img eight-reversal-patterns-entries-thumb.webp %}
+
 八种反转形态的开单点
 
 八种其实是四种，看涨看跌完全对称；而扩散三角本质是头肩的变体，所以核心结构只有三个。形状不同，说的是同一句话：逆势力量在耗尽。两个开单点里，大多数人应该默认用回测那一个。
+
+{% asset_img triple-filter-entry-thumb.webp %}
 
 三重过滤进场法
 
 环境 → 位置 → 信号，从粗到细，一层不过就停。这个顺序的价值在于先做成本低的判断，反过来的话，你会花很多时间分析一个环境根本不对的机会。
 
+{% asset_img why-second-entry-beats-first-thumb.webp %}
+
 二次进场为什么比第一次好
 
 阻力变薄了、看空的人少了、耐心的资金还在。而且止损位更明确：第一次时你不知道回落会到哪，第二次时那个低点已经画出来了。但红利只在第二次，三次以上就说明争夺太激烈。
+

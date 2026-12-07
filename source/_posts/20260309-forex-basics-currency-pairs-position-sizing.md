@@ -5,25 +5,46 @@ tags: [交易, 杠杆, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img forex-basics-currency-pairs-position-sizing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/forex-basics-currency-pairs-position-sizing/
 
 - 引子
 
+{% asset_img article-172-fig01.webp %}
+
 - 第1课：货币对，你在交易什么
+
+{% asset_img article-172-fig02.webp %}
 
 - 第2课：报价方式，价格背后的细节
 
+{% asset_img article-172-fig03.webp %}
+
 - 第3课：合约规格，1手到底是多少
+
+{% asset_img article-172-fig04.webp %}
 
 - 第4课：杠杆，双刃剑的两面
 
+{% asset_img article-172-fig05.webp %}
+
 - 第5课：点值计算，1个点等于多少钱
+
+{% asset_img article-172-fig06.webp %}
 
 - 第6课：交易成本，你以为免费，其实一直在付
 
+{% asset_img article-172-fig07.webp %}
+
 - 第7课：仓位计算，最重要但最被忽视的公式
 
+{% asset_img article-172-fig08.webp %}
+
 - 总结
+
+{% asset_img article-172-fig09.webp %}
 
 
 
@@ -271,6 +292,9 @@ USD/JPY的点是0.01，不是0.0001。而且计算结果是日元，还需要转
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img equal-risk-position-sizing-thumb.webp %}
+
 仓位怎么算：等风险法
 
 止损金额是固定的，持仓金额是算出来的，大多数人把这两个搞混了。把钱从 1 份拆成 5 份，因连亏出局的概率从 65% 降到 11%，而拆分仓位不需要任何技术能力。决定风险的从来不是杠杆倍数。
+

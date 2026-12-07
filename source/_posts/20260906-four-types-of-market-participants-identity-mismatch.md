@@ -5,25 +5,42 @@ tags: [交易, 交易心理, 支撑阻力, 投资]
 categories: 交易
 ---
 
+{% asset_img four-types-of-market-participants-identity-mismatch-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/four-types-of-market-participants-identity-mismatch/
 
 - 引子：亏损背后常被忽略的一个问题
 
+{% asset_img four-types-of-market-participants-identity-mismatch-fig01.webp %}
+
 - 投资者：靠时间和企业成长赚钱
+
+{% asset_img four-types-of-market-participants-identity-mismatch-fig02.webp %}
 
 - 投机者：靠交易系统的概率优势赚钱
 
+{% asset_img four-types-of-market-participants-identity-mismatch-fig03.webp %}
+
 - 大玩家：靠信息、资金和人才优势赚钱
+
+{% asset_img four-types-of-market-participants-identity-mismatch-fig04.webp %}
 
 - 韭菜：什么优势都没有，却什么都想做
 
+{% asset_img four-types-of-market-participants-identity-mismatch-fig05.webp %}
+
 - 为什么”角色错配”比”方法不对”更致命
+
+{% asset_img four-types-of-market-participants-identity-mismatch-fig06.webp %}
 
 - 一个常见的错配场景
 
 - 为什么这四类角色不是一成不变的
 
 - 怎么给自己做一次诚实的角色定位
+
+{% asset_img four-types-of-market-participants-identity-mismatch-fig07.webp %}
 
 - 写在最后
 
@@ -120,3 +137,4 @@ categories: 交易
 角色定位这件事没有一劳永逸的答案，随着资金规模变化、时间精力变化、市场环境变化，适合自己的那条路也可能需要相应调整。但不管怎么调整，有一个原则是不变的：任何时候的操作方式，都应该建立在自己真实拥有的优势之上，而不是建立在对某种优势的幻想之上。分清楚这一点，是绝大多数交易者绕开”韭菜”这个身份最直接、也最容易被忽视的一条路。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
+

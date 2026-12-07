@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 黄金]
 categories: 交易
 ---
 
+{% asset_img have-you-calculated-trading-costs-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/have-you-calculated-trading-costs/
 
 - 一、算一笔吓人的账
@@ -37,6 +40,8 @@ categories: 交易
 
 因为交易成本不像亏损那样”一刀见血”，它是温水煮青蛙，每一笔只抽走一小点，你感觉不到疼。等你回头一算，才发现账户里的钱，大半是被成本吃掉的。
 
+{% asset_img have-you-calculated-trading-costs-fig01.webp %}
+
 ## 一、算一笔吓人的账
 
 我们来做一个真实的计算。
@@ -67,6 +72,8 @@ categories: 交易
 
 这意味着：你每个月的交易盈利必须先超过10%，才能让账户”看起来”没亏钱。低于10%的盈利，实际上你还是在亏。
 
+{% asset_img have-you-calculated-trading-costs-fig02.webp %}
+
 ## 二、年度成本更恐怖
 
 月度的10%已经够吓人了，我们再算年度。
@@ -88,6 +95,8 @@ categories: 交易
 这个难度，不是困难，是几乎不可能。
 
 大部分短线交易者做了八九个月之后，发现账户亏掉了大半。他们以为是自己技术不行，其实很可能，就是交易成本把账户吃掉了。你的交易本身可能没怎么亏钱，但成本一直在默默吞噬你的本金。
+
+{% asset_img have-you-calculated-trading-costs-fig03.webp %}
 
 ## 三、赌场的秘密：赢在概率，更赢在成本
 
@@ -112,6 +121,8 @@ categories: 交易
 你每做一笔，他们就收一笔。
 
 你不是在和市场对赌，你首先是在和交易成本对赌。而这个对赌的赔率，从一开始就不站在你这边。
+
+{% asset_img have-you-calculated-trading-costs-fig04.webp %}
 
 ## 四、杠杆放大了”成本感”
 
@@ -140,6 +151,8 @@ categories: 交易
 本质上，交易成本相对于交易标的来说并不高，但相对于你的自有资金来说就很高了，因为你用了杠杆。
 
 这不是说杠杆是坏东西。杠杆本身是中性的工具。但你必须意识到：杠杆在放大利润和亏损的同时，也在放大交易成本对你账户的侵蚀比例。
+
+{% asset_img have-you-calculated-trading-costs-fig05.webp %}
 
 ## 五、一个策略在零成本下盈利，不代表在有成本下也能盈利
 
@@ -170,6 +183,8 @@ categories: 交易
 如果减完之后还是正的，策略可行。 如果减完之后变成负的，这个策略在真实环境中不赚钱。
 
 一个交易策略如果在零成本环境下可以盈利，不代表它在有摩擦成本的真实环境下也能盈利。忽略成本的回测，就像忽略了重力的跳伞模拟，看着没问题，落地就完蛋。
+
+{% asset_img have-you-calculated-trading-costs-fig06.webp %}
 
 ## 六、解决方案：降低交易频率
 
@@ -205,6 +220,8 @@ categories: 交易
 
 而且，中线和长线交易者一旦抓到一段好的趋势行情，一笔交易的利润就可能覆盖半年甚至一年的交易成本。这就是低频交易的魔力，成本低，单笔利润空间大。
 
+{% asset_img have-you-calculated-trading-costs-fig07.webp %}
+
 ## 七、把交易当生意来做
 
 说到底，交易成本的问题本质上是一个”生意思维”的问题。
@@ -231,6 +248,8 @@ categories: 交易
 
 交易如同做生意。不计算成本的生意注定亏损，不计算交易成本的交易也是一样。你赚的每一分钱都要先过”成本关”，过不了这一关，技术再好也白搭。
 
+{% asset_img have-you-calculated-trading-costs-fig08.webp %}
+
 ## 写在最后
 
 回到开头那个故事：11万美金的本金，三年被收走5万美金佣金。
@@ -246,3 +265,4 @@ categories: 交易
 在这个市场上，先学会少输，比学会多赢更重要。
 
 免责声明：本文内容仅为个人交易经验分享与教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
+
