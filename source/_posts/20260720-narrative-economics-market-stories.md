@@ -5,21 +5,38 @@ tags: [交易, 供需, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img narrative-economics-market-stories-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/narrative-economics-market-stories/
 
 - 引子：一份没变的数据，两种截然不同的市场反应
 
+{% asset_img narrative-economics-market-stories-fig01.webp %}
+
 - 叙事本身就是一个变量：席勒的叙事经济学到底在说什么
+
+{% asset_img narrative-economics-market-stories-fig02.webp %}
 
 - 叙事像传染病一样扩散：它有传播率，也有衰减期
 
+{% asset_img narrative-economics-market-stories-fig03.webp %}
+
 - 同一份基本面，两种叙事包装，两种价格反应
+
+{% asset_img narrative-economics-market-stories-fig04.webp %}
 
 - 散户最容易犯的错：把追热点当成看基本面
 
+{% asset_img narrative-economics-market-stories-fig05.webp %}
+
 - 怎么判断自己现在是在跟叙事，还是在跟基本面
 
+{% asset_img narrative-economics-market-stories-fig06.webp %}
+
 - 怎么判断一个叙事处于扩散期还是衰减期
+
+{% asset_img narrative-economics-market-stories-fig07.webp %}
 
 - 写在最后
 
@@ -138,3 +155,4 @@ categories: 交易
 市场从来不缺故事，缺的是在故事讲到最热闹的时候，还能分清自己是故事的讲述者，还是故事的接盘者。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+
