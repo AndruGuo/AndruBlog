@@ -5,6 +5,9 @@ tags: [交易, 止损, 均线, 黄金]
 categories: 交易
 ---
 
+{% asset_img multi-timeframe-analysis-period-selection-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/multi-timeframe-analysis-period-selection/
 
 - 引子
@@ -402,3 +405,4 @@ categories: 交易
 - 多周期冲突到底听谁的：三步决策系统
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

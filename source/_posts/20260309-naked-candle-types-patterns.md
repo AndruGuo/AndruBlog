@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img naked-candle-types-patterns-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/naked-candle-types-patterns/
 
 - 引子：你真的懂”逐根解读”吗？
@@ -202,3 +205,4 @@ Bar By Bar分析不是要你解读每根K线，而是帮你在流动的价格中
 - [往期文章占位3]
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

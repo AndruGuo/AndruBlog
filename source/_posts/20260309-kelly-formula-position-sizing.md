@@ -5,6 +5,9 @@ tags: [交易, 资金管理, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img kelly-formula-position-sizing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/kelly-formula-position-sizing/
 
 - 引子：被误解最深的资金管理公式
@@ -320,3 +323,4 @@ f = 0.55 - 0.45 / 2 = 0.55 - 0.225 = 0.325
 - 盈亏比2:1是什么意思，为什么这个数字如此重要
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

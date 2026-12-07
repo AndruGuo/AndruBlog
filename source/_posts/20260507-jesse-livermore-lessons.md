@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img jesse-livermore-lessons-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/jesse-livermore-lessons/
 
 - 一、先讲清楚：李佛摩到底是谁
@@ -12,6 +15,8 @@ categories: 交易
 - 他的方法论怎么传下来
 
 - 二、铁律 1：永远跟随趋势，不要预测反转
+
+{% asset_img jesse-livermore-lessons-fig01.webp %}
 
 - 这句话的真正含义
 
@@ -28,6 +33,8 @@ categories: 交易
 - 为什么”小亏 100 次”反而能赚钱
 
 - 四、铁律 3：仓位才是真正的护城河
+
+{% asset_img jesse-livermore-lessons-fig02.webp %}
 
 - 第一次破产（1908 年）
 
@@ -380,3 +387,4 @@ categories: 交易
 这就是李佛摩留给我们的真正遗产。
 
 交易传奇系列下一篇：海龟交易法则：30%胜率为何能年赚80%。理查·丹尼斯继承李佛摩的”突破思想”，把它变成了机械化系统，证明了”普通人也能复制传奇”。
+

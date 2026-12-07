@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 均线, A股]
 categories: 交易
 ---
 
+{% asset_img main-rally-wave-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/main-rally-wave-criteria/
 
 - 一、六条判据
@@ -38,6 +41,8 @@ categories: 交易
 六条同时成立才按主升浪处理。其中最容易被忽略的是第五条，很多人把一根三天涨停的脉冲当主升浪，然后在第四天追进去。
 
 均线多头排列本身也有判定标准，几条均线才算、斜率要不要求，在均线多头排列要几条均线才算里有完整的五条判据。
+
+{% asset_img main-rally-wave-criteria-fig01.webp %}
 
 ## 二、20 日涨幅 20% 这条线怎么来的
 
@@ -95,6 +100,8 @@ A股主板个股的年化波动率大致在 30% 到 40% 之间，折算到 20 �
 
 三个信号里出现任意一个，就把仓位降到最小的 1/4。出现两个，全部清掉。
 
+{% asset_img main-rally-wave-criteria-fig02.webp %}
+
 ## 六、这套判据的四个失效场景
 
 题材炒作的一字板行情不适用。 连续涨停期间成交量极小，量能判据全部失效。这类行情的判定要看打开板当天的量能和承接，那是另一套方法。
@@ -127,14 +134,21 @@ A股主板个股的年化波动率大致在 30% 到 40% 之间，折算到 20 �
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-volume-price-combinations-thumb.webp %}
+
 量价的五种组合
 
 价涨量增最理想，价涨量缩要警惕，价跌量缩是机会，价跌量增看位置，价平量增有大动作。量能是唯一独立于价格的信息，它和价格说的话不一致时，多数是量能对。
+
+{% asset_img four-breakout-retest-entries-thumb.webp %}
 
 突破回踩的四种形式
 
 标准回踩、横盘替代、浅回踩、深回踩失败。前三种的共同点是突破位没破，所以不需要提前判断形式，设一个八根的观察窗口，守住就能进。
 
+{% asset_img four-paths-after-breakout-thumb.webp %}
+
 突破之后只有四种走法
 
 标准回踩、浅回踩、横盘消化、深回踩失败。前三种的共同点是突破位没有被有效跌破，判断核心在这里，不在回踩的形式。
+

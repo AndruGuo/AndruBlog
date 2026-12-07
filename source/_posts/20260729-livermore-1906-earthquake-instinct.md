@@ -5,23 +5,42 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img livermore-1906-earthquake-instinct-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/livermore-1906-earthquake-instinct/
 
 - 引子：说不出理由的那一刻，你敢下多大仓位
 
+{% asset_img livermore-1906-earthquake-instinct-fig01.webp %}
+
 - 那笔没有理由的空单
+
+{% asset_img livermore-1906-earthquake-instinct-fig02.webp %}
 
 - 十几年逐笔记录堆出来的东西
 
+{% asset_img livermore-1906-earthquake-instinct-fig03.webp %}
+
 - 职业直觉和赌徒冲动，长得很像
+
+{% asset_img livermore-1906-earthquake-instinct-fig04.webp %}
 
 - 一个可以直接自查的标准：能不能拆解回去
 
+{% asset_img livermore-1906-earthquake-instinct-fig05.webp %}
+
 - 拆不出来的直觉，正在悄悄透支你的账户
+
+{% asset_img livermore-1906-earthquake-instinct-fig06.webp %}
 
 - 把每一次冲动都变成一次训练素材
 
+{% asset_img livermore-1906-earthquake-instinct-fig07.webp %}
+
 - 写在最后
+
+{% asset_img livermore-1906-earthquake-instinct-fig08.webp %}
 
 1906年春天，杰西·利弗莫尔在没有任何明确分析理由的情况下，重仓做空了联合太平洋铁路的股票。没有财报利空，没有消息面异动，甚至他自己都说不清楚为什么要这么做，只是一种说不出理由的冲动。两天后，旧金山发生了美国历史上最惨烈的地震之一，铁路系统大面积瘫痪，相关股票应声暴跌，他一夜之间入账25万美元，相当于今天的数百万美元。这个故事流传了一百多年，但大多数人只记住了「传奇」这两个字，却没有认真想过一个更值钱的问题：这种说不出理由却做对了的念头，和一个赌徒拍脑袋下重注，到底有什么本质区别。
 
@@ -144,3 +163,4 @@ categories: 交易
 想知道自己在冲动下单这件事上，实际控制得怎么样。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

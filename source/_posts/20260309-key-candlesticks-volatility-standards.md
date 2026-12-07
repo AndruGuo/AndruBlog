@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img key-candlesticks-volatility-standards-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/key-candlesticks-volatility-standards/
 
 - 引子：你的问题不是找不到K线，是找到了太多
@@ -229,14 +232,21 @@ Outside Bar和Pin Bar是两种常见的关键K线形态，前者代表高波动�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img locating-stop-clusters-thumb.webp %}
+
 止损密集区怎么定位
 
 明显的转折低点下方、整数关口上下方、突破位下方，这三类一定有堆积。用成交量、测试次数、时间距离三个指标估厚度，三个都强的位置几乎一定会被测试，问题只是什么时候。
+
+{% asset_img stop-hunt-mechanism-thumb.webp %}
 
 止损猎杀的完整机制
 
 积累、试探、扫荡、回归。四个阶段走完往往只要一两根 K 线。但插针发生的那一刻，猎杀和真跌破长得一模一样，所以正确的做法不是当场判断，是等三根看收盘。
 
+{% asset_img three-stop-loss-placements-thumb.webp %}
+
 三种止损与一个时间维度
 
 结构止损逻辑最清楚，均线止损适合沿均线的行情，ATR 止损适合没有结构参考的时候。另外还有一个被忽略的维度：时间。拿了很久没动，也该走。
+

@@ -5,23 +5,42 @@ tags: [交易, 止损, 仓位管理, 突破]
 categories: 交易
 ---
 
+{% asset_img liquidity-grab-real-case-walkthrough-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/liquidity-grab-real-case-walkthrough/
 
 - 引子：同一个价格，两种完全相反的意义
 
+{% asset_img liquidity-grab-real-case-walkthrough-fig01.webp %}
+
 - 案例背景：一段反复拉锯的震荡区间
+
+{% asset_img liquidity-grab-real-case-walkthrough-fig02.webp %}
 
 - 推演第一步：价格触及并短暂刺穿区间高点
 
+{% asset_img liquidity-grab-real-case-walkthrough-fig03.webp %}
+
 - 推演第二步：动能耗尽后，价格重新回落区间
+
+{% asset_img liquidity-grab-real-case-walkthrough-fig04.webp %}
 
 - PA视角的补充：压力位不是一个点，是一个区间
 
+{% asset_img liquidity-grab-real-case-walkthrough-fig05.webp %}
+
 - 从这次推演里提炼出的可复用步骤
+
+{% asset_img liquidity-grab-real-case-walkthrough-fig06.webp %}
 
 - 对照案例：同一个区间高点，另一次是真突破
 
+{% asset_img liquidity-grab-real-case-walkthrough-fig07.webp %}
+
 - 把这次推演变成一份下次可以直接套用的观察清单
+
+{% asset_img liquidity-grab-real-case-walkthrough-fig08.webp %}
 
 - 写在最后
 
@@ -121,14 +140,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img gauging-trend-strength-thumb.webp %}
+
 怎么判断趋势能量的强弱
 
 把前一波段的高低差平移到本次调整末端，看新的推进能不能超过它。这是一个不需要任何指标的客观对比。而能量衰减通常先导致进入区间，不是直接反转。
+
+{% asset_img intraday-bias-two-variables-thumb.webp %}
 
 日内偏见：只看两个变量
 
 最新一根的收盘价，和上一根的价格极值。收在前一根极值之外，就预期下一根去够它的极值；突破失败之后的反向惯性，比突破成功之后的延续更可靠。它是方向过滤器，不是进场信号。
 
+{% asset_img pattern-failure-transformation-chain-thumb.webp %}
+
 形态失败的转变链
 
 每一个形态失败之后都会变成另一个形态。知道它会变成什么，比知道它叫什么重要得多。整条链的方向是重叠越来越多，终点通常是交易区间。越往链条后面走，仓位应该越小。
+

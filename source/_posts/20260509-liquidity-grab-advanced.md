@@ -5,6 +5,9 @@ tags: [交易, 止损, ICT, 图表形态]
 categories: 交易
 ---
 
+{% asset_img liquidity-grab-advanced-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/liquidity-grab-advanced/
 
 - 一、为什么散户做流动性扫荡胜率低
@@ -14,6 +17,8 @@ categories: 交易
 - 流动性扫荡的本质
 
 - 二、流动性扫荡的 3 大类型
+
+{% asset_img liquidity-grab-advanced-fig01.webp %}
 
 - 类型 1：前高扫荡（Buy-Side Liquidity Sweep）
 
@@ -512,3 +517,4 @@ ICT 流动性扫荡（Liquidity Grab）是机构最经典的”诱多/诱空”�
 把这套方法内化为本能，你看待”突破”的眼光会完全不同。
 
 ICT 系列下一篇：ICT 订单块识别与入场。订单块是机构留下的”指纹”。
+

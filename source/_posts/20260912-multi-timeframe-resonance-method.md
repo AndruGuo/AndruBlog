@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img multi-timeframe-resonance-method-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/multi-timeframe-resonance-method/
 
 - 一、四条判据一览
@@ -57,6 +60,8 @@ categories: 交易
 
 这条判据不通过的情形占了假共振的大多数。 大方向看多，小周期的任何一次回调结束都被解读成共振入场点，但其中只有落在大周期支撑区那一次，才有大周期的力量在后面。
 
+{% asset_img multi-timeframe-resonance-method-fig01.webp %}
+
 ## 四、判据三：时间对齐，窗口就是 4 根
 
 这条是本篇最硬的一条，因为它有一个来自四倍原则的直接推导。
@@ -103,6 +108,8 @@ categories: 交易
 
 假共振三：把同源信号当两个信号。 日线的 20 均线金叉和 60 分钟的 20 均线金叉，在很多时候是同一个价格变化在两个尺度上的投影，它们不构成独立确认。判别方法是看两个信号的构成要素是否重叠：都用均线的，算一个；一个用结构位一个用量能的，算两个。
 
+{% asset_img multi-timeframe-resonance-method-fig02.webp %}
+
 ## 八、四条判据的失效场景
 
 场景一：跳空开盘。 跳空会让小周期的 4 根窗口在开盘那一刻就跨过关键位，判据二和判据三同时失真。处理方式是跳空当天不做共振判定，等价格回到跳空前的结构区再算。
@@ -125,14 +132,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img flag-vs-pennant-thumb.webp %}
+
 旗形与三角旗的区别
 
 旗形的回撤走平行通道，三角旗的回撤是收敛的，但判据和目标位算法完全相同。最容易被忽略的判据是「必须有旗杆」，慢悠悠涨上来的整理不算旗形。
+
+{% asset_img four-gap-types-and-tactics-thumb.webp %}
 
 缺口的四种类型
 
 普通、突破、持续、衰竭。持续和衰竭在跳空当时长得一模一样，只能看后续三根来区分，所以跳空当天不要重仓追。做法上，普通和衰竭做回补，突破缺口做支撑。
 
+{% asset_img four-opening-patterns-thumb.webp %}
+
 开盘的四种形态
 
 跳空后延续、跳空后回补、平开后走趋势、平开后震荡。开盘半小时就能看出当天的性格，而开盘价本身是日内最实用的分界线之一。
+

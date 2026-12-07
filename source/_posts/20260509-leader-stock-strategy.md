@@ -5,13 +5,20 @@ tags: [交易, 止损, 均线, 复盘]
 categories: 交易
 ---
 
+{% asset_img leader-stock-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/leader-stock-strategy/
 
 - 一、为什么宁做龙头分歧、不做后排跟风？10 日情绪周期收益测算
 
 - 二、5 步客观辨别板块真龙头：拒绝拍脑袋听消息
 
+{% asset_img leader-stock-strategy-fig02.webp %}
+
 - 三、3 种低风险跟随买点与 4 类见顶撤离红线
+
+{% asset_img leader-stock-strategy-fig03.webp %}
 
 - 3 种高性价比跟随买点
 
@@ -32,6 +39,8 @@ categories: 交易
 ## 一、为什么宁做龙头分歧、不做后排跟风？10 日情绪周期收益测算
 
 为了直观呈现「真龙头」与「后排跟风股」在同一轮主线行情中的盈亏与回撤结构差异，我们在 A 股主板 10% 涨跌停规则下建立一组 10 个交易日情绪周期教学情景模型（非特定个股历史走势，仅演示经典主线从启动、加速、分歧换手到退潮的典型强弱分化）：
+
+{% asset_img leader-stock-strategy-fig01.webp %}
 
 这组透明测算直接戳破了「买低位杂毛更安全」的错觉：
 
@@ -90,3 +99,4 @@ categories: 交易
 ### 龙头股第一次断板就一定要清仓吗？
 
 不一定，关键看断板性质。如果是温和放量分歧、未跌破 5 日线且板块梯队仍健康，往往存在弱转强二波可能；但若出现高位天量长阴、炸板无法回封或板块跟风集体跌停，则属于明确见顶信号，应果断先兑现保利润。
+

@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img monte-carlo-system-validation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/monte-carlo-system-validation/
 
 - 一、为什么回测远远不够
@@ -34,6 +37,8 @@ categories: 交易
 如果你无法回答这个问题，那你在市场上做的所有操作，本质上都是在赌运气。
 
 今天我们来聊一个绝大多数散户从来没听过、但对交易结果有决定性影响的东西，蒙特卡洛模拟。
+
+{% asset_img monte-carlo-system-validation-fig01.webp %}
 
 ## 一、为什么回测远远不够
 
@@ -84,6 +89,8 @@ categories: 交易
 但绝大多数的平行人生，也就是最密集的那些曲线，代表的是你未来最可能出现的交易表现。
 
 路肖南在视频中展示了一组真实的蒙特卡洛测试结果。数据来源是他们内训中两年多时间（2023年4月-2025年12月）共180笔交易记录。
+
+{% asset_img monte-carlo-system-validation-fig02.webp %}
 
 ## 三、一组真实数据的蒙特卡洛测试
 
@@ -145,6 +152,8 @@ categories: 交易
 
 蒙特卡洛模拟不是预测未来，而是穷尽可能。它告诉你：无论市场怎么变，你的系统表现99.99%被包裹在这些曲线之内。
 
+{% asset_img monte-carlo-system-validation-fig03.webp %}
+
 ## 四、反面教材：一套”高胜率”策略的真面目
 
 路肖南还展示了另一组数据作为对照。
@@ -187,6 +196,8 @@ categories: 交易
 
 但问题是：如果你不做蒙特卡洛测试，你根本看不到这些数据。你只看到”胜率66%“，觉得这策略挺好的。然后用6%的风险去执行，直到某天你成了那13%中的一个。
 
+{% asset_img monte-carlo-system-validation-fig04.webp %}
+
 ## 五、蒙特卡洛告诉你的五件事
 
 做完蒙特卡洛测试，你能得到的信息远超传统回测：
@@ -218,6 +229,8 @@ categories: 交易
 交易效率低意味着什么？你的容错空间极小。稍微有一点执行偏差、市场摩擦、或者运气稍差，就可能从微利变成亏损。
 
 你学到的所有技术、所有知识、所有策略，最终都要在这些数字面前接受审判。数字不骗人。
+
+{% asset_img monte-carlo-system-validation-fig05.webp %}
 
 ## 六、为什么你应该严格执行交易规则
 
@@ -273,6 +286,8 @@ categories: 交易
 
 这就是为什么压力测试必不可少：你需要在真金白银上线之前，就知道你的系统在最恶劣的情况下会怎样表现。
 
+{% asset_img monte-carlo-system-validation-fig06.webp %}
+
 ## 八、交易最终服务的是什么
 
 聊了这么多统计测试的内容，最后回到一个根本问题：
@@ -314,3 +329,4 @@ categories: 交易
 无论哪种结果，你都赢了。
 
 免责声明：本文仅为个人交易认知分享，不构成任何投资建议。交易有风险，入市须谨慎。任何交易决策均应基于您自身的判断和风险承受能力。
+

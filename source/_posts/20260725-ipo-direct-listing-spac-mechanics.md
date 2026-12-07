@@ -5,17 +5,30 @@ tags: [交易, 仓位管理, 投资]
 categories: 交易
 ---
 
+{% asset_img ipo-direct-listing-spac-mechanics-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ipo-direct-listing-spac-mechanics/
 
 - 引子：三条路，看着都叫上市
 
+{% asset_img ipo-direct-listing-spac-mechanics-fig01.webp %}
+
 - 传统IPO：承销商站在你和公司之间
+
+{% asset_img ipo-direct-listing-spac-mechanics-fig02.webp %}
 
 - 首日大涨的钱进了谁的口袋
 
+{% asset_img ipo-direct-listing-spac-mechanics-fig03.webp %}
+
 - 直接上市：省掉承销商，也省掉了托底
 
+{% asset_img ipo-direct-listing-spac-mechanics-fig04.webp %}
+
 - SPAC：赎回权和认股权证把风险留给后来的人
+
+{% asset_img ipo-direct-listing-spac-mechanics-fig05.webp %}
 
 - 赎回权
 
@@ -23,7 +36,11 @@ categories: 交易
 
 - 上市是治理模式的转变，你买到的股份有多少话语权
 
+{% asset_img ipo-direct-listing-spac-mechanics-fig06.webp %}
+
 - 新股周边的信息环境：所有说话的人都持有仓位
+
+{% asset_img ipo-direct-listing-spac-mechanics-fig07.webp %}
 
 - 写在最后
 
@@ -216,3 +233,4 @@ SPAC是三条路里结构最需要看清楚的一条。
 在新股这个场子里，你不是在和市场博弈，你是在和一份你没有参与起草的合约条款博弈。看清条款，比看清故事重要得多。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。市场有风险，投资需谨慎。
+

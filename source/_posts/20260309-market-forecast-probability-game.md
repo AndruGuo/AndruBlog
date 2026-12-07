@@ -5,6 +5,9 @@ tags: [交易, K线, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img market-forecast-probability-game-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/market-forecast-probability-game/
 
 - 引子
@@ -232,3 +235,4 @@ Pin Bar（长影线K线）在关键支撑位附近出现，代表价格在某个
 - 交易是一种概率游戏
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

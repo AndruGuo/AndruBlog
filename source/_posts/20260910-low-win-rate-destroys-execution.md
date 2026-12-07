@@ -5,21 +5,34 @@ tags: [交易, 交易心理, 交易纪律, 突破]
 categories: 交易
 ---
 
+{% asset_img low-win-rate-destroys-execution-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/low-win-rate-destroys-execution/
 
 - 引子：一句被奉为圣经的话，只讲对了一半
+
+{% asset_img low-win-rate-destroys-execution-fig01.webp %}
 
 - 数学期望对了，不代表你能把它做出来
 
 - 持续失败反馈是怎么一步步磨掉执行纪律的
 
+{% asset_img low-win-rate-destroys-execution-fig02.webp %}
+
 - 一个隐藏的成本：数学模型算不出来的那部分账
 
 - 场景对比：期望值相同的两套系统，两种截然不同的执行结局
 
+{% asset_img low-win-rate-destroys-execution-fig03.webp %}
+
 - 怎么评估自己的心理承受阈值
 
+{% asset_img low-win-rate-destroys-execution-fig04.webp %}
+
 - 选系统前先问自己这三个问题，而不是只问期望值高不高
+
+{% asset_img low-win-rate-destroys-execution-fig05.webp %}
 
 - 从道理都懂到真正做到，中间差的正是这道坎
 
@@ -104,3 +117,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己面对连续亏损时的执行纪律到底扛不扛得住，光靠回忆是不够的，需要一份真实的交易数据反馈。
+

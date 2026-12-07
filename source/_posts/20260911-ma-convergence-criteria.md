@@ -5,6 +5,9 @@ tags: [交易, 均线, A股]
 categories: 交易
 ---
 
+{% asset_img ma-convergence-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ma-convergence-criteria/
 
 - 一、三条判据一次列完
@@ -40,6 +43,8 @@ categories: 交易
 三条同时成立才叫均线粘合。第三条是防止自欺欺人的，用 5 日、10 日、15 日算出来的粘合度天然就小，因为这三条线本来就贴在一起，算出来的粘合没有任何信息量。
 
 推荐的默认组合是 5 日、20 日、60 日。如果做更长周期，用 20 日、60 日、120 日。
+
+{% asset_img ma-convergence-criteria-fig01.webp %}
 
 ## 二、2% 这个数是怎么推出来的
 
@@ -117,6 +122,8 @@ A股口语里流传最广的说法是「均线粘合向上发散是买点」，�
 
 长期极度缩量的股票也类似，日均成交额低于 2000 万的票，价格长期不动，均线自然粘在一起。这种粘合对应的不是蓄势，是没人交易。
 
+{% asset_img ma-convergence-criteria-fig02.webp %}
+
 ## 七、粘合期间该做什么
 
 答案是不做什么，但要准备。
@@ -153,14 +160,21 @@ A股口语里流传最广的说法是「均线粘合向上发散是买点」，�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img building-an-indicator-stack-thumb.webp %}
+
 指标体系怎么搭
 
 趋势类和摆动类的用法方向相反，场景错配是最常见的亏损原因。标准配置是三个：方向一个、动能一个、量能一个。每个维度只配一个，同类指标加了也只是重复计算。
+
+{% asset_img four-dimensions-of-indicators-thumb.webp %}
 
 指标只需要四个维度
 
 方向、动能、量能、波动率，每个维度配一个指标就够。更关键的是定位：让指标负责否决，别让它负责下单。进场依据永远是价格结构和位置。
 
+{% asset_img multi-timeframe-framework-thumb.webp %}
+
 多周期的三层分工
 
 大周期只看方向，中周期只看位置，小周期只看时机。顺序不能反，从小周期开始看，会先看到形态再倒过来找理由，很容易在逆势的位置进场。
+

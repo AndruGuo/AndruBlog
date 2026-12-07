@@ -5,19 +5,34 @@ tags: [交易, 止损, 图表形态, 期货]
 categories: 交易
 ---
 
+{% asset_img limit-up-short-selling-danger-container-shipping-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/limit-up-short-selling-danger-container-shipping/
 
 - 引子
 
+{% asset_img limit-up-short-selling-danger-container-shipping-fig01.webp %}
+
 - 1 涨停板到底是什么：买方不计成本排队，卖出瞬间成交
+
+{% asset_img limit-up-short-selling-danger-container-shipping-fig02.webp %}
 
 - 2 单边市判定规则：最后5分钟是否封死，决定第二天要不要扩板
 
+{% asset_img limit-up-short-selling-danger-container-shipping-fig03.webp %}
+
 - 3 三板强平：连续三个单边市才触发，不是连续三个涨停收盘
+
+{% asset_img limit-up-short-selling-danger-container-shipping-fig04.webp %}
 
 - 4 为什么”这次总该回调了”这种直觉在这里完全失效
 
+{% asset_img limit-up-short-selling-danger-container-shipping-fig05.webp %}
+
 - 5 控制这类风险的两个基本动作
+
+{% asset_img limit-up-short-selling-danger-container-shipping-fig06.webp %}
 
 - 写在最后
 
@@ -90,3 +105,4 @@ categories: 交易
 需要说明的是，这篇文章讲的涨跌停幅度、扩板规则、三板强平这些具体参数，不同品种、不同交易所之间可能存在差异，且规则本身也会随着交易所的风控政策调整而变化，实际操作前务必去核实自己交易品种当下适用的最新规则，而不是照搬本文里提到的具体数字。真正需要记住的，是涨停板这个状态本身的结构性风险，以及”扩板往往意味着单边力量还没消化完”这个基本判断逻辑，具体的百分比数字只是这套逻辑在某一个品种、某一轮行情里的具体体现。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

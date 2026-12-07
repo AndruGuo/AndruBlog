@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img multi-timeframe-resonance-entry-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/multi-timeframe-resonance-entry/
 
 - 引子：一个超卖信号，为什么能骗你两次
 
+{% asset_img multi-timeframe-resonance-entry-fig01.webp %}
+
 - 大周期定方向：结构没有转变之前，任何小周期信号都只是噪音
+
+{% asset_img multi-timeframe-resonance-entry-fig02.webp %}
 
 - 小周期找时机：超买超卖只是「时机确认」，不是「开仓理由」
 
+{% asset_img multi-timeframe-resonance-entry-fig03.webp %}
+
 - 共振：两条线交汇的那一刻，才是真正的开仓窗口
+
+{% asset_img multi-timeframe-resonance-entry-fig04.webp %}
 
 - 前高前低的真正用途：设置止损，而不是开仓的理由
 
+{% asset_img multi-timeframe-resonance-entry-fig05.webp %}
+
 - 一套可以直接照做的共振开仓流程
 
+{% asset_img multi-timeframe-resonance-entry-fig06.webp %}
+
 - 常见误区：把「共振」做成「凑数」
+
+{% asset_img multi-timeframe-resonance-entry-fig07.webp %}
 
 - 写在最后
 
@@ -155,14 +172,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img reversal-patterns-ranked-thumb.webp %}
+
 四种底部反转形态的排序
 
 头肩底、双底、圆弧底、V型底，可靠度依次递减。排序的依据是形成时间、有没有明确进场点、止损位远不远。新手只做前两种，它们能被规则化。
+
+{% asset_img rounding-top-and-bottom-thumb.webp %}
 
 圆弧顶与圆弧底
 
 没有尖点，量能也是碗形的。可靠度高但没有明确的进场点，这是最大的问题。实用的解法是等它突破右侧的一个小高点，把那个高点当成人造颈线。
 
+{% asset_img signal-chain-of-trend-end-thumb.webp %}
+
 趋势结束的四个信号有先后
 
 推进变小 → 回调变深 → 高点上不去 → 跌破前低。按顺序逐步降低敞口，而不是等到最后一个信号才全部承受。多数人的问题是只看第四个。
+

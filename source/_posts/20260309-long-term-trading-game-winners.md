@@ -5,6 +5,9 @@ tags: [交易, 交易心理, 交易纪律, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img long-term-trading-game-winners-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/long-term-trading-game-winners/
 
 - 引子：一枚不均匀的硬币
@@ -286,3 +289,4 @@ categories: 交易
 - 交易系统能获利么？如何判断你的系统是否真的有效
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 流动性]
 categories: 交易
 ---
 
+{% asset_img leverage-readiness-checklist-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/leverage-readiness-checklist/
 
 - 一、九道题一览
@@ -75,6 +78,8 @@ categories: 交易
 
 各档线的含义和从初始比例反推可承受跌幅的完整表格，在融资融券维持担保比例多少算安全那篇里。
 
+{% asset_img leverage-readiness-checklist-fig01.webp %}
+
 ## 四、题四和题五：强平距离和日均波幅的对照
 
 题四：你的强平距离是多少个百分点。
@@ -137,6 +142,8 @@ categories: 交易
 
 没有写降杠杆条件就上杠杆，等于只装了油门没装刹车。
 
+{% asset_img leverage-readiness-checklist-fig02.webp %}
+
 ## 八、九道题的使用方式
 
 第一次使用：全部填完再开第一笔。 填的过程通常需要两三个小时，主要时间花在题一和题二上，因为要翻记录。
@@ -156,3 +163,4 @@ categories: 交易
 有一道答不上来，那一道就是你的薄弱点。先把它填上，比先上杠杆划算得多。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中规则以 2026 年 9 月公开信息为准：融资保证金最低比例 100%（2026-01-19 起施行）、最低维持担保比例 130%、主板 ST 涨跌幅 10%（2026-07-06 起）。融资利率和各档预警线由券商约定，一切以券商合同和交易所最新规定为准。交易有风险，入市须谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 合约, 期货, 供需]
 categories: 交易
 ---
 
+{% asset_img iron-ore-futures-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/iron-ore-futures-guide/
 
 - 一、铁矿石期货的基础信息
@@ -22,6 +25,8 @@ categories: 交易
 - 因素 3：钢厂利润
 
 - 三、螺矿套利：最经典的黑色系策略
+
+{% asset_img iron-ore-futures-guide-fig01.webp %}
 
 - 螺矿比是什么
 
@@ -314,3 +319,4 @@ categories: 交易
 把铁矿和螺纹一起看，你的黑色系交易能力会显著提升。
 
 期货系列下一篇：铜期货完全指南：有色金属之王。铜被称为”博士铜”，因为它的价格能预测全球经济。
+

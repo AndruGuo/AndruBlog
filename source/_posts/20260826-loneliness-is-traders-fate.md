@@ -5,23 +5,42 @@ tags: [交易, K线, 资金管理, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img loneliness-is-traders-fate-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/loneliness-is-traders-fate/
 
 - 引子：两种孤独，讨论的根本不是一回事
 
+{% asset_img loneliness-is-traders-fate-fig01.webp %}
+
 - 懒得聊交易，不是清高，是认知层级不可通约
+
+{% asset_img loneliness-is-traders-fate-fig02.webp %}
 
 - 只能靠自己：交易认知的台阶，问不来也抄不来
 
+{% asset_img loneliness-is-traders-fate-fig03.webp %}
+
 - 看透走势的不确定性，也看透了人心背后的算计
+
+{% asset_img loneliness-is-traders-fate-fig04.webp %}
 
 - 三重叠加：孤独从选择变成了必然
 
+{% asset_img loneliness-is-traders-fate-fig05.webp %}
+
 - 两种孤独的分野：被吞噬的痛苦，与主动拉开的距离
+
+{% asset_img loneliness-is-traders-fate-fig06.webp %}
 
 - 牛羊成群，猛兽独行：孤独也可以是一种确认
 
+{% asset_img loneliness-is-traders-fate-fig07.webp %}
+
 - 与孤独相处：把它变成清醒，而不是伤口
+
+{% asset_img loneliness-is-traders-fate-fig08.webp %}
 
 - 写在最后
 
@@ -166,3 +185,4 @@ categories: 交易
 如果你正处在前一种孤独里，去找方法补上外部反馈的缺口。如果你正走向后一种孤独，恭喜你，这不是倒退，是你正在成为不再需要靠人群壮胆的交易员。牛羊成群，猛兽独行，选哪条路，从来不是一道需要外人替你做的选择题。
 
 免责声明：本文为交易心理与认知成长方面的个人观察与思考分享，所有内容仅用于交易心理学习交流，不构成任何投资建议，也不推荐任何具体标的或操作。市场有风险，交易需谨慎，请根据自身风险承受能力独立决策，盈亏自负。
+

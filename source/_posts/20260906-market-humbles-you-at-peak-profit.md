@@ -5,19 +5,32 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img market-humbles-you-at-peak-profit-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/market-humbles-you-at-peak-profit/
 
 - 引子：一个差一点就翻倍的账户
 
+{% asset_img market-humbles-you-at-peak-profit-fig01.webp %}
+
 - 为什么偏偏是快要成功的时候栽跟头
+
+{% asset_img market-humbles-you-at-peak-profit-fig02.webp %}
 
 - 前面几年一直亏钱，为什么突然赚钱就飘了
 
+{% asset_img market-humbles-you-at-peak-profit-fig03.webp %}
+
 - 如果换一种处理方式，结果会完全不同
+
+{% asset_img market-humbles-you-at-peak-profit-fig06.webp %}
 
 - 这种心态为什么在新手身上格外常见
 
 - 学会敬畏市场，具体应该怎么做
+
+{% asset_img market-humbles-you-at-peak-profit-fig05.webp %}
 
 - 写在最后
 
@@ -75,6 +88,8 @@ categories: 交易
 
 这也是为什么很多老交易者会建议新手，在最初的几个月里，不要盯着账户的绝对金额，而是盯着自己有没有严格执行系统。绝对金额天生带有强烈的情绪色彩，翻倍、破万这些数字会自动触发人心里对”完成一件大事”的渴望，而执行的严格程度是一个更中性、更不容易被情绪扭曲的评价标准。把注意力放在后者上，能大幅降低类似这位学员那种因为一个具体数字而临时改变操作方式的概率。
 
+{% asset_img market-humbles-you-at-peak-profit-fig04.webp %}
+
 这个案例最终指向的落点，是一句听起来简单、实际做到很难的话：你唯一能控制的，只有你自己。
 
 行情走到哪里，你控制不了。别人怎么操作，你控制不了。一笔交易最终是赚是亏，从下单那一刻起，很大程度上已经不由你控制。你真正能控制的，只有几件很具体的事：有没有按照系统的信号入场，有没有把止损设在计划好的位置，有没有把仓位控制在预先设定的比例之内，有没有在市场给出退出信号的时候果断离场。
@@ -112,3 +127,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己在交易中到底有没有管住自己的手，光靠感觉判断是不够的，需要一份真实的数据反馈。
+

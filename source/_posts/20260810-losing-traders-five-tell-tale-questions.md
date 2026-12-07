@@ -5,35 +5,56 @@ tags: [交易, 止损, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img losing-traders-five-tell-tale-questions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/losing-traders-five-tell-tale-questions/
 
 - 引子：提问方式，是交易水平最诚实的镜子
 
+{% asset_img losing-traders-five-tell-tale-questions-fig01.webp %}
+
 - 有没有群：把判断责任外包给群体情绪
+
+{% asset_img losing-traders-five-tell-tale-questions-fig02.webp %}
 
 - 解药
 
 - xx标的怎么看：把方向判断的责任让渡出去
 
+{% asset_img losing-traders-five-tell-tale-questions-fig03.webp %}
+
 - 解药
 
 - 接下来要涨要跌：向市场索要一个它从不提供的东西
+
+{% asset_img losing-traders-five-tell-tale-questions-fig04.webp %}
 
 - 解药
 
 - 有没有财富密码：对「交易是手艺」这件事的逃避
 
+{% asset_img losing-traders-five-tell-tale-questions-fig05.webp %}
+
 - 解药
 
 - 买了被套了要不要割：没有计划的人只能事后补票
+
+{% asset_img losing-traders-five-tell-tale-questions-fig06.webp %}
 
 - 解药
 
 - 共同的病根：向外求答案，还是向内求答案
 
+{% asset_img losing-traders-five-tell-tale-questions-fig07.webp %}
+
 - 一个真实转变的例子：从问遍全世界，到只问自己
 
+{% asset_img losing-traders-five-tell-tale-questions-fig09.webp %}
+
 - 解药清单：把五种提问习惯换成五个向内的动作
+
+{% asset_img losing-traders-five-tell-tale-questions-fig08.webp %}
 
 一位做了多年裸K交易的博主，在社交平台上写过一段很扎心的观察：亏钱的人一般都在问同一批问题。有没有群、某个标的怎么看、接下来要涨要跌、有没有财富密码、买了被套了要不要割。这五句话看着零散，其实指向同一个问题：一个人习惯向外求答案，还是习惯向内求答案。今天把这五类提问拆开讲清楚，顺便给出对应的解药。
 
@@ -161,6 +182,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img deciding-under-ambiguous-structure-thumb.webp %}
+
 多解结构下怎么下决定
 
 同一张图两种读法的证据一样多，这不是谁看错了。纠结分析的问题在右边走出来之前没有答案，关注计划的问题现在就能回答。两套方案都写出来，选哪套就变成了一个可以比较的问题。
+

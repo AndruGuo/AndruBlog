@@ -5,6 +5,9 @@ tags: [交易, 止损, 均线, MACD]
 categories: 交易
 ---
 
+{% asset_img moving-average-complete-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/moving-average-complete-guide/
 
 - 一、均线的本质：滞后指标，不是预言机
@@ -15,6 +18,8 @@ categories: 交易
 
 - 二、为什么 90% 散户用均线亏钱
 
+{% asset_img moving-average-complete-guide-fig01.webp %}
+
 - 错误 1：把均线当入场信号
 
 - 错误 2：把均线当支撑/阻力
@@ -22,6 +27,8 @@ categories: 交易
 - 错误 3：参数过度优化
 
 - 三、均线的 3 种用法本质区分
+
+{% asset_img moving-average-complete-guide-fig02.webp %}
 
 - 用法 1：趋势过滤（✅ 有效）
 
@@ -32,6 +39,8 @@ categories: 交易
 - 总结表
 
 - 四、均线的 3 个关键周期：20/50/200
+
+{% asset_img moving-average-complete-guide-fig03.webp %}
 
 - MA20（短期）
 
@@ -561,6 +570,9 @@ MA200 + MA50 同向 → 大概率是”健康趋势”。 两者不同向 → �
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img vegas-tunnel-complete-guide-thumb.webp %}
+
 Vegas 隧道完整用法
 
 144 是 12 的平方，169 是 13 的平方，576 和 676 是它们的四倍。四倍关系是这套系统的骨架，跨周期等价和不逆四倍两条规则都建立在它上面。EMA12 过滤线挡掉的是长针刺穿又缩回来的假信号。隧道走平时整套方法停用。
+

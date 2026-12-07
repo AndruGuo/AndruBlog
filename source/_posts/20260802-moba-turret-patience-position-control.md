@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img moba-turret-patience-position-control-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/moba-turret-patience-position-control/
 
 - 引子：一个你已经练了五年的技能，只是没用在交易上
 
+{% asset_img moba-turret-patience-position-control-fig01.webp %}
+
 - 越塔送人头，是散户最标准的死法
+
+{% asset_img moba-turret-patience-position-control-fig02.webp %}
 
 - 完整翻译对照表：把你的游戏本能装进交易系统
 
+{% asset_img moba-turret-patience-position-control-fig03.webp %}
+
 - 蹲塔的四个触发条件：什么时候你必须猥琐
+
+{% asset_img moba-turret-patience-position-control-fig04.webp %}
 
 - 一个真实感很强的案例：小林的头三个月
 
+{% asset_img moba-turret-patience-position-control-fig05.webp %}
+
 - 开团时刻：所有钱都在这几笔里
 
+{% asset_img moba-turret-patience-position-control-fig06.webp %}
+
 - 边界：职业选手可以浪，但那不是你
+
+{% asset_img moba-turret-patience-position-control-fig07.webp %}
 
 - 写在最后
 
@@ -242,3 +259,4 @@ DOTA、LOL、王者荣耀，随便哪一个，如果你打了超过五年，你�
 这句话比任何仓位公式都管用。因为你的游戏本能会诚实地告诉你答案，而你的交易理性只会替你找借口。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

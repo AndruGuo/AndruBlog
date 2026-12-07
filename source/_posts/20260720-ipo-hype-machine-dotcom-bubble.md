@@ -5,21 +5,38 @@ tags: [交易, 投资]
 categories: 交易
 ---
 
+{% asset_img ipo-hype-machine-dotcom-bubble-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ipo-hype-machine-dotcom-bubble/
 
 - 引子：一条没有终点站的责任链条
 
+{% asset_img ipo-hype-machine-dotcom-bubble-fig01.webp %}
+
 - 风投为什么急着让公司上市
+
+{% asset_img ipo-hype-machine-dotcom-bubble-fig02.webp %}
 
 - 承销投行的双重生意：卖股票和抢下一单
 
+{% asset_img ipo-hype-machine-dotcom-bubble-fig03.webp %}
+
 - 分析师的「独立」评级，独立在哪里
+
+{% asset_img ipo-hype-machine-dotcom-bubble-fig04.webp %}
 
 - 媒体需要热点，热点不需要真实
 
+{% asset_img ipo-hype-machine-dotcom-bubble-fig05.webp %}
+
 - 利益链的结构性问题：所有人都对，结果却是错的
 
+{% asset_img ipo-hype-machine-dotcom-bubble-fig06.webp %}
+
 - 普通投资者该怎么拆穿这套信任链条
+
+{% asset_img ipo-hype-machine-dotcom-bubble-fig07.webp %}
 
 - 写在最后
 
@@ -124,3 +141,4 @@ categories: 交易
 普通投资者能做的，不是指望这套结构被彻底修正，而是养成一个习惯性的追问：眼前这个正在建议我买入的声音，他的收入是不是取决于我买入之后发生的事。这个问题问出来，很多看似坚固的信任链条会立刻露出裂缝。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。历史案例分析基于公开信息整理，交易有风险，入市需谨慎。
+

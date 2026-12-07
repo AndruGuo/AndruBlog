@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 突破]
 categories: 交易
 ---
 
+{% asset_img is-market-feel-real-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/is-market-feel-real/
 
 - 引子：同一个盘面，为什么不同人判断相反？
 
+{% asset_img is-market-feel-real-fig01.webp %}
+
 - 盘感的第一层：熟知市场的客观规律
+
+{% asset_img is-market-feel-real-fig02.webp %}
 
 - 盘感的第二层：读懂群体情绪的折射
 
+{% asset_img is-market-feel-real-fig03.webp %}
+
 - 破除迷信：盘感不是预言，是合格交易员的常识
+
+{% asset_img is-market-feel-real-fig04.webp %}
 
 - 中段小结：盘感可以训练的部分到底是什么
 
+{% asset_img is-market-feel-real-fig05.webp %}
+
 - 盘感是怎么从”瞎猜”变成”有依据的快速判断”的
 
+{% asset_img is-market-feel-real-fig06.webp %}
+
 - 三个常见误区，看看你中了几个
+
+{% asset_img is-market-feel-real-fig07.webp %}
 
 - 误区一：盘感好就能不设止损
 
@@ -209,6 +226,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img setting-stage-goals-thumb.webp %}
+
 阶段性目标怎么定
 
 第一年不亏光，第二年做稳定，第三年才谈收益。前两年不该定收益目标，因为它会倒逼频率和仓位，而且收益本来就不是你能直接控制的。该定的是执行率这类过程目标。
+

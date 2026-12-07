@@ -5,9 +5,14 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img ma-institutional-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ma-institutional/
 
 - 一、散户用均线最经典的方法，也是亏钱最经典的方法
+
+{% asset_img ma-institutional-fig01.webp %}
 
 - 问题出在哪？
 
@@ -17,6 +22,8 @@ categories: 交易
 
 - 三、机构如何利用散户的均线交叉
 
+{% asset_img ma-institutional-fig03.webp %}
+
 - 散户看到的
 
 - 机构看到的
@@ -25,9 +32,13 @@ categories: 交易
 
 - 四、数据证明：均线过滤后胜率提升25%
 
+{% asset_img ma-institutional-fig04.webp %}
+
 - 怎么做到的？
 
 - 五、正确的均线使用框架
+
+{% asset_img ma-institutional-fig05.webp %}
 
 - 第一步：看均线方向，确认趋势
 
@@ -88,6 +99,8 @@ MA20一直在向下。价格在MA20下方运行了十几根K线。这说明什�
 大多数人把均线当成”信号灯”，红灯停（死叉不做），绿灯行（金叉就买）。
 
 但均线的真正作用是GPS，它告诉你方向，不告诉你何时出发。
+
+{% asset_img ma-institutional-fig02.webp %}
 
 均线向上 = 趋势向上 = 只做多，不做空。 均线向下 = 趋势向下 = 只做空，不做多。 均线走平 = 没有趋势 = 观望，不交易。
 
@@ -243,6 +256,8 @@ MA20一直在向下。价格在MA20下方运行了十几根K线。这说明什�
 
 用途：判断大趋势方向。MA200是华尔街最关注的均线，价格在MA200上方被认为是牛市，下方被认为是熊市。
 
+{% asset_img ma-institutional-fig06.webp %}
+
 实战建议：用MA200判断大方向，用MA20判断中期趋势，用K线形态找入场点。三层嵌套，从宏观到微观逐级确认。
 
 ## 七、记住三条行动指令
@@ -281,6 +296,9 @@ MA20一直在向下。价格在MA20下方运行了十几根K线。这说明什�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-ma-pullback-variants-thumb.webp %}
+
 均线回踩的三种变体
 
 触碰即弹、刺穿后收回、贴着走。第二种才是最常见的形式，影线穿到均线下方但收盘拉回。三个决定质量的因素里，均线斜率的权重最高。
+

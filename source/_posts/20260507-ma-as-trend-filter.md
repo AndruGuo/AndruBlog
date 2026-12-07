@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img ma-as-trend-filter-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ma-as-trend-filter/
 
 - 一、为什么”均线 + PA”是最强组合
@@ -15,6 +18,8 @@ categories: 交易
 
 - 二、完整系统配置：3 根均线 + 1 个副图
 
+{% asset_img ma-as-trend-filter-fig01.webp %}
+
 - 主图配置
 
 - 副图配置
@@ -24,6 +29,8 @@ categories: 交易
 - 为什么这么简洁
 
 - 三、4 步决策流程：从看图到入场
+
+{% asset_img ma-as-trend-filter-fig02.webp %}
 
 - 步骤 1：MA200 决定方向
 
@@ -36,6 +43,8 @@ categories: 交易
 - 4 步全过 = 最高质量入场
 
 - 四、不同市场环境的应对策略
+
+{% asset_img ma-as-trend-filter-fig03.webp %}
 
 - 环境 1：强势上涨趋势（多头排列）
 
@@ -54,6 +63,8 @@ categories: 交易
 - 实战案例
 
 - 六、5 个完整实战案例
+
+{% asset_img ma-as-trend-filter-fig04.webp %}
 
 - 案例 1：教科书级多头排列入场
 
@@ -691,6 +702,9 @@ Al Brooks 价格行为 体系是 PA 流派最完整的方法论。Al Brooks 自�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-market-states-and-ma-thumb.webp %}
+
 市场三态与推动均线
 
 趋势、震荡、无规则。第三种必须完全回避，认出它并走开本身就是一种能力。趋势启动后第一次回调触及的那根均线就是推动均线，它是市场自己给出的答案，比事先猜会回调到哪根线靠谱得多。跌破它的四倍均线，这段趋势可能就结束了。
+

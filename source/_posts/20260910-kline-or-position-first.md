@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img kline-or-position-first-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/kline-or-position-first/
 
 - 一、四个阶段总表
@@ -30,6 +33,8 @@ categories: 交易
 ## 一、四个阶段总表
 
 四个阶段的共同点：每阶段只有一个变量在动，其余全部固定。同时改两样东西，一百笔跑完你也不知道是哪样起了作用。
+
+{% asset_img kline-or-position-first-fig01.webp %}
 
 ## 二、为什么仓位止损排在K线前面：一道算术
 
@@ -125,6 +130,8 @@ categories: 交易
 
 假信号怎么识别，假突破的识别方法和量价关系的六种形态是这个阶段最值得先看的两块。
 
+{% asset_img kline-or-position-first-fig02.webp %}
+
 ## 七、打乱顺序的三种典型后果
 
 后果一：先学K线，止损靠感觉。 信号识别能力上来了，但单笔亏损没有上限。表现是资金曲线小赚多次然后一次回吐大半。这是最常见的一种，因为K线是四样里最有意思的。
@@ -147,10 +154,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img intraday-bias-two-variables-thumb.webp %}
+
 日内偏见：只看两个变量
 
 最新一根的收盘价，和上一根的价格极值。收在前一根极值之外，就预期下一根去够它的极值；突破失败之后的反向惯性，比突破成功之后的延续更可靠。它是方向过滤器，不是进场信号。
 
+{% asset_img three-entries-major-reversal-thumb.webp %}
+
 主要趋势反转的三种入场
 
 趋势线被突破、原极值测试失败、逆势突破成立，三步缺一不可。只走完前两步的大概率变成区间。同样一个头肩顶，出现在回调末期比出现在明确趋势中值得做得多，很多人识别的是图形，忽略的是图形所处的位置。
+

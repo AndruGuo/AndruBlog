@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img market-feel-intuition-trading-skill-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/market-feel-intuition-trading-skill/
 
 - 一、真盘感 vs 伪盘感：先剥离「事后诸葛亮」
@@ -51,6 +54,8 @@ categories: 交易
 
 真正的盘感与伪盘感之间，存在四条非常清晰的客观分界：
 
+{% asset_img market-feel-intuition-trading-skill-fig01.webp %}
+
 这与顶级棋手看一眼棋盘就能瞬间锁定候选招法的原理完全一致：看似跳过了逻辑推演，实则是大脑后台早已存下数万个标注清晰的历史局面。盘感的本质是高质量标注数据的积累，而不是凭空冒出来的第六感。
 
 ## 二、建立盘感数据库的三个有效输入来源
@@ -76,6 +81,8 @@ categories: 交易
 绝大多数人的复盘只是记账：看一眼今天赚了还是亏了，写一句「止损了」便关掉软件。这种复盘对大脑几乎零增量。
 
 真正能往盘感数据库里写数据的复盘，必须回到决策当刻重演：当时处于什么大周期背景？触发入场的具体 K 线或成交量信号是什么？后续走势在哪一根 K 线开始偏离预期？哪怕交易最终止损，只要执行完全符合规则，就是一笔优质训练样本；反之，违反规则靠运气赚来的钱，不仅不能当正样本，还必须标红纠偏。
+
+{% asset_img market-feel-intuition-trading-skill-fig02.webp %}
 
 ## 三、绕开盘感训练最常见的三个死胡同
 
@@ -119,6 +126,8 @@ categories: 交易
 
 - 如果支支吾吾只能说「涨太多了感觉该回调」，直接判定为伪盘感，禁止下单。
 
+{% asset_img market-feel-intuition-trading-skill-fig03.webp %}
+
 ### 盘感刻意练习每日记录模板
 
 ## 五、常见问题（FAQ）
@@ -138,3 +147,4 @@ categories: 交易
 ## 总结
 
 盘感既不神秘，也没有速成捷径。聚焦少数品种、用小仓位建立真实体感、坚持每天盲测预判并用费曼口述筛掉无依据的冲动，再通过周末双五案例把经验写回规则，原本飘忽不定的「感觉」才会沉淀为经得起实盘检验的交易判断力。
+

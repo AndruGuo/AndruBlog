@@ -5,17 +5,30 @@ tags: [交易, K线, 杠杆, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img liquidation-heatmap-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/liquidation-heatmap-trap/
 
 - 引子：那张让无数人爆仓的地图
 
+{% asset_img liquidation-heatmap-trap-fig01.webp %}
+
 - 清算热力图到底是什么：一张基于持仓推算出来的地图
+
+{% asset_img liquidation-heatmap-trap-fig02.webp %}
 
 - 为什么它在震荡行情里”看起来”很准
 
+{% asset_img liquidation-heatmap-trap-fig03.webp %}
+
 - 单边行情里，这张图为什么会”骗人”甚至变成陷阱
 
+{% asset_img liquidation-heatmap-trap-fig04.webp %}
+
 - 三种最典型的”被热力图坑惨”的场景
+
+{% asset_img liquidation-heatmap-trap-fig05.webp %}
 
 - 场景一：逼空行情里的”提前摸顶”
 
@@ -25,9 +38,15 @@ categories: 交易
 
 - 使用边界：什么时候能看，什么时候必须无视
 
+{% asset_img liquidation-heatmap-trap-fig06.webp %}
+
 - 更靠谱的用法：从”提前预测”到”事后印证”
 
+{% asset_img liquidation-heatmap-trap-fig07.webp %}
+
 - 一次典型的亏损复盘：从相信热力图到爆仓的全过程
+
+{% asset_img liquidation-heatmap-trap-fig08.webp %}
 
 - 写在最后
 
@@ -176,3 +195,4 @@ categories: 交易
 任何一个交易工具都有它的使用场景，没有放之四海而皆准的指标。与其执着于找到一个”永远有效”的信号，不如花时间搞清楚每一个工具背后的原理和局限，知道它在什么条件下会失灵，比知道它在什么条件下会应验更重要。这条思路不仅适用于清算数据，也适用于任何一种你正在依赖的分析工具。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

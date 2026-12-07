@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img mobile-alerts-and-conditional-orders-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/mobile-alerts-and-conditional-orders/
 
 - 一、三样东西，三种失败方式
@@ -71,6 +74,8 @@ categories: 交易
 
 条件触发了，报单因为资金不足或者涨跌停被拒绝，这时候系统是重试还是就此作废？多数是作废，而且不一定会给你明确的通知。设完之后第二天检查一次执行状态，是必要的习惯。
 
+{% asset_img mobile-alerts-and-conditional-orders-fig01.webp %}
+
 ## 三、一个晚上就能做完的验证
 
 上面六项里，第一项有一个不需要问任何人的验证方法。
@@ -92,6 +97,8 @@ categories: 交易
 第三层，纸面计划负责兜底。 前两层都可能失效：推送被系统杀掉、条件单因为涨跌停没成交。所以盘后要有一份写下来的计划，包含每个持仓的止损位和触发后的动作。第二天开盘前看一眼，发现前两层没起作用时手动补上。
 
 盘后花多久做这件事，见半小时盘后流程；把触发和未触发的记录留痕，见从交易记录里找问题。
+
+{% asset_img mobile-alerts-and-conditional-orders-fig02.webp %}
 
 ## 五、条件单的四个失效场景
 
@@ -122,3 +129,4 @@ categories: 交易
 先花十分钟做一次关机测试。多数人会在这一步发现，自己一直以为的服务器端止损，其实躺在手机里。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

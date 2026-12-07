@@ -5,21 +5,38 @@ tags: [交易, K线, MACD, RSI]
 categories: 交易
 ---
 
+{% asset_img joining-profitable-traders-price-volume-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/joining-profitable-traders-price-volume/
 
 - 引子
 
+{% asset_img article-198-fig01.webp %}
+
 - 80%和20%的本质差距是什么
+
+{% asset_img article-198-fig02.webp %}
 
 - 四个经典量价规律：看懂市场的基本词汇
 
+{% asset_img article-198-fig03.webp %}
+
 - 量价背离的深度拆解
+
+{% asset_img article-198-fig04.webp %}
 
 - 四步实战决策框架
 
+{% asset_img article-198-fig05.webp %}
+
 - 20%的人和80%的人真正在做什么
 
+{% asset_img article-198-fig06.webp %}
+
 - 量价关系的使用误区
+
+{% asset_img article-198-fig07.webp %}
 
 - 总结：从知道到做到的关键
 
@@ -284,3 +301,4 @@ categories: 交易
 - 新手看价老手看量：成交量六大形态实战手册
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

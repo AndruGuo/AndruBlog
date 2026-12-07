@@ -5,13 +5,20 @@ tags: [交易, 均线, MACD, RSI]
 categories: 交易
 ---
 
+{% asset_img macd-golden-cross-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/macd-golden-cross/
 
 - 一、MACD到底是什么？先把底层逻辑搞清楚
 
+{% asset_img macd-golden-cross-fig01.webp %}
+
 - 四大组成部分
 
 - 二、位置比交叉重要100倍
+
+{% asset_img macd-golden-cross-fig02.webp %}
 
 - 零轴上方的金叉：真金叉
 
@@ -22,6 +29,8 @@ categories: 交易
 - 零轴下方的死叉：空头加强
 
 - 三、背离：预警信号，不是进场命令
+
+{% asset_img macd-golden-cross-fig04.webp %}
 
 - 背离的正确用法
 
@@ -37,11 +46,15 @@ categories: 交易
 
 - 日线/周线MACD：战略级信号
 
+{% asset_img macd-golden-cross-fig06.webp %}
+
 - 五、MACD与其他指标的组合用法
 
 - 组合一：MACD + 均线（趋势确认）
 
 - 组合二：MACD + RSI（过滤背离）
+
+{% asset_img macd-golden-cross-fig07.webp %}
 
 - 组合三：MACD + 成交量（验证力量）
 
@@ -123,6 +136,8 @@ MACD在零轴上方运行，说明什么？说明12日EMA在26日EMA上方，中
 
 这才是真正害人的东西。
 
+{% asset_img macd-golden-cross-fig03.webp %}
+
 MACD在零轴下方运行，说明12日EMA在26日EMA下方，中期趋势是向下的。
 
 在这个背景下出现金叉，意味着什么？意味着在下跌趋势中出现了一段反弹。DIF从深度负值区域开始回升，上穿了DEA，看起来像是”要涨了”。
@@ -186,6 +201,8 @@ MACD背离是另一个被严重误用的概念。
 如果你在第一次顶背离的时候就做空了，你现在已经亏了很多。
 
 这就是为什么背离不能直接当进场信号。它的时效性是不确定的。 背离出现到趋势真正反转之间，可能间隔一天，也可能间隔一个月。
+
+{% asset_img macd-golden-cross-fig05.webp %}
 
 ## 四、不同周期的MACD表现差异
 
@@ -289,6 +306,8 @@ MACD能告诉你趋势的方向和力量的变化。它不能告诉你突发新�
 
 前面已经讲了组合用法。单独用MACD做交易，就像只看温度计来判断要不要出门，你不看风力、不看降水概率、不看空气质量，光看个温度能做出正确决策吗？
 
+{% asset_img macd-golden-cross-fig08.webp %}
+
 ### 实话三：周期越大，MACD越可靠
 
 这条前面也详细讲了。补充一点：周期越大越可靠，但不代表小周期完全没用。小周期的MACD可以用于微调入场和出场的时机，前提是你已经用大周期确定了方向。
@@ -334,3 +353,4 @@ MACD能告诉你趋势的方向和力量的变化。它不能告诉你突发新�
 评论区聊聊：你之前用MACD亏过钱吗？踩了哪个坑？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

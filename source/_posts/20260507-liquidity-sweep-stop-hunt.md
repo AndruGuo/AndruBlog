@@ -5,11 +5,16 @@ tags: [交易, 止损, ICT, SMC]
 categories: 交易
 ---
 
+{% asset_img liquidity-sweep-stop-hunt-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/liquidity-sweep-stop-hunt/
 
 - 一、先复习一下流动性的真实定义
 
 - 二、流动性猎场 1：等高/等低点
+
+{% asset_img liquidity-sweep-stop-hunt-fig01.webp %}
 
 - 什么是”等高/等低点”
 
@@ -28,6 +33,8 @@ categories: 交易
 - 散户跟猎的方法
 
 - 四、流动性猎场 3：FTB（Failed To Break）未能突破
+
+{% asset_img liquidity-sweep-stop-hunt-fig02.webp %}
 
 - 什么是 FTB
 
@@ -49,6 +56,8 @@ categories: 交易
 
 - 六、3 个机构猎杀的高发时间窗口
 
+{% asset_img liquidity-sweep-stop-hunt-fig03.webp %}
+
 - 窗口 1：纽约开盘前后（北京时间 21:00-22:30）
 
 - 窗口 2：伦敦开盘前后（北京时间 16:00-17:30）
@@ -56,6 +65,8 @@ categories: 交易
 - 窗口 3：A 股开盘窗口（北京时间 9:30-10:00）
 
 - 七、扫完之后怎么跟：折扣订单块入场法
+
+{% asset_img liquidity-sweep-stop-hunt-fig04.webp %}
 
 - 关键判断：扫完后是反转还是延续
 
@@ -477,10 +488,15 @@ ICT/SMC 系列下一篇：订单块完全指南：机构留下的建仓痕迹。
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img locating-stop-clusters-thumb.webp %}
+
 止损密集区怎么定位
 
 明显的转折低点下方、整数关口上下方、突破位下方，这三类一定有堆积。用成交量、测试次数、时间距离三个指标估厚度，三个都强的位置几乎一定会被测试，问题只是什么时候。
 
+{% asset_img wedge-entries-and-stops-thumb.webp %}
+
 楔形的两种入场与三种止损
 
 通道线挂单盈亏比好但胜率低，突破后回调进场反过来。两种没有优劣，选一种坚持用，最怕在两者之间反复切换。止损宽窄的跷跷板动不了，取决于你的系统靠什么赚钱。
+

@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img mental-account-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/mental-account-trading/
 
 - 一、什么是心理账户
@@ -14,6 +17,8 @@ categories: 交易
 - 在交易中的表现
 
 - 二、交易中的 4 种心理账户陷阱
+
+{% asset_img mental-account-trading-fig01.webp %}
 
 - 陷阱 1：赚来的钱 = 不心疼
 
@@ -500,3 +505,4 @@ Thaler 教授的实验：
 - 心理账户陷阱（本篇）
 
 把这 2 篇连起来，你拥有了完整的”行为经济学交易知识库”。
+

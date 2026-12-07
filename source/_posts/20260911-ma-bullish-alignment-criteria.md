@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img ma-bullish-alignment-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ma-bullish-alignment-criteria/
 
 - 一、四条判据一次列完
@@ -38,6 +41,8 @@ categories: 交易
 ## 一、四条判据一次列完
 
 四条同时成立，并且维持至少 3 个交易日，才叫多头排列。单日满足不算，均线是滞后指标，单日的排列状态经常在次日被一根回调K线破坏。
+
+{% asset_img ma-bullish-alignment-criteria-fig01.webp %}
 
 ## 二、条数这个问题的完整答案
 
@@ -101,6 +106,8 @@ categories: 交易
 
 这一条对应第一条判据里的 10 倍约束，它存在的唯一目的就是挡掉这类自我重复的参数组合。
 
+{% asset_img ma-bullish-alignment-criteria-fig02.webp %}
+
 ## 六、四个失效场景
 
 上市不满 60 个交易日的新股不适用。60 日线需要 60 个交易日的数据才有意义，次新股画出来的长周期均线是残缺的。
@@ -135,14 +142,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img building-an-indicator-stack-thumb.webp %}
+
 指标体系怎么搭
 
 趋势类和摆动类的用法方向相反，场景错配是最常见的亏损原因。标准配置是三个：方向一个、动能一个、量能一个。每个维度只配一个，同类指标加了也只是重复计算。
+
+{% asset_img four-dimensions-of-indicators-thumb.webp %}
 
 指标只需要四个维度
 
 方向、动能、量能、波动率，每个维度配一个指标就够。更关键的是定位：让指标负责否决，别让它负责下单。进场依据永远是价格结构和位置。
 
+{% asset_img grading-and-using-divergence-thumb.webp %}
+
 背离只是减速信号
 
 价格创新高但动能没有跟上，说明这一波的力量不如前一波。动能衰减和方向反转之间可能隔着很长一段，强势行情里背离能连续出现三四次都不掉头。
+

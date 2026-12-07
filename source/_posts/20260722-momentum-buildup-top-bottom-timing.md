@@ -5,19 +5,34 @@ tags: [交易, K线]
 categories: 交易
 ---
 
+{% asset_img momentum-buildup-top-bottom-timing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/momentum-buildup-top-bottom-timing/
 
 - 引子：为什么”猜中那个点”从一开始就是笔亏本买卖
 
+{% asset_img momentum-buildup-top-bottom-timing-fig01.webp %}
+
 - 势能这个比喻，说的到底是什么
+
+{% asset_img momentum-buildup-top-bottom-timing-fig02.webp %}
 
 - 顶底刚出现的那一刻，势能几乎为零，这笔交易的性价比从一开始就低
 
+{% asset_img momentum-buildup-top-bottom-timing-fig03.webp %}
+
 - 一段历史大跌案例：等势能积累够了再进场，为什么整体收益反而更高
+
+{% asset_img momentum-buildup-top-bottom-timing-fig04.webp %}
 
 - 怎么在实盘里判断势能是不是已经积蓄到位
 
+{% asset_img momentum-buildup-top-bottom-timing-fig05.webp %}
+
 - 写在最后：放弃猜点位的执念，换成等势能的耐心
+
+{% asset_img momentum-buildup-top-bottom-timing-fig06.webp %}
 
 很多人抄底摸顶亏钱，第一反应都是怪自己判断错了方向，觉得只要下次猜得更准一点就好。但有一种可能你从没想过：哪怕你判断的方向完全正确，只要你选择在顶部或底部刚刚出现的那一刻进场，这笔交易本身的性价比就已经很差了。这背后的道理，跟物理学里的势能概念很像。一个物体要往前冲，得先积蓄能量，能量攒得不够，冲不出去；能量攒得越久，冲出去的时候动量就越大。价格也是一样，顶或底刚刚成形的那一刻，市场里推动下一段行情的势能几乎是零，这时候去精确狙击这个点位，赔率天然就不划算。这篇文章想把这个比喻拆开讲透，再用一段历史上真实发生过的大跌行情算一笔账，告诉你为什么放弃猜中最精确顶底点位这种执念，反而能让你的交易赔率变得更好看。
 
@@ -114,3 +129,4 @@ categories: 交易
 一个物体要冲得远，得先攒够势能。一段行情要走得远，同样得先攒够势能。别急着在势能为零的地方下重注，那笔账，怎么算都不划算。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

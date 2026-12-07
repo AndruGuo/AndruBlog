@@ -5,21 +5,38 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img learning-trading-books-reality-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/learning-trading-books-reality/
 
 - 引子
 
+{% asset_img article-156-fig01.webp %}
+
 - 书能给你的：理论框架、经验参照、思维纠偏
+
+{% asset_img article-156-fig01.webp %}
 
 - 书不能给你的：市场感、情绪控制、真实执行力
 
+{% asset_img article-156-fig01.webp %}
+
 - 书在学习过程中的正确位置：起点，不是终点
+
+{% asset_img article-156-fig01.webp %}
 
 - 读书加验证：唯一正确的顺序
 
+{% asset_img article-156-fig01.webp %}
+
 - 为什么很多人读了很多书，还是一直亏钱
 
+{% asset_img article-156-fig01.webp %}
+
 - 总结
+
+{% asset_img article-156-fig01.webp %}
 
 
 
@@ -240,3 +257,4 @@ categories: 交易
 - 交易道理都明白就是做不到怎么办
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

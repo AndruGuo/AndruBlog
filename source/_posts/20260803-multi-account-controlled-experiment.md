@@ -5,21 +5,38 @@ tags: [交易, K线, 交易心理]
 categories: 交易
 ---
 
+{% asset_img multi-account-controlled-experiment-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/multi-account-controlled-experiment/
 
 - 引子：一个几乎人人都懊悔过的问题
 
+{% asset_img multi-account-controlled-experiment-fig01.webp %}
+
 - 这个实验到底控制了什么变量
+
+{% asset_img multi-account-controlled-experiment-fig02.webp %}
 
 - 为什么小账号大概率会赢
 
+{% asset_img multi-account-controlled-experiment-fig03.webp %}
+
 - 怎么设计这个实验才科学
+
+{% asset_img multi-account-controlled-experiment-fig04.webp %}
 
 - 这个实验真正在帮你测什么
 
+{% asset_img multi-account-controlled-experiment-fig05.webp %}
+
 - 延伸做法：按策略分账号
 
+{% asset_img multi-account-controlled-experiment-fig06.webp %}
+
 - 一个虚构但符合真实规律的演示
+
+{% asset_img multi-account-controlled-experiment-fig07.webp %}
 
 - 写在最后
 
@@ -138,3 +155,4 @@ categories: 交易
 大多数交易者穷尽一生都在换策略、换指标、换老师，却从没想过要去测一测，同一套方法在自己手里，究竟能承受多大的资金量而不变形。这个问题的答案，可能比换十个策略更值钱。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

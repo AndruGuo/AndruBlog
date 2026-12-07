@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 突破, 震荡]
 categories: 交易
 ---
 
+{% asset_img market-manipulation-accumulation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/market-manipulation-accumulation/
 
 - 一、什么是”吸筹”：庄家行为的本质
@@ -14,6 +17,8 @@ categories: 交易
 - 吸筹 vs 普通震荡
 
 - 二、庄家吸筹的 5 个识别信号
+
+{% asset_img market-manipulation-accumulation-fig01.webp %}
 
 - 信号 1：长期低位横盘 + 量能持续
 
@@ -36,6 +41,8 @@ categories: 交易
 - 模式 4：暴跌后吸筹
 
 - 四、跟着庄家上车的 3 个方法
+
+{% asset_img market-manipulation-accumulation-fig02.webp %}
 
 - 方法 1：等”主力突破”
 
@@ -416,3 +423,4 @@ categories: 交易
 把吸筹识别做成本能，你能从”被收割”转向”跟在庄家后面吃肉”。
 
 庄家系列下一篇：庄家出货的 5 个识别信号：怎么避开”高位接盘”。出货比吸筹更隐蔽，但有规律。
+

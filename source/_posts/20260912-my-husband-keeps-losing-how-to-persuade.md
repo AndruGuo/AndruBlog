@@ -5,6 +5,9 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img my-husband-keeps-losing-how-to-persuade-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/my-husband-keeps-losing-how-to-persuade/
 
 - 一、六个信号，按是否需要对方配合分成两组
@@ -85,6 +88,8 @@ C 档：信号 6 触发。
 
 C 档和 A、B 档不是递进关系，它可以在任何时候直接出现。出现之后，财务问题全部延后。
 
+{% asset_img my-husband-keeps-losing-how-to-persuade-fig01.webp %}
+
 ## 五、三件家属做了会起反效果的事
 
 第一件，转发劝诫内容。
@@ -117,6 +122,8 @@ C 档和 A、B 档不是递进关系，它可以在任何时候直接出现。�
 
 这一条不需要对方同意，也不需要告知与否上的纠结。它属于家庭财务的常规安排，本来就该有。
 
+{% asset_img my-husband-keeps-losing-how-to-persuade-fig02.webp %}
+
 ## 七、关于「劝」这件事本身
 
 有一个判断值得写在这里，它可能和期待不一样。
@@ -136,3 +143,4 @@ C 档和 A、B 档不是递进关系，它可以在任何时候直接出现。�
 前两件需要对方在场，第三件不需要。如果今天只能做一件，做第三件。
 
 本文内容仅供教育和参考用途，不构成任何投资建议，也不构成法律或医疗意见。涉及债务认定与心理健康的具体问题，请咨询专业人士。交易有风险，入市须谨慎。
+

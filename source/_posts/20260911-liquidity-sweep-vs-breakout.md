@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, ICT]
 categories: 交易
 ---
 
+{% asset_img liquidity-sweep-vs-breakout-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/liquidity-sweep-vs-breakout/
 
 - 一、定义口径：ICT 的扫荡和威科夫的弹簧
@@ -48,6 +51,8 @@ categories: 交易
 ## 二、四条判据一次列完
 
 第一条和第三条可以在刺穿当根就读出来，第二条和第四条需要等。这意味着刺穿发生的当下，你只能做概率判断，不能做确定判断。 这一点必须先接受，否则后面所有规则都会被「我要立刻知道答案」的冲动破坏掉。
+
+{% asset_img liquidity-sweep-vs-breakout-fig01.webp %}
 
 ## 三、收回速度分四档
 
@@ -109,6 +114,8 @@ categories: 交易
 
 过滤方法：把刺穿当根的成交量和同时段过去 20 天的平均成交量比较，低于平均的一律不算扫荡。扫荡的本质是取流动性，没有成交量就没有流动性可取。
 
+{% asset_img liquidity-sweep-vs-breakout-fig02.webp %}
+
 ## 七、四个失效场景
 
 A股涨跌停板附近不适用。接近涨跌停时的价格行为受规则约束，影线形态不反映真实的订单分布。
@@ -143,14 +150,21 @@ A股涨跌停板附近不适用。接近涨跌停时的价格行为受规则约�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img accumulation-shakeout-markup-distribution-thumb.webp %}
+
 建仓、洗盘、拉升、派发
 
 这四组形态都可以只用可观察的证据来描述：量在哪里放、在哪里缩、价格有没有跟上。砸破支撑的那一刻，洗盘和真跌破的图形完全一样，区别只在后面几根收不收得回来，所以正确的动作是等。
+
+{% asset_img barbed-wire-pattern-thumb.webp %}
 
 铁丝网形态
 
 三根以上大部分重叠、至少含一根十字星、整体很窄。这不是蓄力，是没有共识，所以在这里进场无论哪个方向都会被反复扫。和盘整最直接的区分：你能不能画出清晰的上下边界。
 
+{% asset_img climax-reversal-final-flag-thumb.webp %}
+
 高潮反转与末端旗形
 
 高潮反转没有测试过程，止损远到几乎没法做；末端旗形和中继旗形形态完全一样，事前分不出来。这两种最实际的用法是减仓，不是反手，因为在趋势末段赌方向的代价特别贵。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 外汇]
 categories: 交易
 ---
 
+{% asset_img main-force-intent-reading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/main-force-intent-reading/
 
 - 一、主力行为的 4 阶段循环
@@ -21,6 +24,8 @@ categories: 交易
 
 - 二、4 阶段的时间长度
 
+{% asset_img main-force-intent-reading-fig01.webp %}
+
 - 个股（年级别）
 
 - 加密货币（4 年减半周期）
@@ -30,6 +35,8 @@ categories: 交易
 - 外汇（短周期）
 
 - 三、6 个关键转折点的识别
+
+{% asset_img main-force-intent-reading-fig02.webp %}
 
 - 转折点 1：吸筹 → 拉升的”突破”
 
@@ -452,3 +459,4 @@ categories: 交易
 - 主力意图判读：从盘面信号读懂大资金行为（本篇）
 
 把这 3 篇 + ICT/SMC 体系 + PA 流派 结合，你拥有了完整的”机构行为分析”工具箱。
+

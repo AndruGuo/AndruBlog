@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img leverage-paradox-risk-exposure-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/leverage-paradox-risk-exposure/
 
 - 引子：两笔仓位，同样的名义头寸，两种命运
 
+{% asset_img leverage-paradox-risk-exposure-fig01.webp %}
+
 - 先拆概念：杠杆倍数和风险敞口根本不是一回事
+
+{% asset_img leverage-paradox-risk-exposure-fig02.webp %}
 
 - 风险敞口怎么算：一个国家级交易员都在用的公式
 
+{% asset_img leverage-paradox-risk-exposure-fig03.webp %}
+
 - 历史验证：312、519、1011，同样的极端行情，两种结局
+
+{% asset_img leverage-paradox-risk-exposure-fig04.webp %}
 
 - 为什么大多数人只盯着杠杆倍数：一个心理误区
 
+{% asset_img leverage-paradox-risk-exposure-fig05.webp %}
+
 - 真正该管理的变量：把风险敞口设成一个固定上限
 
+{% asset_img leverage-paradox-risk-exposure-fig06.webp %}
+
 - 一个容易被忽略的补充：敞口计算要包含滑点和插针
+
+{% asset_img leverage-paradox-risk-exposure-fig07.webp %}
 
 - 写在最后
 
@@ -150,3 +167,4 @@ B呢？B的全部本金都在这一笔仓位里。只要标的价格出现一次
 下一次开仓前，不妨先把杠杆倍数放在一边，问自己一个更朴素的问题：这一笔交易如果完全做错，我会损失总资金的百分之几？如果这个答案你能坦然接受，再去谈用多少倍杠杆才划算。顺序反过来，才是大多数账户出问题的真正起点。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。杠杆交易风险极高，可能导致本金全部损失甚至倒欠，入市前请充分了解相关产品规则，交易有风险，入市需谨慎。
+

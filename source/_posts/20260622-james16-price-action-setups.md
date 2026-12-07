@@ -5,17 +5,30 @@ tags: [交易, K线, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img james16-price-action-setups-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/james16-price-action-setups/
 
 - 引子：James16 是谁，为什么值得认真学
 
+{% asset_img james16-price-action-setups-fig01.webp %}
+
 - 哲学一：高时间周期优先，越大的周期信号越可靠
+
+{% asset_img james16-price-action-setups-fig02.webp %}
 
 - 哲学二：顺势而为，上升找回调买，下降找反弹卖
 
+{% asset_img james16-price-action-setups-fig03.webp %}
+
 - 哲学三：汇合区，只在多重证据叠加的关键位置出手
 
+{% asset_img james16-price-action-setups-fig04.webp %}
+
 - 六大核心K线形态(上)：双底双顶系：DBLHC 与 DBHLC
+
+{% asset_img james16-price-action-setups-fig05.webp %}
 
 - DBLHC：看涨信号(Double Bottom Low, Higher Close)
 
@@ -23,17 +36,23 @@ categories: 交易
 
 - 六大核心K线形态(中)：相同高点与相同低点
 
+{% asset_img james16-price-action-setups-fig06.webp %}
+
 - 相同高点(Same High)：支撑恢复，继续上涨
 
 - 相同低点(Same Low)：阻力恢复，继续下跌
 
 - 六大核心K线形态(下)：吞没系：BUOVB 与 BEOVD
 
+{% asset_img james16-price-action-setups-fig07.webp %}
+
 - BUOVB：看涨吞没(Bullish Outside Vertical Bar)
 
 - BEOVD：看跌吞没(Bearish Outside Vertical Bar Down)
 
 - 两个辅助工具：均线与肯特纳通道
+
+{% asset_img james16-price-action-setups-fig08.webp %}
 
 - 均线：定趋势、找动态支撑阻力
 
@@ -42,6 +61,8 @@ categories: 交易
 - 把整套体系串成一个可执行的流程
 
 - 写在最后
+
+{% asset_img james16-price-action-setups-fig01.webp %}
 
 很多人学技术分析，越学越乱。MACD、RSI、布林带、KDJ，一个屏幕挂满指标，结果信号互相打架，越看越不敢下单。James16 走的是完全相反的路：把所有指标关掉，只看裸露的K线本身。他相信价格里已经写满了所有信息，你要做的不是叠加更多工具，而是学会读懂几个高胜率的K线形态，然后在对的位置、对的方向、耐心等它出现。这篇文章拆解 James16 价格行为策略的核心：三条交易哲学 + 六大K线形态 + 两个辅助工具，看完你会发现，原来做交易可以这么简单。
 
@@ -284,3 +305,4 @@ James16 给你的，就是这样一套极简框架：在大周期上，沿趋势
 把交易做成一门手艺，而不是一场赌博。从简化开始。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。任何技术形态都不能保证盈利，K线形态只代表概率优势，务必结合严格的风险管理和资金管理使用。
+

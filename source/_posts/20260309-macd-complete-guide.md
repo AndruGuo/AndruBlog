@@ -5,6 +5,9 @@ tags: [交易, 止损, 均线, MACD]
 categories: 交易
 ---
 
+{% asset_img macd-complete-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/macd-complete-guide/
 
 - 一、MACD 的精确构成：它到底在测量什么
@@ -61,6 +64,8 @@ MACD 金叉（DIF 上穿 DEA）与死叉（DIF 下穿 DEA）流传最广，却�
 
 背离（Divergence）是指主图价格走向与副图 MACD 动量走向出现分歧，是 MACD 最核心的预警能力。
 
+{% asset_img macd-complete-guide-fig01.webp %}
+
 如上图按标准 EMA(12) / EMA(26) / DEA(9) 真实演算所示：
 
 - 常规顶背离（看跌预警）：价格在经历一段持续上涨后创出更高高点（波峰 2 高于波峰 1），但对应的 MACD 峰值（DIF 线峰顶或红柱高度与面积）却明显低于前一波，说明价格靠惯性推高，背后买盘动能正在衰减。
@@ -78,6 +83,8 @@ MACD 金叉（DIF 上穿 DEA）与死叉（DIF 下穿 DEA）流传最广，却�
 ## 四、进阶分水岭：常规背离 vs 隐藏背离对照表
 
 除了预警反转的常规背离，进阶交易者更常用**隐藏背离（Hidden Divergence）**来做顺势回调入场。四类背离极易混淆，用下面这张对照表一次彻底分清：
+
+{% asset_img macd-complete-guide-fig02.webp %}
 
 把隐藏背离放进实盘看非常直观：上升趋势中价格健康回调、没有跌破前低（低点抬高），但 MACD 已经深幅回调把短线超买动量彻底释放干净，这说明空头砸盘花了很大力气却没能把价格砸出新低，多头结构依旧牢固。
 
@@ -105,6 +112,8 @@ MACD 金叉（DIF 上穿 DEA）与死叉（DIF 下穿 DEA）流传最广，却�
 
 - 误区 4：忽略同向风险预算。无论背离形态多标准，单笔计划亏损仍应严控在账户净值的 1% 到 2% 以内。
 
+{% asset_img macd-complete-guide-fig03.webp %}
+
 ## 六、常见问题（FAQ）
 
 ### 1. MACD 看红绿柱背离好，还是看 DIF 快线背离好？
@@ -127,6 +136,9 @@ MACD 是把价格动量可视化的实用辅助工具：放弃在震荡期机械
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img macd-divergence-method-thumb.webp %}
+
 MACD 背离交易法
 
 价格连创新低而柱状图波谷连续抬高，这就是底背离。看柱子不看金叉死叉，柱子的变化发生在交叉之前。一次背离经常无效，连续两三次才可靠。最核心的误解是把「动能不足」读成「马上反转」，动能不足之后更常见的是横盘。
+

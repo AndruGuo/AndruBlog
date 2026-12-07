@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 外汇]
 categories: 交易
 ---
 
+{% asset_img loss-postmortem-template-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/loss-postmortem-template/
 
 - 一、大亏复盘为什么对散户那么难
@@ -14,6 +17,8 @@ categories: 交易
 - 深度复盘的 3 个标志
 
 - 二、大亏复盘的 5 步深度模板
+
+{% asset_img loss-postmortem-template-fig01.webp %}
 
 - 步骤 1：事实记录（10 分钟）
 
@@ -440,3 +445,4 @@ categories: 交易
 把这套模板内化，每次大亏会让你成长一个层级。
 
 复盘系列下一篇：市场顶部识别与逃顶复盘。学会从历史顶部找到逃顶信号。
+

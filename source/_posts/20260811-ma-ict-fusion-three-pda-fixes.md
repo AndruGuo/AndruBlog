@@ -5,21 +5,38 @@ tags: [交易, K线, ICT, SMC]
 categories: 交易
 ---
 
+{% asset_img ma-ict-fusion-three-pda-fixes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ma-ict-fusion-three-pda-fixes/
 
 - 引子：从均线到ICT，再从ICT绕回均线
 
+{% asset_img ma-ict-fusion-three-pda-fixes-fig01.webp %}
+
 - 为什么单纯的ICT或者单纯的均线，各自都有明显短板
+
+{% asset_img ma-ict-fusion-three-pda-fixes-fig02.webp %}
 
 - 问题一：连续PDA同时出现，该以哪一个为准
 
+{% asset_img ma-ict-fusion-three-pda-fixes-fig03.webp %}
+
 - 问题二：什么时候该真正出手
+
+{% asset_img ma-ict-fusion-three-pda-fixes-fig04.webp %}
 
 - 问题三：目标价该定在哪里
 
+{% asset_img ma-ict-fusion-three-pda-fixes-fig05.webp %}
+
 - 完整流程演示：从判断偏见到设定目标价
 
+{% asset_img ma-ict-fusion-three-pda-fixes-fig06.webp %}
+
 - 写在最后
+
+{% asset_img ma-ict-fusion-three-pda-fixes-fig07.webp %}
 
 很多交易者的成长路径是先学均线、再学ICT、然后把均线彻底扔掉。这条路走到后期常会撞上三个具体的执行难题：图上同时出现好几个前期关键价格区间不知道该盯哪个、结构确认全靠经验判断容易犹豫、目标价定在哪没有客观依据。一位有多年实盘经验、系统经历过均线到ICT转型的交易者，把这两套体系重新做了一次融合改良，均线部分做了极简化处理，专门解决这三个问题。今天把这套改良方案的逻辑和操作流程完整拆开讲。
 
@@ -138,3 +155,4 @@ PDA的全称是Previous Draw on Liquidity，指的是价格历史上留下的、
 PD 日内分区法
 
 把一段行情对半分，均衡点上方只找空，下方只找多，中间不做。它挡掉的正是最常见的那个亏损：方向判断对了，但在这段行情最贵的位置进场。均衡点的好处是很难因为画法不同而得出相反结论。
+

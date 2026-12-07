@@ -5,21 +5,38 @@ tags: [交易, 均线, 期货, 外汇]
 categories: 交易
 ---
 
+{% asset_img maker-taker-role-trend-vs-range-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/maker-taker-role-trend-vs-range/
 
 - 引子：一个大多数交易者从没想过的问题
 
+{% asset_img maker-taker-role-trend-vs-range-fig01.webp %}
+
 - 什么是Maker，什么是Taker
+
+{% asset_img maker-taker-role-trend-vs-range-fig02.webp %}
 
 - 趋势交易：你在扮演的是Taker
 
+{% asset_img maker-taker-role-trend-vs-range-fig03.webp %}
+
 - Taker吃的，是谁的流动性
+
+{% asset_img maker-taker-role-trend-vs-range-fig04.webp %}
 
 - 震荡交易：你在扮演的是Maker
 
+{% asset_img maker-taker-role-trend-vs-range-fig05.webp %}
+
 - Maker赚的，是谁的钱
 
+{% asset_img maker-taker-role-trend-vs-range-fig06.webp %}
+
 - 委托方式的差异，是两套世界观的差异
+
+{% asset_img maker-taker-role-trend-vs-range-fig07.webp %}
 
 - 混着做的陷阱：两头不讨好
 
@@ -182,3 +199,4 @@ Maker和Taker这两个概念，表面上看只是一个交易所手续费分类�
 下次打开交易软件准备下单之前，不妨先停三秒钟，问自己一句：这一笔，我打算当Maker，还是当Taker？想清楚这个问题，比纠结指标参数重要得多。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

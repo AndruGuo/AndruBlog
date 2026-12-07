@@ -5,17 +5,30 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img main-vs-minor-support-resistance-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/main-vs-minor-support-resistance/
 
 - 引子：为什么有的支撑一碰就反转，有的一捅就破？
 
+{% asset_img main-vs-minor-support-resistance-fig01.webp %}
+
 - 什么是主支撑阻力：决定方向和仓位的关键价位
+
+{% asset_img main-vs-minor-support-resistance-fig02.webp %}
 
 - 什么是副支撑阻力：只优化点位和盈亏比的小价位
 
+{% asset_img main-vs-minor-support-resistance-fig03.webp %}
+
 - 新手最致命的错：把副支撑阻力当主支撑阻力用
 
+{% asset_img main-vs-minor-support-resistance-fig04.webp %}
+
 - 怎么区分主副：三个判断维度
+
+{% asset_img main-vs-minor-support-resistance-fig05.webp %}
 
 - 维度一：看周期级别
 
@@ -25,6 +38,8 @@ categories: 交易
 
 - 怎么分别用：主的定方向定仓位，副的优化进出场
 
+{% asset_img main-vs-minor-support-resistance-fig06.webp %}
+
 - 第一步：用主支撑阻力定方向和仓位
 
 - 第二步：用副支撑阻力优化进出场
@@ -32,6 +47,8 @@ categories: 交易
 - 把两步串起来
 
 - 写在最后
+
+{% asset_img main-vs-minor-support-resistance-fig07.webp %}
 
 很多散户的图上画满了支撑阻力线，密密麻麻，每一条都觉得重要。结果就是：价格碰到这条线，他重仓做多；碰到那条线，他又重仓做空。一天来回被打几个耳光。问题不在他画得不对，而在他把所有支撑阻力位都当成了同一个级别。真相是，支撑阻力分两级：一级叫主支撑阻力，它决定行情走哪个方向、决定你该用多大仓位；另一级叫副支撑阻力，它只在已经定好的方向里，帮你优化一下进出场的点位和盈亏比。把这两级分清楚，你的图会一下子干净起来，你的仓位也会一下子稳下来。今天就把主副关键价位这件事讲透。
 
@@ -275,14 +292,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img rounding-top-and-bottom-thumb.webp %}
+
 圆弧顶与圆弧底
 
 没有尖点，量能也是碗形的。可靠度高但没有明确的进场点，这是最大的问题。实用的解法是等它突破右侧的一个小高点，把那个高点当成人造颈线。
+
+{% asset_img signal-chain-of-trend-end-thumb.webp %}
 
 趋势结束的四个信号有先后
 
 推进变小 → 回调变深 → 高点上不去 → 跌破前低。按顺序逐步降低敞口，而不是等到最后一个信号才全部承受。多数人的问题是只看第四个。
 
+{% asset_img substructure-inside-patterns-thumb.webp %}
+
 形态内部的小结构
 
 一个矩形整理从外面看只是横盘，内部的高低点可能已经在依次抬高。这个信息比等突破早好几根 K 线，但只用来调整仓位和提前布局，不用来改变方向判断。
+

@@ -5,19 +5,34 @@ tags: [交易, 杠杆, SMC, 供需]
 categories: 交易
 ---
 
+{% asset_img ltcm-genius-trap-model-failure-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ltcm-genius-trap-model-failure/
 
 - 引子：一支「不可能输」的队伍，怎么会输得这么惨
 
+{% asset_img ltcm-genius-trap-model-failure-fig01.webp %}
+
 - 光环之下：这支队伍到底赌的是什么
+
+{% asset_img ltcm-genius-trap-model-failure-fig02.webp %}
 
 - 杠杆放大器：0.5%的价差，怎么被放大成血本无归
 
+{% asset_img ltcm-genius-trap-model-failure-fig03.webp %}
+
 - 模型风险：历史相关性说崩就崩，一个假设撑起了整栋大楼
+
+{% asset_img ltcm-genius-trap-model-failure-fig04.webp %}
 
 - 拥挤交易：为什么「聪明钱」都挤在同一扇门后面
 
+{% asset_img ltcm-genius-trap-model-failure-fig05.webp %}
+
 - 崩盘时刻：几周蒸发九成，靠一场私下饭局才没炸
+
+{% asset_img ltcm-genius-trap-model-failure-fig06.webp %}
 
 - 写在最后：聪明和数学，从来都不是护身符
 
@@ -140,3 +155,4 @@ LTCM原本以为自己配置的成百上千笔头寸能够互相分散风险，�
 市场从不因为你聪明就手下留情，它只会在你最自信的那一刻，用历史上从没出现过的场景，考验你留下的缓冲空间够不够。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

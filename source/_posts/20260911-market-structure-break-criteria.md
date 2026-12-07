@@ -5,6 +5,9 @@ tags: [交易, K线, ICT, SMC]
 categories: 交易
 ---
 
+{% asset_img market-structure-break-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/market-structure-break-criteria/
 
 - 一、定义口径：实体收盘派还是影线派
@@ -50,6 +53,8 @@ BOS 和 CHoCH 是价格行为体系里出现频率最高的两个缩写，也是
 ## 二、四条判定规则
 
 四条里，第一条是最被忽略也最重要的。 参照点选错，后面三条再严也没用。
+
+{% asset_img market-structure-break-criteria-fig01.webp %}
 
 ## 三、有效摆动点的两个条件
 
@@ -113,6 +118,8 @@ MSS 的实际用法是配合订单块：在 MSS 的位移段里找那根反向�
 
 前置过滤：先判断当前是趋势还是震荡。ADX（14）低于 20，或者 20 日线走平（最近 5 日斜率绝对值小于 0.3%），就不要使用这套结构标注，改用区间交易的框架。
 
+{% asset_img market-structure-break-criteria-fig02.webp %}
+
 ## 七、四个失效场景
 
 A股一字板期间不适用。涨跌停封死的K线没有有效的摆动结构，实体和影线都不反映真实交易。
@@ -147,6 +154,8 @@ CHoCH 之后先减仓，不反手。这是这套工具最重要的一条纪律�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-states-of-bull-bear-power-thumb.webp %}
+
 高潮反转与末端旗形
 
 高潮反转没有测试过程，止损远到几乎没法做；末端旗形和中继旗形形态完全一样，事前分不出来。这两种最实际的用法是减仓，不是反手，因为在趋势末段赌方向的代价特别贵。
@@ -155,6 +164,11 @@ CHoCH 之后先减仓，不反手。这是这套工具最重要的一条纪律�
 
 趋势初期、趋势运行、趋势末期、反转阶段、交易区间。判断状态永远是第一步，因为每种状态对应的方法完全不同，在区间里用趋势方法会连续亏损，而方法本身没错。
 
+{% asset_img gauging-trend-strength-thumb.webp %}
+
 怎么判断趋势能量的强弱
 
 把前一波段的高低差平移到本次调整末端，看新的推进能不能超过它。这是一个不需要任何指标的客观对比。而能量衰减通常先导致进入区间，不是直接反转。
+
+
+{% asset_img market-structure-bos-choch-thumb.webp %}

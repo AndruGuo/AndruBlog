@@ -5,19 +5,34 @@ tags: [交易, 止损, 交易心理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img learning-from-winners-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/learning-from-winners-trap/
 
 - 引子：两个大神，一个新手，一场轮回
 
+{% asset_img learning-from-winners-trap-fig01.webp %}
+
 - 这个本能从哪来：一套几十万年没出过大错的生存算法
+
+{% asset_img learning-from-winners-trap-fig02.webp %}
 
 - 市场靠什么收割：制造”定式”，再用巨变打破它
 
+{% asset_img learning-from-winners-trap-fig03.webp %}
+
 - 结果是交易世界里最差的筛选标准
+
+{% asset_img learning-from-winners-trap-fig04.webp %}
 
 - 正确的筛选标准：把”结果”换成”逻辑的可解释性”
 
+{% asset_img learning-from-winners-trap-fig05.webp %}
+
 - 一套简单的自检流程：下次动摇之前先问自己三个问题
+
+{% asset_img learning-from-winners-trap-fig06.webp %}
 
 - 写在最后
 
@@ -126,3 +141,4 @@ A做的网格系统，靠的是价格在一个区间里反复震荡，靠买低�
 这套自检流程说起来简单，做起来需要一点耐心，因为它天然比”直接抄一个最近赚钱的人”要慢。但慢下来的这一步，恰恰是把你从那个反复轮回的陷阱里拉出来的关键一步。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 比特币]
 categories: 交易
 ---
 
+{% asset_img market-top-exit-case-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/market-top-exit-case/
 
 - 一、为什么散户总是套在山顶
@@ -24,6 +27,8 @@ categories: 交易
 - 顶部 5：2021 年比特币第二轮顶
 
 - 三、6 个共性顶部信号
+
+{% asset_img market-top-exit-case-fig01.webp %}
 
 - 信号 1：估值脱离基本面
 
@@ -526,3 +531,4 @@ categories: 交易
 把这套方法内化，你不会再被困在山顶。
 
 复盘系列下一篇：反败为胜：3 个散户从大亏到回血的真实故事。学会大亏后怎么回血，是真正的成熟。
+

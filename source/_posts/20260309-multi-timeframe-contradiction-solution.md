@@ -5,19 +5,34 @@ tags: [交易, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img multi-timeframe-contradiction-solution-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/multi-timeframe-contradiction-solution/
 
 - 引子
 
+{% asset_img article-246-fig01.webp %}
+
 - 为什么多周期矛盾几乎无处不在
+
+{% asset_img article-246-fig02.webp %}
 
 - 大周期定方向，小周期找入场：这句话的真实含义
 
+{% asset_img article-246-fig03.webp %}
+
 - 多周期矛盾的本质：你在问一个错误的问题
+
+{% asset_img article-246-fig04.webp %}
 
 - 实操：面对多周期矛盾的三步决策框架
 
+{% asset_img article-246-fig05.webp %}
+
 - 常见误区：你为什么总是在这里犯错
+
+{% asset_img article-246-fig07.webp %}
 
 - 总结
 
@@ -181,6 +196,8 @@ categories: 交易
 
 不会再有”到底听哪个周期”这种问题，因为你已经按照层级把每个周期的角色定好了。
 
+{% asset_img article-246-fig06.webp %}
+
 让我再用一个具体场景来演示这三步。
 
 场景：你做的是外汇，习惯用4小时作为主决策周期，15分钟作为入场周期。
@@ -266,3 +283,4 @@ categories: 交易
 - 抛开级别谈趋势就是耍流氓
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

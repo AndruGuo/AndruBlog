@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, A股]
 categories: 交易
 ---
 
+{% asset_img island-reversal-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/island-reversal-criteria/
 
 - 一、五条判据
@@ -36,6 +39,8 @@ categories: 交易
 ## 一、五条判据
 
 五条同时成立才叫岛形反转。不同时成立的那些形态不是「弱岛形」，是别的东西。
+
+{% asset_img island-reversal-criteria-fig01.webp %}
 
 ## 二、重叠条件才是「岛」这个比喻的核心
 
@@ -91,6 +96,8 @@ A股的除权除息会在未复权图上留下一个跳空缺口。这个缺口�
 
 停牌超过 3 个交易日后复牌形成的缺口，不参与岛形判定。
 
+{% asset_img island-reversal-criteria-fig02.webp %}
+
 ## 六、成立之后怎么用
 
 入场位：出岛缺口当日收盘或者次日。岛形反转的一个特点是它很少给回抽机会，出岛缺口回补的概率不到一半。等回抽的人通常等不到。
@@ -127,14 +134,21 @@ A股的除权除息会在未复权图上留下一个跳空缺口。这个缺口�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-gap-types-and-tactics-thumb.webp %}
+
 缺口的四种类型
 
 普通、突破、持续、衰竭。持续和衰竭在跳空当时长得一模一样，只能看后续三根来区分，所以跳空当天不要重仓追。做法上，普通和衰竭做回补，突破缺口做支撑。
+
+{% asset_img four-opening-patterns-thumb.webp %}
 
 开盘的四种形态
 
 跳空后延续、跳空后回补、平开后走趋势、平开后震荡。开盘半小时就能看出当天的性格，而开盘价本身是日内最实用的分界线之一。
 
+{% asset_img gap-trading-complete-system-thumb.webp %}
+
 缺口交易的完整系统
 
 突破缺口做支撑、缺口回踩做进场、衰竭缺口做回补，先判断类型再决定做法，而类型只能看跳空后三根。「缺口迟早会补」这句话不能一概而论，突破缺口很多长期不补。
+

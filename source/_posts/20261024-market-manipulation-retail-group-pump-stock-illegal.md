@@ -5,13 +5,22 @@ tags: [交易, A股, 成交量]
 categories: 交易
 ---
 
+{% asset_img market-manipulation-retail-group-pump-stock-illegal-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/market-manipulation-retail-group-pump-stock-illegal/
 
 - 引子：为什么「抱团」这件事容易被误会
 
+{% asset_img market-manipulation-retail-group-pump-stock-illegal-fig01.webp %}
+
 - 证券法第五十五条：八种手段
 
+{% asset_img market-manipulation-retail-group-pump-stock-illegal-fig02.webp %}
+
 - 分界一：独立判断，还是合谋约定
+
+{% asset_img market-manipulation-retail-group-pump-stock-illegal-fig03.webp %}
 
 - 分界二：有没有优势
 
@@ -19,13 +28,19 @@ categories: 交易
 
 - 处罚有多重：行政和刑事
 
+{% asset_img market-manipulation-retail-group-pump-stock-illegal-fig04.webp %}
+
 - 散户最容易踩线的三种行为
+
+{% asset_img market-manipulation-retail-group-pump-stock-illegal-fig05.webp %}
 
 - 自查表：群里的这件事能不能做
 
 - 如果你已经参与了，怎么办
 
 - 为什么「抱团拉升」很难长期赚到钱
+
+{% asset_img market-manipulation-retail-group-pump-stock-illegal-fig06.webp %}
 
 - 写在最后
 
@@ -166,3 +181,4 @@ categories: 交易
 对大多数散户来说，更现实的问题是：别被一句「大家一起」带着走。很多人在群里被带节奏，不是想违法，而是看到别人都在买，怕错过，忍不住就跟了。这种「怕错过」的冲动，是拉升喊单、抱团和各种骗局共同利用的东西。如果你想先知道自己在群体情绪里有多容易失控，可以从测一下冲动程度开始。
 
 免责声明：本文仅为知识分享，不构成投资建议或法律意见。文中的法律条文、司法解释和案件信息来自公开资料，截至2026年10月，具体条款、数字以全国人大、证监会、最高人民法院和最高人民检察院官网的最新发布为准。涉及具体个案，请咨询持牌律师。投资有风险，决策需谨慎。
+

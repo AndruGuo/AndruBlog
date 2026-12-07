@@ -5,6 +5,9 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img multi-monitor-setup-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/multi-monitor-setup/
 
 - 一、先数一个数：必须同时看见的画面有几个
@@ -32,6 +35,8 @@ categories: 交易
 按这条标准过一遍，常见的候选有六个：
 
 数完之后，把「要」的数量除以 2（一块 27 寸屏舒服地放下两张图是没问题的），向上取整，就是你需要的屏幕数。
+
+{% asset_img multi-monitor-setup-fig01.webp %}
 
 ## 二、四类交易者的画面清单
 
@@ -67,6 +72,8 @@ categories: 交易
 
 第三条比听起来重要。副屏摆在哪里，决定了你会看它多少次。真的不希望自己老盯的东西，就放在需要转头才能看到的位置。
 
+{% asset_img multi-monitor-setup-fig02.webp %}
+
 ## 六、多屏的两个副作用
 
 副作用一，盯盘时间变长，交易次数上升。
@@ -84,3 +91,4 @@ categories: 交易
 真正该先做的是把交易流程写下来，看看里面到底有几个画面是刚需。多数人写完会发现，自己一直在用三块屏做一块屏的事。盘后流程怎么安排见半小时盘后流程。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

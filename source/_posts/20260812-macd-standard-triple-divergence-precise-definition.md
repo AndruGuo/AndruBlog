@@ -5,21 +5,38 @@ tags: [交易, K线, MACD]
 categories: 交易
 ---
 
+{% asset_img macd-standard-triple-divergence-precise-definition-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/macd-standard-triple-divergence-precise-definition/
 
 - 引子：满屏都是背离，但大多数不达标
 
+{% asset_img macd-standard-triple-divergence-precise-definition-fig01.webp %}
+
 - 一、标准背离的第一个必要条件：价格新高，交叉点先降后升再降
+
+{% asset_img macd-standard-triple-divergence-precise-definition-fig02.webp %}
 
 - 二、第二个必要条件：红绿柱面积明显减少
 
+{% asset_img macd-standard-triple-divergence-precise-definition-fig03.webp %}
+
 - 三、第三个必要条件，也是最关键的判断点：快慢线无限接近零轴但不跌破
+
+{% asset_img macd-standard-triple-divergence-precise-definition-fig04.webp %}
 
 - 四、把三个条件叠加起来，才叫标准三重背离
 
+{% asset_img macd-standard-triple-divergence-precise-definition-fig05.webp %}
+
 - 五、底背离的对称定义：三个条件反过来验证
 
+{% asset_img macd-standard-triple-divergence-precise-definition-fig06.webp %}
+
 - 六、为什么严格的标准，比模糊的感觉更有实战价值
+
+{% asset_img macd-standard-triple-divergence-precise-definition-fig07.webp %}
 
 - 写在最后
 
@@ -106,3 +123,4 @@ MACD柱状图反映的是快慢线之间的差值，柱子的面积大小，代�
 这套标准也可以直接用在你自己的交易日志里，作为一个复盘工具。每次你在实盘中标注了一次背离信号，事后都可以回头对照这三个条件，看看当时的判断到底站不站得住脚：交叉点的路径符不符合先回到零轴再抬高又变低的要求，柱体面积有没有真的明显减少，快慢线在回调过程中有没有跌破零轴。坚持做这种事后核对，你会逐渐建立起一种更精确的背离直觉，而不是永远停留在”感觉上像背离”这种模糊层面。这个训练过程和很多其他技术分析工具的学习路径是一样的：先靠严格的规则约束自己，规则内化到一定程度之后，直觉才会变得可靠，跳过规则直接培养直觉，培养出来的往往只是确认偏误。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

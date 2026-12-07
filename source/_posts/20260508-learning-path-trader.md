@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img learning-path-trader-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/learning-path-trader/
 
 - 一、为什么大多数散户永远停留在”亏损阶段”
@@ -14,6 +17,8 @@ categories: 交易
 - 为什么这么少人能赢
 
 - 二、散户成长的 5 个阶段
+
+{% asset_img learning-path-trader-fig01.webp %}
 
 - 阶段 1：无知（0-3 个月）
 
@@ -542,3 +547,4 @@ categories: 交易
 把这套路径内化为指南，你不会”无方向地努力”，而是”精确地成长”。
 
 学习系列下一篇：交易瓶颈期突破：5 步重启你的交易。卡在阶段 3 怎么突破？
+

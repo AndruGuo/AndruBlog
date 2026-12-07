@@ -5,6 +5,9 @@ tags: [交易, 成交量]
 categories: 交易
 ---
 
+{% asset_img long-lower-shadow-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/long-lower-shadow-criteria/
 
 - 四条判据加一条前提
@@ -30,6 +33,8 @@ categories: 交易
 ## 四条判据加一条前提
 
 四条判据回答的是「算不算长下影线」，位置前提回答的是「这根长下影意味着什么」。 两件事必须分开处理，混在一起是所有误判的源头。
+
+{% asset_img long-lower-shadow-criteria-fig01.webp %}
 
 ## 判据一：下影线至少占全长的三分之二
 
@@ -89,6 +94,8 @@ A 股环境下还有一个特殊情况：早盘集合竞价或者尾盘几分钟
 
 这个位置前提的重要性超过前面四条判据的总和。 形状是可以精确量化的，正因为可以量化，它也最容易被机械套用。判断当前处于什么位置需要额外的工作，上涨下跌还是震荡的机械标准那篇给了一组不依赖主观感受的规则。
 
+{% asset_img long-lower-shadow-criteria-fig02.webp %}
+
 ## 长下影线和锤子线到底差在哪
 
 这是最多人搞混的一组概念。用一句话概括：长下影线是现象，锤子线是信号。
@@ -131,6 +138,9 @@ A 股环境下还有一个特殊情况：早盘集合竞价或者尾盘几分钟
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img wick-spike-and-volume-burst-thumb.webp %}
+
 插针、爆量与急涨急跌
 
 插针的含义取决于它落在什么位置，爆量的含义取决于它出现在趋势的哪一段。共同的处理原则是不在当根动作，等三根确认。
+

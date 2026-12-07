@@ -5,17 +5,24 @@ tags: [交易, 止损, 仓位管理, 黄金]
 categories: 交易
 ---
 
+{% asset_img limited-attention-theory-chasing-highs-lows-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/limited-attention-theory-chasing-highs-lows/
 
 - 引子：500美金能操控市场吗
 
 - 有限注意力：认知资源为什么总是不够用
 
+{% asset_img limited-attention-theory-chasing-highs-lows-fig01.webp %}
+
 - 注意力如何一步步堆积，直到行情破圈
 
 - 路肖南亲历的破圈时刻：连不炒股的亲戚都来问黄金
 
 - 为什么你总是追在顶部：后知后觉的入场逻辑
+
+{% asset_img limited-attention-theory-chasing-highs-lows-fig04.webp %}
 
 - 反过来用：把破圈程度变成判断行情阶段的观察维度
 
@@ -132,3 +139,4 @@ categories: 交易
 交易里的很多困惑，拆开来看都不是玄学，而是可以被清晰解释的认知规律。理解规律本身，不能保证下一笔交易一定盈利，但至少能让你少一分「全世界都在针对我」的错觉，多一分对自己交易行为的清醒认知，而清醒，永远是长期留在这个市场里的前提。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

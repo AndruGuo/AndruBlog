@@ -5,6 +5,9 @@ tags: [交易, K线, MACD, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img macd-divergence-confirmation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/macd-divergence-confirmation/
 
 - 一、五个确认条件
@@ -34,6 +37,8 @@ categories: 交易
 ## 一、五个确认条件
 
 五条全中，才算一次可以用来做决定的背离。
+
+{% asset_img macd-divergence-confirmation-fig01.webp %}
 
 ## 二、条件一：必须用收盘价
 
@@ -121,6 +126,8 @@ DIF 在零轴上方，说明市场处在多头结构里，此时的顶背离才�
 
 第四，震荡区间里的背离反而更好用。 因为区间的上下沿本身提供了价格约束，背离在这里的作用是给区间边缘的反转提供一个额外确认。
 
+{% asset_img macd-divergence-confirmation-fig02.webp %}
+
 ## 九、一句话的执行标准
 
 用收盘价定高低点，两点之间 DIF 回过零轴，间隔 8 根K线以上，顶背离在零轴上方，累计出现 2 次，并且价格已经跌破前一个低点。
@@ -145,14 +152,21 @@ MACD 的完整用法见MACD完全指南。跨周期看背离的做法（区间�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img building-an-indicator-stack-thumb.webp %}
+
 指标体系怎么搭
 
 趋势类和摆动类的用法方向相反，场景错配是最常见的亏损原因。标准配置是三个：方向一个、动能一个、量能一个。每个维度只配一个，同类指标加了也只是重复计算。
+
+{% asset_img four-dimensions-of-indicators-thumb.webp %}
 
 指标只需要四个维度
 
 方向、动能、量能、波动率，每个维度配一个指标就够。更关键的是定位：让指标负责否决，别让它负责下单。进场依据永远是价格结构和位置。
 
+{% asset_img grading-and-using-divergence-thumb.webp %}
+
 背离只是减速信号
 
 价格创新高但动能没有跟上，说明这一波的力量不如前一波。动能衰减和方向反转之间可能隔着很长一段，强势行情里背离能连续出现三四次都不掉头。
+

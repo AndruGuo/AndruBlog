@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 合约]
 categories: 交易
 ---
 
+{% asset_img martingale-doubling-why-liquidation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/martingale-doubling-why-liquidation/
 
 - 国内监管现状：参与虚拟货币交易损失自行承担
@@ -61,6 +64,8 @@ categories: 交易
 
 第一笔名义 500，只占本金的 5%，看上去很保守。照倍投规则一路连亏下去：
 
+{% asset_img martingale-doubling-why-liquidation-fig01.webp %}
+
 这张表有三处值得停下来看：
 
 - 第 5 笔起，赢了也是亏的，手续费已经把「赢一次全回来」吃掉了
@@ -74,6 +79,8 @@ categories: 交易
 还有一笔容易被忽略的钱：手续费。这 9 笔连亏的名义加起来是 500 × 511 = 255,500，开平各收 0.05%，一共付出 255.5，占本金的 2.6%。倍投放大的不只是亏损，还有你付给交易所的成本。
 
 所以倍投能押多大，不看你想押多大，看本金和强平价谁先到。小账户撞上的是强平价。
+
+{% asset_img martingale-doubling-why-liquidation-fig02.webp %}
 
 ## 本金大了，杠杆阶梯先卡住你
 
@@ -165,3 +172,4 @@ categories: 交易
 倍投押 512 份去赚 1 份。它让你在绝大多数日子里看到小赚，把全部的亏损留给一串迟早会来的连亏。真正决定你能不能留在市场里的，是每一笔最多亏多少，而这个数在倍投里是没有上限的。下一次想把亏掉的那笔加倍押回来之前，先把这一串账算到第 10 笔。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。倍投与越跌越补在本文中只作反面教材。永续合约带杠杆，可能亏光本金。交易有风险，入市须谨慎。
+

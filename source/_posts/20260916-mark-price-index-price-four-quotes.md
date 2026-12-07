@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 合约, 外汇]
 categories: 交易
 ---
 
+{% asset_img mark-price-index-price-four-quotes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/mark-price-index-price-four-quotes/
 
 - 境外交易所向境内居民提供服务属于非法金融活动
@@ -13,9 +16,13 @@ categories: 交易
 
 - 二、同一时刻，一个标的有四个价格
 
+{% asset_img mark-price-index-price-four-quotes-fig01.webp %}
+
 - 三、指数价格：它由谁构成，有哪两道保护
 
 - 四、标记价格：三个数取中位数
+
+{% asset_img mark-price-index-price-four-quotes-fig02.webp %}
 
 - 五、为什么中位数加封顶能挡住插针
 
@@ -182,3 +189,4 @@ categories: 交易
 你真正需要知道的，是自己交易的这个标的，落在这道防御的哪一头。
 
 本文仅作机制科普，不构成任何投资建议。文中交易所规则口径取自公开文档，取数日 2026-09-16，规则会改版，实际以你所用平台的当期文档为准。投资有风险，入市需谨慎。
+

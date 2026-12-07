@@ -5,19 +5,34 @@ tags: [交易, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img judge-by-actions-not-words-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/judge-by-actions-not-words/
 
 - 引子：他嘴上说的，和他手上做的，从来不是一回事
 
+{% asset_img judge-by-actions-not-words-fig01.webp %}
+
 - 信号一：喊话之后，有没有对应的操作记录跟上
+
+{% asset_img judge-by-actions-not-words-fig02.webp %}
 
 - 信号二：只晒赢单，还是赢亏都晒
 
+{% asset_img judge-by-actions-not-words-fig03.webp %}
+
 - 信号三：措辞前后是否自相矛盾
+
+{% asset_img judge-by-actions-not-words-fig04.webp %}
 
 - 信号四：仓位反应和语气强度是否匹配
 
+{% asset_img judge-by-actions-not-words-fig05.webp %}
+
 - 信号五：把这套方法用回自己身上
+
+{% asset_img judge-by-actions-not-words-fig06.webp %}
 
 - 写在最后
 
@@ -140,3 +155,4 @@ categories: 交易
 而这套方法最大的价值，说到底是用来提醒自己：说得再好听，不如做得对得上。 你今天写下的交易计划，和你明天实际的操作，是不是同一个人在做同一件事，这个问题，值得你像审视一个喊单博主一样，认真审视一次自己。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

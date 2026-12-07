@@ -5,6 +5,9 @@ tags: [交易, 均线, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img naked-candle-trading-misconceptions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/naked-candle-trading-misconceptions/
 
 - 偏差一：顺势逆势，你连”势”在哪个周期都没搞清楚
@@ -140,3 +143,4 @@ categories: 交易
 - [动能衰减Exhaustion Bar：如何识别趋势快要结束]
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

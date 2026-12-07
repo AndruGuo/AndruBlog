@@ -5,13 +5,22 @@ tags: [交易, 仓位管理, 合约, 流动性]
 categories: 交易
 ---
 
+{% asset_img meme-coin-honeypot-rug-pull-how-to-spot-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/meme-coin-honeypot-rug-pull-how-to-spot/
 
 - 引子：账户里的数字在涨，但你一分钱都取不出来
 
+{% asset_img meme-coin-honeypot-rug-pull-how-to-spot-fig01.webp %}
+
 - 土狗币是什么：先把定义和边界说清楚
 
+{% asset_img meme-coin-honeypot-rug-pull-how-to-spot-fig02.webp %}
+
 - 貔貅盘的六种常见写法
+
+{% asset_img meme-coin-honeypot-rug-pull-how-to-spot-fig03.webp %}
 
 - 写法一：只允许白名单地址卖出
 
@@ -29,6 +38,8 @@ categories: 交易
 
 - 买之前的自查清单：七项，查不明白就不买
 
+{% asset_img meme-coin-honeypot-rug-pull-how-to-spot-fig04.webp %}
+
 - 小额试卖：比所有检测都更直接的一步
 
 - 一次虚构的走查：从看到一个币到决定要不要买
@@ -36,6 +47,8 @@ categories: 交易
 - 为什么检测通过也不等于安全
 
 - 仓位怎么设：比识别更重要的一步
+
+{% asset_img meme-coin-honeypot-rug-pull-how-to-spot-fig05.webp %}
 
 - 土狗币最大的敌人，是你的追涨冲动
 
@@ -188,3 +201,4 @@ categories: 交易
 如果这些你都能做到，土狗币对你来说就是一个可控的小赌注。如果做不到，最稳的办法是不碰。
 
 免责声明：本文仅为交易知识分享与风险提示，不构成任何投资建议。链上代币交易风险极高，可能损失全部投入，检测工具的结果不构成安全保证，文中所列阈值均为经验参考。
+

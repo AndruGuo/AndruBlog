@@ -5,23 +5,42 @@ tags: [交易, K线, 黄金, 突破]
 categories: 交易
 ---
 
+{% asset_img multi-timeframe-conflicts-price-transmission-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/multi-timeframe-conflicts-price-transmission/
 
 - 引子：你的矛盾，不是技术问题
 
+{% asset_img article-180-fig01.webp %}
+
 - 一、价格的分形结构：大周期的一根K线，是小周期的完整战场
+
+{% asset_img article-180-fig02.webp %}
 
 - 二、价格传递的方向：从小到大，单向流动
 
+{% asset_img article-180-fig03.webp %}
+
 - 三、“决策周期”是什么：一个被绝大多数人忽视的核心概念
+
+{% asset_img article-180-fig04.webp %}
 
 - 四、如何选择你的决策周期：不是越小越灵敏就越好
 
+{% asset_img article-180-fig05.webp %}
+
 - 五、多周期配合的标准框架：高2-3级定背景，低1级找入场
+
+{% asset_img article-180-fig06.webp %}
 
 - 六、实操案例：把三层框架用起来
 
+{% asset_img article-180-fig07.webp %}
+
 - 七、最常见的三个误用
+
+{% asset_img article-180-fig08.webp %}
 
 - 总结
 
@@ -370,3 +389,4 @@ categories: 交易
 - 多周期冲突到底听谁的：三步决策系统
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,15 +5,24 @@ tags: [交易, K线, 均线, MACD]
 categories: 交易
 ---
 
+{% asset_img naked-k-trading-what-is-it-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/naked-k-trading-what-is-it/
 
 - 裸K交易是什么：去掉指标以后，图上还剩什么
 
 - 一张图从左到右怎么读：标普 500 小型期货 2025 年 4 到 6 月
 
+{% asset_img naked-k-trading-what-is-it-fig02.webp %}
+
 - 三个市场按同一个顺序读
 
+{% asset_img naked-k-trading-what-is-it-fig03.webp %}
+
 - 整套流程分五步：看懂图、找位置、看信号、下单管单、成系统
+
+{% asset_img naked-k-trading-what-is-it-fig01.webp %}
 
 - 裸K交易什么时候不灵
 
@@ -115,6 +124,9 @@ PA 是 price action 的缩写，中文叫价格行为，指只用价格本身的
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-phases-of-a-trading-day-thumb.webp %}
+
 一个交易日的三段节奏
 
 开盘一两小时机会最好，中间时段最容易亏，收盘前一两小时量能回来。提升成绩最容易的一步就是中间时段不做单，但具体时段要用自己的数据统计，不要用别人的结论。
+

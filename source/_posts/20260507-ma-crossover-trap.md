@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 均线, 黄金]
 categories: 交易
 ---
 
+{% asset_img ma-crossover-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ma-crossover-trap/
 
 - 一、金叉死叉的历史回测数据
@@ -14,6 +17,8 @@ categories: 交易
 - 跨品种回测（外汇 + 加密货币）
 
 - 二、金叉死叉为什么失效：3 个根本原因
+
+{% asset_img ma-crossover-trap-fig01.webp %}
 
 - 原因 1：滞后指标做”实时决策”
 
@@ -28,6 +33,8 @@ categories: 交易
 - 为什么改参数没用
 
 - 四、机构如何利用金叉信号反向收割
+
+{% asset_img ma-crossover-trap-fig02.webp %}
 
 - 阶段 1：识别明显的金叉位置
 
@@ -50,6 +57,8 @@ categories: 交易
 - 三个改造叠加的最终系统
 
 - 六、为什么”少做单”反而赚得多
+
+{% asset_img ma-crossover-trap-fig03.webp %}
 
 - 散户的”机会幻觉”
 
@@ -595,14 +604,21 @@ BTC 4H（5 年）：
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img wedge-and-diamond-patterns-thumb.webp %}
+
 楔形与菱形
 
 上升楔形偏空、下降楔形偏多，但位置决定含义，中途是整理、末端是反转。楔形最容易看错，因为两条边都向上，视觉上像是还在涨。菱形实战价值有限，可以跳过。
+
+{% asset_img what-the-close-tells-you-thumb.webp %}
 
 尾盘能看出什么
 
 收在高位说明资金愿意过夜，收在低位说明不愿留仓，收在中间是观望。四种组合里，尾盘方向和当天方向相反的那两种预警价值最高。
 
+{% asset_img when-a-trendline-fails-thumb.webp %}
+
 趋势线失效怎么判断
 
 跌破一次不算失效，要满足三条：收盘明确跌破、连续两三根没收回、接着跌破前一个低点。第三条最关键，因为趋势线是画出来的，结构是客观的。
+

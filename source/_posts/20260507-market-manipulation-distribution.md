@@ -5,6 +5,9 @@ tags: [交易, 止损, 交易心理, 突破]
 categories: 交易
 ---
 
+{% asset_img market-manipulation-distribution-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/market-manipulation-distribution/
 
 - 一、什么是”出货”：庄家行为的另一面
@@ -14,6 +17,8 @@ categories: 交易
 - 出货 vs 吸筹的本质对比
 
 - 二、庄家出货的 5 个识别信号
+
+{% asset_img market-manipulation-distribution-fig01.webp %}
 
 - 信号 1：高位横盘 + 成交量萎缩
 
@@ -470,3 +475,4 @@ categories: 交易
 把这套识别能力练到本能，你不再需要”猜顶”，信号告诉你。
 
 庄家系列下一篇：主力意图判读：从盘面信号读懂大资金行为。综合吸筹/出货两种行为，建立完整的”主力意图”识别能力。
+

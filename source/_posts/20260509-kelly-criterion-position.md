@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 交易心理, 投资]
 categories: 交易
 ---
 
+{% asset_img kelly-criterion-position-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/kelly-criterion-position/
 
 - 一、凯利公式的起源
@@ -24,6 +27,8 @@ categories: 交易
 - 实战例子
 
 - 三、3 个版本的凯利
+
+{% asset_img kelly-criterion-position-fig01.webp %}
 
 - 版本 1：标准凯利（理论最优）
 
@@ -472,3 +477,4 @@ categories: 交易
 - 凯利公式仓位管理（本篇）
 
 把这 3 篇连起来，你拥有了完整的”仓位管理高级知识库”。
+

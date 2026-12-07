@@ -5,17 +5,28 @@ tags: [交易, 仓位管理, 以太坊, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img kol-call-then-buy-pump-and-dump-business-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/kol-call-then-buy-pump-and-dump-business/
 
 - 引子：喊单之前，仓位早就建好了
+
+{% asset_img kol-call-then-buy-pump-and-dump-business-fig01.webp %}
 
 - 喊单的意义：让更多人抬轿子
 
 - 判断对了就封神：影响力是滚雪球的
 
+{% asset_img kol-call-then-buy-pump-and-dump-business-fig03.webp %}
+
 - 高位出货的时候，他们不会告诉你
 
+{% asset_img kol-call-then-buy-pump-and-dump-business-fig04.webp %}
+
 - 怎么用”仓位思维”看穿任何一次喊单
+
+{% asset_img kol-call-then-buy-pump-and-dump-business-fig05.webp %}
 
 - 写在最后
 
@@ -82,3 +93,4 @@ categories: 交易
 如果你想更系统地梳理自己每一次跟单决策背后的判断逻辑，看看自己到底是被喊单内容打动了，还是真的基于自己的判断进场，把这些决策记录下来复盘，会比事后感慨”又被割了”更有价值。
 
 免责声明：本文内容仅供学习交流，属于交易教育与复盘工具范畴，不构成任何投资建议。交易有风险，入市需谨慎。所有交易决策应基于个人独立判断，并在充分了解风险的前提下进行。
+

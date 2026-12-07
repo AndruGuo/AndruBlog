@@ -5,13 +5,22 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img mindset-not-mindset-problem-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/mindset-not-mindset-problem/
 
 - 一个灵魂拷问：这些到底是不是”心态问题”？
 
+{% asset_img mindset-not-mindset-problem-fig01.webp %}
+
 - “懒”是怎么伪装成”心态差”的
 
+{% asset_img mindset-not-mindset-problem-fig02.webp %}
+
 - 一个逐层递进的自我诊断
+
+{% asset_img mindset-not-mindset-problem-fig03.webp %}
 
 - 第1级：你有规则吗？
 
@@ -25,6 +34,8 @@ categories: 交易
 
 - 用”懒”的视角重新审视那些经典心态问题
 
+{% asset_img mindset-not-mindset-problem-fig04.webp %}
+
 - 场景1：管不住手，频繁交易
 
 - 场景2：有规则但不执行
@@ -37,13 +48,19 @@ categories: 交易
 
 - 懒于思考 + 懒于行动 = 伪心态问题
 
+{% asset_img mindset-not-mindset-problem-fig05.webp %}
+
 - 第一层：懒于思考
 
 - 第二层：懒于行动
 
 - 什么才是”真正的心态问题”
 
+{% asset_img mindset-not-mindset-problem-fig06.webp %}
+
 - 行动清单：从今天开始做什么
+
+{% asset_img mindset-not-mindset-problem-fig07.webp %}
 
 你一定经历过这些：看到行情波动管不住手，频繁下单；明明有交易规则但就是不执行；进场后一点小回撤就想跑；亏损之后急于回本想重仓搏一把；连续止损之后整个人慌了。你把这些统统归结为”心态不好”，然后去看了很多关于交易心态的书、课程、视频。但问题是，看完之后，你还是管不住手，还是一样慌。因为你的诊断从一开始就错了。这些问题里面，90%根本不是心态问题。
 
@@ -310,3 +327,4 @@ Step 4：把测试结果写在一张卡片上
 不要把”懒”包装成”心态差”。心态差是结果，不是原因。原因是你对自己的系统了解不够、信任不够、功课不够。把功课做足，你会发现，你的心态没有你以为的那么差。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

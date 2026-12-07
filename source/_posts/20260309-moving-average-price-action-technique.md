@@ -5,6 +5,9 @@ tags: [交易, K线, 均线, 交易心理]
 categories: 交易
 ---
 
+{% asset_img moving-average-price-action-technique-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/moving-average-price-action-technique/
 
 - 引子：一个思想实验
@@ -241,6 +244,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img vegas-tunnel-complete-guide-thumb.webp %}
+
 Vegas 隧道完整用法
 
 144 是 12 的平方，169 是 13 的平方，576 和 676 是它们的四倍。四倍关系是这套系统的骨架，跨周期等价和不逆四倍两条规则都建立在它上面。EMA12 过滤线挡掉的是长针刺穿又缩回来的假信号。隧道走平时整套方法停用。
+

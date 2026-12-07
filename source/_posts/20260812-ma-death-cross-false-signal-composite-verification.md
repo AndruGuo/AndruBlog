@@ -5,11 +5,18 @@ tags: [交易, K线, 止损, 均线]
 categories: 交易
 ---
 
+{% asset_img ma-death-cross-false-signal-composite-verification-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ma-death-cross-false-signal-composite-verification/
 
 - 引子：死叉之后，十次里有六七次是陷阱
 
+{% asset_img ma-death-cross-false-signal-composite-verification-fig01.webp %}
+
 - 一、为什么单一均线死叉容易骗人
+
+{% asset_img ma-death-cross-false-signal-composite-verification-fig02.webp %}
 
 - 二、复合指标验证的核心思路：量能delta是第一道过滤网
 
@@ -17,11 +24,19 @@ categories: 交易
 
 - 三、第二道过滤网：主观判断、抵扣价推演、资金面因素
 
+{% asset_img ma-death-cross-false-signal-composite-verification-fig04.webp %}
+
 - 四、这套验证思路，本质上是在对抗”信号即答案”的思维惯性
+
+{% asset_img ma-death-cross-false-signal-composite-verification-fig05.webp %}
 
 - 五、一个完整案例：从死叉出现到最终决定要不要进场
 
+{% asset_img ma-death-cross-false-signal-composite-verification-fig06.webp %}
+
 - 六、金叉同样需要同样的验证流程，不是均线死叉独有的问题
+
+{% asset_img ma-death-cross-false-signal-composite-verification-fig07.webp %}
 
 - 写在最后
 
@@ -120,3 +135,4 @@ MACD金叉死叉的可靠性同样和位置有关系，零轴上方的死叉大�
 回到最开始的那个问题：死叉之后十次里有六七次是陷阱，这个比例本身不会因为你学会了复合验证就直接变成十次里六七次是真信号，市场没有那么简单。但可以确定的是，经过成交量、抵扣价推演、资金面因素这几层过滤之后剩下的信号，它的可信度一定比单纯看均线交叉本身要高出一大截，这个提升幅度，就是复合指标验证方法真正能带给你的边际优势，也是把一个人人都在用、人人都容易被骗的公开信号，用出差异化效果的具体路径。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

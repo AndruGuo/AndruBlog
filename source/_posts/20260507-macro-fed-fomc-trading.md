@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 黄金, 复盘]
 categories: 交易
 ---
 
+{% asset_img macro-fed-fomc-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/macro-fed-fomc-trading/
 
 - 一、美联储 FOMC 是什么，为什么重要
@@ -14,6 +17,8 @@ categories: 交易
 - 为什么 FOMC 影响全球
 
 - 二、FOMC 的 4 大关键信号
+
+{% asset_img macro-fed-fomc-trading-fig01.webp %}
 
 - 信号 1：利率决议
 
@@ -438,3 +443,4 @@ FOMC 不是赌博，是有规律的事件驱动机会。
 把 FOMC 做精，你会理解全球资金的”指挥棒”是怎么挥动的。
 
 宏观系列下一篇：CPI 数据交易：通胀数据的 5 大解读维度。CPI 是 FOMC 决策的核心依据，提前读懂 CPI 才能预判 FOMC。
+

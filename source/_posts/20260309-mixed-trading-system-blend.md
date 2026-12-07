@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img mixed-trading-system-blend-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/mixed-trading-system-blend/
 
 - 一、纯主观的问题，不只是情绪
@@ -196,3 +199,4 @@ categories: 交易
 - 仓位管理的数学（S 系列）
 
 - 如何建立自己的交易规则（S 系列）
+

@@ -5,9 +5,14 @@ tags: [交易, 资金管理, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img kelly-position-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/kelly-position/
 
 - 一、翻仓的数学真相：复利，不是暴利
+
+{% asset_img kelly-position-fig01.webp %}
 
 - 三种交易者的资金曲线
 
@@ -15,11 +20,15 @@ categories: 交易
 
 - 什么是数学期望？
 
+{% asset_img kelly-position-fig02.webp %}
+
 - 如果期望值为负呢？
 
 - 三、Kelly公式：数学上的最优仓位
 
 - 公式长什么样？
+
+{% asset_img kelly-position-fig03.webp %}
 
 - 实战计算
 
@@ -28,6 +37,8 @@ categories: 交易
 - Kelly公式的局限性
 
 - 四、三档仓位管理：从理论到实操
+
+{% asset_img kelly-position-fig04.webp %}
 
 - 第一档：试探仓，总资金的1%
 
@@ -39,9 +50,13 @@ categories: 交易
 
 - 五、仓位管理的四个常见误区
 
+{% asset_img kelly-position-fig05.webp %}
+
 - 六、小资金翻仓的完整路径
 
 - 七、一张表格搞定你的仓位
+
+{% asset_img kelly-position-fig06.webp %}
 
 - 实操清单
 
@@ -274,3 +289,4 @@ Kelly公式给你理论上限。实战中用半Kelly，既不保守到浪费复�
 评论区聊聊：你现在每笔交易投入多少仓位？是拍脑袋还是有公式？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

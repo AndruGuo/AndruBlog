@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img mother-bar-setup-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/mother-bar-setup/
 
 - 引子：你不是在交易突破，你是在喂突破
 
+{% asset_img mother-bar-setup-fig01.webp %}
+
 - 母线到底是什么：两根K线讲的一个故事
+
+{% asset_img mother-bar-setup-fig02.webp %}
 
 - 给母线装上坐标：0到1的区间标尺
 
+{% asset_img mother-bar-setup-fig03.webp %}
+
 - 为什么母线要先当区间：突破的真相
+
+{% asset_img mother-bar-setup-fig04.webp %}
 
 - 四步实战流程：从判断背景到扣下扳机
 
+{% asset_img mother-bar-setup-fig05.webp %}
+
 - 限价单还是停止单：入场方式的心理博弈
 
+{% asset_img mother-bar-setup-fig06.webp %}
+
 - 母线交易的四个经典陷阱
+
+{% asset_img mother-bar-setup-fig07.webp %}
 
 - 写在最后
 
@@ -194,3 +211,4 @@ categories: 交易
 把母线当区间，等市场用收盘说话。这八个字，慢慢品。
 
 以上内容仅代表个人对价格行为技术的研究与思考，所有价位、刻度和阈值均为方法论框架的示意，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身情况独立决策并做好风险控制。
+

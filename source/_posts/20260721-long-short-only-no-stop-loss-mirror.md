@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img long-short-only-no-stop-loss-mirror-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/long-short-only-no-stop-loss-mirror/
 
 - 引子：两个方向相反的账户，同一个结局
 
+{% asset_img long-short-only-no-stop-loss-mirror-fig01.webp %}
+
 - 两个案例真正的共同点：除了方向，一切都一样
+
+{% asset_img long-short-only-no-stop-loss-mirror-fig02.webp %}
 
 - 为什么方向偏执和止损缺失总是绑在一起
 
+{% asset_img long-short-only-no-stop-loss-mirror-fig03.webp %}
+
 - 一次错误的加仓，是怎么把小亏损滚成大灾难的
+
+{% asset_img long-short-only-no-stop-loss-mirror-fig04.webp %}
 
 - 一个能同时约束多头信仰和空头信仰的止损框架
 
+{% asset_img long-short-only-no-stop-loss-mirror-fig05.webp %}
+
 - 为什么旁观者觉得荒唐，当事人却浑然不觉
+
+{% asset_img long-short-only-no-stop-loss-mirror-fig06.webp %}
 
 - 写在最后
 
@@ -98,3 +113,4 @@ categories: 交易
 如果你也曾经因为对某个方向的判断过于确信，而放松了止损纪律，不妨想想这两个镜像案例。他们唯一的区别只是方向，唯一的共同点却是那个把他们都送进爆仓的漏洞，没有给自己留一条能主动认错的路。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

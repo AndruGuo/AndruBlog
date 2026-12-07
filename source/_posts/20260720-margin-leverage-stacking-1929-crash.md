@@ -5,19 +5,34 @@ tags: [交易, 杠杆, 仓位管理, 美股]
 categories: 交易
 ---
 
+{% asset_img margin-leverage-stacking-1929-crash-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/margin-leverage-stacking-1929-crash/
 
 - 引子：一个被讲烂了的故事，和一个被忽略的机制
 
+{% asset_img margin-leverage-stacking-1929-crash-fig01.webp %}
+
 - 第一层杠杆：普通人只用一成本金就能上桌
+
+{% asset_img margin-leverage-stacking-1929-crash-fig02.webp %}
 
 - 第二层杠杆：投资信托又在这些股票之上加了一层公司杠杆
 
+{% asset_img margin-leverage-stacking-1929-crash-fig03.webp %}
+
 - 双重杠杆叠加后：底层资产小跌，最上层投资者是深渊
+
+{% asset_img margin-leverage-stacking-1929-crash-fig04.webp %}
 
 - 强制平仓的连锁反应：为什么几周就能失控
 
+{% asset_img margin-leverage-stacking-1929-crash-fig05.webp %}
+
 - 这不是历史课，是给你一面审视自己工具的镜子
+
+{% asset_img margin-leverage-stacking-1929-crash-fig06.webp %}
 
 - 写在最后
 
@@ -126,3 +141,4 @@ categories: 交易
 杠杆嵌套这件事，历史上从1929年到后来的多次危机反复出现过类似的影子，比如1987年那场同样由连锁抛售引发的负反馈崩盘，机制细节各有不同，但结构性的内核一直没变。看懂了这套内核，你至少能在下一次繁荣期里，多一分清醒，少一分盲目的信任。想更系统地理解杠杆本身的风险敞口逻辑，可以参考杠杆悖论与风险敞口这篇；如果你正在使用杠杆ETF这类产品，也值得看看杠杆ETF的损耗陷阱，理解每日重置机制会带来哪些和1929年类似的隐性放大效应；判断当下市场是否存在类似的结构性风险积累，可以对照泡沫崩溃的五个预警信号逐条自查。
 
 以上内容仅代表个人观察与思考，基于公开历史资料整理，不构成任何投资建议。杠杆交易风险极高，入市需谨慎。
+

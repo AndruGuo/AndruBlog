@@ -5,19 +5,34 @@ tags: [交易, 杠杆, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img medallion-inductive-vs-ltcm-deductive-model-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/medallion-inductive-vs-ltcm-deductive-model/
 
 - 引子：两支看起来一模一样的队伍
 
+{% asset_img medallion-inductive-vs-ltcm-deductive-model-fig01.webp %}
+
 - 演绎式模型：先有一套”应该如何”的理论，再拿它去套市场
+
+{% asset_img medallion-inductive-vs-ltcm-deductive-model-fig02.webp %}
 
 - 归纳式模型：不问应该不应该，只认历史上实际发生过什么
 
+{% asset_img medallion-inductive-vs-ltcm-deductive-model-fig03.webp %}
+
 - 俄罗斯违约那一刻：同一场冲击，两种模型给出的完全不同反应
+
+{% asset_img medallion-inductive-vs-ltcm-deductive-model-fig04.webp %}
 
 - 判断任何交易系统脆弱性的一个具体方法：找出那句”这不应该发生”
 
+{% asset_img medallion-inductive-vs-ltcm-deductive-model-fig05.webp %}
+
 - 归纳不是万能药，它只是少了一个致命的自负
+
+{% asset_img medallion-inductive-vs-ltcm-deductive-model-fig06.webp %}
 
 - 写在最后
 
@@ -106,3 +121,4 @@ LTCM和Medallion的对比之所以值得反复讲，是因为它戳穿了一个�
 好的交易系统不是永远不会错的系统，是错了之后知道自己错了、并且能够自动调整的系统。演绎式的自负和归纳式的谦逊，中间隔着的往往就是一整个基金的生死。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

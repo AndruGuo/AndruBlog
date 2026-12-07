@@ -5,9 +5,14 @@ tags: [交易, 止损, A股, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img is-my-trading-system-working-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/is-my-trading-system-working/
 
 - 六个指标和及格线
+
+{% asset_img is-my-trading-system-working-fig01.webp %}
 
 - 指标一：样本量够不够
 
@@ -123,6 +128,8 @@ t = 0.28 × √106 ÷ 1.50 = 0.28 × 10.296 ÷ 1.50 = 1.92
 
 这种系统的正确处理不是停用，而是加一个环境过滤器，只在合适的段位交易。加完之后重新跑指标一到指标五。
 
+{% asset_img is-my-trading-system-working-fig02.webp %}
+
 ## 六个指标怎么读结果
 
 六个全过：系统在统计上成立，可以逐步加大资金。加的节奏应该和样本增长挂钩，不是和心情挂钩。
@@ -161,6 +168,9 @@ t = 0.28 × √106 ÷ 1.50 = 0.28 × 10.296 ÷ 1.50 = 1.92
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-tiers-of-entry-quality-thumb.webp %}
+
 入场点位的三档分层
 
 同一段行情有三个进场点，往后挪一档进场价格变差、确认程度变高，这两件事永远同向变化，所以不存在哪一档最好。最贵的错误是在三档之间漂移，那样三档的缺点全占，优点一个不占。
+

@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 突破, 成交量]
 categories: 交易
 ---
 
+{% asset_img learned-a-lot-still-blank-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/learned-a-lot-still-blank/
 
 - 一、三个失效信号一览
@@ -57,6 +60,8 @@ categories: 交易
 
 形态判定要做到右边缘也能用，判据必须写得足够死，头肩顶怎么判定才算成立那篇给的五条判据就是照这个标准写的，可以拿来对照你自己的版本。
 
+{% asset_img learned-a-lot-still-blank-fig01.webp %}
+
 ## 四、信号三：学习量与下单行为不相关
 
 这条最容易被忽略，因为它需要翻交割单。
@@ -91,6 +96,8 @@ categories: 交易
 
 跑满两轮（两周）之后，你会比看一百小时教程更清楚自己缺什么。学习顺序如果整个乱了，零基础学炒股的三个月顺序那篇的四阶段可以直接照抄。
 
+{% asset_img learned-a-lot-still-blank-fig02.webp %}
+
 ## 七、这三个信号不适用的两种情况
 
 样本不足五十笔的时候，信号三测不出来，因为三十笔里只用一两种信号可能只是还没遇到别的场景。
@@ -111,14 +118,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-rules-for-limit-orders-thumb.webp %}
+
 挂单交易的五条纪律
 
 挂单的价值在于把决策和执行分开，决策在冷静时做，执行交给系统。五条纪律里最重要的是「挂单同时设好止损」和「重大事件前撤单」，它们防的是你不在场时发生的意外。
+
+{% asset_img index-vs-single-stock-thumb.webp %}
 
 指数和个股哪个好做
 
 对纯技术交易者来说指数通常更好做，因为技术分析的有效性依赖共识，而指数的参与者最多。但选品种最重要的还是流动性，在冷门品种上省下的机会往往被滑点吃掉。
 
+{% asset_img market-participant-structure-thumb.webp %}
+
 市场里的三类参与者
 
 趋势跟随者放大趋势，均值回归者提供流动性，被动资金按规则买卖。三类的力量对比决定了当前的市场性格，这解释了为什么同一套方法在不同时期效果差很多。
+

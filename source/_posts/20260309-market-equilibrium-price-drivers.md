@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img market-equilibrium-price-drivers-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/market-equilibrium-price-drivers/
 
 - 引子
@@ -346,3 +349,4 @@ K线是市场行为的压缩版。它把那段时间里所有人的博弈结果�
 - 高手与散户的根本区别：一个看结构一个看涨跌
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

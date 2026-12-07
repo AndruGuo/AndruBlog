@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img max-concurrent-positions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/max-concurrent-positions/
 
 - 一、约束一：总风险敞口预算
@@ -73,6 +76,8 @@ categories: 交易
 
 所以最终的结构是：最多 6 个持仓，分布在不超过 4 个独立方向上。 同一方向上可以有两个持仓，但那两个的风险要合并算。
 
+{% asset_img max-concurrent-positions-fig01.webp %}
+
 ## 四、三条约束的合并用法
 
 每次开新仓之前过一遍三个检查：
@@ -129,6 +134,8 @@ categories: 交易
 
 场外的关联头寸。 如果你在另一个账户里持有同一个板块，那也是同一个方向。持仓个数应该按人算，不是按账户算。
 
+{% asset_img max-concurrent-positions-fig02.webp %}
+
 ## 写在最后
 
 持仓个数这件事上，最常见的错误不是拿太多，是从来没有把它当成一个需要计算的参数。
@@ -138,3 +145,4 @@ categories: 交易
 三条约束取最小值这个做法的价值，就在于它把一个被动的结果变成了一个主动的上限。 6 这个数不重要，重要的是它是算出来的，而且每次开新仓之前都要重新算一遍。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中敞口上限与个数为通用起点，需结合自身品种相关性和交易周期调整。交易有风险，入市须谨慎。
+

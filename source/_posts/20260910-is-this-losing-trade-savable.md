@@ -5,6 +5,9 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img is-this-losing-trade-savable-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/is-this-losing-trade-savable/
 
 - 一、四条判据一次列全
@@ -32,6 +35,8 @@ categories: 交易
 ## 一、四条判据一次列全
 
 四条的顺序不能颠倒。判据一不成立时，后面三条都不用看了。
+
+{% asset_img is-this-losing-trade-savable-fig01.webp %}
 
 ## 二、判据一：入场理由还成立吗
 
@@ -97,6 +102,8 @@ categories: 交易
 
 把止损改成心理止损。 「我心里有个数，跌到那我就走。」心里的那个数会随着价格一起往下移，这是被反复验证过的。
 
+{% asset_img is-this-losing-trade-savable-fig02.webp %}
+
 ## 八、真正的解法在开仓之前
 
 看完上面这套流程会发现一件事：四条判据里有三条依赖你在开仓时写下的东西。理由写没写、关键位定没定、预案里有没有分批，全部是入场前的动作。
@@ -114,3 +121,4 @@ categories: 交易
 有依据的仓位，跌了也是活的。没依据的仓位，涨了也是死的，因为你不知道什么时候该走。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中阈值为可执行的起点，需结合具体品种与账户规模调整。交易有风险，入市须谨慎。
+

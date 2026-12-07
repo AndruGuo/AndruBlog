@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, 美股]
 categories: 交易
 ---
 
+{% asset_img naked-candles-volume-control-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/naked-candles-volume-control/
 
 - 引子：那个”聪明”的成交量分析
@@ -212,3 +215,4 @@ categories: 交易
 - [占位：为什么止损总是在最差的位置被触发]
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+
