@@ -75,3 +75,7 @@ custom_file_path:
   style: source/_data/styles.styl
   head: source/_data/head.njk
   bodyEnd: source/_data/body-end.njk
+
+# 关闭入场动画：修复手机端点标题首次点击被动画层吞掉的问题
+motion:
+  enable: false
