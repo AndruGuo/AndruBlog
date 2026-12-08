@@ -5,13 +5,20 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img trading-specialization-over-breadth-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-specialization-over-breadth/
 
 - 引子
 
 - 交易和大多数技能领域，根本不一样
 
+{% asset_img article-020-fig02.webp %}
+
 - 为什么”只奖励专才”
+
+{% asset_img article-020-fig03.webp %}
 
 - 原因一：你永远赶不上概率回归
 
@@ -21,7 +28,11 @@ categories: 交易
 
 - 越学越乱的根本原因
 
+{% asset_img article-020-fig04.webp %}
+
 - 解法：做减法，不是加法
+
+{% asset_img article-020-fig05.webp %}
 
 - 第一步：定义你的核心系统
 
@@ -30,6 +41,8 @@ categories: 交易
 - 第三步：建立核心系统的深度
 
 - 专精之路上最大的考验
+
+{% asset_img article-020-fig06.webp %}
 
 - 总结
 
@@ -298,3 +311,4 @@ categories: 交易
 - 连续止损：压垮交易者的最后一根稻草
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

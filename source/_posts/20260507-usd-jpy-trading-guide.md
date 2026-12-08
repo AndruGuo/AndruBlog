@@ -5,6 +5,9 @@ tags: [交易, 外汇, 交易心理, 流动性]
 categories: 交易
 ---
 
+{% asset_img usd-jpy-trading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/usd-jpy-trading-guide/
 
 - 一、日元的 3 大独特属性
@@ -16,6 +19,8 @@ categories: 交易
 - 属性 3：日本央行干预
 
 - 二、影响 USD/JPY 的 4 大因素
+
+{% asset_img usd-jpy-trading-guide-fig01.webp %}
 
 - 因素 1：美日利差
 
@@ -368,3 +373,4 @@ USD/JPY 是最适合理解宏观的散户的货币对。
 把 USD/JPY 做精，你会对宏观经济有更深的理解。
 
 外汇货币对系列下一篇：AUD/USD 完全指南：商品货币代表。澳元的”商品货币”属性让它和 EUR/GBP/JPY 完全不同。
+

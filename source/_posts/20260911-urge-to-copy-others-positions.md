@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img urge-to-copy-others-positions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/urge-to-copy-others-positions/
 
 - 一、三个触发点
@@ -67,6 +70,8 @@ categories: 交易
 
 而且这一行字会进入你的记录。一周之后回看，「他人持仓」这四个字出现了几次，是一个非常直白的数据。这一行可以直接加在日复盘七个数据的记录表里，不增加额外的记录负担。
 
+{% asset_img urge-to-copy-others-positions-fig01.webp %}
+
 ## 四、触发点三：百分比这个单位本身就在放大刺激
 
 你在截图上看到的几乎总是收益率：+38%、+120%。
@@ -115,6 +120,8 @@ categories: 交易
 
 还有一条必须做的：跟单的交易单独打标，统计的时候和自有系统分开算。 混在一起会让你的胜率和期望值变成两套逻辑的混合物，而这个混合物不对应任何可重复的方法。
 
+{% asset_img urge-to-copy-others-positions-fig02.webp %}
+
 ## 七、一周的自测
 
 三条规则用起来之后，用一周的数据看效果。
@@ -136,3 +143,4 @@ categories: 交易
 它们都不要求你更坚强，只要求这个链条中间多出一个环节。 而这个链条一旦不连续，冲动就跑不完。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中金额与比例为演示用的假设值。交易有风险，入市须谨慎。
+

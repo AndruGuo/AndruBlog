@@ -5,25 +5,42 @@ tags: [交易, K线, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img two-trading-trap-types-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/two-trading-trap-types/
 
 - 引子
 
+{% asset_img two-trading-trap-types-fig01.webp %}
+
 - 第一类陷阱：无法验证的交易玄学
+
+{% asset_img two-trading-trap-types-fig02.webp %}
 
 - 识别特征
 
 - 第二类陷阱：包装成终极真理的极端口号
 
+{% asset_img two-trading-trap-types-fig03.webp %}
+
 - 识别特征
 
 - 为什么这两类陷阱总能得手：两个心理缺口
 
+{% asset_img two-trading-trap-types-fig04.webp %}
+
 - 一个简单的甄别标准：能不能被验证和执行
+
+{% asset_img two-trading-trap-types-fig05.webp %}
 
 - 从依赖别人的判断，到建立自己的复盘习惯
 
+{% asset_img two-trading-trap-types-fig06.webp %}
+
 - 写在最后
+
+{% asset_img two-trading-trap-types-fig07.webp %}
 
 交易圈子里流传的说法五花八门，但真正会让你亏钱的，往往不是那些一眼就能识破的错误建议，而是两类披着「高手」外衣的认知陷阱。一类听起来玄之又玄，却永远没办法被验证；另一类被包装成拯救你账户的终极真理，专门在你最脆弱的时候点燃贪婪或恐惧。今天把这两类陷阱拆开揉碎讲清楚，帮你在信息爆炸的交易圈里守住自己的判断力。
 
@@ -140,3 +157,4 @@ K线可以帮你识别价格结构和市场情绪的变化，但它给不了你�
 真正靠谱的交易能力，从来不是听来的，是一笔一笔记下来、复盘出来的。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

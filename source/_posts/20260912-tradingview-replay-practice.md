@@ -5,6 +5,9 @@ tags: [交易, 均线, MACD, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img tradingview-replay-practice-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/tradingview-replay-practice/
 
 - 一、五个偷看答案的口子
@@ -32,6 +35,8 @@ categories: 交易
 第五条是最致命的，因为它发生在你打开回放之前，工具层面拦不住。
 
 这五条和「忍不住往右拉一下时间轴」不是同一类问题。后者是你自己知道在做什么，靠纪律能管住，TradingView 回放训练完全指南的常见误区那一节写了对应的铁律。上面这五条的共同点是：即使你全程一次都没拉过时间轴，训练照样是被污染的，而你不会察觉。
+
+{% asset_img tradingview-replay-practice-fig01.webp %}
 
 ## 二、第一个口子：免费档只能回放日线及以上
 
@@ -75,6 +80,8 @@ categories: 交易
 
 做不到验证系统。 回放是手动的、逐根的、带主观判断的，样本量天然上不去，而且每一次判断都受上一次结果影响。验证系统是回测的活，两者不能互相替代。想看自己的历史真实成交，那是复盘，见把自己的单子拉出来重看一遍。
 
+{% asset_img tradingview-replay-practice-fig02.webp %}
+
 ## 七、开始回放之前的四步检查
 
 这四步花不到两分钟，能保证你练的是真盲测。
@@ -96,3 +103,4 @@ categories: 交易
 先把五个口子堵上，再谈练什么、练多少。工具的边界搞清楚之后，训练方法那一层才有意义。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

@@ -5,19 +5,34 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img trading-edge-match-decays-with-market-structure-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-edge-match-decays-with-market-structure/
 
 - 引子
 
+{% asset_img trading-edge-match-decays-with-market-structure-fig01.webp %}
+
 - 你以为的天赋，其实是版本红利
+
+{% asset_img trading-edge-match-decays-with-market-structure-fig02.webp %}
 
 - 低波动率经验，为什么在高波动市场里格外值钱
 
+{% asset_img trading-edge-match-decays-with-market-structure-fig03.webp %}
+
 - 清醒的部分：波动率正在向传统市场靠拢
+
+{% asset_img trading-edge-match-decays-with-market-structure-fig05.webp %}
 
 - 一个可复用的框架：优势要持续追踪，不能一劳永逸
 
+{% asset_img trading-edge-match-decays-with-market-structure-fig06.webp %}
+
 - 三个具体动作，把框架用到自己身上
+
+{% asset_img trading-edge-match-decays-with-market-structure-fig08.webp %}
 
 - 写在最后
 
@@ -71,6 +86,8 @@ categories: 交易
 
 这三点叠加起来，就是所谓的「降维打击」。不是他比别人聪明，是他随身携带的一整套风控习惯，恰好是早期币圈市场最稀缺的东西。
 
+{% asset_img trading-edge-match-decays-with-market-structure-fig04.webp %}
+
 值得说清楚的是，这套逻辑不是币圈特有的。任何一次「老兵跨界降维打击」的故事，拆开来看，几乎都是同一个模板：一个人在结构相对成熟、竞争充分的市场里，磨出一套朴素但扎实的纪律，然后把这套纪律带进一个结构还不成熟、竞争不充分的市场，纪律的价值被市场的不成熟放大了。跨市场的降维打击不是天赋异禀，只是经验迁移找对了目标场景。
 
 ## 清醒的部分：波动率正在向传统市场靠拢
@@ -101,6 +118,8 @@ categories: 交易
 
 第四步，动态调整，持续追踪。市场结构不是一成不变的，你的匹配度也不是一劳永逸的。这位交易员的清醒之处，恰恰在于他没有躺在过去的战绩上睡大觉，而是持续观察加密货币波动率的变化趋势，提前判断自己的优势窗口正在收窄，从而调整预期和打法。
 
+{% asset_img trading-edge-match-decays-with-market-structure-fig07.webp %}
+
 这个框架的价值，不只是解释一个人为什么能在币圈赚钱，它能解释绝大多数「跨界成功」的故事：从股票转做期货的老手，从传统市场转做加密货币衍生品的团队，从低杠杆转向高杠杆环境的操盘手，本质上都在做同一件事，把一种市场结构里练出的经验，投放到另一种结构里，赌的是两者之间存在错位，错位越大，红利越大。而这个框架同样能提醒你，一旦杠杆和波动率的匹配关系因为市场演化而重新洗牌，昨天的优势就可能变成今天的负担。
 
 ## 三个具体动作，把框架用到自己身上
@@ -124,3 +143,4 @@ categories: 交易
 如果你也在某个市场里赚到过钱，不妨花点时间做一次诚实的复盘：这份收益里，有多少是你的经验带来的，有多少是市场结构给你的窗口期红利。如果窗口期正在收窄而你毫无察觉，那才是真正危险的事情。任何优势都有保质期，能不能延长这个保质期，取决于你是否愿意持续地重新校准自己和市场的关系，而不是躺在过去的成绩单上，以为一切会永远这样下去。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

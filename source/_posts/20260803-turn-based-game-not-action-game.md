@@ -5,19 +5,34 @@ tags: [交易, K线, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img turn-based-game-not-action-game-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/turn-based-game-not-action-game/
 
 - 引子：你玩的到底是哪一种游戏
 
+{% asset_img turn-based-game-not-action-game-fig01.webp %}
+
 - 动作游戏的四个特征，你中了几个
+
+{% asset_img turn-based-game-not-action-game-fig02.webp %}
 
 - 回合制策略游戏的四个特征，才是交易该有的样子
 
+{% asset_img turn-based-game-not-action-game-fig03.webp %}
+
 - 回合制化改造：四个具体动作
+
+{% asset_img turn-based-game-not-action-game-fig04.webp %}
 
 - 一个能让你今年少犯很多错的自检问题
 
+{% asset_img turn-based-game-not-action-game-fig05.webp %}
+
 - 为什么这套改造做起来会”很无聊”，以及为什么无聊是对的
+
+{% asset_img turn-based-game-not-action-game-fig06.webp %}
 
 - 写在最后
 
@@ -134,3 +149,4 @@ categories: 交易
 这场游戏本来就不比手速。你现在开始比脑子，不算晚。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

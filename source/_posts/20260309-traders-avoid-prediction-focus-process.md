@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 黄金]
 categories: 交易
 ---
 
+{% asset_img traders-avoid-prediction-focus-process-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/traders-avoid-prediction-focus-process/
 
 - 引子
@@ -158,3 +161,4 @@ categories: 交易
 - 金融市场到底能不能被预测：一个不让你失望的真实答案
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

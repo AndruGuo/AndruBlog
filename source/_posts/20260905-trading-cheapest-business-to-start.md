@@ -5,21 +5,38 @@ tags: [交易, 交易心理]
 categories: 交易
 ---
 
+{% asset_img trading-cheapest-business-to-start-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-cheapest-business-to-start/
 
 - 引子：为什么”做交易是投机”成了一种共识
 
+{% asset_img trading-cheapest-business-to-start-fig01.webp %}
+
 - 普通人创业的真实门槛有多高
+
+{% asset_img trading-cheapest-business-to-start-fig02.webp %}
 
 - 交易的试错成本低在哪里
 
+{% asset_img trading-cheapest-business-to-start-fig03.webp %}
+
 - 三个月见分晓，这是任何创业都比不了的速度
+
+{% asset_img trading-cheapest-business-to-start-fig04.webp %}
 
 - 低门槛不等于可以裸奔，模拟盘验证是前提
 
+{% asset_img trading-cheapest-business-to-start-fig05.webp %}
+
 - 从模拟盘到真金白银，这条路该怎么走
 
+{% asset_img trading-cheapest-business-to-start-fig06.webp %}
+
 - 交易创业的风险清单，必须提前知道
+
+{% asset_img trading-cheapest-business-to-start-fig07.webp %}
 
 - 两个最常见的疑问，提前说清楚
 
@@ -130,3 +147,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请务必在充分学习和模拟验证之后，再考虑投入真实资金。
 
 想知道自己在交易中到底有没有管住自己的手，光靠感觉判断是不够的，需要一份真实的数据反馈。
+

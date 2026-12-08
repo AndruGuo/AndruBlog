@@ -5,23 +5,42 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img trading-discipline-is-trained-not-forced-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-discipline-is-trained-not-forced/
 
 - 引子：你不是缺道理，你缺的是把道理变成行动的机制
 
+{% asset_img trading-discipline-is-trained-not-forced-fig01.webp %}
+
 - 意志力是会枯竭的，靠忍的交易纪律注定崩盘
+
+{% asset_img trading-discipline-is-trained-not-forced-fig02.webp %}
 
 - 知道做不到的真相：知识在大脑，行动在身体
 
+{% asset_img trading-discipline-is-trained-not-forced-fig03.webp %}
+
 - 习惯是怎么形成的：触发、行为、奖赏的闭环
+
+{% asset_img trading-discipline-is-trained-not-forced-fig04.webp %}
 
 - 为什么必须把自律变成一个可量化的分数
 
+{% asset_img trading-discipline-is-trained-not-forced-fig05.webp %}
+
 - 给自律装上反馈：当天复盘比月底总结管用十倍
+
+{% asset_img trading-discipline-is-trained-not-forced-fig06.webp %}
 
 - 情绪管理不是压住情绪，而是不让情绪碰到下单键
 
+{% asset_img trading-discipline-is-trained-not-forced-fig07.webp %}
+
 - 接受不确定性：守纪律的人，输得起单次，赢得了长期
+
+{% asset_img trading-discipline-is-trained-not-forced-fig08.webp %}
 
 - 写在最后
 
@@ -230,3 +249,4 @@ categories: 交易
 光靠自己盯，你盯不住，这不怪你，是机制的问题。把记录、打分、找规律这些累人的活交给工具，你只需要专注做对那个动作。
 
 免责声明：本文为交易教育与复盘方法分享，所有内容仅用于交易心理与纪律训练的学习交流，不构成任何投资建议，也不推荐任何具体标的或操作。市场有风险，交易需谨慎，请根据自身风险承受能力独立决策，盈亏自负。
+

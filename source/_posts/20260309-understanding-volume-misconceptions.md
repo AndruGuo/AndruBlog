@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 趋势交易, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img understanding-volume-misconceptions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/understanding-volume-misconceptions/
 
 - 引子
@@ -324,3 +327,4 @@ categories: 交易
 - 成交量异常信号：从量价关系看穿主力操作痕迹
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

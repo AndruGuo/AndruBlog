@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img three-losses-continue-or-pause-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-losses-continue-or-pause/
 
 - 先把「三连亏」这件事的信息量算掉
@@ -36,6 +39,8 @@ categories: 交易
 结论只有一句：三连亏不是异常事件，它是系统的常态。 把它当成需要解释的现象，就是在噪声里找信号。
 
 那什么才该看？下面三条。
+
+{% asset_img three-losses-continue-or-pause-fig01.webp %}
 
 ## 判据一：这三笔是不是同一个信号的三次重复
 
@@ -115,6 +120,8 @@ categories: 交易
 
 而「系统到底失效没有」是再上一层的诊断问题，它需要的证据比连亏笔数多得多，方法真失效了还是正常连亏期给了五条判据和判定门槛。三篇的分工是：这篇管三笔当下怎么办，熔断那篇管停手的固定数字，失效那篇管系统的生死判定。
 
+{% asset_img three-losses-continue-or-pause-fig02.webp %}
+
 ## 写在最后
 
 连亏三笔时最贵的动作不是继续，也不是暂停，是在没有证据的情况下改规则。
@@ -126,3 +133,4 @@ categories: 交易
 连亏期心理层面怎么走出来，连续亏损自救指南是叙述版。本篇只给可以查表的判据。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中概率基于每笔交易独立同分布的假设，实际交易存在相关性，结果会有偏差。交易有风险，入市须谨慎。
+

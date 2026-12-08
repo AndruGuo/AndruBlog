@@ -5,19 +5,34 @@ tags: [交易, 仓位管理, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img trading-journal-honesty-not-lying-to-yourself-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-journal-honesty-not-lying-to-yourself/
 
 - 引子：一个从不说谎的人，为什么会骗自己二十年
 
+{% asset_img trading-journal-honesty-not-lying-to-yourself-fig01.webp %}
+
 - 你对朋友坦白的次数，比对自己交易记录坦白的次数多得多
+
+{% asset_img trading-journal-honesty-not-lying-to-yourself-fig02.webp %}
 
 - 免责条款：那些让你逃过一次「如实记录」的话术
 
+{% asset_img trading-journal-honesty-not-lying-to-yourself-fig03.webp %}
+
 - 分账户：把好看的留在明面上，把难看的藏进另一个角落
+
+{% asset_img trading-journal-honesty-not-lying-to-yourself-fig04.webp %}
 
 - 复盘时的「入场理由」，是当时真实想的，还是事后重新编的
 
+{% asset_img trading-journal-honesty-not-lying-to-yourself-fig05.webp %}
+
 - 最难的一条：敢不敢把完整的交易记录，交给一个不认识的人去审视
+
+{% asset_img trading-journal-honesty-not-lying-to-yourself-fig06.webp %}
 
 - 写在最后
 
@@ -105,6 +120,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img how-to-keep-an-emotion-journal-thumb.webp %}
+
 情绪日记怎么写
 
 只记四项：情绪、触发点、有没有影响操作、身体状态。选项化而不是写感受，因为要能统计。月底看哪种情绪下亏得最多，用数据说服自己比用意志力管住自己有效。
+

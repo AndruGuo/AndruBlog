@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, SMC]
 categories: 交易
 ---
 
+{% asset_img trading-plateau-breakthrough-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-plateau-breakthrough/
 
 - 一、什么是交易瓶颈期
@@ -14,6 +17,8 @@ categories: 交易
 - 瓶颈期 vs 亏损期
 
 - 二、瓶颈期的 5 大特征
+
+{% asset_img trading-plateau-breakthrough-fig01.webp %}
 
 - 特征 1：盈亏循环
 
@@ -524,3 +529,4 @@ categories: 交易
 - 交易瓶颈期突破（本篇）
 
 把这 2 篇连起来，你拥有了完整的”成长地图”。
+

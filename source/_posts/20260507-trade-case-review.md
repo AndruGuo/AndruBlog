@@ -5,6 +5,9 @@ tags: [交易, 止损, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img trade-case-review-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trade-case-review/
 
 - 一、为什么亏损单比盈利单更值钱
@@ -16,6 +19,8 @@ categories: 交易
 - 一个数据
 
 - 二、案例复盘的 6 个核心维度
+
+{% asset_img trade-case-review-fig01.webp %}
 
 - 维度 1：方向判断
 
@@ -30,6 +35,8 @@ categories: 交易
 - 维度 6：止盈位
 
 - 三、三栏记录法：每笔 5 分钟的复盘模板
+
+{% asset_img trade-case-review-fig02.webp %}
 
 - 模板结构
 
@@ -46,6 +53,8 @@ categories: 交易
 - 类型 4：报复性下单的亏损
 
 - 五、月度案例库：从单笔到模式
+
+{% asset_img trade-case-review-fig03.webp %}
 
 - 月度复盘的 4 个步骤
 
@@ -500,3 +509,4 @@ categories: 交易
 把案例复盘的”三栏记录法”练成习惯。每笔 5 分钟，每月 1 份报告。6 个月后你会拥有比任何课程都有用的”个人交易档案”。
 
 复盘系列下一篇：周月度复盘完全指南：从单笔到系统的复盘升级。从单笔复盘升级到系统级复盘，把案例数据转化为策略迭代。
+

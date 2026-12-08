@@ -5,6 +5,9 @@ tags: [交易, 均线, A股, 突破]
 categories: 交易
 ---
 
+{% asset_img tonghuashun-screening-formula-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/tonghuashun-screening-formula/
 
 - 一、七个函数就够用
@@ -87,6 +90,8 @@ categories: 交易
 
 一个已知的例外：除权除息日的前收盘价是除权价，这天的判断会失真，可以忽略或用额外条件排除。
 
+{% asset_img tonghuashun-screening-formula-fig01.webp %}
+
 ## 三、三个最常写错的地方
 
 ### 错误一：用总市值而不是流通市值
@@ -164,3 +169,4 @@ CROSS(C, MA(C,20)) 只判断今天，但如果你想筛「最近三天内上穿�
 所以哪怕公式筛出来的结果一般，这件事本身仍然值得做：它把一个模糊的、会漂移的判断，变成了一个明确的、可以复盘的规则。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。公式语法以软件当前版本为准，使用前请在软件内验证。交易有风险，入市须谨慎。
+

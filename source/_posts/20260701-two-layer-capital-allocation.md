@@ -5,11 +5,18 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img two-layer-capital-allocation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/two-layer-capital-allocation/
 
 - 引子：为什么”一个账户一套打法”总是很脆弱
 
+{% asset_img two-layer-capital-allocation-fig01.webp %}
+
 - 一、单层账户的三个隐藏风险
+
+{% asset_img two-layer-capital-allocation-fig02.webp %}
 
 - 风险一：策略失效期没有对冲
 
@@ -19,6 +26,8 @@ categories: 交易
 
 - 二、双层结构是什么：稳健层与进攻层
 
+{% asset_img two-layer-capital-allocation-fig03.webp %}
+
 - 稳健层：大仓位，做主流，吃波段
 
 - 进攻层：小仓位，博热点，拼弹性
@@ -26,6 +35,8 @@ categories: 交易
 - 两层之间的关系：不是对立，是互补
 
 - 三、稳健层怎么建：标的、仓位、退出纪律
+
+{% asset_img two-layer-capital-allocation-fig04.webp %}
 
 - 选标的：三个筛选条件
 
@@ -35,6 +46,8 @@ categories: 交易
 
 - 四、进攻层怎么建：标的、仓位、止损纪律
 
+{% asset_img two-layer-capital-allocation-fig05.webp %}
+
 - 选标的：热点要有阶段性逻辑支撑
 
 - 仓位怎么定：小，是硬性要求
@@ -42,6 +55,8 @@ categories: 交易
 - 止损纪律：比稳健层更快、更硬
 
 - 五、循环机制：进攻层的利润怎么”喂养”稳健层
+
+{% asset_img two-layer-capital-allocation-fig06.webp %}
 
 - 为什么需要循环，而不是两层各自独立增长
 
@@ -51,6 +66,8 @@ categories: 交易
 
 - 六、比例怎么定：没有标准答案，但有参考框架
 
+{% asset_img two-layer-capital-allocation-fig07.webp %}
+
 - 决定比例的三个变量
 
 - 一个常见的起始参考框架
@@ -58,6 +75,8 @@ categories: 交易
 - 比例调整的唯一底线
 
 - 七、为什么这套结构比单一账户更抗风险
+
+{% asset_img two-layer-capital-allocation-fig08.webp %}
 
 - 写在最后
 
@@ -262,3 +281,4 @@ categories: 交易
 结构比预测更可靠，纪律比感觉更耐用。这两句话放在一起，大概就是双层资金分配体系想说的全部道理。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

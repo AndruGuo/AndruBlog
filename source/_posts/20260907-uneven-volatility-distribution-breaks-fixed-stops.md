@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img uneven-volatility-distribution-breaks-fixed-stops-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/uneven-volatility-distribution-breaks-fixed-stops/
 
 - 引子：一个被大多数人忽略的统计事实
 
+{% asset_img uneven-volatility-distribution-breaks-fixed-stops-fig01.webp %}
+
 - 日内波动不均匀，统一止损为什么会拖累胜率
+
+{% asset_img uneven-volatility-distribution-breaks-fixed-stops-fig02.webp %}
 
 - 天与天之间的不均匀，比大部分人想象的要大得多
 
+{% asset_img uneven-volatility-distribution-breaks-fixed-stops-fig03.webp %}
+
 - 为什么不能只看简单的胜率统计
+
+{% asset_img uneven-volatility-distribution-breaks-fixed-stops-fig04.webp %}
 
 - 不均匀性不会被抹平，反而会累积表现得更明显
 
+{% asset_img uneven-volatility-distribution-breaks-fixed-stops-fig05.webp %}
+
 - 从统计规律到具体操作，可以做哪些调整
+
+{% asset_img uneven-volatility-distribution-breaks-fixed-stops-fig06.webp %}
 
 - 一个具体的动态止损计算思路
 
@@ -116,3 +131,4 @@ categories: 交易
 理解这一点的价值，不在于让交易变得更加复杂，而在于让交易者对短期的账户波动多一分耐心、少一分焦虑。止损参数应该跟随真实波动动态调整，评估方法有效性应该拉长周期看整体的概率分布，而不是被某一段特别顺或者特别不顺的时间段牵着情绪走。真正稳定的交易者，不是从来没有经历过波动，而是理解了波动的不均匀本质之后，依然能够按照一套经过深思熟虑的规则，穿越这些不均匀的时间段。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
+

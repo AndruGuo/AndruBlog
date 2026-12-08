@@ -5,21 +5,36 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img three-core-abilities-personalized-trading-system-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-core-abilities-personalized-trading-system/
 
 - 引子：为什么懂道理和做得到是两回事
 
+{% asset_img three-core-abilities-personalized-trading-system-fig01.webp %}
+
 - 第一关：止损能力，明确底线不能模糊
+
+{% asset_img three-core-abilities-personalized-trading-system-fig02.webp %}
 
 - 第二关：持仓能力，拿得住和走得果断是同一枚硬币的两面
 
+{% asset_img three-core-abilities-personalized-trading-system-fig03.webp %}
+
 - 第三关：建立个性化系统的能力，合理性和个性化缺一不可
 
+{% asset_img three-core-abilities-personalized-trading-system-fig04.webp %}
+
 - 案例：趋势中继切入，合理性和个性化同时体现在一个设计里
+
+{% asset_img three-core-abilities-personalized-trading-system-fig05.webp %}
 
 - 为什么抄来的系统往往执行不下去
 
 - 三项能力自查框架：你现在处在什么水平
+
+{% asset_img three-core-abilities-personalized-trading-system-fig06.webp %}
 
 - 写在最后
 
@@ -110,3 +125,4 @@ categories: 交易
 这三项能力不是靠读懂几篇文章就能一夜之间获得的，它们需要在真实的持仓压力下反复被检验、被修正。但至少可以从今天开始，先诚实地对照自查框架，看看自己到底卡在哪一关，把模糊的止损底线写具体，把摇摆的持仓决策交还给系统信号，把照抄来的规则一点点改造成真正属于自己的版本。这条路没有捷径，但每一步都算数。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
+

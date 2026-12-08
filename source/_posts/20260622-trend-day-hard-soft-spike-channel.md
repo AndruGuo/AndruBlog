@@ -5,21 +5,38 @@ tags: [交易, 止损, 均线, 复盘]
 categories: 交易
 ---
 
+{% asset_img trend-day-hard-soft-spike-channel-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trend-day-hard-soft-spike-channel/
 
 - 引子：你不是不会判断趋势，你是不会区分趋势
 
+{% asset_img trend-day-hard-soft-spike-channel-fig01.webp %}
+
 - 第一种：普通趋势日，最标准也最好做
+
+{% asset_img trend-day-hard-soft-spike-channel-fig02.webp %}
 
 - 第二种：硬趋势，最容易踏空的一种
 
+{% asset_img trend-day-hard-soft-spike-channel-fig03.webp %}
+
 - 第三种：软趋势，最容易看不上的一种
+
+{% asset_img trend-day-hard-soft-spike-channel-fig04.webp %}
 
 - 第四种：Spike and Channel，进场不难，拿住才难
 
+{% asset_img trend-day-hard-soft-spike-channel-fig05.webp %}
+
 - 关键认知：同一个 setup，在不同趋势里表现天差地别
 
+{% asset_img trend-day-hard-soft-spike-channel-fig06.webp %}
+
 - 实战清单：交易趋势日之前，先问自己三个问题
+
+{% asset_img trend-day-hard-soft-spike-channel-fig07.webp %}
 
 - 问题一：今天是哪一种趋势日？
 
@@ -28,6 +45,8 @@ categories: 交易
 - 问题三：这个趋势失效的信号是什么？
 
 - 一个常见的混淆：趋势日和震荡日不要搞反
+
+{% asset_img trend-day-hard-soft-spike-channel-fig08.webp %}
 
 - 写在最后
 
@@ -256,3 +275,4 @@ Spike and Channel 教会交易者的，是一个反直觉的道理：在趋势�
 下次再遇到趋势日，别急着下单。先停三秒，问自己：这是哪一种趋势？然后，用对应的方法去做。
 
 免责声明：本文内容仅供交易技术学习与交流，不构成任何投资建议。文中涉及的所有方法、信号和案例均为技术分析层面的探讨，不保证适用于任何具体的交易品种或市场环境。市场有风险，交易需谨慎。任何人据此进行实盘操作所产生的盈亏，均由操作者本人承担，与本文作者无关。请根据自身的风险承受能力和资金状况，独立做出交易决策。
+

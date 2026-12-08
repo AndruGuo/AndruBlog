@@ -5,21 +5,36 @@ tags: [交易, 仓位管理, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img three-trading-paths-which-fits-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-trading-paths-which-fits/
 
 - 引子
 
 - 第一种选法：副业交易
 
+{% asset_img article-030-fig01.webp %}
+
 - 第二种选法：过渡型交易
+
+{% asset_img article-030-fig02.webp %}
 
 - 第三种选法：全职交易
 
+{% asset_img article-030-fig03.webp %}
+
 - 如何判断自己现在在哪个阶段
+
+{% asset_img article-030-fig04.webp %}
 
 - 为什么大多数人不适合直接做全职
 
+{% asset_img article-030-fig05.webp %}
+
 - 最务实的建议
+
+{% asset_img article-030-fig06.webp %}
 
 - 总结
 
@@ -212,3 +227,4 @@ categories: 交易
 - 交易系统的底层逻辑：为什么有系统才能持续盈利
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

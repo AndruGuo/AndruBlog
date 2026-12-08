@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img trailing-stop-protect-profit-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trailing-stop-protect-profit/
 
 - 一、什么是推保护？
@@ -32,6 +35,8 @@ categories: 交易
 真正决定你赚多少钱（或者亏多少钱）的，是出场。
 
 而出场当中最被忽视又最实用的一个技术，叫做”推保护”。
+
+{% asset_img trailing-stop-protect-profit-fig01.webp %}
 
 ## 一、什么是推保护？
 
@@ -68,6 +73,8 @@ bitfatty在直播中经常做的一个动作：开仓后行情走了一段，他
 你必须接受这个代价。
 
 推保护不是让你卖在最高点的方法。它是让你在一个大趋势中尽可能多地吃到利润、同时保住已有成果的方法。如果你追求每次都卖在最高点，你注定什么也拿不到。
+
+{% asset_img trailing-stop-protect-profit-fig02.webp %}
 
 ## 三、三阶段推保护法
 
@@ -115,6 +122,8 @@ bitfatty的做法更激进一些：只要行情启动了，他就尽快推到原
 
 持仓管理的框架是：原始止损保命，平保降风险，移动获利锁利润，追踪获利搏大单。四个环节，一个都不能少。
 
+{% asset_img trailing-stop-protect-profit-fig03.webp %}
+
 ## 四、“卖飞”焦虑症的解药
 
 聊到推保护，就不得不聊”卖飞”，这个折磨了无数交易者的心理魔障。
@@ -148,6 +157,8 @@ bitfatty的做法更激进一些：只要行情启动了，他就尽快推到原
 唯一的解法就是：接受它。
 
 接受你永远不可能卖在最高点。接受你的系统有它的边界。在边界之内做好每一笔，就够了。
+
+{% asset_img trailing-stop-protect-profit-fig04.webp %}
 
 ## 五、用调整结构的拐点做移动止损
 
@@ -211,6 +222,8 @@ bitfatty的做法更激进一些：只要行情启动了，他就尽快推到原
 
 推保护是一门纪律，不是一种感觉。有规则就执行，没感觉就对了。
 
+{% asset_img trailing-stop-protect-profit-fig05.webp %}
+
 ## 七、日常交易习惯比技术更重要
 
 路肖南Lester在分析实战案例时反复强调一个观点：日常交易习惯决定利润。
@@ -230,6 +243,8 @@ bitfatty的做法更激进一些：只要行情启动了，他就尽快推到原
 设好警报了吗？推保护了吗？仓位合理吗？情绪稳定吗？
 
 通盘无妙手。不要追求灵光一线的神来之笔，持续保持一个高水准的日常操作，才是真正的专业。
+
+{% asset_img trailing-stop-protect-profit-fig06.webp %}
 
 ## 写在最后
 
@@ -252,3 +267,4 @@ bitfatty的做法更激进一些：只要行情启动了，他就尽快推到原
 这才是让浮盈变成真金白银的秘密，不在于你有多聪明，而在于你有多自律。
 
 免责声明：本文内容仅为个人交易经验分享与教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
+

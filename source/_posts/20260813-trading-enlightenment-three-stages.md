@@ -5,17 +5,30 @@ tags: [交易, K线, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img trading-enlightenment-three-stages-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-enlightenment-three-stages/
 
 - 引子：为什么这句禅语会被交易员反复提起
 
+{% asset_img trading-enlightenment-three-stages-fig01.webp %}
+
 - 第一阶段：看山是山，凭直觉判断涨跌，赚钱靠运气不自知
+
+{% asset_img trading-enlightenment-three-stages-fig02.webp %}
 
 - 第二阶段：看山不是山，流派越学越多，信号和噪音混作一团
 
+{% asset_img trading-enlightenment-three-stages-fig03.webp %}
+
 - 第三阶段：重新看山是山，99.999%的人死在这一步，差的是那一瞬间的顿悟
 
+{% asset_img trading-enlightenment-three-stages-fig04.webp %}
+
 - 为什么第二阶段不能跳过，也不能停留太久
+
+{% asset_img trading-enlightenment-three-stages-fig05.webp %}
 
 - 写在最后
 
@@ -126,3 +139,4 @@ categories: 交易
 看山是山，看山不是山，看山还是山，走的是同一条路，看到的是完全不同的两种简单。前者是无知的简单，后者是穿透复杂之后的清醒。分不清这两种简单的区别，就永远不知道自己此刻站在哪一阶。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

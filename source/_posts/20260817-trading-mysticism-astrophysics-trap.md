@@ -5,19 +5,32 @@ tags: [交易, 止损, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img trading-mysticism-astrophysics-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-mysticism-astrophysics-trap/
 
 - 引子
 
+{% asset_img trading-mysticism-astrophysics-trap-fig01.webp %}
+
 - 第一类：金融痴，天天研究理论却从不执行
+
+{% asset_img trading-mysticism-astrophysics-trap-fig02.webp %}
 
 - 第二类：好高骛远，账户没打平也不肯接受稳定盈利
 
+{% asset_img trading-mysticism-astrophysics-trap-fig03.webp %}
+
 - 第三类：想法党，永远没有给自己设定验证期限
+
+{% asset_img trading-mysticism-astrophysics-trap-fig04.webp %}
 
 - 为什么这三类人最后都容易讲出玄学化的话
 
 - 一份可以自检的问题清单
+
+{% asset_img trading-mysticism-astrophysics-trap-fig05.webp %}
 
 - 写在最后
 
@@ -120,3 +133,4 @@ categories: 交易
 如果你也想知道自己在执行这件事上到底处于什么水平，与其继续研究下一套听起来高深的理论，不如先花几秒钟看看自己过去的交易记录里，到底有多少次是按规则执行的，又有多少次是临时起意的。这个答案，往往比任何理论都更诚实。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

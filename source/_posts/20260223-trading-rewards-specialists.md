@@ -5,17 +5,28 @@ tags: [交易, 止损, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img trading-rewards-specialists-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-rewards-specialists/
 
 - 一个反直觉的事实：知道得越多不等于做得越好
 
+{% asset_img trading-rewards-specialists-fig01.webp %}
+
 - 为什么交易只奖励”专才”
+
+{% asset_img trading-rewards-specialists-fig02.webp %}
 
 - 为什么通才在交易里行不通？
 
 - 真正的高手都在做减法
 
+{% asset_img trading-rewards-specialists-fig03.webp %}
+
 - “我选不了”的本质：底层认知不足
+
+{% asset_img trading-rewards-specialists-fig04.webp %}
 
 - 第一层：不知道每种方法的本质差异
 
@@ -25,7 +36,11 @@ categories: 交易
 
 - 专精不是封闭，是有方向的开放
 
+{% asset_img trading-rewards-specialists-fig05.webp %}
+
 - 如何从”什么都会一点”走向”专精一条路”
+
+{% asset_img trading-rewards-specialists-fig06.webp %}
 
 - Step 1：盘点你接触过的所有方法
 
@@ -37,7 +52,11 @@ categories: 交易
 
 - 专精路上最大的考验：连续亏损
 
+{% asset_img trading-rewards-specialists-fig07.webp %}
+
 - 总结：找到你的那条路，然后一直走下去
+
+{% asset_img trading-rewards-specialists-fig08.webp %}
 
 你有没有这种感觉，刚接触交易的时候，知道的东西不多，反而还能赚钱。后来学了均线、学了波浪理论、学了和谐形态、学了缠论、学了订单流、学了量化思维……学的东西越来越多，交易反而越做越差。不知道该用哪种方法了，每种方法都试过但每种都做不好，开单的时候脑子里打架，均线说做多、形态说做空、基本面说观望。最后你学成了一个”交易百科全书”，什么都知道一点，什么都做不精。这不是你个人的问题，这是大多数交易者都会走进的一个陷阱。而解药只有一个：放弃做通才，选择做专才。
 
@@ -270,3 +289,4 @@ categories: 交易
 交易不需要你什么都懂。它需要你在一个方向上，比大多数人都懂得深。深度，才是交易世界里最稀缺的资源。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

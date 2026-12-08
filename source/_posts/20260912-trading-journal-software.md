@@ -5,6 +5,9 @@ tags: [交易, 止损, 复盘]
 categories: 交易
 ---
 
+{% asset_img trading-journal-software-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-journal-software/
 
 - 一、三类工具的能力边界
@@ -26,6 +29,8 @@ categories: 交易
 ## 一、三类工具的能力边界
 
 看这张表要抓一个重点：没有一类工具三项全能。 表格类算得最灵活但导入最费劲，专用工具导入最省事但口径改不了，笔记类字段最自由但统计能力有天花板。
+
+{% asset_img trading-journal-software-fig01.webp %}
 
 ## 二、五个选型维度
 
@@ -75,6 +80,8 @@ categories: 交易
 
 情形三，样本还不到 50 笔。 记录不满 50 笔的时候，任何统计结论都不成立，换工具改变不了这一点。交易记录的样本要求和回测是同一套逻辑，这是本站的统一口径。
 
+{% asset_img trading-journal-software-fig02.webp %}
+
 ## 写在最后
 
 工具这件事上有一条经验值得记住：多数人换工具的真实原因是记录这件事本身让他们不舒服，而不是工具不好用。 记录不舒服，是因为它会把执行问题清清楚楚地摆出来。
@@ -87,6 +94,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img what-a-months-record-looks-like-thumb.webp %}
+
 一个月的交易记录长什么样
 
 十笔交易，五列记录，月底能算出五个基础数字和三个分类统计。这个例子里三个统计指向同一个结论：问题全在两笔追高上。砍掉它们，成绩接近翻倍，而且不需要学任何新东西。
+

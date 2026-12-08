@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img trading-system-pitfalls-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-system-pitfalls-guide/
 
 - 引子
 
+{% asset_img article-272-fig01.webp %}
+
 - 坑一：追求完美系统，永远在调参，就是不敢进实盘
+
+{% asset_img article-272-fig02.webp %}
 
 - 坑二：用样本内数据过度优化，回测100%准确，实盘立即崩溃
 
+{% asset_img article-272-fig03.webp %}
+
 - 坑三：系统太复杂，规则太多导致执行困难，反而比没有系统更差
+
+{% asset_img article-272-fig04.webp %}
 
 - 坑四 & 坑五：没有区分市场状态，以及没有足够样本量就放弃
 
+{% asset_img article-272-fig05.webp %}
+
 - 总结
+
+{% asset_img article-272-fig06.webp %}
 
 
 
@@ -220,3 +235,4 @@ categories: 交易
 - 蒙特卡洛模拟：比交易技术重要10000倍的系统验证
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

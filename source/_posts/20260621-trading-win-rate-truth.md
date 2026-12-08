@@ -5,35 +5,54 @@ tags: [交易, 新手入门]
 categories: 交易
 ---
 
+{% asset_img trading-win-rate-truth-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-win-rate-truth/
 
 - 引子
+
+{% asset_img trading-win-rate-truth-fig01.webp %}
 
 - 1
 
 - 胜率是什么，它又不是什么
 
+{% asset_img trading-win-rate-truth-fig02.webp %}
+
 - 2
 
 - 盈亏比，才是那另外半张地图
+
+{% asset_img trading-win-rate-truth-fig03.webp %}
 
 - 3
 
 - 真正决定盈亏的，是期望值
 
+{% asset_img trading-win-rate-truth-fig04.webp %}
+
 - 4
 
 - 算账时间：不同胜率盈亏比组合，到底哪个能活
+
+{% asset_img trading-win-rate-truth-fig05.webp %}
 
 - 5
 
 - 那胜率到底多少算正常？给你一个区间
 
+{% asset_img trading-win-rate-truth-fig06.webp %}
+
 - 6
 
 - 比胜率重要一万倍的，是执行的一致性
 
+{% asset_img trading-win-rate-truth-fig07.webp %}
+
 - 与其纠结胜率，不如盯住你守不守规矩
+
+{% asset_img trading-win-rate-truth-fig08.webp %}
 
 - 写在最后
 
@@ -264,3 +283,4 @@ categories: 交易
 所以别再问胜率了。从今天起，每做完一笔，只问自己一句：这笔，我守规矩了吗？把这个问题盯上一年，你会成为一个完全不同的交易者。
 
 本文为交易教育 / 复盘学习内容，不构成任何投资建议，不承诺任何收益。交易有风险，入市需谨慎。
+

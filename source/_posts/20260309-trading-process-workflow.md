@@ -5,19 +5,34 @@ tags: [交易, K线, 止损, RSI]
 categories: 交易
 ---
 
+{% asset_img trading-process-workflow-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-process-workflow/
 
 - 引子
 
+{% asset_img article-082-fig01.webp %}
+
 - 分析：找到值得交易的机会，而不是证明自己的判断
+
+{% asset_img article-082-fig02.webp %}
 
 - 计划：把模糊的判断变成具体的规则
 
+{% asset_img article-082-fig03.webp %}
+
 - 交易：执行才是最难的那一关
+
+{% asset_img article-082-fig04.webp %}
 
 - 记录：让每笔交易都变成你的老师
 
+{% asset_img article-082-fig05.webp %}
+
 - 四个环节如何构成真正的闭环
+
+{% asset_img article-082-fig06.webp %}
 
 - 总结
 
@@ -262,3 +277,4 @@ categories: 交易
 有问题欢迎在评论区交流，我会逐条回复。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

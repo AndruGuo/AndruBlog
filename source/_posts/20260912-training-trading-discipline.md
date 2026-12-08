@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img training-trading-discipline-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/training-trading-discipline/
 
 - 一、训练前必须先有基线，否则整个计划无法验收
@@ -75,6 +78,8 @@ categories: 交易
 
 第一周赚钱但执行率 70%，不毕业。第一周亏钱但执行率 95%，毕业。 这个规则在心理上很难接受，但它是整套训练能不能成立的分界线。
 
+{% asset_img training-trading-discipline-fig01.webp %}
+
 ## 四、每天的训练动作，三个，加起来不到 20 分钟
 
 动作一：盘前抄一遍今天要练的那条规则。 手抄，不是看一遍。这个动作的作用是把规则从长期记忆调到工作记忆里。
@@ -103,6 +108,8 @@ categories: 交易
 
 另外，如果你的问题不是练得不够，而是根本不知道自己为什么做不到，那么训练之前应该先做诊断。诊断方法是把违规逐笔打标看分布形态，四种分布指向四种完全不同的原因，只有其中一种适合用训练解决，这在写了规则却做不到那篇里。不做诊断直接开练，命中率大概四分之一。
 
+{% asset_img training-trading-discipline-fig02.webp %}
+
 ## 七、四周之后
 
 四周跑完、执行率稳在 80% 以上，下一步是加样本而不是加仓位。
@@ -123,6 +130,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img validating-a-new-method-thumb.webp %}
+
 怎么验证一个新方法
 
 想清楚逻辑 → 手工回看 → 极小仓实盘 → 统计 → 逐步放大。第三步验证的不是方法本身，是你能不能执行它，很多方法在回看时很清楚，实盘根本认不出来。
+

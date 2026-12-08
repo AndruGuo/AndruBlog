@@ -5,19 +5,34 @@ tags: [交易, 仓位管理, ICT, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img trading-community-quality-checklist-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-community-quality-checklist/
 
 - 引子：先分清两件事
 
+{% asset_img trading-community-quality-checklist-fig01.webp %}
+
 - 标准一：行情好的时候，为什么要主动远离群聊
+
+{% asset_img trading-community-quality-checklist-fig02.webp %}
 
 - 标准二：垃圾群不讲逻辑，只讲立场
 
+{% asset_img trading-community-quality-checklist-fig03.webp %}
+
 - 标准三：精品群多讲逻辑，观点因人而异
+
+{% asset_img trading-community-quality-checklist-fig04.webp %}
 
 - 标准四：四条具体、可验证的识别标准
 
+{% asset_img trading-community-quality-checklist-fig05.webp %}
+
 - 标准五：什么时候该开，什么时候该关
+
+{% asset_img trading-community-quality-checklist-fig06.webp %}
 
 - 写在最后
 
@@ -150,3 +165,6 @@ categories: 交易
 交易场上真正稀缺的不是消息，是干净的信息源。你加了多少个群不重要，重要的是这些群里，有没有人在教你怎么想，而不是替你想。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+
+
+{% asset_img trading-community-quality-checklist-fig07.webp %}

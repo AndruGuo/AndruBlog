@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 交易心理]
 categories: 交易
 ---
 
+{% asset_img trading-review-methodology-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-review-methodology/
 
 - 一、为什么大多数散户的复盘是在帮倒忙
@@ -15,6 +18,8 @@ categories: 交易
 
 - 二、复盘和实盘的 3 个本质差距
 
+{% asset_img trading-review-methodology-fig01.webp %}
+
 - 差距 1：上帝视角 vs 一根一根 K 线
 
 - 差距 2：静止 K 线 vs 动态 K 线
@@ -22,6 +27,8 @@ categories: 交易
 - 差距 3：复盘心态 vs 实盘心态
 
 - 三、正确复盘的 3 层递进结构
+
+{% asset_img trading-review-methodology-fig02.webp %}
 
 - 第 1 层：找形态（建立词汇库）
 
@@ -36,6 +43,8 @@ categories: 交易
 - 有效复盘的特征
 
 - 五、复盘的 3 条铁律
+
+{% asset_img trading-review-methodology-fig03.webp %}
 
 - 铁律 1：每次复盘只改 1 个动作
 
@@ -448,3 +457,4 @@ Al Brooks 30 年积累了 8000+ 张图。马丁舒华兹从 4 万美元赚到 20
 这一个改变，会让你的实盘曲线发生根本性变化。
 
 复盘系列下一篇：TradingView 回放训练完全指南：免费工具的”遮右侧”实战。把”模拟决策”训练落到具体工具和步骤上。
+

@@ -5,23 +5,42 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img trading-success-needs-right-environment-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-success-needs-right-environment/
 
 - 引子
 
+{% asset_img trading-success-needs-right-environment-fig01.webp %}
+
 - 1 从盈利到爆仓：一个看起来很典型的转折点
+
+{% asset_img trading-success-needs-right-environment-fig02.webp %}
 
 - 2 建议先停下来，但劝告没能真正落地
 
+{% asset_img trading-success-needs-right-environment-fig03.webp %}
+
 - 3 为什么”再拼一次”往往加速崩溃
+
+{% asset_img trading-success-needs-right-environment-fig04.webp %}
 
 - 4 半年后真正停手，情况才开始好转
 
+{% asset_img trading-success-needs-right-environment-fig05.webp %}
+
 - 5 这个思路不只适用于交易
+
+{% asset_img trading-success-needs-right-environment-fig06.webp %}
 
 - 6 一份自查清单：你现在的处境，是高成功率还是低成功率
 
+{% asset_img trading-success-needs-right-environment-fig07.webp %}
+
 - 7 处境论不是甩锅借口，边界要划清楚
+
+{% asset_img trading-success-needs-right-environment-fig08.webp %}
 
 - 写在最后
 
@@ -134,3 +153,4 @@ categories: 交易
 如果能提前意识到这一点，把”审视处境”这件事变成一个习惯性的动作，而不是等到亏得伤筋动骨才被迫想起，很多本可以避免的损失，其实是可以提前躲开的。这也是这个案例最值得被反复讲述的原因，它讲的不只是一次爆仓，而是一种可以被识别、被提前干预的处境陷阱。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

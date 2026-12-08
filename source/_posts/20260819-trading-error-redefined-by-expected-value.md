@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img trading-error-redefined-by-expected-value-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-error-redefined-by-expected-value/
 
 - 引子
 
+{% asset_img trading-error-redefined-by-expected-value-fig01.webp %}
+
 - 1 交易是最难在短时间内证明自己的项目
+
+{% asset_img trading-error-redefined-by-expected-value-fig02.webp %}
 
 - 2 单次结果和决策质量，是两回事
 
+{% asset_img trading-error-redefined-by-expected-value-fig03.webp %}
+
 - 3 为什么人天生更容易被结果说服
+
+{% asset_img trading-error-redefined-by-expected-value-fig04.webp %}
 
 - 4 一个可以立刻用起来的复盘框架
 
+{% asset_img trading-error-redefined-by-expected-value-fig05.webp %}
+
 - 5 从赌一把到拥抱概率，是认知上的一次跨越
 
+{% asset_img trading-error-redefined-by-expected-value-fig06.webp %}
+
 - 6 一个常见的反驳：难道结果真的完全不重要吗
+
+{% asset_img trading-error-redefined-by-expected-value-fig07.webp %}
 
 - 写在最后
 
@@ -114,3 +131,4 @@ categories: 交易
 下次当你因为一笔交易的盈亏而想要给自己下一个「做对了」或者「做错了」的结论之前，不妨先停下来问自己一句：这笔交易在下单那一刻，是不是符合我的系统规则。如果符合，那么无论结果如何，这次的决策都没有问题，需要记录的只是结果，不是自我怀疑。如果不符合，即便这次赚了钱，也应该被认真标记为一次需要警惕的信号。把评判标准从「这一次赢了没有」换成「这个决策站不站得住脚」，是每一个想要真正走向长期稳定盈利的交易者，迟早都要完成的一次认知转变。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

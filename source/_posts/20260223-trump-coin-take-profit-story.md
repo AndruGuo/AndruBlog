@@ -5,11 +5,18 @@ tags: [交易, K线, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img trump-coin-take-profit-story-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trump-coin-take-profit-story/
 
 - 先定义清楚：这是投机，不是交易也不是投资
 
+{% asset_img trump-coin-take-profit-story-fig01.webp %}
+
 - 为什么要参与这次投机
+
+{% asset_img trump-coin-take-profit-story-fig02.webp %}
 
 - 判断一：这是一个”出圈”事件
 
@@ -19,6 +26,8 @@ categories: 交易
 
 - 为什么在75止盈
 
+{% asset_img trump-coin-take-profit-story-fig03.webp %}
+
 - 理由一：高位放量+K线波幅急剧放大
 
 - 理由二：市值排名异常
@@ -27,11 +36,17 @@ categories: 交易
 
 - 我朋友的故事：在75取消了止盈
 
+{% asset_img trump-coin-take-profit-story-fig04.webp %}
+
 - 撤掉止盈：新手陷阱的标准范例
+
+{% asset_img trump-coin-take-profit-story-fig05.webp %}
 
 - 撤止盈/撤止损：一个毁灭性的习惯
 
 - 投机的三条铁律
+
+{% asset_img trump-coin-take-profit-story-fig06.webp %}
 
 - 铁律一：投机就是投机，不要拿成投资
 
@@ -41,7 +56,11 @@ categories: 交易
 
 - 更深层的思考：什么是”你的机会”
 
+{% asset_img trump-coin-take-profit-story-fig07.webp %}
+
 - 总结
+
+{% asset_img trump-coin-take-profit-story-fig08.webp %}
 
 川普发行加密货币这件事有多出圈，不用多说。作为一个交易者，当这种级别的市场事件出现时，参不参与、怎么参与、什么时候走，是一道真实的考题。今天讲一个真实的故事：我在川普币75美元的位置挂了止盈单，成交了，赚了大约5倍。我现实中的朋友也在75的位置挂了止盈单，但在价格快速冲到75的时候，他把止盈撤掉了。因为他觉得”还会涨更多”。后来川普币最高到了80多就掉头了。一个撤单的动作，让他从”赚5倍”变成了”还在持有”。同一个品种、同一个价格、两个完全相反的决策，这中间的差距，就是今天要讲的东西。
 
@@ -240,3 +259,4 @@ categories: 交易
 赚到钱和拿到钱是两回事。很多人都”赚到过钱”，浮盈看着很漂亮。但真正”拿到钱”的人，是那些在该走的时候走了的人。不是因为他们知道行情到了顶，而是因为他们在入场之前就想好了出场的规则，并且没有改。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

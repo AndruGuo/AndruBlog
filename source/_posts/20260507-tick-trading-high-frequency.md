@@ -5,6 +5,9 @@ tags: [交易, 合约, 流动性, 订单流]
 categories: 交易
 ---
 
+{% asset_img tick-trading-high-frequency-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/tick-trading-high-frequency/
 
 - 一、Tick 交易和高频交易：定义先讲清
@@ -17,6 +20,8 @@ categories: 交易
 
 - 二、高频交易的 4 大核心策略
 
+{% asset_img tick-trading-high-frequency-fig01.webp %}
+
 - 策略 1：做市（Market Making）
 
 - 策略 2：套利（Arbitrage）
@@ -26,6 +31,8 @@ categories: 交易
 - 策略 4：流动性挖掘（Liquidity Mining）
 
 - 三、为什么散户做高频/Tick 是”刀俎”
+
+{% asset_img tick-trading-high-frequency-fig02.webp %}
 
 - 维度 1：速度差距
 
@@ -500,3 +507,4 @@ HFT 怎么做：
 对 95% 的散户：完全不要做高频/Tick。改做 日内、波段 或 长持。
 
 理解高频但不做高频，这是散户最聪明的做法。
+

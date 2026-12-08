@@ -5,6 +5,9 @@ tags: [交易, 交易心理, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img trendline-90pct-mistakes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trendline-90pct-mistakes/
 
 - 引子
@@ -269,10 +272,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img trendline-drawing-validation-thumb.webp %}
+
 趋势线要三个点才算成立
 
 两个点只能画出一条线，那是预测。第三个触点被市场接住，这条线才有效。而趋势线跌破不等于趋势结束，判断要看结构有没有破。
 
+{% asset_img when-a-trendline-fails-thumb.webp %}
+
 趋势线失效怎么判断
 
 跌破一次不算失效，要满足三条：收盘明确跌破、连续两三根没收回、接着跌破前一个低点。第三条最关键，因为趋势线是画出来的，结构是客观的。
+

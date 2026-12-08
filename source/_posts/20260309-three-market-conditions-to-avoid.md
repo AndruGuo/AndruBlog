@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img three-market-conditions-to-avoid-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-market-conditions-to-avoid/
 
 - 一、重大数据发布前后：不可控风险的集中地带
@@ -388,3 +391,4 @@ categories: 交易
 - 交易道理都明白就是做不到怎么办
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,19 +5,34 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img three-times-hitting-bottom-relapse-pattern-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-times-hitting-bottom-relapse-pattern/
 
 - 引子：讲三次亏损，不是为了讲三个故事
 
+{% asset_img three-times-hitting-bottom-relapse-pattern-fig01.webp %}
+
 - 第一次：2017年初，一台法拉利换走了所有的止损计算
+
+{% asset_img three-times-hitting-bottom-relapse-pattern-fig02.webp %}
 
 - 第二次：2018年11月，一笔短线反弹变成了硬扛到底
 
+{% asset_img three-times-hitting-bottom-relapse-pattern-fig03.webp %}
+
 - 第三次：2020年312，场内仓位在低位被批量强平
+
+{% asset_img three-times-hitting-bottom-relapse-pattern-fig04.webp %}
 
 - 三次的共同结构：不是三个巧合，是同一套程序跑了三遍
 
+{% asset_img three-times-hitting-bottom-relapse-pattern-fig05.webp %}
+
 - 防复发规则一：小资金的时候，不借外债重来
+
+{% asset_img three-times-hitting-bottom-relapse-pattern-fig06.webp %}
 
 - 防复发规则二：永远不要把交易利润预先兑换成一件具体的商品
 
@@ -114,3 +129,4 @@ categories: 交易
 延伸阅读：如果你想看更完整的单次爆仓案例，可以读一读从5万到180万再归零的真实故事，或者亏损扩大化背后那种更极端操作的心理机制。如果你已经在负债状态下还在加仓，先看看负债还在加仓为什么正在把你推向交易破产，把财务和心理状态修复好，比任何一次翻身都更值得优先做。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

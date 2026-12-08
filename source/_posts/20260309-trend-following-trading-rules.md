@@ -5,23 +5,42 @@ tags: [交易, 止损, 仓位管理, 复盘]
 categories: 交易
 ---
 
+{% asset_img trend-following-trading-rules-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trend-following-trading-rules/
 
 - 引子
 
+{% asset_img article-308-fig01.webp %}
+
 - 原则一：只做顺势，永远不做”预判顶底”的逆势交易
+
+{% asset_img article-308-fig02.webp %}
 
 - 原则二：只在回调中入场，不在推进高点追入
 
+{% asset_img article-308-fig03.webp %}
+
 - 原则三：止损放在结构破坏点，不是放在固定点数
+
+{% asset_img article-308-fig04.webp %}
 
 - 原则四：让利润奔跑，趋势不结束不主动出场
 
+{% asset_img article-308-fig05.webp %}
+
 - 原则五：单笔亏损固定，不因感觉好就加大仓位
+
+{% asset_img article-308-fig06.webp %}
 
 - 五条原则是怎么连在一起的
 
+{% asset_img article-308-fig07.webp %}
+
 - 执行的难点：知道和做到之间的距离
+
+{% asset_img article-308-fig01.webp %}
 
 - 总结
 
@@ -302,3 +321,4 @@ categories: 交易
 - 为什么市场不可预测却有人稳定盈利
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

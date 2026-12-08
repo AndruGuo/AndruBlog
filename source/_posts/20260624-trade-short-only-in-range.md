@@ -5,23 +5,42 @@ tags: [交易, 黄金, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img trade-short-only-in-range-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trade-short-only-in-range/
 
 - 引子：为什么你越做短线，亏得越快？
 
+{% asset_img trade-short-only-in-range-fig01.webp %}
+
 - 第一个认知：短线不是”有波动就做”，是”环境对了才做”
+
+{% asset_img trade-short-only-in-range-fig02.webp %}
 
 - 第二个认知：正确的顺序是”先框定区间，再做短线”
 
+{% asset_img trade-short-only-in-range-fig03.webp %}
+
 - 第三个认知：高抛低吸的钱，是在震荡里赚的
+
+{% asset_img trade-short-only-in-range-fig04.webp %}
 
 - 第四个认知：判断震荡要结束时，必须停手
 
+{% asset_img trade-short-only-in-range-fig05.webp %}
+
 - 第五个认知：预判先于动作，环境决定一切
+
+{% asset_img trade-short-only-in-range-fig06.webp %}
 
 - 实战补充：怎么把这套框架落地？
 
+{% asset_img trade-short-only-in-range-fig07.webp %}
+
 - 写在最后
+
+{% asset_img trade-short-only-in-range-fig08.webp %}
 
 散户对短线交易有个根深蒂固的误解：短线 = 赚快钱。盘面一动就觉得有钱可赚，看到大阳线想冲，看到大阴线想空。手里痒，眼里全是机会，一天做十几笔，账户越做越薄。问题不在你不够拼，在顺序反了。真正靠短线赚钱的人，不是看到波动就做，而是先判断出一段适合短线的环境，再在这个环境里做。这篇文章讲的就是这件被绝大多数散户跳过的事：短线的前提，是先判出震荡行情。
 
@@ -204,3 +223,4 @@ categories: 交易
 记住，短线交易里，“不做”比”做”更重要。会停手的人，才配在震荡里赚钱。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。文中涉及的所有价位、区间均为说明性举例，不指向任何具体品种或行情。
+

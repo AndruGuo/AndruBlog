@@ -5,19 +5,34 @@ tags: [交易, 止损, 交易心理, 新手入门]
 categories: 交易
 ---
 
+{% asset_img trading-addiction-random-reward-mechanism-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-addiction-random-reward-mechanism/
 
 - 引子
 
+{% asset_img trading-addiction-random-reward-mechanism-fig01.webp %}
+
 - 1 交易账户，恰恰是一个天然的随机奖励装置
+
+{% asset_img trading-addiction-random-reward-mechanism-fig02.webp %}
 
 - 2 很多人交易的动力，不是赚钱，是「瘾」
 
+{% asset_img trading-addiction-random-reward-mechanism-fig03.webp %}
+
 - 3 为什么「先追求结果」有时候反而是更聪明的选择
+
+{% asset_img trading-addiction-random-reward-mechanism-fig04.webp %}
 
 - 4 打破随机奖励陷阱的具体方法
 
+{% asset_img trading-addiction-random-reward-mechanism-fig05.webp %}
+
 - 5 分辨「良性重复」和「成瘾性重复」的界限
+
+{% asset_img trading-addiction-random-reward-mechanism-fig06.webp %}
 
 - 写在最后
 
@@ -104,3 +119,4 @@ categories: 交易
 理解这套心理学原理最大的价值，不在于让人从此彻底摆脱交易带来的期待感和刺激感，那既不现实，也未必是必要的目标，而在于让人清楚地认识到，这种期待感本身不能作为判断一笔交易是否值得执行的依据，真正值得依赖的，永远只有系统规则和事先算好的期望值，而不是那种一次又一次想要按下开关的冲动本身。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

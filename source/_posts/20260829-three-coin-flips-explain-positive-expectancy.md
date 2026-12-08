@@ -5,19 +5,32 @@ tags: [交易, K线, 止损, 均线]
 categories: 交易
 ---
 
+{% asset_img three-coin-flips-explain-positive-expectancy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-coin-flips-explain-positive-expectancy/
 
 - 引子
 
+{% asset_img three-coin-flips-explain-positive-expectancy-fig01.webp %}
+
 - 硬币实验一：50%胜率，赢1块输2块，没有人会玩
+
+{% asset_img three-coin-flips-explain-positive-expectancy-fig02.webp %}
 
 - 硬币实验二：100比1的巨大赔率，为什么依然是个坑
 
+{% asset_img three-coin-flips-explain-positive-expectancy-fig03.webp %}
+
 - 硬币实验三：50%胜率，赢2块输1块，这才是交易的核心
+
+{% asset_img three-coin-flips-explain-positive-expectancy-fig04.webp %}
 
 - 落地：用一个真实的交易系统验证这套逻辑
 
 - 自检：你的交易规则期望值是正是负
+
+{% asset_img three-coin-flips-explain-positive-expectancy-fig07.webp %}
 
 - 写在最后
 
@@ -95,11 +108,15 @@ categories: 交易
 
 真正决定你能不能在这个游戏里长期赚钱的，只有两条：第一，你手里这枚硬币的期望值是不是正的。第二，你能不能靠自己承受得住的下注方式，把这枚硬币一直抛下去，抛到大数定律真正生效的那一天。
 
+{% asset_img three-coin-flips-explain-positive-expectancy-fig05.webp %}
+
 如果把这套逻辑画成一张图，会看到一个很简单的循环：先定出一套规则，再严格执行这套规则，让它在足够多次重复之后把内在的优势兑现出来，兑现的部分收益留一份用于复利，另一份用来加固自己的风险承受能力，好让下一轮重复能撑得更久。这个循环本身，才是交易这件事真正值得花时间研究的地方，而不是循环里具体用的是哪根均线、哪种K线形态。
 
 ## 落地：用一个真实的交易系统验证这套逻辑
 
 抛硬币的例子容易理解，但很多人会问，落到真实的市场里，这套逻辑到底怎么算。这里用一个简化但真实可用的趋势跟随系统来演示。
+
+{% asset_img three-coin-flips-explain-positive-expectancy-fig06.webp %}
 
 假设一套系统的历史统计数据是这样的：胜率40%，也就是每做10笔交易平均只有4笔是赚钱的。单看这个胜率，很多人第一反应是这套系统不行，胜率还不到一半。但胜率从来不是判断一套系统好坏的唯一标准，还要看盈亏比。
 
@@ -143,10 +160,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-impossibles-in-trading-thumb.webp %}
+
 交易的三个不可能
 
 高胜率、高盈亏比、高频率最多同时占两个；既不错过又不追高做不到；既拿住趋势又不回吐也做不到。认清之后选一个方向走到底，把代价提前算清楚。
 
+{% asset_img winrate-rr-matrix-thumb.webp %}
+
 胜率与盈亏比的矩阵
 
 期望值由两个变量决定，任何一个都不能单独说明问题。最差的组合是用高胜率的心态做高盈亏比的方法：赚一点就跑，亏了却扛着，两头都占不到。
+

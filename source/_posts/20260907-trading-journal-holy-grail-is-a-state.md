@@ -5,19 +5,34 @@ tags: [交易, 复盘, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img trading-journal-holy-grail-is-a-state-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-journal-holy-grail-is-a-state/
 
 - 引子：一份尘封多年的交易日记
 
+{% asset_img trading-journal-holy-grail-is-a-state-fig01.webp %}
+
 - 复盘的第一步：把订单全部截图，去掉过渡期
+
+{% asset_img trading-journal-holy-grail-is-a-state-fig02.webp %}
 
 - 亏损单的共性：趋势末段追单、信号不充分强行下单、执行力差
 
+{% asset_img trading-journal-holy-grail-is-a-state-fig03.webp %}
+
 - 最反直觉的发现：盈利单用的方法，竟然是最初那套
+
+{% asset_img trading-journal-holy-grail-is-a-state-fig04.webp %}
 
 - 用最简单的原则重新测试，胜率回到七成
 
+{% asset_img trading-journal-holy-grail-is-a-state-fig05.webp %}
+
 - 圣杯它也不是一种方法，而是一种状态
+
+{% asset_img trading-journal-holy-grail-is-a-state-fig06.webp %}
 
 - 为什么定期做这种极端对比复盘很有必要
 
@@ -120,3 +135,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己最近的交易，和状态最好时候的交易相比，到底哪里出现了偏离，光靠回忆是不够的，需要一份真实的数据反馈。
+

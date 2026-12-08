@@ -5,23 +5,38 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img three-layer-stop-loss-system-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-layer-stop-loss-system/
 
 - 引子：为什么你明明设了止损，账户还是保不住
 
+{% asset_img three-layer-stop-loss-system-fig01.webp %}
+
 - 第一层止损：初始止损，防止极端行情把亏损做成灾难
+
+{% asset_img three-layer-stop-loss-system-fig02.webp %}
 
 - 初始止损最容易出的三个错
 
 - 第二层止损：预期止损，逻辑不成立就该主动离场
 
+{% asset_img three-layer-stop-loss-system-fig03.webp %}
+
 - 时间止损和价格止损的区别
 
 - 第三层止损：移动止损，把浮盈变成真正落袋的利润
 
+{% asset_img three-layer-stop-loss-system-fig04.webp %}
+
 - 三层止损怎么配合使用：一笔交易的完整生命周期
 
+{% asset_img three-layer-stop-loss-system-fig05.webp %}
+
 - 为什么只设一层止损，是大多数人爆仓或浮盈回吐的直接原因
+
+{% asset_img three-layer-stop-loss-system-fig06.webp %}
 
 - 写在最后
 
@@ -156,3 +171,4 @@ categories: 交易
 如果这三个问题你都能给出具体的答案，你的止损体系就已经比大多数散户完整得多了。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,27 +5,50 @@ tags: [交易, K线, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img trading-system-components-checklist-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-system-components-checklist/
 
 - 引子
 
+{% asset_img article-058-fig01.webp %}
+
 - 大多数人的”系统”，其实只有入场信号
+
+{% asset_img article-058-fig02.webp %}
 
 - 组件一：市场筛选，你到底在做什么品种？
 
+{% asset_img article-058-fig03.webp %}
+
 - 组件二：方向过滤，顺势而为的底层逻辑
+
+{% asset_img article-058-fig04.webp %}
 
 - 组件三：入场条件，触发点要精确到毫无歧义
 
+{% asset_img article-058-fig05.webp %}
+
 - 组件四：止损规则，亏损方向的出场条件
+
+{% asset_img article-058-fig06.webp %}
 
 - 组件五：止盈规则，盈利方向的出场条件
 
+{% asset_img article-058-fig07.webp %}
+
 - 组件六：仓位管理，每笔交易，你押多少？
+
+{% asset_img article-058-fig08.webp %}
 
 - 如何检查自己的系统是否完整
 
+{% asset_img article-058-fig09.webp %}
+
 - 总结
+
+{% asset_img article-058-fig10.webp %}
 
 
 
@@ -368,3 +391,4 @@ categories: 交易
 - 止损的底层逻辑：不是亏少一点而是活久一点
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

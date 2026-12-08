@@ -5,23 +5,42 @@ tags: [交易, K线, 杠杆, 资金管理]
 categories: 交易
 ---
 
+{% asset_img three-invisible-opponents-in-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-invisible-opponents-in-trading/
 
 - 引子：为什么「反人性」从来不是一句空话
 
+{% asset_img three-invisible-opponents-in-trading-fig01.webp %}
+
 - 对手一 · 市场本身：不确定性不是bug，是这个游戏的出厂设置
+
+{% asset_img three-invisible-opponents-in-trading-fig02.webp %}
 
 - 对手一 · 市场本身：显性成本和隐性成本的双重绞杀
 
+{% asset_img three-invisible-opponents-in-trading-fig03.webp %}
+
 - 对手二 · 其他参与者：这是一场聪明人扎堆的负和游戏
+
+{% asset_img three-invisible-opponents-in-trading-fig04.webp %}
 
 - 对手二 · 其他参与者：幸存者偏差是怎么伪造成功样本的
 
+{% asset_img three-invisible-opponents-in-trading-fig05.webp %}
+
 - 对手三 · 自身人性：损失厌恶和确定性偏好，让你把仓位管理反着做
+
+{% asset_img three-invisible-opponents-in-trading-fig06.webp %}
 
 - 对手三 · 自身人性：从众心理，你追的热点常常是别人出货的信号
 
+{% asset_img three-invisible-opponents-in-trading-fig07.webp %}
+
 - 对手三 · 自身人性：过度自信，赚了几笔之后你就开始放大杠杆送钱
+
+{% asset_img three-invisible-opponents-in-trading-fig08.webp %}
 
 - 写在最后
 
@@ -136,3 +155,4 @@ categories: 交易
 三个对手，三套应对逻辑，缺一不可。这也是为什么很多人学了很多技术分析，账户依然没有起色，因为技术分析主要解决的是第一个对手的问题，而剩下两个对手，靠的是认知升级和心理纪律，这两块恰恰是大多数教程最少涉及的部分。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img trading-mistake-categorize-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-mistake-categorize/
 
 - 一、为什么需要”错误分类法”
@@ -14,6 +17,8 @@ categories: 交易
 - 分类法的价值
 
 - 二、5 大错误类别
+
+{% asset_img trading-mistake-categorize-fig01.webp %}
 
 - 类别 1：认知错误
 
@@ -562,3 +567,4 @@ P3：认知错误
 - 散户错误分类法（本篇）
 
 把这 3 篇连起来，你拥有了完整的”系统化改进知识库”。
+

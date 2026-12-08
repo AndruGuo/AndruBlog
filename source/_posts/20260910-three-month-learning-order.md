@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img three-month-learning-order-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-month-learning-order/
 
 - 一、四个阶段总表
@@ -30,6 +33,8 @@ categories: 交易
 ## 一、四个阶段总表
 
 这张表最反直觉的地方在第二阶段：先学仓位和止损，K线往后排。原因是一道算术，放在第六节讲。
+
+{% asset_img three-month-learning-order-fig01.webp %}
 
 ## 二、第一阶段（第 1 到 2 周）：只学成本和规则
 
@@ -91,6 +96,8 @@ categories: 交易
 
 规则要改可以，但改完之前的样本作废，从头计数。
 
+{% asset_img three-month-learning-order-fig02.webp %}
+
 验收标准：100 笔完整记录，能算出三个数。胜率（盈利笔数除以总笔数）、期望值（总盈亏除以单笔风险金额再除以笔数，单位是 R）、最大回撤（以 R 计的账户最大回落）。这三个数达到什么水平才能加大资金，模拟盘转实盘的四个硬指标里有具体阈值和推导。
 
 ## 六、为什么K线排在仓位后面：一道算术
@@ -124,3 +131,4 @@ categories: 交易
 顺序反了的代价不是学得慢，是三个月后你手上什么数据都没有，只有一堆听过的名词和一个亏了两成的账户。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中涉及的费率与涨跌幅规则以监管机构最新公布为准。交易有风险，入市须谨慎。
+

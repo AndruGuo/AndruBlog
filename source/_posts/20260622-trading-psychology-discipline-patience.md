@@ -5,23 +5,42 @@ tags: [交易, 止损, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img trading-psychology-discipline-patience-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-psychology-discipline-patience/
 
 - 引子：你以为你缺的是方法，其实你缺的是和失望共存的能力
 
+{% asset_img trading-psychology-discipline-patience-fig01.webp %}
+
 - 第一块基石：交易纪律，是顶尖交易员的首要品质
+
+{% asset_img trading-psychology-discipline-patience-fig02.webp %}
 
 - 第二块基石：与失望共存，是交易这份工作的本质
 
+{% asset_img trading-psychology-discipline-patience-fig03.webp %}
+
 - 中场插一句：失望和耐心，光靠意志力是管不住的
+
+{% asset_img trading-psychology-discipline-patience-fig04.webp %}
 
 - 第三块基石：对”游戏”本身的痴迷，比对钱的渴望更值钱
 
+{% asset_img trading-psychology-discipline-patience-fig05.webp %}
+
 - 落地第一步：新手从极致的简单开始
+
+{% asset_img trading-psychology-discipline-patience-fig06.webp %}
 
 - 落地第二步：停止重复那些愚蠢的错误
 
+{% asset_img trading-psychology-discipline-patience-fig07.webp %}
+
 - 三块基石，串成一个完整的交易心态
+
+{% asset_img trading-psychology-discipline-patience-fig08.webp %}
 
 - 把”管不住手”这件事，从靠感觉变成靠数据
 
@@ -240,3 +259,4 @@ categories: 交易
 如果你看完这篇文章，心里那句”我就是管不住手”又冒出来了，那别再光靠意志力跟自己较劲了，让数据帮你看清楚问题到底有多大。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, K线, 黄金, 复盘]
 categories: 交易
 ---
 
+{% asset_img tradingview-essential-features-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/tradingview-essential-features/
 
 - 一、为什么 TradingView 是必须的
@@ -14,6 +17,8 @@ categories: 交易
 - 注册 + 配置
 
 - 二、TradingView 图表平台的 10 大核心功能
+
+{% asset_img tradingview-essential-features-fig01.webp %}
 
 - 功能 1：多图表布局
 
@@ -518,3 +523,4 @@ TradingView 是散户的”望远镜 + 显微镜”。
 把 TradingView 用透，你的能力会比同行强 5-10 倍。
 
 工具系列下一篇：券商和交易平台选择指南：5 个评估维度。工具有了，平台也很重要。
+

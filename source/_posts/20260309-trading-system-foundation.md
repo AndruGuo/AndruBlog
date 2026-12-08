@@ -5,17 +5,30 @@ tags: [交易, K线, 图表形态, 复盘]
 categories: 交易
 ---
 
+{% asset_img trading-system-foundation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-system-foundation/
 
 - 引子
 
+{% asset_img article-062-fig01.webp %}
+
 - 没有系统的本质：每次决策都从零开始
+
+{% asset_img article-062-fig02.webp %}
 
 - 系统的底层逻辑：让大数定律为你工作
 
+{% asset_img article-062-fig03.webp %}
+
 - 系统的三个关键要素
 
+{% asset_img article-062-fig04.webp %}
+
 - 有系统和没系统的本质区别：能改进 vs 无法改进
+
+{% asset_img article-062-fig05.webp %}
 
 - 总结
 
@@ -304,3 +317,4 @@ categories: 交易
 - 分析思维vs交易思维：为什么你分析对了还亏钱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

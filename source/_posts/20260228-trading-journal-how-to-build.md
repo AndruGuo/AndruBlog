@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, MACD]
 categories: 交易
 ---
 
+{% asset_img trading-journal-how-to-build-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-journal-how-to-build/
 
 - 一、为什么大多数人不记日志
@@ -43,6 +46,8 @@ categories: 交易
 
 连续亏损时，打开日志看到一堆红色数字，心理上很不舒服。很多人选择不记，眼不见为净。但这只是把问题藏起来，不能解决问题。
 
+{% asset_img trading-journal-how-to-build-fig1.webp %}
+
 ## 二、交易日志应该记什么
 
 一份有用的交易日志，分为四个层次：
@@ -80,6 +85,8 @@ categories: 交易
 - C级：入场理由不充分，或执行严重偏离计划
 
 学到什么：这笔交易有什么值得注意的地方，下次如何做得更好？
+
+{% asset_img trading-journal-how-to-build-fig2.webp %}
 
 ## 三、每周复盘应该看什么
 
@@ -164,3 +171,4 @@ categories: 交易
 你的交易日志是你最诚实的老师。它不会告诉你你想听的，它只告诉你真实发生了什么。真实发生的，才是你真正需要面对和改变的。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

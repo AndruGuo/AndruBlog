@@ -5,11 +5,18 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img three-traits-of-profitable-traders-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-traits-of-profitable-traders/
 
 - 引子：胜率七成的人，为什么爆仓了？
 
+{% asset_img three-traits-of-profitable-traders-fig01.webp %}
+
 - 特质一：构建不对称的风险回报比
+
+{% asset_img three-traits-of-profitable-traders-fig02.webp %}
 
 - 一个简单的数学
 
@@ -19,6 +26,8 @@ categories: 交易
 
 - 特质二：审慎使用杠杆
 
+{% asset_img three-traits-of-profitable-traders-fig03.webp %}
+
 - 高杠杆真正杀死你的方式
 
 - 仓位不该拍脑袋，该算出来
@@ -27,15 +36,23 @@ categories: 交易
 
 - 特质三：选择合适的交易时段
 
+{% asset_img three-traits-of-profitable-traders-fig05.webp %}
+
 - 规避你驾驭不了的极端波动
 
 - 选择你”能驾驭”的环境
 
 - 这三个特质，真正的难点在哪？
 
+{% asset_img three-traits-of-profitable-traders-fig06.webp %}
+
 - 下单前的五项检查清单
 
+{% asset_img three-traits-of-profitable-traders-fig07.webp %}
+
 - 写在最后：你离稳定盈利，只差一个”守得住”
+
+{% asset_img three-traits-of-profitable-traders-fig08.webp %}
 
 - 三秒测一下，你到底是”看得准”还是”守得住”
 
@@ -159,6 +176,8 @@ A 输在哪里？不是技术，他看盘是真准。他输在三个地方：做
 
 我们看一组数：
 
+{% asset_img three-traits-of-profitable-traders-fig04.webp %}
+
 看懂这张表，你就懂了为什么职业交易者那么在意”控制单笔亏损”。亏掉 50% 的本金，你不是需要再赚 50% 就能回来，而是需要赚 100%,把剩下的钱翻一倍。而你之所以会亏掉 50%,往往就是用了高杠杆加死扛不止损这套组合拳。
 
 把单笔风险控制在 2%,意味着即使你连续做错 10 笔(统计上极为罕见)，账户也只回撤 20% 上下，涨 25% 就能回本，你还活着，还在牌桌上。这才是稳定盈利的人能”稳定”下来的根本原因：他们把每一次犯错的代价，都控制在了可以轻松修复的范围内。 风险管理永远优先于预测准确性，因为预测会错，而活下来是你继续交易的唯一前提。
@@ -264,3 +283,4 @@ B 赢了，不是因为他比 A 聪明，他胜率甚至更低。他赢在把三
 看得准是天赋，守得住是训练。后者，我们能帮你。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

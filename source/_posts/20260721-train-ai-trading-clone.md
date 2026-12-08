@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img train-ai-trading-clone-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/train-ai-trading-clone/
 
 - 引子：你复盘了很多次，但复盘的都是同一个人的视角
 
+{% asset_img train-ai-trading-clone-fig01.webp %}
+
 - 为什么”知道自己错在哪”这么难
+
+{% asset_img train-ai-trading-clone-fig02.webp %}
 
 - 具体怎么做：从原始记录到一个能对话的分身
 
+{% asset_img train-ai-trading-clone-fig03.webp %}
+
 - AI分身能做什么，不能做什么
+
+{% asset_img train-ai-trading-clone-fig04.webp %}
 
 - 一个具体的用法：比对”嘴上说的”和”实际做的”
 
+{% asset_img train-ai-trading-clone-fig05.webp %}
+
 - 为什么”被看见”比”被建议”更重要
 
+{% asset_img train-ai-trading-clone-fig06.webp %}
+
 - 训练过程中最容易踩的三个坑
+
+{% asset_img train-ai-trading-clone-fig07.webp %}
 
 - 写在最后
 
@@ -114,3 +131,4 @@ AI分身能做到的事： 它能不带情绪地告诉你，你在过去半年�
 如果你已经复盘了很多年，却始终没有感觉到真正的改变，不妨换一个思路，不是复盘方法不对，而是复盘这件事，一直缺少一个足够诚实的第三方视角。找回你过去积累的所有交易记录和复盘笔记，试着把它们整理成一份可以被追问的完整档案，你可能会第一次看清楚，自己嘴上信奉的原则，和实际做出的动作之间，究竟隔着多远的距离。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

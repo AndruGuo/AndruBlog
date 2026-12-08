@@ -5,6 +5,9 @@ tags: [交易, K线, 黄金, 外汇]
 categories: 交易
 ---
 
+{% asset_img trader-tools-setup-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trader-tools-setup-guide/
 
 - 引子
@@ -246,3 +249,4 @@ TradingView免费版（看图）、MT5（下单，向你的经纪商申请）、
 - 交易日志：90%交易者没认真做过的事
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

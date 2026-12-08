@@ -5,15 +5,26 @@ tags: [交易, 杠杆, 仓位管理, A股]
 categories: 交易
 ---
 
+{% asset_img three-layer-capital-allocation-with-quant-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/three-layer-capital-allocation-with-quant/
 
 - 引子：资金量级跃迁之后，打法为什么要变
 
+{% asset_img three-layer-capital-allocation-with-quant-fig01.webp %}
+
 - 一、从单层打法到三层结构：这次调整到底在解决什么问题
+
+{% asset_img three-layer-capital-allocation-with-quant-fig02.webp %}
 
 - 二、三层资金结构总览：量化、定投、短线各自的角色
 
+{% asset_img three-layer-capital-allocation-with-quant-fig03.webp %}
+
 - 三、量化层怎么建：确定性优势靠回测，不是靠盘感
+
+{% asset_img three-layer-capital-allocation-with-quant-fig04.webp %}
 
 - 为什么是两套独立系统，而不是一套通用系统
 
@@ -23,6 +34,8 @@ categories: 交易
 
 - 四、定投层怎么建：定投的本钱是耐心，不是择时能力
 
+{% asset_img three-layer-capital-allocation-with-quant-fig05.webp %}
+
 - 选标的：核心品种要经得起长期持有的考验
 
 - 定投的关键不是「定期买」，是「耐心等」
@@ -30,6 +43,8 @@ categories: 交易
 - 定投层解决的问题：把「长期确定性」和「短期博弈」彻底分开
 
 - 五、短线层怎么建：10%仓位留给手感，不留给侥幸
+
+{% asset_img three-layer-capital-allocation-with-quant-fig06.webp %}
 
 - 为什么资金量级跃迁之后，还要留一块短线仓位
 
@@ -39,7 +54,11 @@ categories: 交易
 
 - 六、三层为什么不能混：失败模式不同，评估标准也不同
 
+{% asset_img three-layer-capital-allocation-with-quant-fig07.webp %}
+
 - 七、和双层结构比：量化层多解决的那道题
+
+{% asset_img three-layer-capital-allocation-with-quant-fig08.webp %}
 
 - 写在最后
 
@@ -174,3 +193,4 @@ categories: 交易
 如果你的账户还停留在单一打法的阶段，不妨先问自己一个问题：每一笔交易到底是可以规则化的判断，还是要靠时间去消化的判断，还是真正需要临场反应的判断。想清楚这三类判断各自占多大比重，你就已经站在设计自己那套资金结构的起点上了。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

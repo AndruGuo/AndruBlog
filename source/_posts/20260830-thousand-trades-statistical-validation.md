@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img thousand-trades-statistical-validation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/thousand-trades-statistical-validation/
 
 - 引子：三笔赢单撑起来的信心
 
+{% asset_img thousand-trades-statistical-validation-fig01.webp %}
+
 - 小样本为什么会骗人：连续输赢是常态，不是异常
+
+{% asset_img thousand-trades-statistical-validation-fig02.webp %}
 
 - 用二十笔胜率外推长期表现，统计学上站不住脚
 
+{% asset_img thousand-trades-statistical-validation-fig03.webp %}
+
 - 样本量要多大才算够：从统计显著性到实操门槛
+
+{% asset_img thousand-trades-statistical-validation-fig04.webp %}
 
 - 怎么搭建一套够用的验证流程
 
+{% asset_img thousand-trades-statistical-validation-fig05.webp %}
+
 - 反过来想：为什么有老师说一天只做两三笔就够了
 
+{% asset_img thousand-trades-statistical-validation-fig06.webp %}
+
 - 自我检验：你有没有在用少做单当挡箭牌
+
+{% asset_img thousand-trades-statistical-validation-fig07.webp %}
 
 - 写在最后
 
@@ -132,3 +149,4 @@ categories: 交易
 也正是因为想通了样本量这件事，才更应该对「少做几笔就是纪律」这种说法保持一份审慎。纪律和逃避，表面上看起来可能一模一样，唯一能把两者分开的，是那份愿不愿意拿出大样本统计数据的坦诚。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

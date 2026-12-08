@@ -5,9 +5,14 @@ tags: [交易, K线, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img trend-following-easier-than-reversal-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trend-following-easier-than-reversal-trading/
 
 - 引子：一句大实话，戳破了「精准逃顶」的幻觉
+
+{% asset_img trend-following-easier-than-reversal-trading-fig01.webp %}
 
 - 拐点交易为什么在社交媒体上格外好卖
 
@@ -15,7 +20,11 @@ categories: 交易
 
 - 两种打法各自的犯错代价长什么样
 
+{% asset_img trend-following-easier-than-reversal-trading-fig02.webp %}
+
 - 一个场景对比：两个新手，同样的本金，完全不同的结局
+
+{% asset_img trend-following-easier-than-reversal-trading-fig03.webp %}
 
 - 为什么「止损放大一点」就能让顺势交易赚钱
 
@@ -23,7 +32,11 @@ categories: 交易
 
 - 普通交易者在拐点交易里最容易踩的三个坑
 
+{% asset_img trend-following-easier-than-reversal-trading-fig04.webp %}
+
 - 自查框架：你到底适不适合做拐点交易
+
+{% asset_img trend-following-easier-than-reversal-trading-fig05.webp %}
 
 - 顺势交易不是懒人选择，是概率占优的选择
 
@@ -122,3 +135,4 @@ categories: 交易
 对大多数还在摸索阶段的交易者来说，与其把精力投入到追求精准逃顶抄底的技巧上，不如先把顺势交易这条容错率更高的路径走扎实，把止损宽度、仓位分配和持仓耐心这几个基本功打磨到位。等到这些基本功都稳定之后，再去评估自己是否具备挑战更高难度打法的条件，会是一条更现实，也更容易走得长远的路。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
+

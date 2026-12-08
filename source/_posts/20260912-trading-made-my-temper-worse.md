@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 图表形态, 交易心理]
 categories: 交易
 ---
 
+{% asset_img trading-made-my-temper-worse-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-made-my-temper-worse/
 
 - 一、四个外溢信号，第一个可以直接数
@@ -50,6 +53,8 @@ categories: 交易
 情绪外溢的强度和持仓占比之间的相关性，比和性格之间的相关性高得多。所以最有效的隔离不是心理层面的，是把仓位降到不外溢的水平。
 
 单笔风险从 1% 降到 0.5%，四个信号通常会同步减弱。这个现象在睡眠上的版本可以直接测出来，方法在持仓睡不着怎么办那篇。
+
+{% asset_img trading-made-my-temper-worse-fig01.webp %}
 
 ## 三、一个五天测试，判断是不是仓位问题
 
@@ -97,6 +102,8 @@ categories: 交易
 
 关于家人反对分成哪几类、各自该给什么材料，家里人反对我做交易那篇给了分类方法。
 
+{% asset_img trading-made-my-temper-worse-fig02.webp %}
+
 ## 写在最后
 
 这篇里最该拿走的是那个次数。
@@ -106,3 +113,4 @@ categories: 交易
 数完之后，如果超了，先做第一道闸，那道闸的成本最低而且立刻生效。做完再数一周，这时候的数字会告诉你要不要往下走到第三道。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

@@ -5,23 +5,36 @@ tags: [交易, 止损, 仓位管理, 期货]
 categories: 交易
 ---
 
+{% asset_img time-based-stop-loss-close-before-session-end-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/time-based-stop-loss-close-before-session-end/
 
 - 引子：止损只设价格线，够吗
+
+{% asset_img time-based-stop-loss-close-before-session-end-fig01.webp %}
 
 - 时间到了没给利润，就该走了
 
 - 为什么时间也应该被纳入止损体系
 
+{% asset_img time-based-stop-loss-close-before-session-end-fig02.webp %}
+
 - 这条纪律解决的真正问题：仓位效率
 
 - 时间止损和价格止损怎么配合使用
 
+{% asset_img time-based-stop-loss-close-before-session-end-fig04.webp %}
+
 - 一个真实场景：同一笔单子，有无时间止损的两种结局
+
+{% asset_img time-based-stop-loss-close-before-session-end-fig03.webp %}
 
 - 关于时间止损的几个常见疑问
 
 - 时间止损特别适合哪些交易风格
+
+{% asset_img time-based-stop-loss-close-before-session-end-fig05.webp %}
 
 - 把时间止损写进交易计划，而不是靠临场提醒
 
@@ -114,3 +127,4 @@ categories: 交易
 很多交易者花了大量精力去优化止损的价格该设在哪个点位，却很少认真思考过一笔交易到底该给多久的时间去验证自己是否成立。价格维度的止损保护的是资金安全，时间维度的止损保护的是资金的使用效率，两者本来就应该被同等重视，而不是只盯着前者，把后者完全交给运气和临场感觉去决定。下次给一笔交易设止损的时候，不妨顺手多问自己一句，这笔交易该给多长时间去验证，答案写下来，剩下的就交给纪律去执行，不再需要每一次都重新纠结一遍这个原本可以提前想清楚的问题，账户效率的改善，往往就藏在这些看似不起眼的细节里。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
+

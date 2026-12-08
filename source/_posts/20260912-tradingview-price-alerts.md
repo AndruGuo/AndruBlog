@@ -5,9 +5,14 @@ tags: [交易, 交易纪律, 突破]
 categories: 交易
 ---
 
+{% asset_img tradingview-price-alerts-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/tradingview-price-alerts/
 
 - 一、六个关键选项一览
+
+{% asset_img tradingview-price-alerts-fig01.webp %}
 
 - 二、第一条：警报跑在服务器上，不在你的设备上
 
@@ -73,6 +78,8 @@ categories: 交易
 
 会重绘的指标，警报频率一律选「每根 K 线收盘时触发一次」。这样牺牲的是一根 K 线的时间，换来的是信号不会骗你。
 
+{% asset_img tradingview-price-alerts-fig02.webp %}
+
 ## 六、免费档能做什么，什么必须付费
 
 按 2026 年 9 月 12 日核实的公开资料，免费档的价格警报条数在个位数，技术类（基于指标和脚本的）警报条数要宽松一些；Webhook 这个功能免费档没有，需要升到中间档位以上。这些数字官方调整过多次，档位名也换过，以官网当前页面为准。
@@ -104,3 +111,4 @@ categories: 交易
 记住一条：警报的判定口径必须和你的决策口径一致。你的系统看收盘价，警报就选收盘触发；你的系统看盘中价，警报才用实时价。两边不一致的时候，警报不是在帮你，是在制造噪音。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

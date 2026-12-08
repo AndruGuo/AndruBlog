@@ -5,6 +5,9 @@ tags: [交易, 止损, 交易纪律, 突破]
 categories: 交易
 ---
 
+{% asset_img top-traders-common-traits-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/top-traders-common-traits/
 
 - 一、为什么要看”共同特质”而不是”具体方法”
@@ -12,6 +15,8 @@ categories: 交易
 - 5 个共同特质
 
 - 二、特质 1：极致的纪律
+
+{% asset_img top-traders-common-traits-fig01.webp %}
 
 - 西蒙斯的”模型即上帝”
 
@@ -32,6 +37,8 @@ categories: 交易
 - 实战转化
 
 - 四、特质 3：风险管理的偏执
+
+{% asset_img top-traders-common-traits-fig02.webp %}
 
 - 巴菲特的”两条规则”
 
@@ -620,3 +627,4 @@ categories: 交易
 - 顶级交易员的 5 个共同特质（本篇）
 
 按这个顺序读完，你会理解：传奇不是天才的结果，是平凡素质长期积累的结果。
+

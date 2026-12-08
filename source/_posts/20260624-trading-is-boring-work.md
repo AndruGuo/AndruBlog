@@ -5,13 +5,22 @@ tags: [交易, 止损, 黄金, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img trading-is-boring-work-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-is-boring-work/
 
 - 引子：两种交易者，两套语言
 
+{% asset_img trading-is-boring-work-fig01.webp %}
+
 - 成功交易的本质：一点点统计优势 + 枯燥的纪律执行
 
+{% asset_img trading-is-boring-work-fig02.webp %}
+
 - 半吊子为什么沉迷宏大叙事？因为讲故事比执行轻松
+
+{% asset_img trading-is-boring-work-fig03.webp %}
 
 - 它让你逃掉”等待”的煎熬
 
@@ -21,6 +30,8 @@ categories: 交易
 
 - 宏大叙事的三个陷阱：它不止是没用，是有害
 
+{% asset_img trading-is-boring-work-fig04.webp %}
+
 - 陷阱一：宏大叙事无法落地成具体动作
 
 - 陷阱二：宏大叙事给重仓和扛单提供了”高级借口”
@@ -29,7 +40,11 @@ categories: 交易
 
 - 中段小结：笨功夫的核心，是日复一日的纪律和复盘
 
+{% asset_img trading-is-boring-work-fig05.webp %}
+
 - 怎么从宏大叙事回到笨功夫：三个注意力转移
+
+{% asset_img trading-is-boring-work-fig06.webp %}
 
 - 转移一：从”行情会怎么走”到”我这笔单符不符合规则”
 
@@ -39,7 +54,11 @@ categories: 交易
 
 - 为什么”笨”反而是最聪明的策略
 
+{% asset_img trading-is-boring-work-fig07.webp %}
+
 - 写在最后：把今晚聊宏观的时间，拿去翻你的交易日志
+
+{% asset_img trading-is-boring-work-fig08.webp %}
 
 有一个现象，你只要混过交易圈就一定见过：越是没赚到钱的人，越爱聊大事。美联储这次加不加息、某机构在盘里挖了什么坑、地缘政治会不会引爆下一波行情，他们能讲一晚上，引经据典，头头是道。但你要是问他一句”你今天这笔单是按什么规则进的，止损放哪”，他往往答不上来，或者支支吾吾说”凭感觉”。这不是巧合。今天聊一个反直觉的真相：成功交易的本质，是一门又笨又枯燥的功夫，而半吊子之所以沉迷宏大叙事，恰恰是因为讲故事，比做这门笨功夫轻松太多。
 
@@ -296,3 +315,4 @@ journal 是一款交易复盘 SaaS，专治散户”管不住手”：
 如果你也发现自己更爱聊宏观、却管不住手里的单，来测一测，看看你的”管不住手指数”到底有多高。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

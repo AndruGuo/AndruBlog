@@ -5,23 +5,42 @@ tags: [交易, 交易心理, 交易纪律, 复盘]
 categories: 交易
 ---
 
+{% asset_img trading-journal-app-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-journal-app-guide/
 
 - 引子：为什么大多数人记了交易日记，却从来没进步？
 
+{% asset_img trading-journal-app-guide-fig01.webp %}
+
 - 先搞清楚：手写、Excel、专业工具，到底该用哪个？
+
+{% asset_img trading-journal-app-guide-fig02.webp %}
 
 - 标准一：能记结构化字段，而不是让你写一大段流水账
 
+{% asset_img trading-journal-app-guide-fig03.webp %}
+
 - 标准二：能自动揪出你的坏习惯，而不是只帮你算盈亏
+
+{% asset_img trading-journal-app-guide-fig04.webp %}
 
 - 标准三：能把”纪律”量化成一个分数，让进步看得见
 
+{% asset_img trading-journal-app-guide-fig05.webp %}
+
 - 标准四：揪出坏习惯之后，得有一套”怎么改”的方法
+
+{% asset_img trading-journal-app-guide-fig06.webp %}
 
 - 标准五：有社区可以对照，知道别人都在怎么记、怎么改
 
+{% asset_img trading-journal-app-guide-fig07.webp %}
+
 - 标准六：有人督促你坚持，让记录这件事不容易半途而废
+
+{% asset_img trading-journal-app-guide-fig08.webp %}
 
 - 写在最后
 
@@ -226,3 +245,4 @@ Excel能帮你算什么？算总盈亏、算胜率、算盈亏比，最多画条
 最妙的是它的截图轻诊断：你甚至不用先注册、不用先学怎么用，传一张最近的成交截图上去，AI当场就能告诉你这单里藏着什么坏习惯。3秒钟，就当给自己的交易做个免费小体检。
 
 免责声明：本文为交易教育与复盘方法论分享，所有内容仅供学习参考，不构成任何投资建议或买卖指引。文中提到的「交易复盘日记」是一款交易教育与复盘辅助工具，旨在帮助交易者建立记录与复盘习惯，不对任何交易结果做出承诺或保证。市场有风险，交易需谨慎，请根据自身风险承受能力独立决策，并对自己的每一笔交易负责。
+

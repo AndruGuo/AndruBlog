@@ -5,19 +5,34 @@ tags: [交易, K线, 均线, 回测]
 categories: 交易
 ---
 
+{% asset_img twelve-years-quant-belief-shaken-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/twelve-years-quant-belief-shaken/
 
 - 引子
 
+{% asset_img twelve-years-quant-belief-shaken-fig01.webp %}
+
 - 1 十二年验证出的信念，是怎么一步步立起来的
+
+{% asset_img twelve-years-quant-belief-shaken-fig02.webp %}
 
 - 2 一张交割单，把这个信念砸出一条裂缝
 
+{% asset_img twelve-years-quant-belief-shaken-fig03.webp %}
+
 - 3 如果我坚信的东西本身有问题，我该怎么办
+
+{% asset_img twelve-years-quant-belief-shaken-fig04.webp %}
 
 - 4 被撼动的是信仰，不是习惯
 
+{% asset_img twelve-years-quant-belief-shaken-fig05.webp %}
+
 - 5 这周的结论被下周推翻，恰恰是认知诚实的证明
+
+{% asset_img twelve-years-quant-belief-shaken-fig06.webp %}
 
 - 写在最后
 
@@ -108,3 +123,4 @@ categories: 交易
 如果你也想认真记录下自己每一次认知被挑战、被修正的过程，而不是任由这些珍贵的思考在脑子里模糊地消散掉，知道怎么把复盘真正做到揪出自己的坏习惯，会比单纯的回忆靠谱得多。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

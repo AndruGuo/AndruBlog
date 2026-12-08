@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img trading-is-lonely-need-coach-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-is-lonely-need-coach/
 
 - 引子：为什么”一个人做交易”听起来很酷，做起来很难？
 
+{% asset_img trading-is-lonely-need-coach-fig01.webp %}
+
 - 孤独的第一层：没人理解你，你的恐惧和贪婪无处安放
+
+{% asset_img trading-is-lonely-need-coach-fig02.webp %}
 
 - 孤独的第二层：没人监督，你昨晚破的规矩没人知道
 
+{% asset_img trading-is-lonely-need-coach-fig03.webp %}
+
 - 残酷真相：人靠意志力，根本管不住自己
+
+{% asset_img trading-is-lonely-need-coach-fig04.webp %}
 
 - 习惯真正改变，靠的是一个外部反馈闭环
 
+{% asset_img trading-is-lonely-need-coach-fig05.webp %}
+
 - 社区的价值：看别人复盘，才能校准你自己
 
+{% asset_img trading-is-lonely-need-coach-fig06.webp %}
+
 - 教练的价值：对症盯着你最常破的那条规矩
+
+{% asset_img trading-is-lonely-need-coach-fig07.webp %}
 
 - 写在最后
 
@@ -202,3 +219,4 @@ categories: 交易
 一个人闷头做交易太难了，难就难在没人接你的情绪、没人拦你的破戒、没人陪你扛过崩溃的时刻。别再一个人硬扛，把那个一直缺着的外部反馈闭环补上，才是真正的解法。
 
 免责声明：本文为交易教育与复盘方法分享，所有内容仅用于交易心理与纪律训练的学习交流，不构成任何投资建议，也不推荐任何具体标的或操作。市场有风险，交易需谨慎，请根据自身风险承受能力独立决策，盈亏自负。
+

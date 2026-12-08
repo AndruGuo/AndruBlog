@@ -5,23 +5,40 @@ tags: [交易, K线, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img trading-edge-one-two-percent-framework-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-edge-one-two-percent-framework/
 
 - 引子：两个人，同一根K线，两种买法
 
+{% asset_img trading-edge-one-two-percent-framework-fig01.webp %}
+
 - 一、蒙眼买入：一场诚实的赌博，胜率50%
+
+{% asset_img trading-edge-one-two-percent-framework-fig02.webp %}
 
 - 分水岭在哪里
 
 - 二、技术分析真正卖给你的东西：那多出来的1%
 
+{% asset_img trading-edge-one-two-percent-framework-fig03.webp %}
+
 - 三、从1%到2%：复利世界里，这一个百分点是天堑
+
+{% asset_img trading-edge-one-two-percent-framework-fig04.webp %}
 
 - 四、这1%到2%的优势，具体从哪几个环节抠出来
 
+{% asset_img trading-edge-one-two-percent-framework-fig05.webp %}
+
 - 五、为什么拼命找”必胜信号”，反而是南辕北辙
 
+{% asset_img trading-edge-one-two-percent-framework-fig06.webp %}
+
 - 六、边际优势不是感觉出来的，是算出来的
+
+{% asset_img trading-edge-one-two-percent-framework-fig07.webp %}
 
 - 写在最后
 
@@ -138,3 +155,4 @@ categories: 交易
 市场上永远只有少数人赚钱，这不是因为他们运气好，也不是因为他们掌握了什么秘密武器，而是因为他们愿意接受一个不那么性感的真相：稳定盈利靠的不是单笔的确定性，而是概率优势的重复兑现。这条路走起来不刺激，甚至有点枯燥，但它是唯一一条经得起长期验证的路。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,9 +5,14 @@ tags: [交易, 止损, 美股, 新手入门]
 categories: 交易
 ---
 
+{% asset_img us-stock-short-selling-five-risks-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/us-stock-short-selling-five-risks/
 
 - 引子：做多亏100%就停了，做空不会
+
+{% asset_img us-stock-short-selling-five-risks-fig01.webp %}
 
 - 先把机制说清楚：做空是先借后卖，再买回来还
 
@@ -15,15 +20,23 @@ categories: 交易
 
 - 第二种风险：借券费，每天都在吃你的利润
 
+{% asset_img us-stock-short-selling-five-risks-fig03.webp %}
+
 - 第三种风险：强制回补，你想继续拿，券商不让
 
 - 第四种风险：保证金，涨15%左右就收到追缴通知
 
+{% asset_img us-stock-short-selling-five-risks-fig05.webp %}
+
 - 第五种风险：分红和跳空，账户会被直接扣钱或直接跳过止损
+
+{% asset_img us-stock-short-selling-five-risks-fig06.webp %}
 
 - 补充规则（不计入五种）：下跌10%后，卖空会被限制
 
 - 做空前，把这七项过一遍
+
+{% asset_img us-stock-short-selling-five-risks-fig07.webp %}
 
 - 完整走一遍：同一笔做空，两种结局
 
@@ -75,6 +88,8 @@ categories: 交易
 
 这三条不是预测工具，只是帮你判断「如果我错了，会错得多快」。空头占比越高，你越不应该做空它。 这听起来反直觉，因为空头占比高往往意味着基本面确实差。但基本面差和股价下跌是两回事，在轧空面前，基本面不起作用。
 
+{% asset_img us-stock-short-selling-five-risks-fig02.webp %}
+
 ## 第二种风险：借券费，每天都在吃你的利润
 
 做多持有股票不用交租金，做空要。借入股票需要向出借方支付借券费，按年化比例计算，按日累计。
@@ -98,6 +113,8 @@ categories: 交易
 美股的规则对这件事有硬约束。按照交易所和监管对做空的要求，做空前券商必须确认股票可以借到，也就是要有可借的依据，之后如果没能按时交付，要在规定时间内平掉头寸。你不需要背条文，只需要知道一个结论：做空的仓位，持仓权利不完全在你手里。
 
 强制回补通常在三种时候发生：
+
+{% asset_img us-stock-short-selling-five-risks-fig04.webp %}
 
 强制回补有个叠加的坏处：它往往发生在股价最贵的时候。因为召回多半是股票变难借了，而股票难借，本身就是需求集中涌入、价格正在上涨的信号。
 
@@ -203,6 +220,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img shorting-the-retest-workflow-thumb.webp %}
+
 反抽做空完整流程
 
 确认破位 → 标原支撑 → 等反抽 → 看受阻信号 → 进场 → 目标。这是所有做空位置里性价比最高的一个，因为止损极近、支阻互换成立、还有止损盘助推。
+

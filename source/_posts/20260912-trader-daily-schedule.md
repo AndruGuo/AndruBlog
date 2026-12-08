@@ -5,6 +5,9 @@ tags: [交易, 复盘]
 categories: 交易
 ---
 
+{% asset_img trader-daily-schedule-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trader-daily-schedule/
 
 - 一、五个时段
@@ -66,6 +69,8 @@ categories: 交易
 把等待时间用于与当日交易无关的工作。 读长期的研究材料、整理历史记录、写方法文档。要点是这些工作不能产生当日的交易冲动。
 
 物理离开屏幕。 每小时离开一次，五到十分钟。
+
+{% asset_img trader-daily-schedule-fig01.webp %}
 
 ## 四、午休 90 分钟：这一段要写明不做什么
 
@@ -135,6 +140,8 @@ categories: 交易
 
 从上班族切换到全职的人，最容易犯的错是把半小时流程直接放大八倍。 那样得到的不是一套全职作息，而是八倍的盘中时间。判断自己够不够格切换，五条能从记录里算出来的标准在怎么判断自己够不够格做全职交易那篇。
 
+{% asset_img trader-daily-schedule-fig02.webp %}
+
 ## 写在最后
 
 这套安排里，第三节那个数字最值得记住：盘中真正在做事的时间只占 8.3%，其余 91.7% 是等待。
@@ -149,14 +156,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img reviewing-a-losing-trade-thumb.webp %}
+
 复盘一笔亏损单
 
 先分三类：执行到位但市场不配合、执行走样、方法失效。一单可以是亏钱但执行满分的，那种亏损是系统成本不需要改。只看盈亏的复盘，会把系统成本当成错误，然后越改越乱。
+
+{% asset_img walking-through-one-trade-thumb.webp %}
 
 一笔交易的完整推演
 
 从看图到下单五分钟，进场前写下六个数字，持仓期间三个动作，出场之后记五列。最关键的一步是把执行和结果分开评价，一单可以赚钱但执行不及格。
 
+{% asset_img what-a-months-record-looks-like-thumb.webp %}
+
 一个月的交易记录长什么样
 
 十笔交易，五列记录，月底能算出五个基础数字和三个分类统计。这个例子里三个统计指向同一个结论：问题全在两笔追高上。砍掉它们，成绩接近翻倍，而且不需要学任何新东西。
+

@@ -5,23 +5,36 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img trading-endurance-not-patience-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-endurance-not-patience/
 
 - 引子
 
 - 「能看出来」的人，比你想象得多
 
+{% asset_img trading-endurance-not-patience-fig01.webp %}
+
 - 被拦住的不是判断力，是续航
 
+{% asset_img trading-endurance-not-patience-fig02.webp %}
+
 - 落地动作一：把「不交易」也记成一笔账
+
+{% asset_img trading-endurance-not-patience-fig03.webp %}
 
 - 落地动作
 
 - 落地动作二：给高风险仓位配一条备用生命线
 
+{% asset_img trading-endurance-not-patience-fig04.webp %}
+
 - 落地动作
 
 - 落地动作三：给每一个机会写一个保质期
+
+{% asset_img trading-endurance-not-patience-fig05.webp %}
 
 - 落地动作
 
@@ -126,3 +139,4 @@ categories: 交易
 把不交易当成一次决策记录下来，用稳定收益给高风险仓位配一条备用生命线，给每一个机会写清楚保质期，这三件事单独看都不复杂，但它们做的是同一件事：把损耗速度压下来，让自己在真正的机会出现时，手里还有力气按下那个键。判断力这件事，大多数认真学过的人其实都不缺，缺的从来是撑到判断兑现那一刻的续航。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

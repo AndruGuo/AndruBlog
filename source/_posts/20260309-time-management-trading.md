@@ -5,21 +5,36 @@ tags: [交易, K线, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img time-management-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/time-management-trading/
 
 - 引子
 
 - 职业交易员的真实时间表
 
+{% asset_img article-074-fig01.webp %}
+
 - 过度盯盘的三个危害
+
+{% asset_img article-074-fig02.webp %}
 
 - 合理的交易时间分配：四个区间
 
+{% asset_img article-074-fig03.webp %}
+
 - 根据交易周期决定盯盘频率
+
+{% asset_img article-074-fig04.webp %}
 
 - 怎么建立自己的交易时间表
 
+{% asset_img article-074-fig05.webp %}
+
 - “关屏”是专业习惯，不是懒惰
+
+{% asset_img article-074-fig06.webp %}
 
 - 总结
 
@@ -280,3 +295,4 @@ categories: 交易
 - 交易执行力：为什么道理都懂就是做不到
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

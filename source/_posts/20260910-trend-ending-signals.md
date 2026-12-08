@@ -5,6 +5,9 @@ tags: [交易, K线, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img trend-ending-signals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trend-ending-signals/
 
 - 一、四个信号一览
@@ -40,6 +43,8 @@ categories: 交易
 处理规则：出现 1 个是警戒，2 个减一半，3 个清仓，等到 4 个全齐通常已经晚了。
 
 这个分级的逻辑在于：单个信号的误报率都不低，但四个信号相互独立，同时误报的概率会大幅下降。用两个信号换取一半仓位的安全，是一笔划算的交易。
+
+{% asset_img trend-ending-signals-fig01.webp %}
 
 ## 二、信号一：量价背离
 
@@ -117,6 +122,8 @@ categories: 交易
 
 日线上的趋势结束，在周线上可能只是一次回调。你用什么周期做交易，就用什么周期判断趋势结束。 用日线信号去否定周线趋势，会让你频繁下车。
 
+{% asset_img trend-ending-signals-fig02.webp %}
+
 ## 七、实际怎么用
 
 每天收盘后花两分钟，对着持仓过一遍这四条：
@@ -145,14 +152,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img judging-the-breakout-bar-thumb.webp %}
+
 突破当根看三件事
 
 收盘价、量能、实体占比。三件里量能最容易被忽略，也最能过滤假突破，因为穿过关键位必须吃掉那里的挂单，这个过程一定会留下成交量。
+
+{% asset_img legs-and-pullbacks-in-channel-thumb.webp %}
 
 通道内的推进段与回撤段
 
 趋势是推进和回撤的交替。推进段不该进场，回撤段才是机会。两段的幅度比和时间比，能比价格跌破均线更早告诉你趋势在转弱。
 
+{% asset_img measured-move-targets-thumb.webp %}
+
 测量移动：一段推进能走多远
 
 目标 = 回调低点 + 第一段涨幅。趋势的两段推进幅度往往接近，因为参与者结构和资金强度在短时间内不会大变。这也解释了为什么第三段通常会缩短。
+

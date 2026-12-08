@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 均线, 突破]
 categories: 交易
 ---
 
+{% asset_img tonghuashun-conditional-screening-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/tonghuashun-conditional-screening/
 
 - 一、三条路径，能力完全不同
@@ -28,6 +31,8 @@ categories: 交易
 选路径有一条判据：这套条件你要不要长期重复使用。
 
 只用一次，看看有哪些票，问句选股最快。要长期用，要和历史结果对比，要拿去做统计，必须用公式选股，因为只有它的条件是你自己写死的。问句选股的解析规则在你这边是黑盒，今天解析成一个意思，半年后可能解析成另一个意思，而软件不会告诉你它改了。
+
+{% asset_img tonghuashun-conditional-screening-fig01.webp %}
 
 ## 二、盘中选股和盘后选股，用的不是同一天的数据
 
@@ -77,6 +82,8 @@ BARSCOUNT(C) 是这只票有效 K 线的根数。A 股一年约 240 到 250 个�
 
 三条公式都只用了 C、H、L、V、MA、REF、HHV、LLV、COUNT、BARSCOUNT 这几个基础函数，在同花顺和通达信里写法一致，两边都能用。通达信侧的函数体系见通达信公式函数怎么用。
 
+{% asset_img tonghuashun-conditional-screening-fig02.webp %}
+
 ## 五、条件选股的三条能力边界
 
 边界一，条件越多，样本越小，结论越不可靠。
@@ -98,3 +105,4 @@ BARSCOUNT(C) 是这只票有效 K 线的根数。A 股一年约 240 到 250 个�
 一个可以马上执行的检查：把你现在在用的那套条件，隔一天在收盘后重跑一遍，看结果稳不稳定。如果两次结果差别很大，问题多半就在上面那四个口径里。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

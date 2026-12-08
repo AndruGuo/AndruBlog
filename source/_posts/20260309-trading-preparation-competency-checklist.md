@@ -5,17 +5,30 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img trading-preparation-competency-checklist-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-preparation-competency-checklist/
 
 - 第一维度：技术准备
 
+{% asset_img article-120-fig01.webp %}
+
 - 第二维度：资金准备
+
+{% asset_img article-120-fig02.webp %}
 
 - 第三维度：心理准备
 
+{% asset_img article-120-fig03.webp %}
+
 - 第四维度：时间准备
 
+{% asset_img article-120-fig04.webp %}
+
 - 第五维度：工具准备
+
+{% asset_img article-120-fig05.webp %}
 
 - 清单的用法：对照，不是压力
 
@@ -196,3 +209,4 @@ categories: 交易
 - 新手交易者最常犯的5个错误
 
 本文内容仅作教育分享，不构成任何投资建议。
+

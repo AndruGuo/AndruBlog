@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 交易心理]
 categories: 交易
 ---
 
+{% asset_img triple-top-bottom-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/triple-top-bottom/
 
 - 一、三重顶底是什么
@@ -14,6 +17,8 @@ categories: 交易
 - 为什么三次比两次强
 
 - 二、三重顶底的 5 个识别标准
+
+{% asset_img triple-top-bottom-fig01.webp %}
 
 - 标准 1：三个顶 / 底要相近
 
@@ -424,3 +429,4 @@ categories: 交易
 - 三重顶底形态（本篇）
 
 把这 5 篇连起来，你拥有了完整的”经典形态精通知识库”。
+

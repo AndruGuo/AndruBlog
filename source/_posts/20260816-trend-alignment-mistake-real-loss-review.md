@@ -5,19 +5,34 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img trend-alignment-mistake-real-loss-review-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trend-alignment-mistake-real-loss-review/
 
 - 引子：一根长上影线，和一笔不该开的空单
 
+{% asset_img trend-alignment-mistake-real-loss-review-fig01.webp %}
+
 - 那根长上影线，到底在说什么
+
+{% asset_img trend-alignment-mistake-real-loss-review-fig02.webp %}
 
 - 从”这里该到顶了”到下单，心理是怎么拐弯的
 
+{% asset_img trend-alignment-mistake-real-loss-review-fig03.webp %}
+
 - 复盘这笔亏损：具体是怎么亏的
+
+{% asset_img trend-alignment-mistake-real-loss-review-fig04.webp %}
 
 - 顺大逆小，这条纪律具体在防什么
 
+{% asset_img trend-alignment-mistake-real-loss-review-fig05.webp %}
+
 - 怎么用规则堵住这个漏洞
+
+{% asset_img trend-alignment-mistake-real-loss-review-fig06.webp %}
 
 - 写在最后
 
@@ -140,3 +155,4 @@ categories: 交易
 顺大逆小这四个字很好记，但它真正的作用不是被记住，而是在那个诱惑出现的瞬间，能被想起来，并且真的被拿来当作否决的理由。这需要的不是更好的技术，而是提前把规则和流程准备好，等那个瞬间真的出现时，让规则替情绪做决定。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

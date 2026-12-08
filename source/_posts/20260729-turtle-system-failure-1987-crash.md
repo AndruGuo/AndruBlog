@@ -5,21 +5,36 @@ tags: [交易, 止损, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img turtle-system-failure-1987-crash-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/turtle-system-failure-1987-crash/
 
 - 引子：那个把23个普通人训练成传奇的人，后来怎么样了
 
 - 1987年10月19日，丹尼斯自己的系统在做什么
 
+{% asset_img turtle-system-failure-1987-crash-fig01.webp %}
+
 - 教会别人执行规则的人，没能救下自己的系统
+
+{% asset_img turtle-system-failure-1987-crash-fig02.webp %}
 
 - 39岁，丹尼斯宣布退休
 
+{% asset_img turtle-system-failure-1987-crash-fig03.webp %}
+
 - 海龟系统收益率为什么在1986年后持续走低
+
+{% asset_img turtle-system-failure-1987-crash-fig04.webp %}
 
 - Jerry Parker的选择：活下来的海龟，都在不断改规则
 
+{% asset_img turtle-system-failure-1987-crash-fig05.webp %}
+
 - 普通交易者能做的：给规则留一扇定期复盘的窗
+
+{% asset_img turtle-system-failure-1987-crash-fig06.webp %}
 
 - 写在最后
 
@@ -134,3 +149,4 @@ Jerry Parker和丹尼斯之间的差别，不是谁更懂海龟法则，两人�
 - 真人教练：陪你一起复盘系统是否还成立，而不只是提醒你要不要止损
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。历史案例仅用于说明交易系统的适用边界，不代表对未来市场走势的预测，交易有风险，入市需谨慎。
+

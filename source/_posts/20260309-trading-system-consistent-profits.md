@@ -5,17 +5,30 @@ tags: [交易, 资金管理, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img trading-system-consistent-profits-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-system-consistent-profits/
 
 - 引子
 
+{% asset_img article-116-fig01.webp %}
+
 - 运气和系统：赚同样的钱，本质不一样
+
+{% asset_img article-116-fig02.webp %}
 
 - 持续获利的三个前提
 
+{% asset_img article-116-fig03.webp %}
+
 - 为什么系统好，但仍然无法持续盈利
 
+{% asset_img article-116-fig04.webp %}
+
 - 建立持续获利能力的实操路径
+
+{% asset_img article-116-fig05.webp %}
 
 - 总结
 
@@ -238,3 +251,4 @@ categories: 交易
 - 为什么市场不可预测却有人稳定盈利
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

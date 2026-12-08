@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img trading-mentor-find-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-mentor-find/
 
 - 一、为什么散户需要导师
@@ -14,6 +17,8 @@ categories: 交易
 - 找对导师的价值
 
 - 二、找导师的 5 大标准
+
+{% asset_img trading-mentor-find-fig01.webp %}
 
 - 标准 1：实盘验证
 
@@ -526,3 +531,4 @@ categories: 交易
 - 找交易导师的 5 个标准（本篇）
 
 把这 3 篇连起来，你拥有了完整的”散户学习路径知识库”。
+

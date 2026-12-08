@@ -5,23 +5,38 @@ tags: [交易, K线, 杠杆, 止损]
 categories: 交易
 ---
 
+{% asset_img trading-difficulty-hell-mode-self-check-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-difficulty-hell-mode-self-check/
 
 - 引子：一个直击灵魂的提问
 
 - 交易的门槛低到不像话
 
+{% asset_img trading-difficulty-hell-mode-self-check-fig01.webp %}
+
 - 但金融市场没有裁判
+
+{% asset_img trading-difficulty-hell-mode-self-check-fig02.webp %}
 
 - 为什么很多人正身处地狱模式而不自知
 
+{% asset_img trading-difficulty-hell-mode-self-check-fig03.webp %}
+
 - 游戏难度分级自测：五个维度看清你现在的位置
+
+{% asset_img trading-difficulty-hell-mode-self-check-fig04.webp %}
 
 - 两个交易者，同样是新手，为什么难度感受完全不同
 
 - 从地狱模式走到简单模式，靠的从来不是运气
 
+{% asset_img trading-difficulty-hell-mode-self-check-fig05.webp %}
+
 - 记住这一刻，一两年后回头看
+
+{% asset_img trading-difficulty-hell-mode-self-check-fig06.webp %}
 
 - 写在最后
 
@@ -150,3 +165,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
 
 内容素材参考自路肖南相关分享，经整理与延伸创作。
+

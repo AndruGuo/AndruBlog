@@ -5,19 +5,34 @@ tags: [交易, 杠杆, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img trading-tools-different-psychology-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-tools-different-psychology/
 
 - 引子：判断对了方向，为什么结果天差地别
 
+{% asset_img trading-tools-different-psychology-fig01.webp %}
+
 - 现货波段：判断对了，心态是最稳的那一种
+
+{% asset_img trading-tools-different-psychology-fig02.webp %}
 
 - 合约：杠杆和强平线，制造的是持续性紧张
 
+{% asset_img trading-tools-different-psychology-fig03.webp %}
+
 - 期权：判断对了方向，依然可能亏钱的挫败感
+
+{% asset_img trading-tools-different-psychology-fig04.webp %}
 
 - 为什么大多数人会选错工具
 
+{% asset_img trading-tools-different-psychology-fig05.webp %}
+
 - 怎么根据自己的心态特点选工具
+
+{% asset_img trading-tools-different-psychology-fig06.webp %}
 
 - 写在最后
 
@@ -138,3 +153,4 @@ categories: 交易
 判断对方向只是交易的一半，另一半是用一个跟自己心态匹配的工具，把这个正确的判断，稳稳地变成账户里真实的收益。这一半，恰恰是大多数人从来没有认真想过的。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

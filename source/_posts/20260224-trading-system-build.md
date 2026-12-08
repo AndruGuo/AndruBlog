@@ -5,11 +5,18 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img trading-system-build-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/trading-system-build/
 
 - 一、系统比直觉更可靠
 
+{% asset_img trading-system-build-fig01.webp %}
+
 - 二、第一步：锚定核心定位
+
+{% asset_img trading-system-build-fig02.webp %}
 
 - 问题一：你交易什么市场？
 
@@ -19,11 +26,15 @@ categories: 交易
 
 - 三、第二步：识别趋势方向
 
+{% asset_img trading-system-build-fig03.webp %}
+
 - 原则一：多周期确认
 
 - 原则二：精通一种工具
 
 - 四、第三步：锁定关键价格区域
+
+{% asset_img trading-system-build-fig04.webp %}
 
 - 如何找到关键价格区域？
 
@@ -31,9 +42,13 @@ categories: 交易
 
 - 五、第四步：等待入场信号
 
+{% asset_img trading-system-build-fig05.webp %}
+
 - 信号未出现，绝不动手
 
 - 六、第五步：写作战计划
+
+{% asset_img trading-system-build-fig06.webp %}
 
 - 必写项目
 
@@ -43,11 +58,15 @@ categories: 交易
 
 - 七、第六步：执行与深度复盘
 
+{% asset_img trading-system-build-fig07.webp %}
+
 - 执行：盘中只看计划，不问盈亏
 
 - 复盘：三个维度
 
 - 八、六步串联：你的完整交易系统
+
+{% asset_img trading-system-build-fig08.webp %}
 
 - 九、系统和纪律的关系
 
@@ -275,6 +294,8 @@ categories: 交易
 
 视频里讲了六步搭建系统，但有一个问题必须正面回答：有了系统就一定能赚钱吗？
 
+{% asset_img trading-system-build-fig09.webp %}
+
 答案是，不一定。
 
 系统再好，不执行等于零。而”执行”在交易里有一个专门的名字，纪律。
@@ -316,3 +337,4 @@ categories: 交易
 评论区聊聊：你有自己的交易系统吗？还是每次交易都在”凭感觉”？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。文中提到的六步交易系统框架仅为教学示例，实际交易需根据个人情况和市场环境做出判断。
+
