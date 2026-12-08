@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img when-to-take-profit-signals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/when-to-take-profit-signals/
 
 - 一、五个信号一次列全
@@ -36,6 +39,8 @@ categories: 交易
 ## 一、五个信号一次列全
 
 组合规则：出现任意 1 个信号，减掉一半仓位；同时出现任意 2 个信号，全部清掉；信号二单独出现即全部清掉，不需要凑第二个。
+
+{% asset_img when-to-take-profit-signals-fig01.webp %}
 
 ## 二、逐个说清口径
 
@@ -109,6 +114,8 @@ categories: 交易
 
 写完之后这笔交易剩下的部分就只是执行了。
 
+{% asset_img when-to-take-profit-signals-fig02.webp %}
+
 ## 写在最后
 
 止盈难的真正原因是它没有痛感。止损不做的后果立刻兑现成亏损，止盈不做的后果只是「本来能赚更多」，而这个东西不会出现在账户里，所以永远不痛。
@@ -123,6 +130,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img complete-take-profit-framework-thumb.webp %}
+
 止盈的三种方法与分批位置
 
 固定目标配震荡，移动止损配趋势，分批止盈是折中也是最常用的。关键在于三个出场位置要在进场之前就写下来，事后决定容易被情绪影响。
+

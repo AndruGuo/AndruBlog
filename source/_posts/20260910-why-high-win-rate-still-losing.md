@@ -5,6 +5,9 @@ tags: [交易, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img why-high-win-rate-still-losing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/why-high-win-rate-still-losing/
 
 - 引子：先把公式摆出来
@@ -50,6 +53,8 @@ B方案：胜率35%，平均赚400，平均亏100 期望值 = 0.35×400 − 0.65
 算完之后对照下面这张表，找到你属于哪一格：
 
 大部分「高胜率还亏钱」的人会落在第三行和第四行。
+
+{% asset_img why-high-win-rate-still-losing-fig01.webp %}
 
 ## 二、病症一：赢小亏大
 
@@ -137,6 +142,8 @@ B方案：胜率35%，平均赚400，平均亏100 期望值 = 0.35×400 − 0.65
 
 一次只改一个。 四个同时改，你分不清是哪个起了作用。
 
+{% asset_img why-high-win-rate-still-losing-fig02.webp %}
+
 ## 七、一个必须接受的事实
 
 很多人在算完期望值之后，会试图同时提高胜率和盈亏比。
@@ -163,6 +170,9 @@ B方案：胜率35%，平均赚400，平均亏100 期望值 = 0.35×400 − 0.65
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img why-high-win-rate-blows-up-thumb.webp %}
+
 高胜率为什么会爆仓
 
 高胜率是靠加宽止损换来的，你用「每次亏得更多」换了「亏的次数更少」，而市场只在乎总额。四成胜率配 3 倍盈亏比，期望值高于六成胜率配 1.48 倍。高胜率那条曲线最危险的地方，是它在崩掉之前看起来是最好的那条。
+

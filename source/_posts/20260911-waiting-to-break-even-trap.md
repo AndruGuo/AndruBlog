@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img waiting-to-break-even-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/waiting-to-break-even-trap/
 
 - 一、先把三条判据列全
@@ -30,6 +33,8 @@ categories: 交易
 成本价只对你自己有意义。市场不知道你在哪里买的，图上也不存在这个位置。所以只要它反复出现在你的行为里，来源就只剩一个。
 
 三条查的是三份不同数据，互相独立。
+
+{% asset_img waiting-to-break-even-trap-fig01.webp %}
 
 ## 二、表现一：你的止盈价等于你的成本价
 
@@ -58,6 +63,8 @@ categories: 交易
 成因机制在拿不住盈利单却砍不掉亏损单那篇拆过，这里只把它当可查指标用。
 
 改法：给每类持仓设「持有天数上限」当硬约束，日内 1 天，波段 20 个交易日，到期无论盈亏强制复核。复核不等于必须平仓，但必须重写两件事：现在还持有它的理由，和它的失效位在哪。写不出来，说明这笔单子只剩成本。
+
+{% asset_img waiting-to-break-even-trap-fig02.webp %}
 
 ## 四、表现三：这笔仓位没有止损价，而且你给它换了个名分
 
@@ -113,6 +120,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img how-to-keep-an-emotion-journal-thumb.webp %}
+
 情绪日记怎么写
 
 只记四项：情绪、触发点、有没有影响操作、身体状态。选项化而不是写感受，因为要能统计。月底看哪种情绪下亏得最多，用数据说服自己比用意志力管住自己有效。
+

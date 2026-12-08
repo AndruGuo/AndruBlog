@@ -5,6 +5,9 @@ tags: [交易, 交易心理, 突破, 供需]
 categories: 交易
 ---
 
+{% asset_img wyckoff-method-summary-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/wyckoff-method-summary/
 
 - 一、Wyckoff 是谁，为什么 100 年后还管用
@@ -20,6 +23,8 @@ categories: 交易
 - 法则 3：努力与结果法则（Law of Effort vs Result）
 
 - 三、4 阶段循环：完整识别
+
+{% asset_img wyckoff-method-summary-fig01.webp %}
 
 - 阶段 1：吸筹（Accumulation）
 
@@ -456,3 +461,4 @@ Wyckoff 100 年前的智慧，今天依然能用。
 - Wyckoff 方法完整体系（本篇）
 
 把这 3 篇连起来，你拥有了横跨 100 年的”交易传奇知识库”。
+

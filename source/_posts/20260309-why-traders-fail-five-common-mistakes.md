@@ -5,21 +5,38 @@ tags: [交易, 止损, RSI, 价格行为]
 categories: 交易
 ---
 
+{% asset_img why-traders-fail-five-common-mistakes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/why-traders-fail-five-common-mistakes/
 
 - 引子
 
+{% asset_img article-188-fig01.webp %}
+
 - 原因一：用”投资思维”做”交易”，混淆了两种完全不同的活动
+
+{% asset_img article-188-fig02.webp %}
 
 - 原因二：把”学习”等同于”能力”，读了100本书但验证过0个方法
 
+{% asset_img article-188-fig03.webp %}
+
 - 原因三：把”模拟盘盈利”当作”真实能力”，情绪才是交易的核心变量
+
+{% asset_img article-188-fig04.webp %}
 
 - 原因四：没有系统，靠感觉做决策，每次都是全新的赌注
 
+{% asset_img article-188-fig05.webp %}
+
 - 原因五：不接受亏损是交易的一部分，把止损当失败，把偶尔盈利当成功
 
+{% asset_img article-188-fig06.webp %}
+
 - 总结
+
+{% asset_img article-188-fig07.webp %}
 
 
 
@@ -214,3 +231,4 @@ categories: 交易
 - 心理账户：为什么模拟盘赚钱真实盘亏钱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

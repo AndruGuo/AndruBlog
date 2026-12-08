@@ -5,6 +5,9 @@ tags: [交易, K线, 交易心理, 突破]
 categories: 交易
 ---
 
+{% asset_img washout-or-distribution-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/washout-or-distribution/
 
 - 一、五个维度一次列完
@@ -40,6 +43,8 @@ categories: 交易
 ## 一、五个维度一次列完
 
 五个维度不要求全中，建议用计分法：符合洗盘记 1 分，符合出货记 减 1 分，五个维度加总。 总分 3 分以上按洗盘处理，负 3 分以下按出货处理，中间的三档按「看不清」处理，看不清的正确动作是减仓一半而不是猜。
+
+{% asset_img washout-or-distribution-fig01.webp %}
 
 ## 二、量能比是五个里最硬的一个
 
@@ -99,6 +104,8 @@ categories: 交易
 
 处理方式：技术判据全部作废。消息面的下跌要按新的价格基准重新评估，而不是问「这是洗盘还是出货」。
 
+{% asset_img washout-or-distribution-fig02.webp %}
+
 ## 六、换手率可以作为第六个维度
 
 前面五个维度都是价格和成交量的组合，换手率提供了一个独立的角度：同样的成交量，在流通盘不同的股票上含义完全不同。
@@ -141,14 +148,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img accumulation-shakeout-markup-distribution-thumb.webp %}
+
 建仓、洗盘、拉升、派发
 
 这四组形态都可以只用可观察的证据来描述：量在哪里放、在哪里缩、价格有没有跟上。砸破支撑的那一刻，洗盘和真跌破的图形完全一样，区别只在后面几根收不收得回来，所以正确的动作是等。
+
+{% asset_img how-to-build-tpo-chart-thumb.webp %}
 
 TPO 图怎么画
 
 定周期、切块、向左堆叠，三步就画出来了。它多出来的那个维度是时间：横轴不再是先后顺序，而是每个价格停留了多久。待得久说明双方都认这个价。
 
+{% asset_img island-reversal-and-vacuum-zone-thumb.webp %}
+
 岛型反转与真空带
 
 两个方向相反的跳空把一段价格孤立成岛，岛上买入的人全部被套。第二个缺口出现就是信号，止损放岛的最高点，位置极其明确。连续交易的品种用真空带代替缺口，逻辑一样。
+

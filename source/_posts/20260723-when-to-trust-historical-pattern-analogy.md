@@ -5,19 +5,34 @@ tags: [交易, K线, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img when-to-trust-historical-pattern-analogy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/when-to-trust-historical-pattern-analogy/
 
 - 引子：一个被嘲讽的词，为什么有人靠它赚钱
 
+{% asset_img when-to-trust-historical-pattern-analogy-fig01.webp %}
+
 - 刻舟求剑为什么总被骂
+
+{% asset_img when-to-trust-historical-pattern-analogy-fig02.webp %}
 
 - 什么时候”刻”是安全的：大多数人还不信的阶段
 
+{% asset_img when-to-trust-historical-pattern-analogy-fig03.webp %}
+
 - 规律被市场公认之后，为什么必须停
+
+{% asset_img when-to-trust-historical-pattern-analogy-fig04.webp %}
 
 - 没有100%重演：只信10%到30%相似度这件事本身
 
+{% asset_img when-to-trust-historical-pattern-analogy-fig05.webp %}
+
 - 建立自己的退出条件：什么时候该放弃这套类比
+
+{% asset_img when-to-trust-historical-pattern-analogy-fig06.webp %}
 
 - 写在最后
 
@@ -84,3 +99,4 @@ categories: 交易
 如果你也习惯拿历史相似走势做参照来下判断，不妨回头梳理一下自己过去用过的那些类比，哪些是在少数人相信的阶段用的，哪些已经是大众都在讨论之后才跟进的，这个梳理本身，可能会让你对自己的判断依据有一次更清醒的认识。
 
 免责声明：本文内容仅供学习交流，属于交易教育与复盘工具范畴，不构成任何投资建议。交易有风险，入市需谨慎。所有交易决策应基于个人独立判断，并在充分了解风险的前提下进行。
+

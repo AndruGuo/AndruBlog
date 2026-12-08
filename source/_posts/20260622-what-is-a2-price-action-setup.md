@@ -5,13 +5,22 @@ tags: [交易, 止损, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img what-is-a2-price-action-setup-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/what-is-a2-price-action-setup/
 
 - 引子：你不缺 setup，你缺一个练到底的 setup
 
+{% asset_img what-is-a2-price-action-setup-fig01.webp %}
+
 - A2 是什么：趋势里的第二次回调
 
+{% asset_img what-is-a2-price-action-setup-fig02.webp %}
+
 - 为什么 A2 最该先练：顺势、清晰、有空间
+
+{% asset_img what-is-a2-price-action-setup-fig03.webp %}
 
 - 理由一：它是顺势逻辑，不需要你预测转折
 
@@ -21,6 +30,8 @@ categories: 交易
 
 - 核心是位置：评估 A2 质量的三个点
 
+{% asset_img what-is-a2-price-action-setup-fig04.webp %}
+
 - 第一个点：是不是有效趋势
 
 - 第二个点：回调有没有接近均线或趋势线
@@ -29,9 +40,15 @@ categories: 交易
 
 - 怎么进场：突破信号棒，等确认别抢
 
+{% asset_img what-is-a2-price-action-setup-fig05.webp %}
+
 - 止损放哪：结构之外，止损过大就重评 setup
 
+{% asset_img what-is-a2-price-action-setup-fig06.webp %}
+
 - 四种常见失败：A2 会在哪里坑你
+
+{% asset_img what-is-a2-price-action-setup-fig07.webp %}
 
 - 失败一：区间里的假 A2
 
@@ -43,7 +60,11 @@ categories: 交易
 
 - 怎么练：把 A2 从纸面变成本能
 
+{% asset_img what-is-a2-price-action-setup-fig08.webp %}
+
 - 写在最后
+
+{% asset_img what-is-a2-price-action-setup-cover.webp %}
 
 很多人学价格行为的方式是贪多：今天背一个吞没形态，明天记一个孕线突破，后天又收藏一套支撑阻力口诀。收藏夹塞满了，账户还是不动。问题不在你知道得太少，而在你没把任何一个 setup 练到能闭眼执行。如果只允许你先专精一个价格行为 setup，我的答案非常明确：A2。它是趋势里的第二次回调，顺势、规则清晰、可以做成一张检查清单。把 A2 练透，你才算真正摸到了价格行为的门。
 
@@ -269,14 +290,21 @@ A2 是趋势延续 setup，可一旦趋势本身走到了尽头，它就会反�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img substructure-inside-patterns-thumb.webp %}
+
 形态内部的小结构
 
 一个矩形整理从外面看只是横盘，内部的高低点可能已经在依次抬高。这个信息比等突破早好几根 K 线，但只用来调整仓位和提前布局，不用来改变方向判断。
+
+{% asset_img three-levels-of-structure-thumb.webp %}
 
 结构的三个层级
 
 大结构定方向，中结构定位置，小结构定时机。三个层级的破坏含义完全不同，止损放在哪个层级，就用哪个层级判断出场。
 
+{% asset_img three-price-structures-thumb.webp %}
+
 价格只有三种结构
 
 上升、下降、震荡。判断只需要标出最近两三个高低点，不需要任何指标。大部分亏损来自用错了结构对应的方法，在震荡里追突破，在趋势里抢反弹。
+

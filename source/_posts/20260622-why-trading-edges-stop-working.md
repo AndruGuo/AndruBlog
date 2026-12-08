@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img why-trading-edges-stop-working-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/why-trading-edges-stop-working/
 
 - 引子：那个让你赚钱的方法，为什么突然就不灵了？
 
+{% asset_img why-trading-edges-stop-working-fig01.webp %}
+
 - 任何公开的交易规律，都有生命周期
+
+{% asset_img why-trading-edges-stop-working-fig02.webp %}
 
 - 拥挤交易：人多的地方，反而最危险
 
+{% asset_img why-trading-edges-stop-working-fig03.webp %}
+
 - 越多人验证过的方法，越要警惕
+
+{% asset_img why-trading-edges-stop-working-fig04.webp %}
 
 - 死守一招，是散户最深的执念
 
+{% asset_img why-trading-edges-stop-working-fig05.webp %}
+
 - 方法会过期，但有一种能力永远不会
 
+{% asset_img why-trading-edges-stop-working-fig06.webp %}
+
 - 写在最后：与其找下一个圣杯，不如练好这套内功
+
+{% asset_img why-trading-edges-stop-working-fig07.webp %}
 
 - 你的交易方法该不该换？先看看你管不管得住自己的手
 
@@ -182,3 +199,4 @@ categories: 交易
 方法可以一个个换，但复盘和纪律的能力，是你换多少个方法都用得上的底层资产。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。市场有其内在风险，任何方法都不保证盈利，请根据自身情况独立决策。
+

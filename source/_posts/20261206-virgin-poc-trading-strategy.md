@@ -5,6 +5,9 @@ tags: [交易, 期货, 黄金, 外汇]
 categories: 交易
 ---
 
+{% asset_img virgin-poc-trading-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/virgin-poc-trading-strategy/
 
 - 什么是 Virgin POC（nPOC），为什么它比普通支撑阻力更准
@@ -49,6 +52,8 @@ categories: 交易
 
 新手打开指标把过去三个月所有 nPOC 全画在图上，满屏几十条横线，结果一挂单就被打穿。想把 VPOC 做成稳定武器，必须先按下面 6 个硬指标筛掉 70% 的垃圾位：
 
+{% asset_img virgin-poc-trading-strategy-fig01.webp %}
+
 ## 两种高胜率实战入场模型（从激进到稳健）
 
 把符合上述标准的日级/周级 VPOC 标在图上后，不要无脑市价冲进去，根据自己的盘口熟练度二选一：
@@ -83,6 +88,8 @@ categories: 交易
 
 - 整笔净结果：在严格封顶最大风险仅 100 U（1%） 的前提下，完整吃到 +255 U（+2.55R 综合净收益）；即便打穿止损，也只损失可控的 1%，绝不伤筋动骨。
 
+{% asset_img virgin-poc-trading-strategy-fig02.webp %}
+
 ## 配套站内实盘工具与延伸体系
 
 - 亲手画筹码分布：直接打开免费的 VPVR 成交量与筹码分布演练工具，观察高成交量峰（HVN / POC）的磁吸阻滞与低成交量谷（LVN）的快速穿越特性。
@@ -111,6 +118,8 @@ TradingView 社区脚本库中有大量开源免费的固定区间或时段成�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img market-structure-bos-choch-thumb.webp %}
+
 破坏块与失衡区
 
 失衡区是三根 K 线夹出的一段没被充分交易的价格，会像磁铁一样吸引价格回来。破坏块是被跌穿之后翻面的订单块，需求区变成供应区。两者叠在结构信号上才有用，单独看都只是一个价格区域。
@@ -119,6 +128,11 @@ TradingView 社区脚本库中有大量开源免费的固定区间或时段成�
 
 BOS 是突破前高前低，说明趋势延续；CHoCH 是制造出最高点的那个前低被跌破，说明推动上涨的那批买盘已经不在了。订单流交易员真正盯的是后者。
 
+{% asset_img po3-premium-discount-zones-thumb.webp %}
+
 PO3 三阶段与溢价折价区
 
 积累、操纵、派发。操纵那一步是向目标的反方向做一次假突破，把止损和追单一起收进来。配合均衡点划出的溢价折价区，规则简单到有点粗糙，但挡掉的正是最常犯的那个错。
+
+
+{% asset_img seven-bull-flag-structures-thumb.webp %}

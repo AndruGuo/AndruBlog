@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img whale-no-surprise-contrarian-bet-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/whale-no-surprise-contrarian-bet/
 
 - 引子：你盯着巨鲸地址，到底在等什么
 
+{% asset_img whale-no-surprise-contrarian-bet-fig01.webp %}
+
 - 大多数人监控巨鲸，其实是在做一件低价值的事
+
+{% asset_img whale-no-surprise-contrarian-bet-fig02.webp %}
 
 - 反过来想：事件落地没有意外，才是巨鲸最危险的时刻
 
+{% asset_img whale-no-surprise-contrarian-bet-fig03.webp %}
+
 - 一个具体的判断流程：从事件前到事件后
+
+{% asset_img whale-no-surprise-contrarian-bet-fig04.webp %}
 
 - 为什么这个思路比单纯追内幕更靠谱
 
+{% asset_img whale-no-surprise-contrarian-bet-fig05.webp %}
+
 - 这套思路最容易踩的坑
 
+{% asset_img whale-no-surprise-contrarian-bet-fig06.webp %}
+
 - 从被动跟随到主动布局，是认知层级的差异
+
+{% asset_img whale-no-surprise-contrarian-bet-fig07.webp %}
 
 - 写在最后
 
@@ -136,3 +153,4 @@ categories: 交易
 下一次再看到某个地址在事件前大举加仓，不妨换一个问题问自己，如果这次没有意外，它接下来会怎么办。想清楚这个问题，你可能会发现，真正的机会，往往藏在别人开始慌乱的那一刻，而不是它风光加仓的那一刻。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, K线, 均线, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img vwap-intraday-indicator-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/vwap-intraday-indicator/
 
 - 一、VWAP 是什么，在图上怎么看
@@ -12,6 +15,8 @@ categories: 交易
 - 在图上怎么读这条线
 
 - 二、VWAP 为什么是机构日内的核心参考
+
+{% asset_img vwap-intraday-indicator-fig01.webp %}
 
 - 原因 1：VWAP 是机构的”考核基准”
 
@@ -22,6 +27,8 @@ categories: 交易
 - 原因 4：VWAP 是大资金的”博弈中线”
 
 - 三、VWAP 偏离度：日内最强止盈信号
+
+{% asset_img vwap-intraday-indicator-fig02.webp %}
 
 - 什么是 VWAP 偏离度
 
@@ -38,6 +45,8 @@ categories: 交易
 - 怎么区分震荡日 vs 趋势日
 
 - 五、VWAP vs MA20：为什么 VWAP 更适合日内
+
+{% asset_img vwap-intraday-indicator-fig03.webp %}
 
 - 实战推荐组合
 
@@ -392,3 +401,4 @@ VWAP 是日内交易里最被低估的指标。
 这就是 VWAP 的魅力。
 
 日内交易系列下一篇：日内交易完整框架：从开盘准备到收盘复盘的9个硬技能。把 VWAP、Opening Range、止盈策略整合成一套可执行的日内系统。
+

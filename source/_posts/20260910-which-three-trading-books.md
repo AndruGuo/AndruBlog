@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img which-three-trading-books-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/which-three-trading-books/
 
 - 一、三本书和它们各自解决的问题
@@ -59,6 +62,8 @@ categories: 交易
 
 站内精读见《通向财务自由之路》。
 
+{% asset_img which-three-trading-books-fig01.webp %}
+
 ## 四、第三本：《交易心理分析》
 
 它解决什么问题：规则明明写好了，手就是不听话。
@@ -91,6 +96,8 @@ categories: 交易
 
 站内对这几本都有精读，《日本蜡烛图技术》、《金融怪杰》、《海龟交易法则》、《以交易为生》，需要的时候再翻。
 
+{% asset_img which-three-trading-books-fig02.webp %}
+
 ## 七、读法：不做摘抄，做规则转写
 
 新手读交易书最常见的浪费是画满荧光笔、抄了三页金句，合上书之后交易动作一点没变。
@@ -120,3 +127,4 @@ categories: 交易
 站内早先一份新手必读的3本投资书选了《聪明的投资者》，那份面向价值投资起步。这篇面向主动交易起步，所以把它换成了《交易心理分析》。 两份不冲突，看你走哪条路。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。书籍观点归原作者所有，本文的取舍标准只针对零基础起步阶段。交易有风险，入市须谨慎。
+

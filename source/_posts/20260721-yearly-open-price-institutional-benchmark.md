@@ -5,21 +5,38 @@ tags: [交易, 均线, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img yearly-open-price-institutional-benchmark-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/yearly-open-price-institutional-benchmark/
 
 - 引子：一个简单到容易被忽略的参考点
 
+{% asset_img yearly-open-price-institutional-benchmark-fig01.webp %}
+
 - 为什么年初的开盘价格外值得关注
+
+{% asset_img yearly-open-price-institutional-benchmark-fig02.webp %}
 
 - 历史规律的观察：这条线常常扮演分水岭的角色
 
+{% asset_img yearly-open-price-institutional-benchmark-fig03.webp %}
+
 - 为什么这条线常常成为全年强弱的分水岭
+
+{% asset_img yearly-open-price-institutional-benchmark-fig04.webp %}
 
 - 一个可执行的判断框架
 
+{% asset_img yearly-open-price-institutional-benchmark-fig05.webp %}
+
 - 一个具体的应用场景：熊市末期的建仓窗口
 
+{% asset_img yearly-open-price-institutional-benchmark-fig07.webp %}
+
 - 局限性：这不是一个万能变量
+
+{% asset_img yearly-open-price-institutional-benchmark-fig06.webp %}
 
 - 写在最后
 
@@ -107,14 +124,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img one-way-move-vs-slow-bleed-thumb.webp %}
+
 单边、阴跌与变盘
 
 单边行情用移动止损跟，别预设目标。无量阴跌最难做，正确应对是不做。变盘有三个前兆：波动率收缩、量能异常、结构收敛。
+
+{% asset_img pattern-time-window-thumb.webp %}
 
 形态的时间窗口
 
 单根信号 3-5 根、组合 5-8 根、中型形态 8-12 根、大型形态 15-20 根。形态形成用了多久，影响力大致也持续那么久。把时间当成第三个出场条件，和止损位、目标位并列。
 
+{% asset_img reversal-patterns-ranked-thumb.webp %}
+
 四种底部反转形态的排序
 
 头肩底、双底、圆弧底、V型底，可靠度依次递减。排序的依据是形成时间、有没有明确进场点、止损位远不远。新手只做前两种，它们能被规则化。
+

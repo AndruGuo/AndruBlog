@@ -5,6 +5,9 @@ tags: [交易, 突破]
 categories: 交易
 ---
 
+{% asset_img wealth-gap-polarization-drivers-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/wealth-gap-polarization-drivers/
 
 - 一、复利是什么：一个被说烂了但没人真的理解的概念
@@ -200,3 +203,4 @@ categories: 交易
 - [建立自己的「投资兵器谱」：熟练应用金融工具的正确方式]
 
 - [段永平谈投资：普通人到底该怎么做]
+

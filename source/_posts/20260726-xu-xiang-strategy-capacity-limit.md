@@ -5,21 +5,36 @@ tags: [交易, 突破, 流动性, 投资]
 categories: 交易
 ---
 
+{% asset_img xu-xiang-strategy-capacity-limit-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/xu-xiang-strategy-capacity-limit/
 
 - 引子
 
 - 策略容量：你赖以获利的优势，本身有一个隐性天花板
 
+{% asset_img xu-xiang-strategy-capacity-limit-fig01.webp %}
+
 - 规模扩张之后，变化的不只是数字，是整套运转逻辑
+
+{% asset_img xu-xiang-strategy-capacity-limit-fig02.webp %}
 
 - 判断自己有没有触碰容量天花板的三个信号
 
+{% asset_img xu-xiang-strategy-capacity-limit-fig03.webp %}
+
 - 小资金时期的优势，本身就有窗口期
+
+{% asset_img xu-xiang-strategy-capacity-limit-fig04.webp %}
 
 - 一个具体的自测方法：在真正撞上天花板之前提前预估
 
+{% asset_img xu-xiang-strategy-capacity-limit-fig05.webp %}
+
 - 撞上天花板之后，不是认输，而是切换赛道
+
+{% asset_img xu-xiang-strategy-capacity-limit-fig06.webp %}
 
 - 写在最后
 
@@ -102,3 +117,4 @@ categories: 交易
 策略容量这件事，本质上提醒每一个交易者一个容易被忽略的事实：赚钱能力从来不是一个孤立存在的个人属性，而是一个具体方法和具体资金体量在具体时间点上的匹配结果。同样一个人，同样一套逻辑，换一个资金量级，结果可能完全不同，这不该被理解成运气或者能力的起伏，而应该被理解成一个需要主动管理、主动预判的结构性变量，越早建立起这种认知，越能在自己的账户真正跨过某个数量级门槛之前，就提前做好准备，而不是等到收益率已经明显下滑才回头去找原因。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议，历史人物案例仅作方法论说明，不涉及对相关司法认定的评价。交易有风险，入市需谨慎。
+

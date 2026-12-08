@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, A股]
 categories: 交易
 ---
 
+{% asset_img which-limit-up-can-chase-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/which-limit-up-can-chase/
 
 - 一、为什么四个判据要变成一张分数表
@@ -42,6 +45,8 @@ categories: 交易
 ## 二、四维打分表
 
 每个维度 0 到 2 分，满分 8 分。
+
+{% asset_img which-limit-up-can-chase-fig01.webp %}
 
 ### 维度一：封单比为什么用 5% 划线
 
@@ -119,6 +124,8 @@ categories: 交易
 
 即使验证通过，单笔仓位也不该超过总资金的一成，理由和算法在一笔交易该用多少仓位里。
 
+{% asset_img which-limit-up-can-chase-fig02.webp %}
+
 ## 写在最后
 
 打分表不会提高你的胜率，它做的是另外两件事：把决策从「感觉这个板很强」变成一个可以复盘的数字，以及在你想跳过某项检查时挡你一下。
@@ -126,3 +133,4 @@ categories: 交易
 真正决定盈亏的还是周期、位置和仓位。分数只是让你在这三件事之外，多一个能被数据检验的抓手。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中阈值与分档为经验参考，需用自己的记录验证。追涨停风险极高，交易有风险，入市须谨慎。
+

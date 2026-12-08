@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img when-to-revise-trading-rules-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/when-to-revise-trading-rules/
 
 - 一、三个允许改的触发条件
@@ -91,6 +94,8 @@ categories: 交易
 
 这四项直接填进规则管理表的对应列里。改动的做法是新增一行用新编号，旧行标停用并保留，不要覆盖。
 
+{% asset_img when-to-revise-trading-rules-fig01.webp %}
+
 ## 六、三个绝对不许改的时刻
 
 这三条是硬约束，不管理由看起来多充分。
@@ -143,6 +148,8 @@ categories: 交易
 
 合理的改动频率大约是每年两到四次。 低于这个数可能是没在认真维护，高于这个数基本可以确定是在追逐最近的盈亏。
 
+{% asset_img when-to-revise-trading-rules-fig02.webp %}
+
 ## 写在最后
 
 改规则这件事的难，不在于判断改得对不对，在于改动的代价是隐形的。
@@ -152,3 +159,4 @@ categories: 交易
 三个触发条件和三个禁止时刻，本质上都在做同一件事：保护那段连续的笔数。 那段笔数是你手上唯一能用来做判断的东西，它比任何一次参数优化都值钱。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中所引监管与交易规则以 2026 年 9 月公开信息为准，实际以交易所和券商最新规定为准。交易有风险，入市须谨慎。
+

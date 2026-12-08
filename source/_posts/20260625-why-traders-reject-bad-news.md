@@ -5,23 +5,42 @@ tags: [交易, K线, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img why-traders-reject-bad-news-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/why-traders-reject-bad-news/
 
 - 一个谁都见过的场景
 
+{% asset_img why-traders-reject-bad-news-fig01.webp %}
+
 - 这不是脾气问题，是认知偏差
+
+{% asset_img why-traders-reject-bad-news-fig02.webp %}
 
 - 根源一：确认偏误，你只想看见支持你的信息
 
+{% asset_img why-traders-reject-bad-news-fig03.webp %}
+
 - 根源二：“还没赚够”，不愿意在没解套时面对现实
+
+{% asset_img why-traders-reject-bad-news-fig04.webp %}
 
 - 根源三：损失厌恶，大脑本能回避痛苦
 
+{% asset_img why-traders-reject-bad-news-fig05.webp %}
+
 - 抗拒坏消息的真实代价
+
+{% asset_img why-traders-reject-bad-news-fig06.webp %}
 
 - 复盘，是照出你自欺的镜子
 
+{% asset_img why-traders-reject-bad-news-fig07.webp %}
+
 - 怎么对抗：三个可以立刻用的方法
+
+{% asset_img why-traders-reject-bad-news-fig08.webp %}
 
 - 方法一：主动去找反对自己持仓的理由
 
@@ -30,6 +49,8 @@ categories: 交易
 - 方法三：先承认现实，哪怕它很难受
 
 - 写在最后
+
+{% asset_img why-traders-reject-bad-news-fig09.webp %}
 
 有一个现象，做内容的人都遇到过：谁要是发一条看空的观点，评论区立刻炸了，掉粉、被骂、被取关。同样一个人，发看涨的时候一片叫好，发看跌的时候骂声一片。为什么？因为很多散户本能地抗拒坏消息。这不是他们脾气差，而是大脑里有一套自动运行的防御机制，专门帮你屏蔽掉任何让你难受的信息。今天就把这套机制拆开，看它怎么一步步把你推向亏损，又该怎么对抗。能不能接受坏消息，可能比你会不会看K线更决定盈亏。
 
@@ -276,3 +297,4 @@ categories: 交易
 愿你下一次面对坏消息的时候，能多停留三秒，问自己一句：我是真的看清了，还是又在骗自己？
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

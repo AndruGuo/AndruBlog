@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img what-to-screenshot-when-reviewing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/what-to-screenshot-when-reviewing/
 
 - 一、五张图和它们各自的用处
@@ -63,6 +66,8 @@ categories: 交易
 
 仓位计算的公式（股数 = 账户 × 单笔风险比例 ÷ (入场价 − 止损价)）和把它做成三秒工具的做法见主观交易怎么半自动化。
 
+{% asset_img what-to-screenshot-when-reviewing-fig01.webp %}
+
 ## 四、图三到图五：验证类截图
 
 图三：入场后第 5 根 K 线收盘时。
@@ -113,6 +118,8 @@ categories: 交易
 
 Notion 里怎么把截图挂到交易记录上（用 Files 字段关联，而不是粘贴进正文），见用 Notion 建交易日志。
 
+{% asset_img what-to-screenshot-when-reviewing-fig02.webp %}
+
 ## 七、什么不该截
 
 不该截一：没交易的票。 「这只票要是买了就好了」这类截图不产生任何可执行的结论，且会强化后视镜思维。
@@ -147,14 +154,21 @@ Notion 里怎么把截图挂到交易记录上（用 Files 字段关联，而不
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img breaking-bad-trading-habits-thumb.webp %}
+
 打破坏习惯的方法
 
 靠意志力没用，因为意志力是消耗品，而坏习惯往往在你最累的时候发作。有效的办法是物理化规则、设置障碍、用替换代替禁止。一次只改一个，改满一个月再换下一个。
+
+{% asset_img ten-steps-of-a-trade-thumb.webp %}
 
 一笔交易的十个步骤
 
 两步盘后准备、四步过滤、四步下单动作。最容易漏的是设提醒、算风险回报比、写进场理由这三步，而它们恰好分别对应防止冲动、最后的闸门、可复盘性。
 
+{% asset_img walking-through-one-trade-thumb.webp %}
+
 一笔交易的完整推演
 
 从看图到下单五分钟，进场前写下六个数字，持仓期间三个动作，出场之后记五列。最关键的一步是把执行和结果分开评价，一单可以赚钱但执行不及格。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 交易心理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img when-to-increase-trading-capital-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/when-to-increase-trading-capital/
 
 - 一、五道门槛，全部通过才能加
@@ -38,6 +41,8 @@ categories: 交易
 ## 一、五道门槛，全部通过才能加
 
 任何一条不达标就再等一个月，重新测一遍。不许用别的条超额去补不够的条。 门槛之间不是打分制，是串联开关。
+
+{% asset_img when-to-increase-trading-capital-fig01.webp %}
 
 ## 二、每道门槛为什么是这个数
 
@@ -109,6 +114,8 @@ categories: 交易
 
 加资金的同时改方法。 两个变量一起动，出了问题永远说不清是资金量的锅还是新方法的锅。规矩很简单：改方法之后重新跑满 100 笔再谈加资金，加资金之后 3 个月内不改方法。方法本身有没有效，先用交易系统是不是真的有效那套流程验一遍。
 
+{% asset_img when-to-increase-trading-capital-fig02.webp %}
+
 ## 六、每月十分钟的检查动作
 
 月末做四件事：算上月净收益记正负、数累计合规笔数、更新账户峰值与当前值算出最大回撤、算上月执行率。
@@ -128,3 +135,4 @@ categories: 交易
 关于加大资金这件事，找到边缘之后更要小心放大讲的是心态和常见误区。本篇给的是可以打勾的门槛清单。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中阈值为可执行的起点，需结合个人交易频率与账户规模调整。交易有风险，入市须谨慎。
+

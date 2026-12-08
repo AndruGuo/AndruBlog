@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 均线, 期货]
 categories: 交易
 ---
 
+{% asset_img who-is-on-the-other-side-of-your-trade-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/who-is-on-the-other-side-of-your-trade/
 
 - 交易是零和游戏吗：分市场算一笔账
@@ -70,6 +73,8 @@ categories: 交易
 - 对手付的费用：你替套保的人扛风险收的保险费，或者挂单让别人随时能成交收的那点差价。
 
 - 对手让出来的钱：对手犯了错，或者被迫成交让了价。选这一种，就得写出对手是谁。
+
+{% asset_img who-is-on-the-other-side-of-your-trade-fig01.webp %}
 
 哪种都选不出来，这笔先别下，或者只用最小仓位当一次记录。
 
@@ -169,6 +174,8 @@ categories: 交易
 
 课里有现成的工具：对手盘清单九个格子，下单前两分钟填完，会告诉你这一笔的对手是清楚、模糊，还是你可能就是那个对手；手里有好几个办法在用的，再给每个办法填一份优势来源诊断表，看它靠哪一类优势、证据到了哪一级、仓位上限放多少。
 
+{% asset_img who-is-on-the-other-side-of-your-trade-fig02.webp %}
+
 ## 什么时候不灵
 
 长期拿着在赚钱的公司，对手是谁没那么要紧，你赚的一部分来自公司本身。可你要是想比指数多赚、靠来回倒手多拿一截，多出来那部分照样得说清从谁那里来。
@@ -205,6 +212,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img funding-rate-and-liquidation-price-thumb.webp %}
+
 资金费率与强平价
 
 资金费率在多空之间转移，按仓位名义价值计费，极端读数不预示方向但预示波动，第一反应应该是降杠杆而不是反手。强平价会随权益变化而移动，加仓之后一定要重新看一眼。永远不要把强平价当成止损位。
+

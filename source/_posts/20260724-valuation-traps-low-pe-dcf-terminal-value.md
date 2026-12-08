@@ -5,17 +5,30 @@ tags: [交易, 交易心理, 交易纪律, 流动性]
 categories: 交易
 ---
 
+{% asset_img valuation-traps-low-pe-dcf-terminal-value-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/valuation-traps-low-pe-dcf-terminal-value/
 
 - 引子：便宜的股票，为什么买了就被套
 
+{% asset_img valuation-traps-low-pe-dcf-terminal-value-fig01.webp %}
+
 - 机械性陷阱：低市盈率不等于便宜
+
+{% asset_img valuation-traps-low-pe-dcf-terminal-value-fig02.webp %}
 
 - 分析性陷阱：DCF模型精确的外观下面是脆弱的假设
 
+{% asset_img valuation-traps-low-pe-dcf-terminal-value-fig03.webp %}
+
 - 心理陷阱：三张网，同一个心理机制
 
+{% asset_img valuation-traps-low-pe-dcf-terminal-value-fig05.webp %}
+
 - 六条实操纪律
+
+{% asset_img valuation-traps-low-pe-dcf-terminal-value-fig06.webp %}
 
 - 写在最后
 
@@ -71,6 +84,8 @@ DCF全称现金流折现模型，基本逻辑是把一家公司未来每一年�
 
 要拆穿这个假象，最有效的办法是做敏感性测试：把折现率和永续增长率各自上下调整一两个百分点，重新计算一遍估值结果，看看结果会摆动多大的幅度。如果一个不到两个百分点的假设调整，就能让估值结果差出百分之三十以上，说明这份估值本身就没有你想象的那么可靠，它给出的不是一个精确的数字，而是一个宽阔的区间。
 
+{% asset_img valuation-traps-low-pe-dcf-terminal-value-fig04.webp %}
+
 把这套测试用表格的方式列出来会更直观：折现率定在百分之八，算出来的每股合理价值可能是三十元；折现率定在百分之九，同一份现金流预测算出来的合理价值可能降到二十三元；折现率定在百分之十，合理价值可能进一步降到十八元。三个结果之间的差距，全部来自一个输入变量一到两个百分点的移动。如果你只拿到分析师报告里那一个孤零零的目标价，完全看不出这个数字背后其实站着一整个可以大幅摆动的区间。
 
 DCF模型看起来越精确，越应该多问一句：这个结果的大头，到底建立在哪一段假设上。终值占比越高，模型的精确外观和结论的脆弱程度之间的落差就越大。
@@ -118,3 +133,4 @@ DCF模型看起来越精确，越应该多问一句：这个结果的大头，�
 估值是一门需要谦逊的手艺。承认自己可能会算错，比追求算得更精确更重要。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。市场有风险，投资需谨慎。
+

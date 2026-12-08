@@ -5,19 +5,30 @@ tags: [交易, 以太坊, 流动性, 成交量]
 categories: 交易
 ---
 
+{% asset_img whale-transfer-exchange-inflow-will-it-dump-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/whale-transfer-exchange-inflow-will-it-dump/
 
 - 引子：一条快讯，三种可能
+
+{% asset_img whale-transfer-exchange-inflow-will-it-dump-fig01.webp %}
 
 - 什么算巨鲸转账：没有统一门槛，先看你用的是谁的口径
 
 - 判据一：先看地址标签，是外部转入还是内部调仓
 
+{% asset_img whale-transfer-exchange-inflow-will-it-dump-fig02.webp %}
+
 - 判据二：看转入量占该交易所库存或当日转入总量的比例
 
 - 判据三：看这批币有多久没动过
 
+{% asset_img whale-transfer-exchange-inflow-will-it-dump-fig03.webp %}
+
 - 判据四：转入之后有没有真的成交
+
+{% asset_img whale-transfer-exchange-inflow-will-it-dump-fig04.webp %}
 
 - 判据五：看当前价格位置，同一笔转账在不同位置意义不同
 
@@ -148,3 +159,4 @@ categories: 交易
 链上数据能让你看到资金的流向，但看不到持有者的意图。对多数普通交易者来说，把巨鲸快讯当成一个需要核查的线索，比当成一个需要立刻反应的信号，要安全得多。
 
 免责声明：本文仅为交易知识分享，不构成任何投资建议。文中案例均为虚构演示，工具口径和指标阈值可能随时间调整，使用前请以工具官方说明为准。加密货币波动剧烈，交易有风险，入市须谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, K线, 威科夫, 图表形态]
 categories: 交易
 ---
 
+{% asset_img price-action-fundamentals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/what-is-price-action/
 
 - 一、价格行为具体在读什么
@@ -149,14 +152,21 @@ James16 是外汇论坛时代的代表，他的贡献是把形态收敛到六个
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-states-of-bull-bear-power-thumb.webp %}
+
 五种多空力量状态
 
 趋势初期、趋势运行、趋势末期、反转阶段、交易区间。判断状态永远是第一步，因为每种状态对应的方法完全不同，在区间里用趋势方法会连续亏损，而方法本身没错。
+
+{% asset_img four-conditions-simple-pullback-thumb.webp %}
 
 简单回调的四个成立条件
 
 前面有急速推进、回调本身简单、不是久未回调的趋势、处在趋势初段。核心判据是「重叠」：重叠多说明形成了新的成交密集区，那会成为后续推进路上的阻力。
 
+{% asset_img gauging-trend-strength-thumb.webp %}
+
 怎么判断趋势能量的强弱
 
 把前一波段的高低差平移到本次调整末端，看新的推进能不能超过它。这是一个不需要任何指标的客观对比。而能量衰减通常先导致进入区间，不是直接反转。
+

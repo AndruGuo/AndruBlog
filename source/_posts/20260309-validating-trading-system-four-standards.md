@@ -5,19 +5,34 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img validating-trading-system-four-standards-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/validating-trading-system-four-standards/
 
 - 引子
 
+{% asset_img article-204-fig01.webp %}
+
 - 标准一：规则明确性
+
+{% asset_img article-204-fig02.webp %}
 
 - 标准二：逻辑合理性
 
+{% asset_img article-204-fig03.webp %}
+
 - 标准三：期望值为正
+
+{% asset_img article-204-fig04.webp %}
 
 - 标准四：心理可执行性
 
+{% asset_img article-204-fig05.webp %}
+
 - 总结
+
+{% asset_img article-204-fig06.webp %}
 
 
 
@@ -358,3 +373,4 @@ categories: 交易
 - 蒙特卡洛模拟：比交易技术重要10000倍的系统验证
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,15 +5,22 @@ tags: [交易, 仓位管理, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img why-traders-stop-after-winning-streak-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/why-traders-stop-after-winning-streak/
 
 - 引子
 
 - 停手有两种，一种是心虚，一种是纪律
 
+{% asset_img why-traders-stop-after-winning-streak-fig02.webp %}
+
 - 大脑很擅长把随机波动读成信号
 
 - 连胜连亏，都在大样本的正常摆动区间里
+
+{% asset_img why-traders-stop-after-winning-streak-fig03.webp %}
 
 - 系统和行情碰巧合拍，是一段借来的窗口期
 
@@ -22,6 +29,8 @@ categories: 交易
 - 高段位的纪律：连赢连亏都雷打不动地按计划走
 
 - 三个可以立刻自查的动作
+
+{% asset_img why-traders-stop-after-winning-streak-fig05.webp %}
 
 - 写在最后
 
@@ -34,6 +43,8 @@ categories: 交易
 第七天，他把所有仓位平掉，账户里只剩现金，然后跟朋友说：这两周先不做了，等状态过去再说。
 
 朋友的第一反应是可惜：手感这么顺，正是趁热打铁的时候，为什么要停下来？有人甚至觉得他胆子太小，赚了点钱就怕了，见好就收，典型的小富即安。
+
+{% asset_img why-traders-stop-after-winning-streak-fig01.webp %}
 
 老K自己心里其实也犯嘀咕。他说不清楚这个决定到底对不对，只是一种直觉，赢了这么多，好像应该收一收。可这种直觉，跟他平时嘲笑的那种赌场逻辑，好像也没什么本质区别。
 
@@ -89,6 +100,8 @@ categories: 交易
 
 把这几个概念放在一起看，就能看清楚老K那种直觉到底哪里不对劲了。
 
+{% asset_img why-traders-stop-after-winning-streak-fig04.webp %}
+
 赌徒心态最典型的表现是死扛亏损，亏了不肯认，觉得再等等就能回来，本质是不愿意接受随机性，想用意志力对抗概率。但赌徒心态还有一张不太常被提起的脸，就是赢了之后过度谨慎，怕接下来要还回去，赶紧落袋为安。这两种表现看起来一正一反，骨子里是同一种逻辑：把这一段的结果，当成了对未来的预告，然后根据这个错误的预告，临时改变原本的行为。
 
 这一点和另一篇讲交易者心理钟摆的文章刚好可以对照来看。交易中的钟摆运动拆解的是另一种更常见的失控：连赢之后仓位悄悄变重，越来越自信，直到一笔重仓亏损把之前的盈利吃干抹净。那是一种典型的过度自信，是被连胜冲昏了头，主动放大风险敞口。
@@ -134,3 +147,4 @@ categories: 交易
 别问这一段该不该收手，先问一句这个决定是计划写好的，还是行情逼出来的。答案不一样，性质就完全不一样。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

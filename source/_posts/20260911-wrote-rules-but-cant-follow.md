@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img wrote-rules-but-cant-follow-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/wrote-rules-but-cant-follow/
 
 - 一、先做一件事：把违规逐笔打标
@@ -73,6 +76,8 @@ categories: 交易
 
 情绪型违规里有一类特别常见，就是亏了之后立刻反向或者同向再开一笔，这属于报复性交易的范畴，有专门的软件层阻断办法，不在本篇的分布诊断范围内。
 
+{% asset_img wrote-rules-but-cant-follow-fig01.webp %}
+
 ## 五、分布三：集中在某个时段，这是最好解决的一种
 
 违规一半以上挤在某个时段或者某个星期几，这通常和交易本身没关系，和精力状态有关。
@@ -127,6 +132,8 @@ categories: 交易
 
 分布诊断能告诉你问题在止损上，但止损这条规则本身的修法要看那篇。 两篇是接力关系。
 
+{% asset_img wrote-rules-but-cant-follow-fig02.webp %}
+
 ## 写在最后
 
 「做不到」这个说法最大的问题是它把一个可以被分解的现象，直接归结成了一个人格评价。
@@ -138,3 +145,4 @@ categories: 交易
 后面这个结论可以行动，前面那个不能。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中判定比例为通用起点，需结合自身样本量调整。交易有风险，入市须谨慎。
+

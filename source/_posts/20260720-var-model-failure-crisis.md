@@ -5,19 +5,34 @@ tags: [交易, 仓位管理, 复盘]
 categories: 交易
 ---
 
+{% asset_img var-model-failure-crisis-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/var-model-failure-crisis/
 
 - 引子：一个总是在事后才被戳穿的谎言
 
+{% asset_img var-model-failure-crisis-fig01.webp %}
+
 - 缺陷一：历史数据回答不了『未来会发生什么』
+
+{% asset_img var-model-failure-crisis-fig02.webp %}
 
 - 缺陷二：它对『超出这个区间之后』的事情完全失明
 
+{% asset_img var-model-failure-crisis-fig03.webp %}
+
 - 缺陷三：当所有人都在看同一个数字，模型本身就成了风险源
+
+{% asset_img var-model-failure-crisis-fig04.webp %}
 
 - 普通交易者能从VaR的失灵里学到什么
 
+{% asset_img var-model-failure-crisis-fig05.webp %}
+
 - 写在最后
+
+{% asset_img var-model-failure-crisis-fig06.webp %}
 
 VaR（Value at Risk，风险价值）是华尔街和各大机构风控部门几乎人手一个的工具，一句话解释：用历史数据算出『在95%或99%置信度下，未来某个时间窗口内最大可能亏多少钱』。这套工具听起来非常严谨，一个具体的数字、一个明确的置信度、一套完整的统计方法论，看上去比『凭感觉控制仓位』科学太多了。但如果你去翻一翻过去几十年每一次真正的金融危机，会发现一个诡异的规律：出事之前，几乎所有机构的VaR读数都显示『风险处于正常区间』。这不是巧合，这是VaR这套工具与生俱来的结构性缺陷。今天把这套缺陷从源头讲清楚，再告诉你普通交易者能从中学到什么。
 
@@ -104,3 +119,4 @@ VaR不是一个骗局，它是一整代风险管理专业人士花了几十年�
 风险管理真正的核心，从来不是找到一个足够精确的公式去算出『最大损失是多少』，而是承认『我永远无法精确预知最大损失是多少』，然后在这个前提下，依然把仓位、杠杆和心态管理得让自己无论遇到哪种极端情况，都还有翻盘的机会。这才是VaR这套工具的失灵，真正想教给每一个交易者的事。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

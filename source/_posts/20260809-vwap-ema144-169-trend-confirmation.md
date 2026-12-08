@@ -5,19 +5,34 @@ tags: [交易, K线, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img vwap-ema144-169-trend-confirmation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/vwap-ema144-169-trend-confirmation/
 
 - 引子：为什么VWAP和均线，谁单独用都不够
 
+{% asset_img vwap-ema144-169-trend-confirmation-fig01.webp %}
+
 - 场景一：踏空大级别上涨后，去日线VWAP找补车机会
+
+{% asset_img vwap-ema144-169-trend-confirmation-fig02.webp %}
 
 - 场景二：大级别VWAP突破跌破时，用EMA144和EMA169确认真假
 
+{% asset_img vwap-ema144-169-trend-confirmation-fig03.webp %}
+
 - 场景三：VWAP与长期趋势线连续共振，才是高赔率重仓信号
+
+{% asset_img vwap-ema144-169-trend-confirmation-fig04.webp %}
 
 - 案例复盘：以太坊周线级别一次”复刻自己”的历史样本
 
+{% asset_img vwap-ema144-169-trend-confirmation-fig05.webp %}
+
 - 常见误用：把三个场景混着用，或者只学会了一个场景就上仓位
+
+{% asset_img vwap-ema144-169-trend-confirmation-fig06.webp %}
 
 - 写在最后
 
@@ -99,6 +114,9 @@ EMA144和EMA169是两条相对长周期的指数移动平均线，它们反映�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img auction-reject-break-accept-thumb.webp %}
+
 拍卖三行为：拒绝、突破、接受
 
 价格出到价值区外面只有三种结局，这三种穷尽了所有可能。分辨它们的第一判据是时间：在外面待了几根 K 线。一两根就回来是拒绝，待住并推进是突破，待住不推进是接受。
+

@@ -5,6 +5,9 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img verify-crypto-exchange-safety-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/verify-crypto-exchange-safety/
 
 - 境外交易所在国内的法律地位
@@ -38,6 +41,8 @@ categories: 交易
 ## 一、六个核验动作总览
 
 六条里最有分量的是第二条和第六条，因为它们检验的是你实际能不能把钱拿回来，其余四条检验的是平台说的话能不能对上。
+
+{% asset_img verify-crypto-exchange-safety-fig01.webp %}
 
 ## 二、动作一：储备金证明要看的是负债那一栏
 
@@ -109,6 +114,8 @@ categories: 交易
 
 **争议解决的管辖地和方式。**约定的仲裁地在哪里，成本是多少。如果约定的仲裁机构在一个你几乎不可能去的地方，这条条款等于取消了你的救济权。
 
+{% asset_img verify-crypto-exchange-safety-fig02.webp %}
+
 ## 七、五个不需要犹豫的危险信号
 
 以下任何一条出现，核验就可以停止了。
@@ -140,3 +147,4 @@ categories: 交易
 平台风险是这个市场的结构性特征，不是可以通过挑选来规避的东西。能做的只有两件：把核验动作做完，以及把留在平台上的资产降到你能承受全损的量级。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

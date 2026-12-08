@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 均线]
 categories: 交易
 ---
 
+{% asset_img validate-system-effectiveness-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/validate-system-effectiveness/
 
 - 引子
@@ -312,3 +315,4 @@ E = 30% × 5 - 70% × 1 = 1.5 - 0.7 = 0.8
 - 为什么大多数散户越做越亏
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

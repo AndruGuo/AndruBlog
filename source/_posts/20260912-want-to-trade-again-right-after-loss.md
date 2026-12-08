@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img want-to-trade-again-right-after-loss-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/want-to-trade-again-right-after-loss/
 
 - 一、第一个数：五连亏在 1% 和 2% 下分别亏多少
@@ -59,6 +62,8 @@ categories: 交易
 
 还有一个容易被忽略的第三重代价：加倍之后，触发熔断的时间点会提前。 批内的连亏熔断是 5 笔冷却、8 笔降仓、13 笔停用诊断（见连亏几笔必须强制停手）。按 2% 风险打，第 8 笔的时候账户已经亏了近 15%，你会同时撞上连亏熔断和回撤停手两条线，两条线叠加的结果通常是被迫全面停手。
 
+{% asset_img want-to-trade-again-right-after-loss-fig01.webp %}
+
 ## 四、为什么加倍的冲动在止损之后最强
 
 三个可以被验证的机制，都不是「心态不好」。
@@ -87,6 +92,8 @@ categories: 交易
 
 连亏三笔之后到底该继续还是暂停，连亏三笔继续还是暂停那篇给了判据，核心是看这三笔是不是按规则做的，而不是看它们亏了多少。
 
+{% asset_img want-to-trade-again-right-after-loss-fig02.webp %}
+
 ## 七、什么情况下这套算法不适用
 
 样本不足 50 笔的时候，你的胜率估计不可靠，上面的概率表也就不可靠。 20 笔算出来的 40% 胜率，真实值可能在 25% 到 55% 之间。样本量和结论可靠度的关系在样本量怎么定那篇里。
@@ -107,10 +114,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-numbers-of-risk-control-thumb.webp %}
+
 风控只需要五个数字
 
 单笔 1%、总敞口 5%、单品种 30%、日内止损 3%、最大回撤 20%。最重要的是第一个和第四个：一个决定单次伤害上限，一个决定坏日子的上限。
 
+{% asset_img per-trade-risk-calculation-thumb.webp %}
+
 单笔风险怎么算才准
 
 仓位 = 风险金额 ÷ 止损距离。风险金额你定，止损距离市场定，仓位是算出来的。顺序反了的话，每笔的风险金额就是乱的。
+

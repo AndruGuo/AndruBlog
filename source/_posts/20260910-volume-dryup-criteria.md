@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img volume-dryup-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/volume-dryup-criteria/
 
 - 一、三条缩量判据
@@ -42,6 +45,8 @@ categories: 交易
 为什么持续性用 20 日均量而不是 5 日：连续缩量会让5日均量自己一路走低，用它做分母会出现「越缩越显得没缩」的悖论。20 日均量的滞后性在这里正好是优点，它保留了缩量之前的量能记忆。
 
 单日缩量为什么不作数：节前最后一天、大盘暴跌次日、以及各种偶然的观望日都会造出单日缩量，这些和趋势无关。缩量的信息价值来自持续，不来自幅度。
+
+{% asset_img volume-dryup-criteria-fig01.webp %}
 
 ## 二、地量的严格定义
 
@@ -99,6 +104,8 @@ categories: 交易
 
 规避这三种失效的方法只有一个：不用地量作为买入信号，只用它作为「可以开始观察」的信号。 真正的买点等放量确认，代价是少赚最底部那一段，收益是不用去猜底在哪。
 
+{% asset_img volume-dryup-criteria-fig02.webp %}
+
 ## 五、几个需要剔除的干扰
 
 有些缩量不含任何市场信息，把它们算进判断会污染结论。
@@ -135,14 +142,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-signs-of-distribution-thumb.webp %}
+
 派发的四个K线特征
 
 高位放量滞涨、上涨量能递减、连续长上影、反复冲高回落。和吸筹最容易区分的一点是量能：横盘加缩量偏吸筹，横盘加放量偏派发。而且派发判断错的后果更严重，看到就该减仓。
+
+{% asset_img four-stages-of-volume-price-thumb.webp %}
 
 量价配合的四个阶段
 
 底部地量 → 放量启动 → 缩量回调 → 高位放量滞涨。节奏保持住就是健康，被打破就是警告。量能的变化常常出现在价格变化之前。
 
+{% asset_img measured-move-targets-thumb.webp %}
+
 测量移动：一段推进能走多远
 
 目标 = 回调低点 + 第一段涨幅。趋势的两段推进幅度往往接近，因为参与者结构和资金强度在短时间内不会大变。这也解释了为什么第三段通常会缩短。
+

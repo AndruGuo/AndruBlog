@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img valid-support-resistance-drawing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/valid-support-resistance-drawing/
 
 - 一、六条画法规则
@@ -34,6 +37,8 @@ categories: 交易
 ## 一、六条画法规则
 
 这六条里，前三条决定线画在哪，后三条决定哪些线不该留在图上。多数人只做前三条，图上于是越积越多，最后回到满屏是线等于没有线的状态。
+
+{% asset_img valid-support-resistance-drawing-fig01.webp %}
 
 ## 二、规则一：一次不算，两次起画
 
@@ -111,6 +116,8 @@ A股要额外处理复权。除权除息之后价格会跳变，如果你用不�
 
 删掉的线不是消失了，是记在别处。 实操上建议单独维护一个价格清单，只在价格接近某条线的 2 个ATR 范围内时，才把它画回图上。图表是决策界面，不是档案柜。
 
+{% asset_img valid-support-resistance-drawing-fig02.webp %}
+
 ## 八、四种画了等于没画的位置
 
 只被碰过一次的高低点。没有共识基础，价格再到那里时不会有任何特殊反应。
@@ -147,14 +154,21 @@ A股要额外处理复权。除权除息之后价格会跳变，如果你用不�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img how-to-mark-key-levels-thumb.webp %}
+
 关键水平位怎么标
 
 只在价格形成新的趋势极值时标，其余时候一条都不加。线一多，任何价格附近都能找到一条，这个工具就彻底失效了。而且要画区不画线，穿进区里是测试，穿过整个区才是突破。
+
+{% asset_img key-level-tiers-and-width-thumb.webp %}
 
 关键位分级：只做三分以上的
 
 图上能标出十几个位置，全都关注等于都不关注。用五个维度打分，只在三分以上的位置动手，同时记住一件反直觉的事：测试次数越多的位置，越接近失守。
 
+{% asset_img legs-and-pullbacks-in-channel-thumb.webp %}
+
 通道内的推进段与回撤段
 
 趋势是推进和回撤的交替。推进段不该进场，回撤段才是机会。两段的幅度比和时间比，能比价格跌破均线更早告诉你趋势在转弱。
+

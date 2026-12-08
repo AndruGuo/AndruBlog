@@ -5,23 +5,42 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img why-copying-trades-still-loses-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/why-copying-trades-still-loses/
 
 - 引子：抄到了进场点，却抄丢了一切
 
+{% asset_img why-copying-trades-still-loses-fig01.webp %}
+
 - 死穴一：你抄得到进场，抄不到出场和仓位
+
+{% asset_img why-copying-trades-still-loses-fig02.webp %}
 
 - 死穴二：你和他，根本不是同一个人
 
+{% asset_img why-copying-trades-still-loses-fig03.webp %}
+
 - 死穴三：喊单天然滞后，你永远慢半拍
+
+{% asset_img why-copying-trades-still-loses-fig04.webp %}
 
 - 死穴四：最根本的，你没有自己的系统
 
+{% asset_img why-copying-trades-still-loses-fig05.webp %}
+
 - 从跟单到自己的系统：靠复盘记录每一笔的逻辑
+
+{% asset_img why-copying-trades-still-loses-fig06.webp %}
 
 - 如果你已经在跟单，先做这4件事
 
+{% asset_img why-copying-trades-still-loses-fig07.webp %}
+
 - 写在最后
+
+{% asset_img why-copying-trades-still-loses-fig08.webp %}
 
 几乎每个亏过钱的散户，都动过同一个念头：我自己分析不行，那我抄高手的单总可以了吧？找个厉害的博主，他喊多我就多，他喊空我就空，跟着大V走，总不至于亏。听起来天衣无缝，但真去做了的人，绝大多数还是亏。不是因为他抄的那个人不行，恰恰相反，很多被抄的人确实在赚钱。问题出在”抄作业交易”这件事本身。今天把跟单为什么照样亏，拆成4个死穴讲清楚，最后告诉你正确的姿势是什么。
 
@@ -198,3 +217,4 @@ categories: 交易
 跟单养不出交易能力，复盘可以。从记录每一笔的进出逻辑开始，慢慢长出属于你自己的系统。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

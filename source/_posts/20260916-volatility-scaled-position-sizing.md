@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 黄金]
 categories: 交易
 ---
 
+{% asset_img volatility-scaled-position-sizing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/volatility-scaled-position-sizing/
 
 - 一、名义 2% 和实际 2%，差在哪里
@@ -63,6 +66,8 @@ ATR 本身是绝对金额，黄金的 ATR 是 30 美元、欧元的 ATR 是 0.00
 
 单位都是百分比。数据源：EURUSD、XAUUSD（GC=F）、BTCUSD、标普500 取自 yfinance，沪深300 取自腾讯日 K 前复权接口。
 
+{% asset_img volatility-scaled-position-sizing-fig01.webp %}
+
 这张表里有四个可以直接拿去用的判据。
 
 判据一：品种之间的差距是 5.2 倍。 EURUSD 中位 0.71%，BTCUSD 中位 3.70%，比值 5.21。这直接否定了「统一波动阈值」这种做法。
@@ -90,6 +95,8 @@ ATR 本身是绝对金额，黄金的 ATR 是 30 美元、欧元的 ATR 是 0.00
 「按波动率自动缩放仓位」这句话，听起来像仓位天天在变，像你每天开盘要先算一个 0.4 到 1 之间的数再下单。实测结果不是这样。
 
 下面是系数 min(1, MA(N,120) ÷ N) 在四个品种上的实际分布：
+
+{% asset_img volatility-scaled-position-sizing-fig02.webp %}
 
 三个数字要盯住。
 
@@ -217,14 +224,21 @@ min(1, ...) 这个封顶的作用，就是把这套方法限定成一个只减�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img atr-complete-guide-thumb.webp %}
+
 ATR 完整用法
 
 它只描述波动有多大，完全不指示方向，所以永远是配角。真正的价值是把止损和仓位从主观判断变成可计算的数，而且这个数会随行情的活跃程度自动调整。三种用法里，用它反推仓位那一条最重要。
+
+{% asset_img sizing-across-volatility-regimes-thumb.webp %}
 
 不同波动率下的仓位
 
 固定百分比止损不管波动水平，ATR 解决这个问题。但极端波动期还要在公式基础上再打七折，因为 ATR 覆盖不到滑点放大和流动性变差这两个风险。
 
+{% asset_img three-step-sizing-and-scaling-in-thumb.webp %}
+
 仓位管理的三步与分批
 
 定风险金额 → 看止损距离 → 倒推仓位。这个顺序会自动奖励好的进场时机，因为止损近的位置自动分到更大的仓位。多笔持仓要按相关性分组算总风险。
+

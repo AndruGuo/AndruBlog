@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 期货]
 categories: 交易
 ---
 
+{% asset_img volume-profile-vpoc-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/volume-profile-vpoc/
 
 - Volume Profile 四大核心要素解剖
@@ -29,6 +32,8 @@ categories: 交易
 
 Volume Profile 通常显示在 K 线图右侧（或指定波段区间侧边），纵轴与价格严格对齐，横向柱子越长代表该价位成交越密集：
 
+{% asset_img volume-profile-vpoc-fig01.webp %}
+
 进阶用法是做跨周期共振：当当日 VPOC、当周 VPOC 与前一日 VAH/VAL 或 订单块 重合时，代表多个时间级别的大资金在同一价位形成共同防线，支撑阻力强度翻倍。
 
 记住最经典的 HVN + LVN 挂单结构：在 HVN 或 VPOC 附近等反转 K 线确认入场，把止损藏在邻近 LVN 真空带的外侧，目标看向下一个 HVN 或 VPOC。因为一旦价格有效跌穿 HVN 冲进 LVN，说明机构防守已经撤离，绝不恋战。
@@ -36,6 +41,8 @@ Volume Profile 通常显示在 K 线图右侧（或指定波段区间侧边）�
 ## 四种经典分布形态与 TPO 的区别
 
 只盯 VPOC 一条线而不看整个分布轮廓，很容易在趋势日逆势挨打。同时把同样常用于期货的 TPO（Time Price Opportunity，按 30 分钟时段字母统计价格停留时间） 放到一起对比，思路立刻通透：
+
+{% asset_img volume-profile-vpoc-fig02.webp %}
 
 - D 形分布（单峰钟形）：中间长、两头收窄，VPOC 落在中段，代表多空达成均衡。对应震荡日策略：在 VAH 上沿遇阻找做空机会，在 VAL 下沿企稳找做多机会，目标看向 VPOC 均值回归。
 
@@ -52,6 +59,8 @@ Volume Profile 与 TPO 怎么配合？ 美股指数期货（ES/NQ）、黄金期
 在 TradingView 里可直接调用 固定范围成交量分布图（FRVP） 框选一段完整震荡箱体或趋势波段，或使用 时段成交量分布（Session Volume） 观察每日 VPOC / VAH / VAL，配合 VWAP 成交量加权均价 即可构建极简机构级主图（无需再堆砌 MACD、KDJ 等冗余副图）。
 
 实盘操作前，按下面四关避开新手最常犯的四个误用：
+
+{% asset_img volume-profile-vpoc-fig03.webp %}
 
 - 绝不把 VPOC 当成「必然回归」：震荡均衡日（D 形）里价格偏离价值区后确实常回访 VPOC；但强趋势单边日里，价格可能整天贴着趋势一侧推进、直到收盘都不回头。先判形态定当日类型，只在震荡结构里做均值回归。
 
@@ -83,14 +92,21 @@ TradingView 免费版可以直接在左侧画图工具栏（预测与测量工�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img how-to-mark-key-levels-thumb.webp %}
+
 关键水平位怎么标
 
 只在价格形成新的趋势极值时标，其余时候一条都不加。线一多，任何价格附近都能找到一条，这个工具就彻底失效了。而且要画区不画线，穿进区里是测试，穿过整个区才是突破。
+
+{% asset_img key-level-tiers-and-width-thumb.webp %}
 
 关键位分级：只做三分以上的
 
 图上能标出十几个位置，全都关注等于都不关注。用五个维度打分，只在三分以上的位置动手，同时记住一件反直觉的事：测试次数越多的位置，越接近失守。
 
+{% asset_img reading-turnover-footprints-thumb.webp %}
+
 换手的痕迹怎么读
 
 密集区、真空带、换手后突破，三种表现的用法完全不同。密集区当阻力，真空带当加速区。判断关键位强弱时，「换手充不充分」比「被测试过几次」更本质。
+

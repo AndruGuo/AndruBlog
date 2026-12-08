@@ -5,6 +5,9 @@ tags: [交易, K线, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img valid-golden-cross-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/valid-golden-cross-criteria/
 
 - 一、五个条件
@@ -40,6 +43,8 @@ categories: 交易
 ## 一、五个条件
 
 五条全中才叫有效金叉。 缺任何一条，这个交叉就只是两条计算出来的线碰了一下，不承载信息。
+
+{% asset_img valid-golden-cross-criteria-fig01.webp %}
 
 ## 二、条件一：位置必须在 60 日线上方
 
@@ -119,6 +124,8 @@ categories: 交易
 
 这类信号的问题不在形态，在于风险收益比已经变差。判断办法是看这次金叉时价格距离 60 日线的距离：如果价格已经偏离 60 日线 25% 以上，即便金叉成立也不该重仓，因为均线回归的压力会随着乖离率增大而增大。
 
+{% asset_img valid-golden-cross-criteria-fig02.webp %}
+
 ## 八、均线系统本身的局限
 
 任何用均线做信号的方法，都逃不掉下面这两条，写出来比假装万能可信。
@@ -155,10 +162,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img spotting-indicator-failure-thumb.webp %}
+
 指标失效有四种可预判的场景
 
 行情类型切换、极端行情、流动性变差、周期不匹配。其中第一种占了大半，也是唯一能靠事前判断避开的。发现失效之后该做的是降仓位，不是换指标。
 
+{% asset_img vegas-tunnel-complete-guide-thumb.webp %}
+
 Vegas 隧道完整用法
 
 144 是 12 的平方，169 是 13 的平方，576 和 676 是它们的四倍。四倍关系是这套系统的骨架，跨周期等价和不逆四倍两条规则都建立在它上面。EMA12 过滤线挡掉的是长针刺穿又缩回来的假信号。隧道走平时整套方法停用。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 交易心理]
 categories: 交易
 ---
 
+{% asset_img why-price-reverses-after-i-enter-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/why-price-reverses-after-i-enter/
 
 - 原因一：你的进场时机系统性偏晚
@@ -52,6 +55,8 @@ categories: 交易
 自查方法：把最近的反向交易调出来，检查你进场时，原趋势的关键结构（上升趋势里的前低）有没有被跌破。如果没破你就进了，那就是把回调当反转。
 
 反转的判定需要明确判据，头肩顶怎么判定才算成立那篇给了五条，可以直接拿来当检查表。
+
+{% asset_img why-price-reverses-after-i-enter-fig01.webp %}
 
 ## 原因三：你在流动性陷阱的位置下单
 
@@ -109,6 +114,8 @@ categories: 交易
 
 这也是为什么复盘表里必须有「进场理由」这一列，交易复盘表格怎么做那篇给了完整的字段设计。相关的心理机制在近因偏差里有专门的拆解。
 
+{% asset_img why-price-reverses-after-i-enter-fig02.webp %}
+
 ## 按这个顺序自查
 
 六个原因不是并列的，有先后：
@@ -130,3 +137,4 @@ categories: 交易
 数完之后你会发现，要么问题比想象的小得多，要么问题比想象的具体得多。两种结果都比停留在「我运气不好」有用。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中概率计算为简化模型，实际交易中各笔之间未必独立。交易有风险，入市须谨慎。
+

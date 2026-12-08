@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img weekly-monthly-review-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/weekly-monthly-review/
 
 - 一、为什么单笔复盘还不够
@@ -14,6 +17,8 @@ categories: 交易
 - 系统级问题的典型例子
 
 - 二、周度复盘：5 维度数据汇总
+
+{% asset_img weekly-monthly-review-fig01.webp %}
 
 - 维度 1：基础数据
 
@@ -27,7 +32,11 @@ categories: 交易
 
 - 三、周度复盘报告模板
 
+{% asset_img weekly-monthly-review-fig02.webp %}
+
 - 四、月度复盘：从战术到战略
+
+{% asset_img weekly-monthly-review-fig03.webp %}
 
 - 月度复盘的 4 个核心问题
 
@@ -38,6 +47,8 @@ categories: 交易
 - 问题 4：账户曲线的健康度如何？
 
 - 五、月度复盘的”策略 A/B 对比”
+
+{% asset_img weekly-monthly-review-fig04.webp %}
 
 - A/B 对比的 5 步流程
 
@@ -54,6 +65,8 @@ categories: 交易
 - 季度复盘的输出
 
 - 七、复盘频率的”金字塔”结构
+
+{% asset_img weekly-monthly-review-fig05.webp %}
 
 - 时间投入分配
 
@@ -434,3 +447,4 @@ categories: 交易
 把这 4 篇按顺序读完，配合 6 个月的实践，你会拥有 PA 流派最完整的复盘体系。
 
 更进一步，把复盘体系和 PA 价格行为 + ICT/SMC 结合，你已经站在了 90% 散户达不到的高度。
+

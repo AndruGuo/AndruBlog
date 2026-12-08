@@ -5,6 +5,9 @@ tags: [交易, 止损, 美股, 外汇]
 categories: 交易
 ---
 
+{% asset_img weekly-routine-trader-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/weekly-routine-trader/
 
 - 一、为什么需要”每周例行”
@@ -14,6 +17,8 @@ categories: 交易
 - 有例行的交易员
 
 - 二、7 天工作流详解
+
+{% asset_img weekly-routine-trader-fig01.webp %}
 
 - 周日：全周准备（90-120 分钟）
 
@@ -511,6 +516,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img structuring-your-trading-week-thumb.webp %}
+
 一周交易怎么安排
 
 周日二十分钟定框架，每天盘前三分钟、盘后五分钟。大部分工作应该在盘后完成，盘中只需要对照执行。一周做几笔要按方法算，不是按时间填满。
+

@@ -5,6 +5,9 @@ tags: [交易, 交易心理, 新手入门]
 categories: 交易
 ---
 
+{% asset_img win-rate-profit-factor-balance-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/win-rate-profit-factor-balance/
 
 - 一、期望值：统一胜率和盈亏比的公式
@@ -326,3 +329,4 @@ categories: 交易
 如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 成交量, 投资]
 categories: 交易
 ---
 
+{% asset_img volume-detect-market-reversals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/volume-detect-market-reversals/
 
 - 引子
@@ -270,3 +273,4 @@ categories: 交易
 - 新手看价老手看量：成交量六大形态实战手册
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

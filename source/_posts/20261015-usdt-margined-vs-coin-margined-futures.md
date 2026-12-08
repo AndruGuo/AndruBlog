@@ -5,9 +5,14 @@ tags: [交易, 杠杆, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img usdt-margined-vs-coin-margined-futures-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/usdt-margined-vs-coin-margined-futures/
 
 - 引子：同样是做多BTC，为什么两个账户的盈亏口径不一样
+
+{% asset_img usdt-margined-vs-coin-margined-futures-fig01.webp %}
 
 - U本位合约：线性、直观、新手友好
 
@@ -15,15 +20,23 @@ categories: 交易
 
 - 爆仓价：为什么相同杠杆下，币本位多头更容易爆
 
+{% asset_img usdt-margined-vs-coin-margined-futures-fig02.webp %}
+
 - 三个真实的使用场景：谁适合哪一种
 
 - 对冲：币本位空头怎么锁住币的价值
+
+{% asset_img usdt-margined-vs-coin-margined-futures-fig03.webp %}
 
 - 两种合约的资金费率、手续费和其他细节
 
 - 新手最常犯的五个错误
 
+{% asset_img usdt-margined-vs-coin-margined-futures-fig04.webp %}
+
 - 同一笔交易的完整对账：最后账户里到底剩什么
+
+{% asset_img usdt-margined-vs-coin-margined-futures-fig05.webp %}
 
 - 几个常被问到的问题
 
@@ -201,6 +214,9 @@ U本位让你只面对交易本身的输赢，币本位让你同时面对交易�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img how-perpetual-futures-work-thumb.webp %}
+
 永续合约的机制
 
 交割合约靠到期日强制收敛，永续没有到期日，靠资金费率这个持续成本把价格拉回现货附近。表面杠杆只决定占用多少保证金，真正决定风险的是实际杠杆和止损距离。选杠杆的正确方式是让强平价明显远于止损位。
+

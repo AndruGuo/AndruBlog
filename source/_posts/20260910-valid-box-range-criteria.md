@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img valid-box-range-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/valid-box-range-criteria/
 
 - 一、五条判定条件
@@ -34,6 +37,8 @@ categories: 交易
 ## 一、五条判定条件
 
 五条必须同时满足。只满足触碰次数的最多，只满足高度的最危险，后者往往是一段下跌中间的宽幅整理，看起来空间很大，实际上每一次「下沿」都比上一次低。
+
+{% asset_img valid-box-range-criteria-fig01.webp %}
 
 ## 二、条件一：上下沿各至少两次，合计不少于四次
 
@@ -107,6 +112,8 @@ categories: 交易
 
 假突破在箱体形态里出现的频率特别高，因为箱体的边界是最多人挂止损单的地方，把价格推出去一点点触发一批止损，是成本很低的做法。识别方法在真突破假突破怎么判断里，而横盘整理结束的完整信号组合在横盘整理什么时候算结束里。
 
+{% asset_img valid-box-range-criteria-fig02.webp %}
+
 ## 八、三种最像箱体的伪箱体
 
 下降通道。下沿在缓慢下移，但因为幅度小，肉眼看着像水平。检验方法很简单：把第一个低点和最后一个低点连起来，看这条线是不是水平的。 只要在下移，每次抄底都会亏。
@@ -141,14 +148,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img breakout-pullback-rebreak-thumb.webp %}
+
 突破、回调、再突破
 
 急速突破看起来最强但往往走不远，因为短时间消耗了太多动能而且止损没地方放。回调这一步既清理了浮躁资金，又检验了边界是否已经变成支撑。代价是会错过最强的那一波，这个成本要认。
+
+{% asset_img cup-and-handle-pattern-thumb.webp %}
 
 杯柄形态
 
 杯是圆弧不是 V，深度三到五成；柄要浅而短，回撤不超过杯深的三分之一。进场点是突破柄的高点，不用等突破杯口，这样位置好得多。
 
+{% asset_img fake-breakout-liquidity-hunt-thumb.webp %}
+
 假突破的本质是流动性猎杀
 
 关键位下方堆积着大量止损单和挂单，形成流动性池。价格被吸引过去把它们吃掉，再回到原来的位置。识别假突破的核心是收盘价和量能，不是影线走到了哪里。
+

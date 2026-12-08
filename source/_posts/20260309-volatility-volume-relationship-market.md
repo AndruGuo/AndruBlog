@@ -5,6 +5,9 @@ tags: [交易, K线, 图表形态, 黄金]
 categories: 交易
 ---
 
+{% asset_img volatility-volume-relationship-market-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/volatility-volume-relationship-market/
 
 - 引子
@@ -294,3 +297,4 @@ categories: 交易
 - 突破交易：如何分辨真突破和假突破
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+
