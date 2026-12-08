@@ -5,19 +5,34 @@ tags: [交易, 仓位管理, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img sharing-profit-screenshot-is-exit-signal-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/sharing-profit-screenshot-is-exit-signal/
 
 - 引子
 
+{% asset_img sharing-profit-screenshot-is-exit-signal-fig01.webp %}
+
 - 晒单冲动和行情顶点的关系
+
+{% asset_img sharing-profit-screenshot-is-exit-signal-fig02.webp %}
 
 - 为什么想晒单是情绪顶点的信号
 
+{% asset_img sharing-profit-screenshot-is-exit-signal-fig03.webp %}
+
 - 怎么把这个冲动练成止盈纪律
+
+{% asset_img sharing-profit-screenshot-is-exit-signal-fig04.webp %}
 
 - 和别人晒单这件事的区别
 
+{% asset_img sharing-profit-screenshot-is-exit-signal-fig05.webp %}
+
 - 写在最后
+
+{% asset_img sharing-profit-screenshot-is-exit-signal-fig06.webp %}
 
 做了这么多年交易，观察了无数交易者的账户和心态之后，我发现一个规律，说出来很多人不爱听，但它准得可怕：一旦你自己忍不住想把盈利截图晒出去炫耀一下，那往往就是这笔交易利润最高的瞬间，之后大概率会回吐一部分，运气不好甚至会把利润全部吐回去。这不是玄学，背后有一套完整的心理机制。今天把这套机制拆开讲清楚，顺便告诉你怎么把这个坏习惯反过来用，变成一个逼自己落袋为安的止盈信号。
 
@@ -126,3 +141,4 @@ categories: 交易
 回到最开始那个场景，手指悬在发送键上面的那几秒钟，其实是整笔交易里信息量最大的几秒钟。你可以选择在那一刻发出去一张截图，换来几句羡慕的评论，也可以选择在那一刻先减仓再说，把已经到手的利润真正落袋。这两个选择带来的短期心理满足感也许差不多，但拉长到一年、两年之后回头看账户曲线，走这两条路的人，结果会差得很远。晒单这个动作本身没有对错，错的是没有意识到它背后藏着的信号，白白浪费掉一个本可以救你一命的提醒。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

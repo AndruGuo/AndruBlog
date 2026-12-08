@@ -5,21 +5,38 @@ tags: [交易, K线, 流动性, 成交量]
 categories: 交易
 ---
 
+{% asset_img sector-rotation-market-cycle-stage-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/sector-rotation-market-cycle-stage/
 
 - 引子
 
+{% asset_img sector-rotation-market-cycle-stage-fig01.webp %}
+
 - 阶段一：衰退触底反弹，谁冲得最猛
+
+{% asset_img sector-rotation-market-cycle-stage-fig02.webp %}
 
 - 阶段二：周期中段，产能扩张的接力棒
 
+{% asset_img sector-rotation-market-cycle-stage-fig03.webp %}
+
 - 阶段三：过热顶部，通胀受益板块扛旗
+
+{% asset_img sector-rotation-market-cycle-stage-fig04.webp %}
 
 - 阶段四：衰退阶段，防守资金往哪躲
 
+{% asset_img sector-rotation-market-cycle-stage-fig05.webp %}
+
 - 反过来看：这套框架到底该怎么用
 
+{% asset_img sector-rotation-market-cycle-stage-fig06.webp %}
+
 - 常见的三个误用陷阱
+
+{% asset_img sector-rotation-market-cycle-stage-fig07.webp %}
 
 - 写在最后
 
@@ -127,6 +144,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img index-vs-single-stock-thumb.webp %}
+
 指数和个股哪个好做
 
 对纯技术交易者来说指数通常更好做，因为技术分析的有效性依赖共识，而指数的参与者最多。但选品种最重要的还是流动性，在冷门品种上省下的机会往往被滑点吃掉。
+

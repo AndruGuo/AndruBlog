@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img support-resistance-order-flow-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/support-resistance-order-flow/
 
 - 引子：为什么同一个支撑位，有时一碰就弹，有时一碰就破
@@ -257,14 +260,21 @@ K线形态的变化。在支撑位附近，开始出现长下影线、锤子线�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img third-test-setup-thumb.webp %}
+
 三次测试战法
 
 前两次做反弹，第三次减半并准备切换，第四次以上只做跌破。但次数只是表象，反弹高度、量能、间隔这三个辅助判据比次数更本质，三个都恶化的话第二次就要小心。
+
+{% asset_img which-pullback-to-trade-thumb.webp %}
 
 回踩第几次最值得做
 
 第一二次最有效，第三次减半，第四次以上准备做跌破。机制是每次测试都在消耗那个位置的挂单。而这条规律对支撑和阻力的含义正好相反：支撑越测越可能破，阻力越接近越可能突破。
 
+{% asset_img why-technical-analysis-works-thumb.webp %}
+
 技术分析为什么有效
 
 三个原因：反映真实成交历史、自我实现、提供决策框架。都不是因为能预测未来。它给的是概率优势不是确定性，所以任何时候都要设止损。
+

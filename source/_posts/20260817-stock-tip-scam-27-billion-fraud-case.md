@@ -5,23 +5,40 @@ tags: [交易, K线]
 categories: 交易
 ---
 
+{% asset_img stock-tip-scam-27-billion-fraud-case-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stock-tip-scam-27-billion-fraud-case/
 
 - 引子：一场持续了很久却直到315前后才被曝光的骗局
 
+{% asset_img stock-tip-scam-27-billion-fraud-case-fig01.webp %}
+
 - 第一步：用免费荐股群，把陌生人变成「相信的人」
+
+{% asset_img stock-tip-scam-27-billion-fraud-case-fig02.webp %}
 
 - 第二步：那些「准得吓人」的推荐，是怎么被筛出来的
 
+{% asset_img stock-tip-scam-27-billion-fraud-case-fig03.webp %}
+
 - 第三步：从免费到28000、16800、128000元，钱是怎么一步步掏出去的
+
+{% asset_img stock-tip-scam-27-billion-fraud-case-fig04.webp %}
 
 - 这单没完：买了软件之后，还有第二轮、第三轮收割
 
 - 为什么这套路屡试不爽：散户只关心结果，不关心过程
 
+{% asset_img stock-tip-scam-27-billion-fraud-case-fig05.webp %}
+
 - 一份可操作的自保原则：越怕麻烦，越容易被收割
 
+{% asset_img stock-tip-scam-27-billion-fraud-case-fig06.webp %}
+
 - 写在最后
+
+{% asset_img stock-tip-scam-27-billion-fraud-case-fig07.webp %}
 
 深圳警方前段时间收网的一起荐股机构诈骗案，涉案金额高达27亿元，12名公司高管被依法逮捕。这不是一起小打小闹的骗局，而是一整套流水线作业：先用免费荐股群建立信任，再用事后筛选出来的涨停股制造「名师」人设，最后诱导购买28000元、16800元、128000元不等的收费软件。整套流程里没有一句谎话是能被单独拆穿的，散户是被一步一步、心甘情愿地带进去的。这篇文章拆解这套骗局的每一步，以及为什么这套路能屡试不爽。
 
@@ -130,3 +147,4 @@ categories: 交易
 如果你身边也有人正在某个荐股群里犹豫要不要交钱，把这篇文章拆解的四步流程转给他看一遍，往往比一句「别信」更管用。骗局最怕的不是被骂，是被看穿结构，一旦一个人能说清楚对方下一步要做什么，这场骗局对他就已经失效了。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

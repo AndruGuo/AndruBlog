@@ -5,23 +5,42 @@ tags: [交易, K线, 资金管理, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img scale-in-on-drawdown-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/scale-in-on-drawdown/
 
 - 引子
 
+{% asset_img scale-in-on-drawdown-fig01.webp %}
+
 - 承认猜不准，是这套方法的起点
+
+{% asset_img scale-in-on-drawdown-fig02.webp %}
 
 - 头仓+底仓：把一次决策拆成两次
 
+{% asset_img scale-in-on-drawdown-fig03.webp %}
+
 - 头仓怎么建：第一刀什么时候下
+
+{% asset_img scale-in-on-drawdown-fig04.webp %}
 
 - 底仓怎么补：如果继续腰斩一次
 
+{% asset_img scale-in-on-drawdown-fig05.webp %}
+
 - 比例怎么定：1:2、1:1还是别的组合
+
+{% asset_img scale-in-on-drawdown-fig06.webp %}
 
 - 这套方法适用在哪里，不适用在哪里
 
+{% asset_img scale-in-on-drawdown-fig07.webp %}
+
 - 三个最常见的误用方式
+
+{% asset_img scale-in-on-drawdown-fig08.webp %}
 
 - 写在最后
 
@@ -142,3 +161,4 @@ categories: 交易
 分批建仓最大的价值，从来不是让你买得更便宜，而是让你在不确定性面前，依然拥有一套可以执行、不至于情绪失控的行动方案。市场永远不会告诉你底部在哪里，但你可以决定，自己面对不确定性时，是有计划地分批应对，还是靠一次赌注赌上全部身家。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,17 +5,30 @@ tags: [交易, 止损, 图表形态, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img system-consistency-only-when-profitable-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/system-consistency-only-when-profitable/
 
 - 引子：一套系统，两种执行方式
 
+{% asset_img system-consistency-only-when-profitable-fig01.webp %}
+
 - 回撤是系统自带的东西，不是系统出了问题
+
+{% asset_img system-consistency-only-when-profitable-fig02.webp %}
 
 - 选择性遵守：你验证的从来不是系统本身
 
+{% asset_img system-consistency-only-when-profitable-fig03.webp %}
+
 - 为什么必须在回撤期也保持一致性
 
+{% asset_img system-consistency-only-when-profitable-fig04.webp %}
+
 - 分清两种情况：系统真的失效，还是正常回撤
+
+{% asset_img system-consistency-only-when-profitable-fig05.webp %}
 
 - 维度一：回撤幅度是否超出历史最大回撤
 
@@ -27,7 +40,11 @@ categories: 交易
 
 - 一致性执行不是硬扛，是提前设计好的流程
 
+{% asset_img system-consistency-only-when-profitable-fig06.webp %}
+
 - 提前设计”回撤应对手册”，减少临场情绪化决策
+
+{% asset_img system-consistency-only-when-profitable-fig07.webp %}
 
 - 交易纪律和系统一致性，需要一个可回顾的地方
 
@@ -237,10 +254,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img what-to-do-after-you-exit-thumb.webp %}
+
 出场之后的三件事
 
 止损被扫要不要再进，看三个条件；反向信号出现要先分级再动作；出场之后只记录不评判，评判留到月度复盘。连亏最容易发生在出场之后那半小时。
 
+{% asset_img your-do-not-trade-list-thumb.webp %}
+
 九条不做清单
 
 不做清单比该做清单有效，因为它排除的是确定会亏钱的行为，而且是事实判断不是价值判断，盘中人的判断力下降时仍然可靠。清单要自己写，抄别人的没用。
+

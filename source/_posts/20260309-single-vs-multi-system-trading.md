@@ -5,21 +5,38 @@ tags: [交易, 止损, 交易纪律, 突破]
 categories: 交易
 ---
 
+{% asset_img single-vs-multi-system-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/single-vs-multi-system-trading/
 
 - 引子
 
+{% asset_img article-144-fig01.webp %}
+
 - 单一系统的真正优势
+
+{% asset_img article-144-fig02.webp %}
 
 - 多系统的真实逻辑
 
+{% asset_img article-144-fig03.webp %}
+
 - 核心判断标准：你有没有精通过一套？
+
+{% asset_img article-144-fig04.webp %}
 
 - 多系统的真正触发条件
 
+{% asset_img article-144-fig05.webp %}
+
 - 实操：怎么检验自己有没有达到精通
 
+{% asset_img article-144-fig06.webp %}
+
 - 关于”增加频率”的误区
+
+{% asset_img article-144-fig07.webp %}
 
 - 总结
 
@@ -250,3 +267,4 @@ categories: 交易
 - 建立交易系统需要注意什么：5个容易踩的坑
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

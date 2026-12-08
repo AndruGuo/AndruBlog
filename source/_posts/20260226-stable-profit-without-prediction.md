@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img stable-profit-without-prediction-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stable-profit-without-prediction/
 
 - 赌场从不预测骰子朝哪面，但它永远赢
@@ -27,6 +30,8 @@ categories: 交易
 
 这个微小的差距，2.7%，就是赌场的全部秘密。
 
+{% asset_img market_unpredictable_Fig01.webp %}
+
 赌场不关心某一位赌客今晚赢了 10 万还是 100 万。它关心的是：今天这张桌子转了 720 次，明天还要转 720 次。在足够多的次数面前，2.7% 的优势会被放大成稳定的利润。
 
 赌场的商业模式不是”赢每一把”，而是”在足够多的把数里，让数学帮自己赢”。
@@ -47,6 +52,8 @@ categories: 交易
 
 然后价格跌了。
 
+{% asset_img market_unpredictable_Fig02.webp %}
+
 这不是段子，而是大多数交易者的日常。分析思维的问题不在于分析本身，而在于它制造了三个致命的漏洞：
 
 漏洞一：你被市场噪音牵着走
@@ -65,6 +72,8 @@ categories: 交易
 
 漏洞三：情绪替你做了决策
 
+{% asset_img market_unpredictable_Fig03.webp %}
+
 亏了一笔，你想马上赚回来，于是放大仓位，结果亏得更多。
 
 赚了一笔，你害怕利润回吐，于是提前出场，结果错过大行情。
@@ -76,6 +85,8 @@ categories: 交易
 ## 交易思维：不是看对了才赚，是做对了才赚
 
 和分析思维相反，交易思维的核心只有一句话：我不需要知道市场下一步怎么走，我只需要知道在每种情况下我该怎么做。
+
+{% asset_img market_unpredictable_Fig04.webp %}
 
 交易思维要求你做三件事：
 
@@ -109,6 +120,8 @@ categories: 交易
 
 但前提是：你必须执行足够多的次数，而且每一次的执行方式完全一致。
 
+{% asset_img market_unpredictable_Fig05.webp %}
+
 三、让市场来适应你的规则，而不是你去适应市场
 
 市场每天都在变。消息在变，K 线在变，情绪在变。
@@ -132,6 +145,8 @@ categories: 交易
 接受这一点不是放弃，而是升级。
 
 第二道坎：忍受”明明看对了却不入场”的煎熬
+
+{% asset_img market_unpredictable_Fig06.webp %}
 
 你的规则说”等突破再入场”，但价格在突破之前已经涨了 5%。你眼看着行情启动，但规则不允许你入场。
 
@@ -178,3 +193,4 @@ categories: 交易
 - 你的交易系统为什么总是失效
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

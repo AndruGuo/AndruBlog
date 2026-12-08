@@ -5,15 +5,22 @@ tags: [交易, 止损, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img stop-and-reverse-after-breakout-fail-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stop-and-reverse-after-breakout-fail/
 
 - 止损打掉后的三条动作门槛（先看结论）
+
+{% asset_img stop-and-reverse-after-breakout-fail-fig03.webp %}
 
 - 14 个品种 81 次无重叠失败突破实测：为什么反手几乎不赚钱
 
 - 一、盘中触损瞬间立刻反手（严格无前视：按触损价 vs 前一日 60 日均线）
 
 - 二、等收盘真跌破且收阴线再反手（合法按当日收盘价 vs 当日 60 日均线）
+
+{% asset_img stop-and-reverse-after-breakout-fail-fig01.webp %}
 
 - 真实案例：ETHUSDT 2025 年 8 月如何演完一幕多空双杀
 
@@ -62,6 +69,8 @@ categories: 交易
 ## 真实案例：ETHUSDT 2025 年 8 月如何演完一幕多空双杀
 
 看一笔 2025 年夏天的币安现货 ETHUSDT 真实走势，过程几乎和每个人的翻车日记一模一样。
+
+{% asset_img stop-and-reverse-after-breakout-fail-fig02.webp %}
 
 - 2025 年 7 月 27 日：ETH 收盘 3,872.10 突破前 20 日高点，按近 10 日低点（7 月 18 日 3,458.68）设初始止损，1R = 413.42。
 
@@ -113,6 +122,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img shorting-the-retest-workflow-thumb.webp %}
+
 反抽做空完整流程
 
 确认破位 → 标原支撑 → 等反抽 → 看受阻信号 → 进场 → 目标。这是所有做空位置里性价比最高的一个，因为止损极近、支阻互换成立、还有止损盘助推。
+

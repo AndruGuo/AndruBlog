@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img take-partial-profit-or-not-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/take-partial-profit-or-not/
 
 - 一、先判断要不要做，判据只有一条
@@ -63,6 +66,8 @@ categories: 交易
 
 这两组样本是简化模型，真实分布会更复杂，但结论的方向是稳的：分批止盈救的是「到过目标又回落」的单子，砍的是「一路走远」的单子。你的记录里哪一类多，答案就是哪一个。
 
+{% asset_img take-partial-profit-or-not-fig01.webp %}
+
 ## 三、做法一：固定R倍数分批
 
 适用条件： 回吐率超过30%，或者你的策略胜率在50%以上、盈亏比在1:1.5以下。
@@ -119,6 +124,8 @@ categories: 交易
 
 这个问题的答案就是第一节那条判据，只是换了个说法。
 
+{% asset_img take-partial-profit-or-not-fig02.webp %}
+
 ## 七、三种最常见的用错方式
 
 用错一，按浮盈的绝对金额决定减不减。 「赚够两千块就跑一半」这条规则里没有市场信息，只有你的心理账户。同样两千块，在不同仓位、不同止损宽度下代表的R完全不同，所以这条规则在不同单子上的严厉程度是随机的。
@@ -143,6 +150,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-steps-of-position-rolling-thumb.webp %}
+
 滚仓实操四步
 
 建底仓、顺势加仓、上移止损、让它走完。三个关键数字：初始仓位 10% 到 20%、止损放关键支撑下方 2% 到 3%、单次加仓不超过已有仓位的 30%。加仓和移止损必须是同一个动作的两个部分，不能省也不能延后。
+

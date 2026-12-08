@@ -5,19 +5,32 @@ tags: [交易, K线, 杠杆, 止损]
 categories: 交易
 ---
 
+{% asset_img repeated-probing-at-key-levels-discipline-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/repeated-probing-at-key-levels-discipline/
 
 - 引子
 
 - 试单的本质：用多次小磨损换一次真正的脱离成本区
 
+{% asset_img repeated-probing-at-key-levels-discipline-fig01.webp %}
+
 - 纪律一：钱不能全部放在一个篮子里
+
+{% asset_img repeated-probing-at-key-levels-discipline-fig02.webp %}
 
 - 纪律二：建仓初期紧盯盘面，情况不对立刻减仓
 
+{% asset_img repeated-probing-at-key-levels-discipline-fig03.webp %}
+
 - 高波动品种的另一套规则：小杠杆，偏现货
 
+{% asset_img repeated-probing-at-key-levels-discipline-fig04.webp %}
+
 - 这套哲学和『一次到位精准入场』的本质区别
+
+{% asset_img repeated-probing-at-key-levels-discipline-fig05.webp %}
 
 - 写在最后
 
@@ -110,3 +123,4 @@ categories: 交易
 这套方法不是让所有人照搬。反复试单需要足够的耐心去承受多次小额亏损，也需要极强的执行力去保证每一次止损都真正落地，而不是变成加码摊薄的借口。如果你连一次止损都很难干脆地执行，那么在同一个位置反复尝试，风险反而可能被放大。理解这套建仓哲学的价值，不在于原样复制每一个动作，而在于想清楚一个更根本的问题：你的建仓方式，是在为『必须一次成功』的执念买单，还是在为『允许犯错但控制代价』的系统买单。这两种账，长期算下来，结果往往差得很远。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，任何仓位管理方法都需要结合自身风险承受能力审慎评估后再行采用。
+

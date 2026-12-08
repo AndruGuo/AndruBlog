@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 滚仓, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img roll-position-liquidation-price-per-layer-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/roll-position-liquidation-price-per-layer/
 
 - 虚拟货币监管现状：2021 年十部门通知
@@ -71,6 +74,8 @@ categories: 交易
 
 - 浮盈滚满：每层按当时的权益补回 10 倍实际杠杆，这是「几千滚到几十万」故事里最常见的做法
 
+{% asset_img roll-position-liquidation-price-per-layer-fig01.webp %}
+
 三列放在一起看，答案就出来了：
 
 - 不加仓，强平价钉在 2259.0 不动，价格每涨一段，它就被甩远一截，到第 6 层离现价 38.50%
@@ -104,6 +109,8 @@ categories: 交易
 表里的格子读法：10 倍、间距 8% 那一格写着第 3 层，意思是加完第 3 层，强平价 2634.9 已经比第一层的买价 2500 高 5.40%。到第 6 层，强平价 3319.7 比 2500 高 32.79%。这时候如果价格从 3673.3 回落 9.64%，账户归零，而那一刻的价格还比你最早进场的地方高三成多。
 
 很多人心里的底线是「最坏就是跌回我的成本」。滚满之后这条底线不存在了，价格离你的成本还远着，账户已经先没了。
+
+{% asset_img roll-position-liquidation-price-per-layer-fig02.webp %}
 
 ## 越涨越危险，危险的是押上去的钱
 
@@ -194,10 +201,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img trailing-stops-when-pyramiding-thumb.webp %}
+
 浮盈加仓的移动止损配套
 
 加了三次仓总仓位是初始的两三倍，止损却还停在最初的位置，一次回撤就把三倍仓位走过的整段距离全亏回去。加仓和移止损必须绑成一个动作。最常见的破例是「再给它一点空间」，这一个动作会让前面所有纪律全部作废。
 
+{% asset_img what-is-position-rolling-thumb.webp %}
+
 浮盈加仓（滚仓）是什么意思，什么行情才能用
 
 在已经有浮盈的趋势仓位上继续加同方向仓位。它只适用于单边行情，而市场大约九成的时间在震荡。亏损状态下往里加钱那叫补仓，是完全相反的一件事。它放大的是波动而不只是收益，不改变期望值只改变方差。
+

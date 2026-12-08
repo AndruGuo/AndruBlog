@@ -5,6 +5,9 @@ tags: [交易, 比特币, 交易心理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img recency-bias-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/recency-bias-trading/
 
 - 一、什么是近因偏差
@@ -16,6 +19,8 @@ categories: 交易
 - 与赌徒谬误的区别
 
 - 二、近因偏差的 4 种典型表现
+
+{% asset_img recency-bias-trading-fig01.webp %}
 
 - 表现 1：追高接盘（最常见）
 
@@ -526,3 +531,4 @@ categories: 交易
 - 近因偏差（本篇）
 
 把这 4 篇连起来，你拥有了完整的”行为经济学交易知识库”。
+

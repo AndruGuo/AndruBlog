@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img redefine-trading-loss-not-failure-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/redefine-trading-loss-not-failure/
 
 - 引子
@@ -320,3 +323,4 @@ categories: 交易
 - 复盘方法论：职业交易员每天收盘后做的5件事
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

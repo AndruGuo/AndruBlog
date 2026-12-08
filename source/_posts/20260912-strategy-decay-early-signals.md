@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img strategy-decay-early-signals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/strategy-decay-early-signals/
 
 - 一、四个提前信号一览
@@ -55,6 +58,8 @@ MFE 是最大有利偏移（maximum favorable excursion）的常用缩写。取 
 
 判断频率下降是不是环境问题，一个辅助办法是看同类策略在其他品种上的触发情况。同一逻辑在十个品种上同时低频，是环境；只在一两个品种上低频，是那几个品种的特性。
 
+{% asset_img strategy-decay-early-signals-fig01.webp %}
+
 ## 四、信号三：持仓时间缩短
 
 算法：近 20 笔的平均持仓根数，除以全样本平均。
@@ -93,6 +98,8 @@ MFE 是最大有利偏移（maximum favorable excursion）的常用缩写。取 
 
 判定失效之后要不要换系统，以及换的代价，见连亏之后要不要换系统。一条策略从有效到死亡的完整过程可以参考一条 alpha 的完整生命周期。
 
+{% asset_img strategy-decay-early-signals-fig02.webp %}
+
 ## 七、怎么把四个信号做成日常监控
 
 四个信号都要有基线，没有基线就无所谓异常。
@@ -116,3 +123,4 @@ MFE 是最大有利偏移（maximum favorable excursion）的常用缩写。取 
 更实际的一点是：这四个量里有三个（频率、持仓时间、滑点）根本不需要额外统计，你的交易记录里本来就有。 缺的只是把它们算成比值，和一个写在纸上的基线。这件事一个下午能做完，之后每周十分钟。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中阈值为可执行起点，需以自己不少于 100 笔的历史数据建立基线。交易有风险，入市须谨慎。
+

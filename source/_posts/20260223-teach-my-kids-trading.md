@@ -5,15 +5,24 @@ tags: [交易, K线, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img teach-my-kids-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/teach-my-kids-trading/
 
 - 为什么一定不能先教技术分析
 
+{% asset_img teach-my-kids-trading-fig01.webp %}
+
 - 第一课：理解经营
+
+{% asset_img teach-my-kids-trading-fig02.webp %}
 
 - 经营思维带来的两个能力
 
 - 第二课：概率与统计
+
+{% asset_img teach-my-kids-trading-fig03.webp %}
 
 - 概率思维改变什么？
 
@@ -21,11 +30,15 @@ categories: 交易
 
 - 第三课：优势思维
 
+{% asset_img teach-my-kids-trading-fig04.webp %}
+
 - 普通人在交易中有什么优势？
 
 - 两个核心问题
 
 - 第四课：群体心理与市场情绪
+
+{% asset_img teach-my-kids-trading-fig05.webp %}
 
 - 群体心理的两个关键特性
 
@@ -33,13 +46,19 @@ categories: 交易
 
 - 第五课：市场微观结构
 
+{% asset_img teach-my-kids-trading-fig06.webp %}
+
 - 为什么要理解这一层？
 
 - 理解微观结构不等于做短线
 
 - 第六课：金融工具的全景视野
 
+{% asset_img teach-my-kids-trading-fig07.webp %}
+
 - 总结：顺序比内容更重要
+
+{% asset_img teach-my-kids-trading-fig08.webp %}
 
 如果你有一个孩子，他长大了对交易产生了兴趣，你会先教他什么？均线怎么画？K线怎么看？头肩底怎么识别？如果你的答案是这些，很遗憾，你和90%的交易者一样，踩进了同一个坑。因为技术分析不应该是第一课，甚至不应该是前三课。真正对交易有奠基作用的东西，和大多数人的直觉完全相反。今天就来聊聊这个看似”鸡汤”实则关乎交易底层认知的话题：如果从零开始培养一个交易者，什么才是最先应该建立的东西？
 
@@ -312,3 +331,4 @@ K线图不是抽象的数学图形，它是一张情绪地图。
 交易学习的悖论：最急着学的东西（技术分析）应该最后学，最容易被忽视的东西（思维方式）应该最先学。反过来做的人，往往要付出多年的亏损作为”补课学费”。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

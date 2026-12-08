@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img six-dimensions-trading-system-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/six-dimensions-trading-system/
 
 - 引子：技术学得越多，账户却越薄
 
+{% asset_img six-dimensions-trading-system-fig01.webp %}
+
 - 维度一：计划，进出场规则是不是写在纸上
+
+{% asset_img six-dimensions-trading-system-fig02.webp %}
 
 - 维度二：优势，你的概率边界到底在哪里
 
+{% asset_img six-dimensions-trading-system-fig03.webp %}
+
 - 维度三：纪律，能不能照着计划做
+
+{% asset_img six-dimensions-trading-system-fig04.webp %}
 
 - 维度四：一致性，每一次都用同一套标准执行
 
+{% asset_img six-dimensions-trading-system-fig05.webp %}
+
 - 维度五：风控，给亏损设一个不可突破的上限
 
+{% asset_img six-dimensions-trading-system-fig06.webp %}
+
 - 维度六：情绪管理，被误解最深的那个维度
+
+{% asset_img six-dimensions-trading-system-fig07.webp %}
 
 - 从随心所欲到机械执行，复盘是连接六个维度的那根线
 
@@ -221,14 +238,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img deciding-under-ambiguous-structure-thumb.webp %}
+
 多解结构下怎么下决定
 
 同一张图两种读法的证据一样多，这不是谁看错了。纠结分析的问题在右边走出来之前没有答案，关注计划的问题现在就能回答。两套方案都写出来，选哪套就变成了一个可以比较的问题。
+
+{% asset_img four-cognitive-biases-thumb.webp %}
 
 四个会直接变成亏损的认知偏误
 
 确认偏误、损失厌恶、近因效应、赌徒谬误。它们都在临场判断的时候起作用，所以通用的对抗方法是把决策提前。而最有效的单一动作是减小仓位。
 
+{% asset_img line-between-trading-and-gambling-thumb.webp %}
+
 交易和赌博的分界线
 
 形式上看不出区别，区别全在看不见的地方：有没有正期望、风险是否固定、能不能重复。最简单的检验是下单前能不能立刻说出「这一单最多亏多少」，说「看情况」的就是在赌。
+

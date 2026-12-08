@@ -5,6 +5,9 @@ tags: [交易, 流动性, 投资]
 categories: 交易
 ---
 
+{% asset_img reits-investment-basics-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/reits-investment-basics/
 
 - 一、REITs是什么：房地产证券化的基本逻辑
@@ -214,3 +217,4 @@ REITs是一种把房地产资产证券化的金融工具，让普通投资者用
 ## 风险提示
 
 本文内容仅供参考和学习，不构成任何投资建议。REITs投资存在市场风险，包括但不限于价格波动、利率风险、流动性风险。投资需谨慎，请根据自身风险承受能力独立做出决策。
+

@@ -5,27 +5,44 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img tech-vs-fundamental-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/tech-vs-fundamental/
 
 - 一、两大阵营争了几十年
 
+{% asset_img tech-vs-fundamental-fig01.webp %}
+
 - 二、技术面最大的优势：可执行
 
+{% asset_img tech-vs-fundamental-fig02.webp %}
+
 - 三、90%基本面交易者的三个致命错误
+
+{% asset_img tech-vs-fundamental-fig03.webp %}
 
 - 错误一：听消息炒股
 
 - 错误二：讲故事而不是看数据
 
+{% asset_img tech-vs-fundamental-fig04.webp %}
+
 - 错误三：用感觉代替分析
 
 - 四、事实和感觉的分辨训练
+
+{% asset_img tech-vs-fundamental-fig05.webp %}
 
 - 实操：三秒钟测试
 
 - 五、交易者和分析师是两种角色
 
+{% asset_img tech-vs-fundamental-fig06.webp %}
+
 - 六、真正的基本面高手怎么做
+
+{% asset_img tech-vs-fundamental-fig07.webp %}
 
 - 第一步：建模
 
@@ -37,7 +54,11 @@ categories: 交易
 
 - 七、交易和投资不是一回事
 
+{% asset_img tech-vs-fundamental-fig08.webp %}
+
 - 八、灵魂拷问
+
+{% asset_img tech-vs-fundamental-fig09.webp %}
 
 - 九、视频没讲到的：给散户的实操建议
 
@@ -235,6 +256,8 @@ categories: 交易
 
 视频里把技术面和基本面的关系讲清楚了，但最后这个建议我觉得有必要单独展开：对于绝大多数散户来说，学好技术面就够了。
 
+{% asset_img tech-vs-fundamental-fig10.webp %}
+
 原因很简单：
 
 - 信息不对称：你能看到的基本面信息，大资金比你早知道几个月甚至几年。在基本面的战场上，散户没有任何优势。
@@ -276,3 +299,4 @@ categories: 交易
 评论区聊聊：你平时做交易更依赖技术面还是基本面？有没有”听消息亏大钱”的经历？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。文中对技术面和基本面的讨论仅为教学示例，实际交易需根据个人情况和市场环境做出判断。
+

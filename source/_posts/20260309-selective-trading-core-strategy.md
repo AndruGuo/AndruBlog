@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 均线, 回测]
 categories: 交易
 ---
 
+{% asset_img selective-trading-core-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/selective-trading-core-strategy/
 
 - 一、什么叫”我喜欢的行情”
@@ -246,3 +249,4 @@ FOMO是选择性交易者最大的敌人。因为它会驱使你在”不喜欢�
 - 如何检验自己的交易系统：4条判断标准
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

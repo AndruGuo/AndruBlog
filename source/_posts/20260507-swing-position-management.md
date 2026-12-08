@@ -5,11 +5,16 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img swing-position-management-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/swing-position-management/
 
 - 一、为什么持仓比入场难
 
 - 二、扛浮亏的 3 个标准
+
+{% asset_img swing-position-management-fig01.webp %}
 
 - 标准 1：是否在止损位之内
 
@@ -26,6 +31,8 @@ categories: 交易
 - 铁律 2：止盈位基于结构，不基于”心理满足”
 
 - 四、少看盘的智慧
+
+{% asset_img swing-position-management-fig02.webp %}
 
 - 为什么少看盘反而好
 
@@ -260,3 +267,4 @@ categories: 交易
 - 波段持仓技巧：扛得住浮亏 + 不提前止盈（本篇）
 
 把这 2 篇 + 短线 vs 日内 vs 波段 结合，你拥有了完整的波段交易体系。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 黄金, 交易心理]
 categories: 交易
 ---
 
+{% asset_img support-resistance-market-explained-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/support-resistance-market-explained/
 
 - 一、支撑与阻力生效的三层底层引擎
@@ -61,6 +64,8 @@ categories: 交易
 
 - 止损市价单（Stop Loss Order · 流动性地雷）：多头习惯把止损密集摆在支撑区外沿下方，空头把止损摆在阻力区上方。由于止损触发后不计成本强制市价成交，大资金经常故意短暂刺穿关键区吃光止损流动性再迅速拉回，这也是订单流收割与假突破反复上演的底层原因。
 
+{% asset_img support-resistance-market-explained-fig02.webp %}
+
 ### 第三层：机构资金锚点（最持久的底座）
 
 散户可以一秒钟全仓进出，但管理数亿乃至百亿资金的机构绝不可能一笔市价单买完，否则瞬间就会把价格买飞、拉爆自己的建仓成本。机构的真实做法是在一段窄幅横盘区间内耗时数周甚至数月分批吸筹，把价格按在箱体里慢慢吃货。
@@ -81,6 +86,8 @@ categories: 交易
 
 - 第 4 次触碰：残余 10% 买盘彻底耗尽归零，支撑被一根放量阴线瞬间击穿，下方堆积至 3.1x 的止损地雷连环引爆，价格非但没有企稳，反而出现断崖式加速下跌。
 
+{% asset_img support-resistance-market-explained-fig01.webp %}
+
 这张图直接点破了实盘里最痛的坑：如果一个支撑区被反复回踩了 3 次以上，而且每一次反弹的高点一次比一次低，这绝不是铜墙铁壁，而是买盘即将抽干、随时放量崩塌的倒计时信号。
 
 ## 三、支撑破位后为什么会瞬间变成强阻力
@@ -100,6 +107,8 @@ categories: 交易
 ## 四、实盘 4 步强弱量化打分卡（满分 10 分）
 
 看懂理论之后，怎么避免盘中凭感觉乱画十几条线、条条都想做？下单前强制花 30 秒，用这套 10 分制量化打分卡过滤掉 80% 的脆弱伪支撑：
+
+{% asset_img support-resistance-market-explained-fig03.webp %}
 
 打完分之后，直接对应四级操作纪律：
 
@@ -135,14 +144,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-complex-pullback-types-thumb.webp %}
+
 复杂回调的五种类型
 
 两段式、三段式、旗形、收敛、箱体。但它不是固定形态，是简单回调演化的结果，实战中你通常是在做简单回调的过程中，才发现它变复杂了。
+
+{% asset_img order-blocks-explained-thumb.webp %}
 
 订单块：机构没吃完的单子留在哪
 
 强劲下跌之前的最后一根阳线，它的最高价到最低价就是看跌订单块。两种解释都指向同一个位置：可能是没成交完的大单，也可能只是一批被套住的成本。订单块和 CHoCH 同时出现时价值最高。
 
+{% asset_img support-resistance-flip-thumb.webp %}
+
 支撑与阻力会互相变身
 
 一个价位被有效突破之后，它的角色就反过来了。原来的阻力变支撑，原来的支撑变阻力。这不是玄学，是那批人的处境真的变了。
+

@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img reversal-pattern-trap-false-signals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/reversal-pattern-trap-false-signals/
 
 - 引子：复盘骗了你
@@ -174,3 +177,4 @@ categories: 交易
 如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

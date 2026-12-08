@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img should-i-pay-for-trading-course-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/should-i-pay-for-trading-course/
 
 - 一、五条判据一览
@@ -65,6 +68,8 @@ categories: 交易
 
 判定标准和判断一个形态是不是成立是一回事：说不出可数判据的，都只是长得像。
 
+{% asset_img should-i-pay-for-trading-course-fig01.webp %}
+
 ## 五、判据四：学费上限有公式
 
 两条同时卡，取小的那个：
@@ -109,6 +114,8 @@ categories: 交易
 
 自学的真实代价不是钱，是时间和纪律。学习顺序如果没头绪，零基础学炒股的三个月顺序里那份四阶段表可以直接照抄，按它走前三个月的内容基本够了。
 
+{% asset_img should-i-pay-for-trading-course-fig02.webp %}
+
 ## 写在最后
 
 这五条判据不替你做决定，它只做一件事：把「要不要报班」这个含糊的问题，换成五个能回答的具体问题。
@@ -118,3 +125,4 @@ categories: 交易
 钱花在哪一环，取决于你卡在哪一环。先定位，再掏钱。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中学费上限为参考公式，需结合个人情况调整。交易有风险，入市须谨慎。
+

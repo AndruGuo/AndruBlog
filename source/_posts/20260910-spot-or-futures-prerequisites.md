@@ -5,6 +5,9 @@ tags: [交易, 止损, 合约, 流动性]
 categories: 交易
 ---
 
+{% asset_img spot-or-futures-prerequisites-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/spot-or-futures-prerequisites/
 
 - 现货和合约在国内都不受法律保护
@@ -40,6 +43,8 @@ categories: 交易
 ## 一、六条硬门槛速览
 
 **六条里有四条要靠记录来验证，这意味着如果你没有交易记录，你自动不满足条件。**记录该记哪些字段，交易日志模板里给了一份可以直接抄的表。
+
+{% asset_img spot-or-futures-prerequisites-fig01.webp %}
 
 ## 二、门槛一：现货实盘成交 100 笔
 
@@ -119,6 +124,8 @@ categories: 交易
 
 这一条的作用是限制单次事故的最大损失。如果加密总仓位已经控制在可投资资产的 5% 以内，那么合约部分就是 1% 以内。这个量级下即使一夜归零，你第二天还是能正常做判断的人。
 
+{% asset_img spot-or-futures-prerequisites-fig02.webp %}
+
 ## 八、六条全过之后的三个起步参数
 
 假设六条都过了，起步阶段仍然要按最保守的参数来。
@@ -144,3 +151,4 @@ categories: 交易
 过了三条就去补剩下的三条，一条没过就老老实实做现货。这不是劝退，这是把一个模糊的资格问题变成了一份有终点的作业。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

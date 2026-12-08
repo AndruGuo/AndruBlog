@@ -5,9 +5,14 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img spot-fake-profit-screenshot-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/spot-fake-profit-screenshot/
 
 - 五条判据一览
+
+{% asset_img spot-fake-profit-screenshot-fig01.webp %}
 
 - 判据一：把数字放大到 300% 看边缘
 
@@ -113,6 +118,8 @@ categories: 交易
 
 高胜率本身并不等于赚钱，这中间的机制在为什么胜率高还是亏钱里讲过，一条又平又陡的曲线通常连高胜率都算不上，它只是画出来的。
 
+{% asset_img spot-fake-profit-screenshot-fig02.webp %}
+
 ## 三种验不出来的情况
 
 写清楚判据的边界，比假装它万能有用。
@@ -158,3 +165,4 @@ categories: 交易
 别人P不P图影响的是他的信誉，你算不算得清自己的账，影响的是你的钱。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中涉及的费率和涨跌幅规则以最新公开规定为准。交易有风险，入市须谨慎。
+

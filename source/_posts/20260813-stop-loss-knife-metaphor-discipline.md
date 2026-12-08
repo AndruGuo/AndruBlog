@@ -5,17 +5,30 @@ tags: [交易, 止损, 交易纪律, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img stop-loss-knife-metaphor-discipline-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stop-loss-knife-metaphor-discipline/
 
 - 引子：你以为的止损，可能从一开始就理解反了
 
+{% asset_img stop-loss-knife-metaphor-discipline-fig01.webp %}
+
 - 拿刀比喻的完整拆解：从”被捅”到”提前跑”
+
+{% asset_img stop-loss-knife-metaphor-discipline-fig02.webp %}
 
 - 为什么大多数人做不到”看到刀就跑”
 
+{% asset_img stop-loss-knife-metaphor-discipline-fig03.webp %}
+
 - 不抗单的具体执行细则：日内短线怎么落地这套纪律
 
+{% asset_img stop-loss-knife-metaphor-discipline-fig04.webp %}
+
 - 把这套纪律变成可执行的规则，而不是一句口号
+
+{% asset_img stop-loss-knife-metaphor-discipline-fig05.webp %}
 
 - 写在最后
 
@@ -116,3 +129,4 @@ categories: 交易
 看到刀就跑，不是胆小，是清楚知道自己想活下去。交易里能一直留在牌桌上的人，靠的从来不是每一把都赢，而是每一次危险信号出现的时候，都能比别人先迈出那一步。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

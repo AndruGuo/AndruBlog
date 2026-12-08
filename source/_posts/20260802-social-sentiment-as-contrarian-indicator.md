@@ -5,21 +5,38 @@ tags: [交易, 均线, 比特币, 复盘]
 categories: 交易
 ---
 
+{% asset_img social-sentiment-as-contrarian-indicator-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/social-sentiment-as-contrarian-indicator/
 
 - 引子：一个听起来很白痴的判断
 
+{% asset_img social-sentiment-as-contrarian-indicator-fig01.webp %}
+
 - 固定观察样本：样本不变，数据才有可比性
+
+{% asset_img social-sentiment-as-contrarian-indicator-fig02.webp %}
 
 - 只记「一边倒程度」这一个维度
 
+{% asset_img social-sentiment-as-contrarian-indicator-fig03.webp %}
+
 - 屏蔽名单必须保持为零
+
+{% asset_img social-sentiment-as-contrarian-indicator-fig04.webp %}
 
 - 用「时间大于价格」做二次校正
 
+{% asset_img social-sentiment-as-contrarian-indicator-fig05.webp %}
+
 - 一致性预期悖论：为什么它只能是校正工具
 
+{% asset_img social-sentiment-as-contrarian-indicator-fig06.webp %}
+
 - 完整演示：一张表怎么做出一次判断
+
+{% asset_img social-sentiment-as-contrarian-indicator-fig07.webp %}
 
 - 写在最后
 
@@ -250,3 +267,4 @@ categories: 交易
 那位交易员说得对，这个角度听起来确实很白痴。可白痴的方法能让你从山里走出来半步，而聪明的方法往往只是让你在山里绕得更远。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

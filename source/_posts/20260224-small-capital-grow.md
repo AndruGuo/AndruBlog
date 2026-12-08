@@ -5,21 +5,34 @@ tags: [交易, 杠杆, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img small-capital-grow-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/small-capital-grow/
 
 - 一、满仓梭哈的致命诱惑
 
+{% asset_img small-capital-grow-fig01.webp %}
+
 - 二、不靠胜率，靠盈亏比
 
+{% asset_img small-capital-grow-fig02.webp %}
+
 - 三、第一步：找极低风险的入场点
+
+{% asset_img small-capital-grow-fig03.webp %}
 
 - 为什么是”长期下跌+狭窄横盘”？
 
 - 如何判断横盘区间是否”够窄”？
 
+{% asset_img small-capital-grow-fig04.webp %}
+
 - 四、第二步：计算亏得起的仓位
 
 - 仓位计算公式
+
+{% asset_img small-capital-grow-fig05.webp %}
 
 - 为什么是2%？
 
@@ -28,6 +41,8 @@ categories: 交易
 - 具体操作
 
 - 为什么分批止盈比全仓止盈好？
+
+{% asset_img small-capital-grow-fig07.webp %}
 
 - 六、完整三步法回顾
 
@@ -153,6 +168,8 @@ categories: 交易
 
 入场了，仓位也算好了。接下来你面临的最大挑战不是亏损管理，而是，怎么拿住利润。
 
+{% asset_img small-capital-grow-fig06.webp %}
+
 很多交易者赚了2%就急着跑，生怕利润回吐。这种心态可以理解，但它会严重拉低你的盈亏比。如果你每次赚2%就走、亏5%才止损，那你的盈亏比只有0.4:1，这意味着你需要超过70%的胜率才能盈利。
 
 分批止盈是解决这个问题的科学方法。
@@ -191,6 +208,8 @@ categories: 交易
 
 三步法的核心，但有一个重要的补充：小资金其实比大资金有天然优势。
 
+{% asset_img small-capital-grow-fig08.webp %}
+
 ### 优势一：流动性没有压力
 
 大资金建仓需要时间，因为一次性买入太多会推高价格。小资金完全没有这个问题，你想买就买，想卖就卖，执行效率极高。
@@ -226,3 +245,4 @@ categories: 交易
 评论区聊聊：你的盈亏比通常是多少？有没有用过分批止盈的方法？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。文中提到的仓位计算公式和止盈方法仅为教学示例，实际交易需根据个人情况和市场环境做出判断。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, MACD, RSI]
 categories: 交易
 ---
 
+{% asset_img support-resistance-levels-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/support-resistance-levels/
 
 - 把市场想象成一场拍卖
@@ -33,6 +36,8 @@ categories: 交易
 
 买家越来越少，卖家越来越多。你喊着 110 块，但没人接盘。价格不得不回调。
 
+{% asset_img support_pressure_Fig01.webp %}
+
 这就是压力位，在这个价格水平上，卖出意愿超过了买入意愿。
 
 支撑位的形成：
@@ -59,6 +64,8 @@ categories: 交易
 
 如果真的这么简单，市场怎么还有人亏钱？
 
+{% asset_img support_pressure_Fig02.webp %}
+
 机械地在支撑位买入，是最容易被市场收割的交易方式。 因为你忽略了三个关键问题：
 
 第一，支撑位不是铁板，它可以被穿透
@@ -78,6 +85,8 @@ categories: 交易
 ## 什么时候在支撑位进场？三个条件缺一不可
 
 不是所有支撑都值得买。进场前必须确认三个条件：
+
+{% asset_img support_pressure_Fig03.webp %}
 
 条件一：市场认不认这个支撑？
 
@@ -115,6 +124,8 @@ categories: 交易
 
 情况二：市场结构变了
 
+{% asset_img support_pressure_Fig04.webp %}
+
 支撑被跌破了。这时候你应该做什么？
 
 不是补仓摊平成本，而是承认判断错误，离场。
@@ -147,6 +158,8 @@ categories: 交易
 
 - 突破前高 → 最后加 300 股
 
+{% asset_img support_pressure_Fig05.webp %}
+
 第三，设定盈亏比底线
 
 每笔交易的盈亏比至少要 2:1。也就是说，你的止盈目标至少要是止损的 2 倍。
@@ -178,3 +191,4 @@ categories: 交易
 - 交易第一课：防守才是新手的生存之道
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

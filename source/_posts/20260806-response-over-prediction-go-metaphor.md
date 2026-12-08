@@ -5,19 +5,32 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img response-over-prediction-go-metaphor-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/response-over-prediction-go-metaphor/
 
 - 引子：那一仓位到底是妙手还是本手
 
+{% asset_img response-over-prediction-go-metaphor-fig01.webp %}
+
 - 一、妙手和本手：预测派与应对派吵的到底是什么
+
+{% asset_img response-over-prediction-go-metaphor-fig02.webp %}
 
 - 解药：先把「不后悔清单」列出来
 
 - 二、给每一笔钱设保质期：按时间维度拆单
 
+{% asset_img response-over-prediction-go-metaphor-fig03.webp %}
+
 - 三、实战演示：一个具体位置怎么用这套方法处理
 
+{% asset_img response-over-prediction-go-metaphor-fig04.webp %}
+
 - 四、为什么本手更适合承载散户的大部分仓位
+
+{% asset_img response-over-prediction-go-metaphor-fig05.webp %}
 
 - 写在最后
 
@@ -132,3 +145,4 @@ journal 是一款专门治「全仓押注单一预测」这种交易习惯的复
 - 戒断疗程 + 真人教练：针对你最严重的那个坏习惯，配套定向训练，外加真人教练陪你把它改掉。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

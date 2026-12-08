@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img survivorship-bias-holding-through-crash-stories-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/survivorship-bias-holding-through-crash-stories/
 
 - 引子
 
+{% asset_img survivorship-bias-holding-through-crash-stories-fig01.webp %}
+
 - 一、这类”扛单回忆录”，本质上是赌徒的战场日记
+
+{% asset_img survivorship-bias-holding-through-crash-stories-fig02.webp %}
 
 - 二、弹孔留在了返航的飞机上，说明的不是那些位置最安全
 
+{% asset_img survivorship-bias-holding-through-crash-stories-fig03.webp %}
+
 - 三、能站在台上讲故事的人，本身就是被筛选过的样本
+
+{% asset_img survivorship-bias-holding-through-crash-stories-fig04.webp %}
 
 - 四、扛过一次大回撤活下来，证明不了这套打法是对的
 
+{% asset_img survivorship-bias-holding-through-crash-stories-fig05.webp %}
+
 - 五、如何识别”扛单光荣史”的叙事陷阱
 
+{% asset_img survivorship-bias-holding-through-crash-stories-fig06.webp %}
+
 - 六、比听别人的回忆录更有用的，是把自己的每一笔交易变成可核查的记录
+
+{% asset_img survivorship-bias-holding-through-crash-stories-fig07.webp %}
 
 - 写在最后
 
@@ -176,3 +193,4 @@ categories: 交易
 下次再听到有人绘声绘色地讲述自己扛单翻盘的故事时，可以先在心里问一句：那些没能扛过去的人，现在在哪里。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

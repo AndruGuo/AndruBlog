@@ -5,15 +5,26 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img respect-your-capital-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/respect-your-capital/
 
 - 引子：他不是缺方法，是缺敬畏
 
+{% asset_img respect-your-capital-fig01.webp %}
+
 - 烂赌心态：把账户当成可以无限续命的游戏币
+
+{% asset_img respect-your-capital-fig02.webp %}
 
 - 为什么亏完再充的人学不到东西
 
+{% asset_img respect-your-capital-fig03.webp %}
+
 - 尊重本金，是怎么一笔一笔落地的
+
+{% asset_img respect-your-capital-fig04.webp %}
 
 - 第一条：小资金也当真账户做
 
@@ -23,9 +34,15 @@ categories: 交易
 
 - 不靠补仓充值，掩盖问题
 
+{% asset_img respect-your-capital-fig05.webp %}
+
 - 把每一笔交易，都当成真账户来做
 
+{% asset_img respect-your-capital-fig06.webp %}
+
 - 写在最后：从今天起，不再按”重新开始”
+
+{% asset_img respect-your-capital-fig07.webp %}
 
 很多人盯着自己的亏损，第一反应是去找方法、找指标、找老师，觉得只要技术再硬一点就能翻盘。但如果你仔细观察那些常年原地打转的交易者，会发现他们身上有一个更底层的共性：不够尊重本金。账户里的钱，在他们眼里不是辛苦攒下的真金白银，而是一笔可以随时补充的游戏币。亏完了？再充一笔，再赌一把。亏了多少次，他们说不清；为什么亏，他们更说不清。今天这篇，专门讲尊重本金这件事，它听起来像句正确的废话，但它恰恰是大多数人走不出循环的真正原因。
 
@@ -186,3 +203,4 @@ categories: 交易
 尊重本金的第一步，是看清自己的钱到底亏在哪。别再按”重新开始”了，从复盘每一笔开始。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

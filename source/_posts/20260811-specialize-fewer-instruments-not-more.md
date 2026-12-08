@@ -5,23 +5,42 @@ tags: [交易, 资金管理, 仓位管理, 期货]
 categories: 交易
 ---
 
+{% asset_img specialize-fewer-instruments-not-more-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/specialize-fewer-instruments-not-more/
 
 - 引子：从同时交易四个品种，到只剩两个
 
+{% asset_img specialize-fewer-instruments-not-more-fig01.webp %}
+
 - 分散的错觉：你以为在分散风险，其实在分散专注力
+
+{% asset_img specialize-fewer-instruments-not-more-fig02.webp %}
 
 - 每个品种都有自己的脾气，读懂它需要时间的复利
 
+{% asset_img specialize-fewer-instruments-not-more-fig03.webp %}
+
 - 多线作战：仓位管理层面的隐形失控
+
+{% asset_img specialize-fewer-instruments-not-more-fig04.webp %}
 
 - 专精不等于画地为牢：越专注，反而越能抓住启动信号
 
+{% asset_img specialize-fewer-instruments-not-more-fig05.webp %}
+
 - 别和”学得杂”搞混了：这是另一个完全不同的陷阱
+
+{% asset_img specialize-fewer-instruments-not-more-fig06.webp %}
 
 - 自我诊断：数一数你上个月到底做了几个品种
 
+{% asset_img specialize-fewer-instruments-not-more-fig07.webp %}
+
 - 写在最后
+
+{% asset_img specialize-fewer-instruments-not-more-fig08.webp %}
 
 多做几个品种能分散风险、增加机会，这个想法听起来天经地义，几乎没人会质疑。但对绝大多数散户交易者来说，这恰恰是一个隐蔽又致命的资金管理陷阱。你以为自己在铺开机会网，实际上是在把有限的注意力越摊越薄，直到每个品种你都只懂个大概。今天想讲一个反直觉的结论：交易做得好的人，往往不是盯得多的人，而是盯得少的人。
 
@@ -138,3 +157,4 @@ categories: 交易
 交易做得好的人，往往不是懂得最多品种的人，而是把少数几个品种研究到骨子里的人。少即是多，在交易品种的选择上，这句话是实打实的资金管理原则，不是一句鸡汤。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

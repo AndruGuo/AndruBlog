@@ -5,6 +5,9 @@ tags: [交易, K线, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img technical-vs-fundamental-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/technical-vs-fundamental-trading/
 
 - 引子
@@ -270,3 +273,4 @@ categories: 交易
 - 交易执行力：为什么道理都懂就是做不到
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

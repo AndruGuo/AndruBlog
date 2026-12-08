@@ -5,6 +5,9 @@ tags: [交易, 止损]
 categories: 交易
 ---
 
+{% asset_img should-you-quit-for-fulltime-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/should-you-quit-for-fulltime-trading/
 
 - 一、我的全职交易经历：两个月的溃败
@@ -30,6 +33,8 @@ categories: 交易
 我理解这种向往。因为我曾经真的这么做了。
 
 结果呢？两个月后我灰溜溜地出去找工作了。
+
+{% asset_img should-you-quit-for-fulltime-trading-fig01.webp %}
 
 ## 一、我的全职交易经历：两个月的溃败
 
@@ -62,6 +67,8 @@ categories: 交易
 两个月后，我放弃了全职交易，重新出去找工作。
 
 我的两个月全职交易经历，是一个彻底的失败。它不是因为我不够努力，而是因为我在完全不具备条件的时候，做了一个冲动的决定。
+
+{% asset_img should-you-quit-for-fulltime-trading-fig02.webp %}
 
 ## 二、全职交易的四个致命难点
 
@@ -119,6 +126,8 @@ categories: 交易
 
 这种长期的孤独和不确定感，会慢慢侵蚀你的信心。
 
+{% asset_img should-you-quit-for-fulltime-trading-fig03.webp %}
+
 ## 三、全职 ≠ 专业
 
 这是我见过的最大误区。
@@ -143,6 +152,8 @@ categories: 交易
 
 全职交易不是通往专业的捷径，恰恰相反，它是专业交易者才有资格做的选择。没有专业能力就全职，不是勇气，是鲁莽。
 
+{% asset_img should-you-quit-for-fulltime-trading-fig04.webp %}
+
 ## 四、有工作反而做得更好
 
 这听起来像悖论，工作占了你的时间，怎么可能做得更好？
@@ -158,6 +169,8 @@ categories: 交易
 第四，交易变成了热爱而不是负担。 有工作的人做交易，交易是他的兴趣和追求。全职做交易的人，交易是他的饭碗。当一件事从兴趣变成饭碗的那一刻，你和它之间的关系就变了。
 
 盯盘时间长不等于赚钱多。恰恰相反，很多交易做得最好的人，每天花在盘面上的时间并不多。他们和市场保持一种”若即若离”的距离。
+
+{% asset_img should-you-quit-for-fulltime-trading-fig05.webp %}
 
 ## 五、交易是财富增长工具，不是收入替代品
 
@@ -185,6 +198,8 @@ categories: 交易
 
 如果你所有的资产都投入了交易，你就只能做眼前的投机主义者。如果你有稳定的现金流做支撑，你才有底气做一个长期主义者。
 
+{% asset_img should-you-quit-for-fulltime-trading-fig06.webp %}
+
 ## 六、什么条件下可以考虑全职？
 
 说了这么多”不建议”，那到底什么时候可以考虑全职交易？
@@ -205,6 +220,8 @@ categories: 交易
 
 如果任何一条不满足，不建议。
 
+{% asset_img should-you-quit-for-fulltime-trading-fig07.webp %}
+
 ## 写在最后
 
 回到开头那个美好的想象，不用上班，时间自由，每天做几笔交易就好。
@@ -222,3 +239,4 @@ categories: 交易
 交易这件事，值得你用一辈子去做。但不值得你用一辈子的积蓄去赌。
 
 免责声明：本文内容仅为个人交易经验分享与教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
+

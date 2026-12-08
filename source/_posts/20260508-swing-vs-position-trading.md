@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 交易心理]
 categories: 交易
 ---
 
+{% asset_img swing-vs-position-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/swing-vs-position-trading/
 
 - 一、什么是波段 vs 头寸交易
@@ -16,6 +19,8 @@ categories: 交易
 - 与日内 / 长期的区别
 
 - 二、6 维对比
+
+{% asset_img swing-vs-position-trading-fig01.webp %}
 
 - 维度 1：时间投入
 
@@ -504,3 +509,4 @@ $50k：组合
 - 波段 vs 头寸交易（本篇）
 
 把这 2 篇连起来，你拥有了完整的”交易风格知识库”。
+

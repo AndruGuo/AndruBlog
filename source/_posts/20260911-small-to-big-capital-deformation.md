@@ -5,6 +5,9 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img small-to-big-capital-deformation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/small-to-big-capital-deformation/
 
 - 一、四个会变形的地方
@@ -69,6 +72,8 @@ categories: 交易
 
 阈值是会随样本积累上移的，但它上移的速度比加资金慢得多。这是小资金转大资金最主要的时间成本。
 
+{% asset_img small-to-big-capital-deformation-fig01.webp %}
+
 ## 四、变形三：止损的扳机重量
 
 这一条和上一条相关但不是同一件事。上一条影响的是全面的判断质量，这一条只影响一个动作：主动确认一次亏损。
@@ -80,6 +85,8 @@ categories: 交易
 提前测的方法：把止损兑现率作为一个单独的指标记录，在加资金前后分别统计 30 笔。
 
 兑现率的定义要严格：按计划价止损才算兑现，提前跑掉不算，挪了止损位不算。 提前跑掉的那些在账面上看起来是「亏得比计划少」，很容易被当成好事，但它说明出场规则已经被手感替换了。
+
+{% asset_img small-to-big-capital-deformation-fig03.webp %}
 
 ## 五、变形四：持仓个数被迫上升
 
@@ -119,6 +126,8 @@ categories: 交易
 
 没有降档规则的加资金是单向的，出问题的时候只有一个选项，就是硬扛。
 
+{% asset_img small-to-big-capital-deformation-fig02.webp %}
+
 ## 八、一个容易被忽略的变形：系统本身的适用性
 
 前面四个变形都发生在执行层面，还有一个发生在系统层面。
@@ -131,6 +140,8 @@ categories: 交易
 
 这一步经常被跳过，因为它看起来只是「换个票而已」。但从统计的角度看，换标的的影响可能比换参数还大。
 
+{% asset_img small-to-big-capital-deformation-fig04.webp %}
+
 ## 写在最后
 
 小资金到大资金这件事，最容易出错的地方在于它看起来只是一个数字变大了。
@@ -142,3 +153,4 @@ categories: 交易
 规则和现实之间的这个单位差异，就是资金放大之后系统失效的主要来源。 把它测出来，比重新找一套系统有用得多。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中容量门槛与金额为通用起点，需结合自身品种和交易方式调整。交易有风险，入市须谨慎。
+

@@ -5,13 +5,22 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img stop-trying-to-control-market-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stop-trying-to-control-market/
 
 - 引子：为什么你越认真，越睡不着？
 
+{% asset_img stop-trying-to-control-market-fig01.webp %}
+
 - 散户唯一能做的，其实少得可怜
 
+{% asset_img stop-trying-to-control-market-fig02.webp %}
+
 - 控制欲的三张面孔
+
+{% asset_img stop-trying-to-control-market-fig03.webp %}
 
 - 第一张：想预测每一个波动
 
@@ -21,15 +30,27 @@ categories: 交易
 
 - 长期紧绷，到底在透支什么
 
+{% asset_img stop-trying-to-control-market-fig04.webp %}
+
 - 焦虑的真正根源：一场你必输的较量
+
+{% asset_img stop-trying-to-control-market-fig05.webp %}
 
 - 解药第一步：把世界切成两半
 
+{% asset_img stop-trying-to-control-market-fig06.webp %}
+
 - 解药第二步：换掉你的目标
+
+{% asset_img stop-trying-to-control-market-fig07.webp %}
 
 - 复盘：把焦虑从结果上移开的那个工具
 
+{% asset_img stop-trying-to-control-market-fig08.webp %}
+
 - 一份简短的自检：你在跟不可控的东西较劲吗
+
+{% asset_img stop-trying-to-control-market-fig09.webp %}
 
 很多交易者以为自己焦虑，是因为还不够强。再多学一点、再准一点、再勤快一点盯盘，焦虑就会消失。但真相恰恰相反：你越想把市场抓在手里，焦虑就越重。交易焦虑的真正根源，不是你能力不足，而是你想控制一个本质上随机的东西。市场不归你管，单笔结果不归你管，下一根K线往哪走也不归你管。你却一直在跟这个事实硬扛。这篇我们把这个根源拆到底，再给一套能落地的解法。
 
@@ -280,3 +301,4 @@ journal 是一款专门治”管不住手”的交易复盘工具。它不盯你
 焦虑的根，是你死盯着控制不了的结果。journal 帮你把眼睛挪回到唯一能控制的地方，你自己的手。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

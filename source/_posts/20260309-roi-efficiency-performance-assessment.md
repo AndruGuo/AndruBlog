@@ -5,6 +5,9 @@ tags: [交易, 止损, 外汇, 投资]
 categories: 交易
 ---
 
+{% asset_img roi-efficiency-performance-assessment-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/roi-efficiency-performance-assessment/
 
 - 引子
@@ -256,3 +259,4 @@ B的30%，是系统稳定运行的结果。下个季度，他大概率还能用�
 有问题欢迎在评论区交流，我会逐条回复。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

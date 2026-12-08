@@ -5,23 +5,42 @@ tags: [交易, K线, SMC, 复盘]
 categories: 交易
 ---
 
+{% asset_img should-traders-watch-news-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/should-traders-watch-news/
 
 - 引子：你不是在分析消息，你是在被消息牵着走
 
+{% asset_img should-traders-watch-news-fig01.webp %}
+
 - 第一个陷阱：信息滞后，你看到的时候市场早price in了
+
+{% asset_img should-traders-watch-news-fig02.webp %}
 
 - 第二个陷阱：你不是被消息影响，是被标题的情绪带节奏
 
+{% asset_img should-traders-watch-news-fig03.webp %}
+
 - 第三个陷阱：消息只能解释过去，骗你以为能预测未来
+
+{% asset_img should-traders-watch-news-fig04.webp %}
 
 - 第四个陷阱：越看消息，越想交易，手就越管不住
 
+{% asset_img should-traders-watch-news-fig05.webp %}
+
 - 那基本面到底有没有用？区分两种完全不同的玩法
+
+{% asset_img should-traders-watch-news-fig06.webp %}
 
 - 消息面真正的用法：用来避险，不是用来赌方向
 
+{% asset_img should-traders-watch-news-fig07.webp %}
+
 - 写在最后：消息你控制不了，能控制的只有你自己
+
+{% asset_img should-traders-watch-news-fig08.webp %}
 
 先问你一个问题：你每天花多少时间刷财经新闻、看消息、盯各种快讯？一小时，两小时，还是从早到晚手机不离手，生怕错过任何一条利好利空？再问一个：你追了这么多消息，账户因此变好了吗？大概率没有。做技术交易的人，心里多半都有个挥之不去的纠结，到底要不要看新闻，基本面有用吗，消息面能不能帮我做单。于是一边画K线，一边焦虑地刷消息，两头都想抓，结果两头都没抓住。我把话放在前头，立场就一句：你能看到的消息，市场早就消化完了，普通散户靠追消息做短线，多半不是在抓机会，是在接盘。这篇就把看新闻交易的几个陷阱、消息面真正该怎么用、为什么与其追消息不如复盘自己，一次讲透。
 
@@ -166,3 +185,4 @@ categories: 交易
 它不构成任何投资建议，我们不预测行情，也不替你看消息。只做一件事：帮你把目光从你控制不了的市场，拉回到你唯一能改变的地方，你自己。
 
 免责声明：本文为交易教育与复盘方法分享，仅用于学习交流，不构成任何投资建议，也不构成任何买卖操作的推荐。交易有风险，入市需谨慎，所有交易决策与盈亏均由您本人负责。文中提及的产品为交易复盘工具与教育服务，不代客理财，不预测行情，不保证收益。
+

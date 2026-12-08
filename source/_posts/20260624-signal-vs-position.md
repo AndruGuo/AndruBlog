@@ -5,23 +5,42 @@ tags: [交易, K线, 止损, 图表形态]
 categories: 交易
 ---
 
+{% asset_img signal-vs-position-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/signal-vs-position/
 
 - 引子：同一个信号，为什么有人赚有人亏？
 
+{% asset_img signal-vs-position-fig01.webp %}
+
 - 信号是闹钟，不是命令
+
+{% asset_img signal-vs-position-fig02.webp %}
 
 - 位置才决定这笔值不值得做
 
+{% asset_img signal-vs-position-fig03.webp %}
+
 - 信号和位置，到底怎么分工？
+
+{% asset_img signal-vs-position-fig04.webp %}
 
 - 为什么新手只看信号，老手等信号加位置
 
+{% asset_img signal-vs-position-fig05.webp %}
+
 - 用超买超卖做个完整示范
+
+{% asset_img signal-vs-position-fig06.webp %}
 
 - 反过来看：怎么把这套框架落进每一笔交易
 
+{% asset_img signal-vs-position-fig07.webp %}
+
 - 写在最后
+
+{% asset_img signal-vs-position-fig08.webp %}
 
 很多散户的交易逻辑就一句话：看到信号，下单。RSI 进超卖区，买；MACD 金叉，买；价格突破均线，买。每一笔都有理由，看起来很有章法，账户曲线却一路向下。问题在于，他们把信号当成了”该买了”的命令，其实它只是”该看了”的提醒。信号负责把你的注意力叫醒，它不告诉你现在这个价格值不值得买。决定一笔交易值不值得做的，是价格所处的位置，不是信号本身。这篇文章把信号和位置拆开讲清楚：为什么新手看到信号就追，老手却永远在等信号和位置同时对齐。
 
@@ -231,14 +250,21 @@ RSI 是 25 了，可下方还有一大段才到最近的有效支撑。这时候
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img substructure-inside-patterns-thumb.webp %}
+
 形态内部的小结构
 
 一个矩形整理从外面看只是横盘，内部的高低点可能已经在依次抬高。这个信息比等突破早好几根 K 线，但只用来调整仓位和提前布局，不用来改变方向判断。
+
+{% asset_img three-levels-of-structure-thumb.webp %}
 
 结构的三个层级
 
 大结构定方向，中结构定位置，小结构定时机。三个层级的破坏含义完全不同，止损放在哪个层级，就用哪个层级判断出场。
 
+{% asset_img three-price-structures-thumb.webp %}
+
 价格只有三种结构
 
 上升、下降、震荡。判断只需要标出最近两三个高低点，不需要任何指标。大部分亏损来自用错了结构对应的方法，在震荡里追突破，在趋势里抢反弹。
+

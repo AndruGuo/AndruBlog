@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img stop-predicting-start-profiting-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stop-predicting-start-profiting/
 
 - “预测大师”的结局
@@ -99,6 +102,8 @@ categories: 交易
 
 也就是说，即使你是一个胜率55%的”高手”，你也不可能长期保持”精准预测”。市场是一个概率游戏，而概率的特点就是：短期结果不可控，长期规律才可靠。
 
+{% asset_img stop-predicting-start-profiting-fig01.webp %}
+
 ## 那些真正赚钱的人在做什么
 
 如果不预测，那做什么？
@@ -114,6 +119,8 @@ categories: 交易
 - 执行预先制定好的计划
 
 - 管理好每笔交易的风险
+
+{% asset_img stop-predicting-start-profiting-fig02.webp %}
 
 有一段话说得非常好：
 
@@ -164,6 +171,8 @@ categories: 交易
 ### 转变三：从”我要赚满整段行情”到”我只赚中间那段”
 
 鱼头鱼尾留给别人吃。你吃中间最肥的那段，趋势已经确认了，你上车；趋势开始显露疲态，你下车。
+
+{% asset_img stop-predicting-start-profiting-fig03.webp %}
 
 这意味着你永远不会买在最低点，也不会卖在最高点。这很正常。
 
@@ -248,3 +257,4 @@ categories: 交易
 - 交易中的恐惧和贪婪：你的情绪正在替你亏钱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

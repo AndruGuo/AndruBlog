@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img stop-loss-how-many-points-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stop-loss-how-many-points/
 
 - 引子：为什么固定点数一定会出问题
@@ -95,6 +98,8 @@ categories: 交易
 
 单笔风险比例通常取 1% 到 2%。这个比例才是你该固定的东西，止损点数不是。
 
+{% asset_img stop-loss-how-many-points-fig01.webp %}
+
 ## 二、两个完整算例
 
 ### 算例一：止损距离小的情况
@@ -118,6 +123,8 @@ categories: 交易
 这就是整套方法的意义。你不需要为了「少亏一点」而把止损缩到不合理的位置，因为控制亏损金额的是仓位，不是止损距离。
 
 具体的仓位算法可以看如何找到适合自己的交易仓位，那篇讲得更细。
+
+{% asset_img stop-loss-how-many-points-fig02.webp %}
 
 ## 三、三种结构止损的具体画法
 
@@ -176,3 +183,4 @@ categories: 交易
 前者由市场决定，后者由你决定。搞清楚哪个是你能控制的，止损这件事就不再是个难题。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中数值区间为经验参考，需结合你自己的品种和周期调整。交易有风险，入市须谨慎。
+

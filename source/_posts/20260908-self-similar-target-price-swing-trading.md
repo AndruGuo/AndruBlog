@@ -5,13 +5,20 @@ tags: [交易, 期货, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img self-similar-target-price-swing-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/self-similar-target-price-swing-trading/
 
 - 引子：数浪，是很多人止盈的第一道门槛
 
+{% asset_img self-similar-target-price-swing-trading-fig01.webp %}
+
 - 什么是自相似目标位
 
 - 为什么”约等于”思路比精确计数更实用
+
+{% asset_img self-similar-target-price-swing-trading-fig02.webp %}
 
 - 怎么在实际图表上寻找这种自相似结构
 
@@ -19,15 +26,21 @@ categories: 交易
 
 - 一个更完整的案例演示
 
+{% asset_img self-similar-target-price-swing-trading-fig03.webp %}
+
 - 常见问题：如果这一段和前几段幅度差异较大怎么办
 
 - 自相似结构和波浪理论的本质区别
+
+{% asset_img self-similar-target-price-swing-trading-fig04.webp %}
 
 - 把自相似结构记录下来，形成自己的品种档案
 
 - 与常见的波段止盈方法讨论有什么不同
 
 - 哪些品种更容易出现这种自相似结构
+
+{% asset_img self-similar-target-price-swing-trading-fig05.webp %}
 
 - 写在最后
 
@@ -112,3 +125,4 @@ categories: 交易
 止盈方法从来没有唯一的标准答案，能不能被自己稳定地理解和执行，比理论上是否精密更加重要。对于愿意投入大量时间钻研波浪理论的交易者，那套体系依然有它的价值；但对于绝大多数没有这份时间和精力的普通交易者，学会观察价格结构本身呈现出的重复规律，用一种更朴素、更贴近直觉的方式给自己的波段交易设定目标位，反而是一条更容易走通的路。找到一条自己能长期坚持走下去的路，比找到一条理论上最完美的路，往往更能带来真实的收益，这也是自相似目标位这个朴素思路，值得被更多普通交易者认真对待的原因，它不追求理论上的完美，只追求实盘中能被真正用起来。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
+

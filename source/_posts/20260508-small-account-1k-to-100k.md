@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 美股]
 categories: 交易
 ---
 
+{% asset_img small-account-1k-to-100k-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/small-account-1k-to-100k/
 
 - 一、为什么 1 千做到 10 万这么难
@@ -14,6 +17,8 @@ categories: 交易
 - 关键认知
 
 - 二、小资金做大的 5 阶段路径
+
+{% asset_img small-account-1k-to-100k-fig01.webp %}
 
 - 阶段 1：启动（$1k → $3k，6-12 月）
 
@@ -502,3 +507,4 @@ categories: 交易
 - 1 千到 10 万的 5 阶段路径（本篇）
 
 把这 3 篇连起来，你拥有了完整的”小资金做大知识库”。
+

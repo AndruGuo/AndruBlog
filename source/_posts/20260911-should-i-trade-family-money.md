@@ -5,6 +5,9 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img should-i-trade-family-money-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/should-i-trade-family-money/
 
 - 一、四种钱，任何情况下都不进市场
@@ -87,6 +90,8 @@ categories: 交易
 
 如果对方写不出这个数，或者写出来的数远大于这笔钱本身（比如「亏多少都行」），这一条不算过。 后者说明对方没有认真对待这个问题。
 
+{% asset_img should-i-trade-family-money-fig01.webp %}
+
 ## 五、条件四：这一条被跳过的频率最高
 
 加了钱之后，单笔风险按什么算，这是一个技术问题，但它是这五条里出事最多的一条。
@@ -135,6 +140,8 @@ categories: 交易
 
 两条路都摆出来了，选哪条是你的事。但要清楚第二条路的收益是建立在跳过条件四的基础上的。
 
+{% asset_img should-i-trade-family-money-fig02.webp %}
+
 ## 八、一个和钱无关的变量
 
 前面所有的计算都在处理可量化的部分。有一个变量不可量化，但它的权重可能最大。
@@ -162,3 +169,4 @@ categories: 交易
 这个判断要不要接受，取决于你自己那五条填出来是什么样。把它们真的填一遍，比听任何建议都有用。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中收益与回撤数据为演示用的假设值，不代表任何真实账户表现。交易有风险，入市须谨慎。
+

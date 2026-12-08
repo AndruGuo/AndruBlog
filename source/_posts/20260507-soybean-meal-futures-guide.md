@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 合约, 期货]
 categories: 交易
 ---
 
+{% asset_img soybean-meal-futures-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/soybean-meal-futures-guide/
 
 - 一、豆粕期货合约规格与基础信息
@@ -24,6 +27,8 @@ categories: 交易
 - 因素 4：中美贸易关系
 
 - 三、油粕比套利：豆粕的”螺矿套利”版
+
+{% asset_img soybean-meal-futures-guide-fig01.webp %}
 
 - 油粕比是什么
 
@@ -362,3 +367,4 @@ categories: 交易
 把豆粕加进你的农产品 watchlist，你会获得一个”宏观+农业”的复合视角。
 
 期货系列下一篇：棉花期货完全指南：被低估的纺织品种。棉花是国内主要的农产品期货之一，受新疆产区 + 印度出口 + 中美贸易共同影响。
+

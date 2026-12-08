@@ -5,11 +5,16 @@ tags: [交易, 止损, 美股, 外汇]
 categories: 交易
 ---
 
+{% asset_img scalping-complete-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/scalping-complete-guide/
 
 - 一、剥头皮到底是什么：定义先理清
 
 - 二、剥头皮的数学陷阱：盈亏比越差，胜率要求越苛刻
+
+{% asset_img scalping-complete-guide-fig01.webp %}
 
 - 场景 1：止盈 3 点 / 止损 6 点（盈亏比 1:2）
 
@@ -22,6 +27,8 @@ categories: 交易
 - 80% 胜率有多难
 
 - 三、剥头皮的真正杀手：震荡日 vs 趋势日的两张脸
+
+{% asset_img scalping-complete-guide-fig02.webp %}
 
 - 震荡日：剥头皮的天堂
 
@@ -38,6 +45,8 @@ categories: 交易
 - 散户能不能做剥头皮
 
 - 五、为什么”看起来稳”是最大的陷阱
+
+{% asset_img scalping-complete-guide-fig03.webp %}
 
 - 你看到的剥头皮高手
 
@@ -436,3 +445,4 @@ categories: 交易
 这才是普通人能稳定盈利的赛道。
 
 日内交易系列下一篇：VWAP指标完全指南：日内交易最被低估的工具。VWAP 是机构日内建仓的核心参考，散户却几乎不用。这一篇讲透为什么 VWAP 比 MA20 更适合日内。
+

@@ -5,13 +5,20 @@ tags: [交易, 杠杆, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img small-capital-survival-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/small-capital-survival-strategy/
 
 - 引子：小资金的真实困境
 
+{% asset_img small-capital-survival-strategy-fig01.webp %}
+
 - 阶段一：活下来（1万 → 2万）
 
 - 每笔风险最大1% = 100元
+
+{% asset_img small-capital-survival-strategy-fig03.webp %}
 
 - 只做最确定的机会
 
@@ -23,19 +30,29 @@ categories: 交易
 
 - 可以适度提高频率
 
+{% asset_img small-capital-survival-strategy-fig05.webp %}
+
 - 开始分仓位管理
 
 - 寻找自己的优势品种
+
+{% asset_img small-capital-survival-strategy-fig06.webp %}
 
 - 阶段三：复利增长（5万 → 10万+）
 
 - 复利的力量
 
+{% asset_img small-capital-survival-strategy-fig07.webp %}
+
 - 加仓规则
+
+{% asset_img small-capital-survival-strategy-fig08.webp %}
 
 - 什么时候可以提取利润
 
 - 小资金的3条铁律
+
+{% asset_img small-capital-survival-strategy-fig09.webp %}
 
 - 铁律一：不用杠杆（或极低杠杆）
 
@@ -43,7 +60,11 @@ categories: 交易
 
 - 铁律三：手续费是你的头号敌人，选对市场和品种
 
+{% asset_img small-capital-survival-strategy-fig10.webp %}
+
 - 总结：小资金最重要的资产不是钱，是时间和经验
+
+{% asset_img small-capital-survival-strategy-fig11.webp %}
 
 1万本金不丢人，但用1万本金的方式去做10万的事，你会很快归零。小资金有小资金的打法。99%的散户交易者不是输在本金少，而是输在用大资金的策略去操作小资金。今天这篇文章，给你一套从1万到10万的阶段性生存策略，每个阶段该怎么做、不该怎么做，说得清清楚楚。
 
@@ -68,6 +89,8 @@ categories: 交易
 困境三：心理压力大。
 
 1万块对你来说可能是一两个月的工资。每一笔交易你都知道这是真金白银，亏了就是少吃一顿好的、少买一件衣服。这种直接的痛感会让你的交易决策严重变形。你会更容易恐惧，更容易贪婪，更容易在该拿的时候不拿、该砍的时候不砍。
+
+{% asset_img small-capital-survival-strategy-fig02.webp %}
 
 这三个困境叠加在一起，构成了小资金交易者的”死亡三角”。不理解这个死亡三角，你的策略再好也会被它吞噬。
 
@@ -104,6 +127,8 @@ categories: 交易
 在1万本金的阶段，你应该只做那些”看一眼就知道该怎么做”的交易。模棱两可的信号？跳过。需要”感觉”来辅助判断的机会？跳过。多个条件相互矛盾的情况？跳过。
 
 你的目标不是抓住每一个机会，那是大资金才有资格做的事。你的目标是在最高质量的机会上赚到一小笔钱，然后保住它。
+
+{% asset_img small-capital-survival-strategy-fig04.webp %}
 
 1万本金的阶段，少做远比多做重要。你的每一笔交易都是在消耗有限的弹药。只对最好的目标开枪。
 
@@ -255,6 +280,8 @@ categories: 交易
 
 杠杆不是放大你的利润，它是同时放大你的利润和亏损。而小资金承受不起被放大的亏损。
 
+{% asset_img small-capital-survival-strategy-fig09.webp %}
+
 ### 铁律二：不追大利润
 
 “我用1万赚到100万！“，抖音上天天有人这么说。
@@ -314,3 +341,4 @@ categories: 交易
 - 交易中的恐惧和贪婪：你的情绪正在替你亏钱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

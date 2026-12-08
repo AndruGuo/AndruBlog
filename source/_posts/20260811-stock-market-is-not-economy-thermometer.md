@@ -5,21 +5,38 @@ tags: [交易]
 categories: 交易
 ---
 
+{% asset_img stock-market-is-not-economy-thermometer-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stock-market-is-not-economy-thermometer/
 
 - 引子：遛狗的时候，狗和主人到底是什么关系
 
+{% asset_img stock-market-is-not-economy-thermometer-fig01.webp %}
+
 - 股价是预期的定价机器，经济数据是滞后的记账本
+
+{% asset_img stock-market-is-not-economy-thermometer-fig02.webp %}
 
 - 狗为什么能跑出主人3倍的距离
 
+{% asset_img stock-market-is-not-economy-thermometer-fig03.webp %}
+
 - 经济在收缩，股市却在涨：并不矛盾的两件事
+
+{% asset_img stock-market-is-not-economy-thermometer-fig04.webp %}
 
 - 数据超预期股价却大跌：利好出尽的另一面
 
+{% asset_img stock-market-is-not-economy-thermometer-fig05.webp %}
+
 - 极端偏离本身会自我修正
 
+{% asset_img stock-market-is-not-economy-thermometer-fig06.webp %}
+
 - 这套框架对普通交易者到底有什么用
+
+{% asset_img stock-market-is-not-economy-thermometer-fig07.webp %}
 
 - 写在最后
 
@@ -126,3 +143,4 @@ categories: 交易
 下次再看到「经济衰退股市却大涨」或者「数据超预期股价反而跳水」这类新闻，不用急着下结论说市场疯了。先想想这只狗现在跑到了主人的前面还是后面，再想想绳子还剩多长。多数时候，答案没有新闻标题写得那么戏剧化。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

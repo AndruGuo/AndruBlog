@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img swing-trading-framework-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/swing-trading-framework/
 
 - 一、什么是真正的波段交易
@@ -14,6 +17,8 @@ categories: 交易
 - 波段 vs 长线的本质区别
 
 - 二、波段交易的 4 阶段框架
+
+{% asset_img swing-trading-framework-fig01.webp %}
 
 - 阶段 1：选股 / 选品种（周末做）
 
@@ -230,3 +235,4 @@ categories: 交易
 把这套框架做成本能，你会发现波段是最优雅、最高效的交易方式。
 
 波段系列下一篇：波段持仓技巧：扛得住浮亏 + 不提前止盈。波段最难的不是入场，是持仓。
+

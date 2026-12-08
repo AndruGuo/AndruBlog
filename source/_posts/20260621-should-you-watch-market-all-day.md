@@ -5,21 +5,38 @@ tags: [交易, K线, 复盘, 新手入门]
 categories: 交易
 ---
 
+{% asset_img should-you-watch-market-all-day-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/should-you-watch-market-all-day/
 
 - 引子：你以为在盯机会，其实在盯自己的冲动
 
+{% asset_img should-you-watch-market-all-day-fig01.webp %}
+
 - 盯盘的第一个错觉：盯得越久，就越懂市场
+
+{% asset_img should-you-watch-market-all-day-fig02.webp %}
 
 - 盯盘的真实代价：累、情绪失控、和停不下来的手
 
+{% asset_img should-you-watch-market-all-day-fig03.webp %}
+
 - 盯出来的不是机会，是FOMO和手痒
+
+{% asset_img should-you-watch-market-all-day-fig04.webp %}
 
 - 为什么盯一整天，不如盘后认真复盘半小时
 
+{% asset_img should-you-watch-market-all-day-fig05.webp %}
+
 - 那到底什么时候该盯，什么时候不该盯
 
+{% asset_img should-you-watch-market-all-day-fig06.webp %}
+
 - 少盯盘多复盘的具体做法
+
+{% asset_img should-you-watch-market-all-day-fig07.webp %}
 
 - 写在最后
 
@@ -158,3 +175,4 @@ categories: 交易
 从明天开盘起，试着做一个小改变：没计划就别开软件，省下的半小时拿来认真复盘。坚持两周，你会发现自己不光交易变稳了，连那种不看盘就难受的盯盘焦虑，也慢慢消失了。
 
 本文为交易教育 / 复盘学习内容，不构成任何投资建议，不承诺任何收益。交易有风险，入市需谨慎。
+

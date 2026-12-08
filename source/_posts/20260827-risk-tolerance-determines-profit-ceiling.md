@@ -5,19 +5,34 @@ tags: [交易, 杠杆, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img risk-tolerance-determines-profit-ceiling-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/risk-tolerance-determines-profit-ceiling/
 
 - 引子：同样是钱，感受完全不是一回事
 
+{% asset_img risk-tolerance-determines-profit-ceiling-fig01.webp %}
+
 - 盈亏同源：这条铁律里被忽视的另一半
+
+{% asset_img risk-tolerance-determines-profit-ceiling-fig02.webp %}
 
 - 资金体量的天花板：几手玉米做不出上亿利润
 
+{% asset_img risk-tolerance-determines-profit-ceiling-fig03.webp %}
+
 - 反直觉的建议：该上班就上班
+
+{% asset_img risk-tolerance-determines-profit-ceiling-fig04.webp %}
 
 - 承担风险能力的成长路径：不是靠加杠杆逼自己
 
+{% asset_img risk-tolerance-determines-profit-ceiling-fig05.webp %}
+
 - 承担风险能力和交易水平，哪个先到瓶颈
+
+{% asset_img risk-tolerance-determines-profit-ceiling-fig06.webp %}
 
 - 写在最后
 
@@ -106,3 +121,4 @@ categories: 交易
 承担风险能力的提升没有捷径，它需要资金体量、生活压力、心理韧性三者同步、缓慢地往前走。该上班就继续上班，不是不够热爱交易的表现，恰恰是在给自己的承担风险能力铺一层必要的缓冲垫。想清楚自己现在到底能承担多大的风险，比想清楚下一个入场点在哪里，可能更值得花时间。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

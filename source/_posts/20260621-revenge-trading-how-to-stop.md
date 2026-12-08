@@ -5,23 +5,42 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img revenge-trading-how-to-stop-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/revenge-trading-how-to-stop/
 
 - 引子：让你爆仓的，常常不是行情，是那口气
 
+{% asset_img revenge-trading-how-to-stop-fig01.webp %}
+
 - 触发机制：亏损之后，你的身体先于大脑做出了反应
+
+{% asset_img revenge-trading-how-to-stop-fig02.webp %}
 
 - 为什么它最致命：你在最差的状态下，下了最重的注
 
+{% asset_img revenge-trading-how-to-stop-fig03.webp %}
+
 - 识别信号：在动手之前，认出自己正在上头
+
+{% asset_img revenge-trading-how-to-stop-fig04.webp %}
 
 - 戒断方法一：亏损后强制离场，给理智留出重新上线的时间
 
+{% asset_img revenge-trading-how-to-stop-fig05.webp %}
+
 - 戒断方法二：用”硬规则”替你做决定，别指望临场的意志力
+
+{% asset_img revenge-trading-how-to-stop-fig06.webp %}
 
 - 戒断方法三：让每一次破戒都被看见，让有人盯着你
 
+{% asset_img revenge-trading-how-to-stop-fig07.webp %}
+
 - 戒不掉的，本来就不该一个人扛
+
+{% asset_img revenge-trading-how-to-stop-fig01.webp %}
 
 - 写在最后
 
@@ -184,3 +203,4 @@ AI 戒断疗程加真人教练盯着。 针对你最常犯的报复行为，它�
 别把这篇当成一篇”我懂了”的文章划过去。挑你最近一次上头的经历，认认真真复盘一遍：当时身体是什么反应，脑子里闪过哪句话，第几单开始失控的。把它记下来，下次火星刚冒头，你就能比这次早一步认出它，然后关掉屏幕，走开。一次比一次早一点，一年下来，你会是一个完全不一样的交易者。
 
 本文为交易教育 / 复盘学习内容，不构成任何投资建议，不承诺任何收益。交易有风险，入市需谨慎。
+

@@ -5,19 +5,34 @@ tags: [交易, 止损, 均线, 外汇]
 categories: 交易
 ---
 
+{% asset_img stay-in-your-comfort-zone-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stay-in-your-comfort-zone/
 
 - 引子：两个账户，同样的技术水平，完全不同的结局
 
+{% asset_img stay-in-your-comfort-zone-fig01.webp %}
+
 - 交易能力圈，到底指的是什么
+
+{% asset_img stay-in-your-comfort-zone-fig02.webp %}
 
 - 稳定盈利的人，都有一份”绝不碰”清单
 
+{% asset_img stay-in-your-comfort-zone-fig03.webp %}
+
 - 扩大能力圈和守住能力圈，是两件不冲突的事
+
+{% asset_img stay-in-your-comfort-zone-fig04.webp %}
 
 - “浪”一下、“试一试”，背后是什么心理机制
 
+{% asset_img stay-in-your-comfort-zone-fig05.webp %}
+
 - 怎么写一份属于自己的”舒适作业区”清单
+
+{% asset_img stay-in-your-comfort-zone-fig06.webp %}
 
 - 一句话总结你的纪律水平
 
@@ -120,3 +135,4 @@ categories: 交易
 交易能力圈这件事，说到底是一种诚实。诚实地承认哪些东西自己真正懂，哪些只是自己以为懂。稳定盈利的交易者，往往不是这个市场上懂得最多的人，而是最清楚自己边界在哪里的人。扩大边界靠耐心和时间，守住边界靠一份写下来的清单和一次次不打折扣的执行。这两件事都不难，难的是长期坚持做。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,17 +5,26 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img signal-bar-naked-k-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/signal-bar-naked-k/
 
 - K线买入信号有哪些：放到支撑位上，下一根收得更高的都在五成上下
 
 - 信号K线和同一个位置上的随便一根比，谁准
 
+{% asset_img signal-bar-naked-k-fig04.webp %}
+
 - 比特币 2024 年 5 月：同一条支撑带上，一根到 2R，一根第二天止损
+
+{% asset_img signal-bar-naked-k-fig01.webp %}
 
 - 信号K线定的是进场价和止损价
 
 - A股、币圈、期货各一根：一根赚，一根亏，一根没成交
+
+{% asset_img signal-bar-naked-k-fig02.webp %}
 
 - 这里没算什么
 
@@ -50,6 +59,8 @@ categories: 交易
 ## 信号K线和同一个位置上的随便一根比，谁准
 
 支撑位上的信号K线，下一根收得更高的比同一位置的其他K线低 3.1 个点，误差正负 2.7 个点；去掉黄金和铜，低 2.4 个点，误差正负 2.9 个点。K线怎么看那一步用 14 个品种也数到过：收在上三分之一的，第二天收得更高的只有 47.4%。之后第 2 到 20 根见下图：
+
+{% asset_img signal-bar-naked-k-fig03.webp %}
 
 换几种分法，信号K线都没有明显高过同位置的对照：
 
@@ -143,10 +154,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-entry-signals-thumb.webp %}
+
 五类入场信号
 
 五种信号只有一个共同点：等一根顺势的阳线出现，然后跟上。记住「阴线回调到关键位，出现强势阳线才做多」这一句，五种情况都覆盖了。盘中进还是收盘进都行，关键是入场方式、止损、仓位三者一致。
 
+{% asset_img long-signal-bar-stop-placement-thumb.webp %}
+
 长信号 K 线的止损该放哪
 
 那根长下影本身就是一次流动性猎取的结果，既然那个位置被扫过一次，就很可能被扫第二次。止损应该放在判断被证伪的位置，不是放在形态边缘的位置。放宽之后仓位要跟着减，目标位不能跟着挪。
+

@@ -5,6 +5,9 @@ tags: [交易, 均线, 回测, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img signal-winrate-bucket-sample-size-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/signal-winrate-bucket-sample-size/
 
 - 一、分桶不创造样本，它只是把一份样本切小
@@ -20,6 +23,8 @@ categories: 交易
 - 六、真正的结论：样本量决定了你只能回答什么问题
 
 - 七、正确用法：做否决，不做选择
+
+{% asset_img signal-winrate-bucket-sample-size-fig02.webp %}
 
 - 八、判据一：分桶维度最多三个
 
@@ -90,6 +95,8 @@ categories: 交易
 把上一节倒过来问，才是真正有用的问题：我手上每桶就这么多笔，它到底能发现多大的差距。
 
 同一个公式反解，基准同样取 50%，口径同样是单侧 α=0.05、power=0.80：
+
+{% asset_img signal-winrate-bucket-sample-size-fig01.webp %}
 
 读法是：找到你每桶的实际笔数，右边那一列就是「这个桶的胜率必须低到多少，你才有八成把握认出它真的差」。 每桶 50 笔要低到 26%，每桶 120 笔要低到 34%，一直到每桶 305 笔，才刚刚够发现 10 个百分点的差别。
 
@@ -286,3 +293,4 @@ categories: 交易
 所以分桶统计在散户手里只有一个稳的用法：做否决。找出那个明显很差的环境，从交易清单里划掉，然后停在那里，不要多走一步去问「那该重仓哪个」。前半句你的数据支持得住，后半句支持不住。
 
 克制住不走那一步，比学会算这些数字更难，也更值钱。
+

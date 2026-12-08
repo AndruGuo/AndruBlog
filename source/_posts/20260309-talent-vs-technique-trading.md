@@ -5,19 +5,34 @@ tags: [交易, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img talent-vs-technique-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/talent-vs-technique-trading/
 
 - 什么样的”天赋”在交易里真的有帮助
 
+{% asset_img article-086-fig01.webp %}
+
 - 什么样的”天赋”在交易里没有帮助
+
+{% asset_img article-086-fig02.webp %}
 
 - 普通人和”有天赋”的人，实际差距有多大
 
+{% asset_img article-086-fig03.webp %}
+
 - 3件比天赋更重要的事
+
+{% asset_img article-086-fig04.webp %}
 
 - 如果你天生不冷静，怎么通过规则弥补
 
+{% asset_img article-086-fig05.webp %}
+
 - 交易里真正的”天才”长什么样
+
+{% asset_img article-086-fig06.webp %}
 
 - 总结
 
@@ -212,3 +227,4 @@ categories: 交易
 - 止损是交易里最重要的技术
 
 本文内容仅作教育分享，不构成任何投资建议。
+

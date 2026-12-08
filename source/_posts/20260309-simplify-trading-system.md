@@ -5,19 +5,34 @@ tags: [交易, 均线, RSI, 回测]
 categories: 交易
 ---
 
+{% asset_img simplify-trading-system-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/simplify-trading-system/
 
 - 引子
 
+{% asset_img article-078-fig01.webp %}
+
 - 步骤一：审计你的交易图表
+
+{% asset_img article-078-fig02.webp %}
 
 - 步骤二：只保留每个角色的最佳工具
 
+{% asset_img article-078-fig03.webp %}
+
 - 步骤三：审计你的交易规则
+
+{% asset_img article-078-fig04.webp %}
 
 - 步骤四：简化后回测验证
 
+{% asset_img article-078-fig05.webp %}
+
 - 总结
+
+{% asset_img article-078-fig06.webp %}
 
 
 
@@ -258,3 +273,4 @@ categories: 交易
 - 如何检验自己的交易系统：4条判断标准
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

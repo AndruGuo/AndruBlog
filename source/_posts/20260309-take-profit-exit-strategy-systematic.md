@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 均线]
 categories: 交易
 ---
 
+{% asset_img take-profit-exit-strategy-systematic-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/take-profit-exit-strategy-systematic/
 
 - 引子
@@ -279,6 +282,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-stops-four-targets-thumb.webp %}
+
 四种止损与四种止盈
 
 止损里逻辑最硬的是关键点，止盈里长期优势最大的是跟踪止损。新手应该用「关键点止损加固定盈亏比」这个组合，因为两个都在进场时就确定了，中途不需要判断。持仓中的临时决策几乎都是情绪驱动的。
+

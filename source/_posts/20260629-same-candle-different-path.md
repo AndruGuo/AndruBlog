@@ -5,11 +5,18 @@ tags: [交易, K线, 图表形态, 震荡]
 categories: 交易
 ---
 
+{% asset_img same-candle-different-path-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/same-candle-different-path/
 
 - 引子：K线是结果，不是过程
 
+{% asset_img same-candle-different-path-fig01.webp %}
+
 - 一、一根K线，两种完全相反的内部走法
+
+{% asset_img same-candle-different-path-fig02.webp %}
 
 - 路径A：急跌后的强力反击（多方主动）
 
@@ -17,19 +24,33 @@ categories: 交易
 
 - 同样的收盘，相反的故事
 
+{% asset_img same-candle-different-path-fig03.webp %}
+
 - 二、为什么同样的形态，会走出不同的路径？
 
+{% asset_img same-candle-different-path-fig04.webp %}
+
 - 三、怎么用更小的周期，看清一根K线的内部故事
+
+{% asset_img same-candle-different-path-fig05.webp %}
 
 - 操作步骤
 
 - 一个关键提醒：结合成交量一起看
 
+{% asset_img same-candle-different-path-fig06.webp %}
+
 - 四、最常见的形态迷信：看到锤子线就以为见底
+
+{% asset_img same-candle-different-path-fig07.webp %}
 
 - 五、多周期结合读K线：把”点”放回”线”里
 
+{% asset_img same-candle-different-path-fig08.webp %}
+
 - 六、一个简单的自检：你是在读形态，还是在读路径？
+
+{% asset_img same-candle-different-path-fig01.webp %}
 
 - 写在最后
 
@@ -256,3 +277,4 @@ K线就是那个”80分”。
 读K线这件事，没有捷径，但有方向。当你开始习惯性地去追问”这根K线内部到底怎么走的”，而不是满足于”它像个锤子线”的时候，你就已经走在了大多数人前面。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。市场情况千变万化，任何技术分析方法都存在失效的可能，请结合自身情况独立判断，并做好风险控制。
+

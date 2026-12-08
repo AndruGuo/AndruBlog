@@ -5,21 +5,32 @@ tags: [交易, 止损, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img stable-trading-behavior-not-prediction-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stable-trading-behavior-not-prediction/
 
 - 引子：为什么越想稳定，反而越不稳定
+
+{% asset_img stable-trading-behavior-not-prediction-fig01.webp %}
 
 - 稳定盈利的第一个误解：把稳定当成猜得准
 
 - 行为标准化：先把动作定下来，再谈结果
 
+{% asset_img stable-trading-behavior-not-prediction-fig02.webp %}
+
 - 光有稳定行为还不够：系统得学会自己识别震荡
 
 - 震荡市里，高手和普通人的真正分水岭
 
+{% asset_img stable-trading-behavior-not-prediction-fig03.webp %}
+
 - 从追涨杀跌到系统化：这是一条可以复制的路径
 
 - 一个场景对比：同样的判断力，两种截然不同的结果
+
+{% asset_img stable-trading-behavior-not-prediction-fig04.webp %}
 
 - 怎么开始把自己的交易动作固定下来
 
@@ -28,6 +39,8 @@ categories: 交易
 - 与常见的稳定盈利讨论有什么不同
 
 - 自检清单：你的交易行为稳定吗
+
+{% asset_img stable-trading-behavior-not-prediction-fig05.webp %}
 
 - 写在最后
 
@@ -120,3 +133,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己最近的开仓止损加减仓动作，到底有没有保持一致，光靠回忆是不够的，需要一份真实的交易数据反馈。
+

@@ -5,19 +5,34 @@ tags: [交易, K线, 均线, 合约]
 categories: 交易
 ---
 
+{% asset_img technical-analysis-fundamentals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/technical-analysis-fundamentals/
 
 - 引子：一个问题让我重新想起14年前
 
+{% asset_img article-318-fig01.webp %}
+
 - 技术分析分析的不是价格，是集体行为
+
+{% asset_img article-318-fig02.webp %}
 
 - 重新理解K线：它们在说什么
 
+{% asset_img article-318-fig03.webp %}
+
 - 知识和系统是两件事：为什么学好了还是亏钱
+
+{% asset_img article-318-fig04.webp %}
 
 - 如何真正学好技术分析：四个缺一不可的阶段
 
+{% asset_img article-318-fig05.webp %}
+
 - 把视角拉高：从混乱到清晰的交易逻辑
+
+{% asset_img article-318-fig06.webp %}
 
 - 总结
 
@@ -266,3 +281,4 @@ categories: 交易
 - 放弃确定性：从找百分百机会到概率博弈的思维跃迁
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

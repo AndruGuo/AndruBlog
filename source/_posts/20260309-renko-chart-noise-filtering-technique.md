@@ -5,19 +5,34 @@ tags: [交易, K线, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img renko-chart-noise-filtering-technique-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/renko-chart-noise-filtering-technique/
 
 - 引子
 
+{% asset_img article-405-fig01.webp %}
+
 - 什么是砖形图：一种基于价格移动的图表
+
+{% asset_img article-405-fig02.webp %}
 
 - 砖形图的核心优势：趋势看得见，噪音看不见
 
+{% asset_img article-405-fig03.webp %}
+
 - 砖形图的局限性：它不告诉你所有真相
+
+{% asset_img article-405-fig04.webp %}
 
 - 如何正确使用砖形图：参数设置和配合方法
 
+{% asset_img article-405-fig05.webp %}
+
 - 总结
+
+{% asset_img article-405-fig07.webp %}
 
 
 
@@ -199,6 +214,8 @@ K线图负责告诉你精确的入场和止损：在砖形图确认的大方向�
 
 这就是为什么我说砖形图不是一个独立的交易系统，而是一个帮助你在合适的时候做正确事情的工具。你还需要有自己的方法来判断当前是否适合趋势交易，砖形图本身无法告诉你这件事。
 
+{% asset_img article-405-fig06.webp %}
+
 砖形图的实战配置建议（以外汇为例）
 
 如果你想开始测试砖形图，以下是一个实际可以操作的起点：
@@ -240,3 +257,4 @@ K线图负责告诉你精确的入场和止损：在砖形图确认的大方向�
 - 趋势跟踪还是震荡交易：决定盈亏的不是预测能力
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

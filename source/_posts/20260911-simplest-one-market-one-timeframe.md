@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img simplest-one-market-one-timeframe-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/simplest-one-market-one-timeframe/
 
 - 一、六个必须在开始之前定死的参数
@@ -56,6 +59,8 @@ categories: 交易
 止损建议用波动率而不是固定点数或固定百分比，因为同一个品种在不同时期的正常波动幅度不同，固定值在低波动期太宽、在高波动期太窄。
 
 出场规则必须和入场同样机械。大多数最简系统的漏洞都在出场上：入场写得很清楚，出场写成「看情况减仓」，于是整套系统的盈亏比完全由临场情绪决定。
+
+{% asset_img simplest-one-market-one-timeframe-fig01.webp %}
 
 ## 三、一个填满的示例
 
@@ -127,6 +132,8 @@ categories: 交易
 
 真正会增长的是你对这套规则在各种环境下表现的了解，那部分知识存在记录里，不存在规则里。
 
+{% asset_img simplest-one-market-one-timeframe-fig02.webp %}
+
 ## 写在最后
 
 最简系统难的地方从来不是设计，是在跑满 50 笔之前不动它。
@@ -138,3 +145,4 @@ categories: 交易
 最简系统真正约束的不是市场，是你想改它的那只手。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。文中示例参数仅用于说明系统结构，不构成可直接使用的交易策略。交易有风险，入市须谨慎。
+

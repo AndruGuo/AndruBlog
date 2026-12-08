@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img retail-trader-behavior-risk-signals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/retail-trader-behavior-risk-signals/
 
 - 引子
@@ -276,3 +279,4 @@ FOMO驱动的入场，有几个特征：
 - 为什么你总是亏钱：主观交易的致命陷阱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

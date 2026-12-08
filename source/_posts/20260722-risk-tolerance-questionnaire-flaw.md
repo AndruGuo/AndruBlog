@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 交易心理, 回测]
 categories: 交易
 ---
 
+{% asset_img risk-tolerance-questionnaire-flaw-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/risk-tolerance-questionnaire-flaw/
 
 - 引子：被问卷分类成「稳健型」的人，为什么一亏钱就崩溃
@@ -168,3 +171,4 @@ categories: 交易
 认清这套结构性缺陷，不是要你彻底否定风险测评这套体系，而是要你多留一个心眼：分数只是一个起点，不是终点。真正决定你能不能拿住一笔投资的，永远是你在真实压力下的实际反应，而不是你在填问卷那一刻，心平气和想象出来的那个更冷静、更理性的自己。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

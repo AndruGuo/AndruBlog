@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 复盘]
 categories: 交易
 ---
 
+{% asset_img small-capital-trading-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/small-capital-trading-strategy/
 
 - 引子：等有钱了再认真，这是最贵的借口
@@ -378,3 +381,4 @@ Lester说过一个很直接的观点：小资金不是你的问题，用错方�
 - 你的复利是怎么被打断的
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

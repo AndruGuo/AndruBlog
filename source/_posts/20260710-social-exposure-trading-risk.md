@@ -5,27 +5,42 @@ tags: [交易, 杠杆, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img social-exposure-trading-risk-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/social-exposure-trading-risk/
 
 - 引子：你算过仓位风险，但算过社交风险吗
 
+{% asset_img social-exposure-trading-risk-fig01.webp %}
+
 - 场景一：仓位一旦被知道，你就成了被精准狩猎的目标
+
+{% asset_img social-exposure-trading-risk-fig02.webp %}
 
 - 该怎么把握边界
 
 - 场景二：公开喊单之后，你会被跟单者的情绪反过来绑架
 
+{% asset_img social-exposure-trading-risk-fig03.webp %}
+
 - 该怎么把握边界
 
 - 场景三：身份一旦曝光，你就从交易者变成了攻击目标
+
+{% asset_img social-exposure-trading-risk-fig04.webp %}
 
 - 该怎么把握边界
 
 - 场景四：越是公开承诺过的判断，越不敢认错止损
 
+{% asset_img social-exposure-trading-risk-fig05.webp %}
+
 - 该怎么把握边界
 
 - 分享和暴露之间，那条边界到底该怎么划
+
+{% asset_img social-exposure-trading-risk-fig06.webp %}
 
 - 写在最后
 
@@ -152,3 +167,4 @@ categories: 交易
 说到这里，也顺带说一句，社交暴露的很多代价，本质上和交易纪律的漏洞是同一类问题：都是因为没有把边界提前写清楚，才让自己在情绪最脆弱的时候被外部因素牵着走。想要真正克服情绪化交易，光靠管住嘴还不够，还需要一套能每天检查执行情况的工具。也正因为这样，我们做了一款工具，帮你把每天的交易纪律执行情况变成一个可以追踪的分数，看看自己到底是不是又管不住手了。
 
 免责声明：本文为交易心理与个人隐私保护方法分享，所有内容仅用于交易纪律与风险管理的学习交流，不构成任何投资建议，也不涉及对任何具体个人或机构的指控。市场有风险，社交有代价，请根据自身情况独立判断，谨慎决策。
+

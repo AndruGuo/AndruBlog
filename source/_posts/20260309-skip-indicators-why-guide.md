@@ -5,6 +5,9 @@ tags: [交易, K线, 均线, MACD]
 categories: 交易
 ---
 
+{% asset_img skip-indicators-why-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/skip-indicators-why-guide/
 
 - 引子：我也曾是指标重度用户
@@ -215,10 +218,15 @@ MACD在下面，RSI在旁边，均线一根接一根（5日、10日、20日、60
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-short-term-indicators-compared-thumb.webp %}
+
 短线五指标横向对比
 
 前四个回答的是同一个问题，所以同时看两个以上基本是重复劳动，更糟的是它们会互相印证，制造出「多个指标都确认了」的错觉。要搭配就选不同类型的。DMI 是这五个里唯一判断趋势强弱的。
 
+{% asset_img macd-vs-rsi-thumb.webp %}
+
 MACD 和 RSI 怎么选
 
 它们分属趋势类和摆动类，不是竞争关系。真正该问的不是选哪个，是当前行情适合用哪一类。如果只能留一个，留 MACD，它的柱状线信息密度更高。
+

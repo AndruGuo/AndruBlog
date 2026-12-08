@@ -5,11 +5,18 @@ tags: [交易, 复盘, 投资]
 categories: 交易
 ---
 
+{% asset_img stock-tip-group-scam-identify-routines-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/stock-tip-group-scam-identify-routines/
 
 - 引子：为什么这个问题值得单独拆
 
+{% asset_img stock-tip-group-scam-identify-routines-fig01.webp %}
+
 - 先过第一道筛子：荐股本身需要资质
+
+{% asset_img stock-tip-group-scam-identify-routines-fig02.webp %}
 
 - 套路一：免费荐股，先建立信任
 
@@ -22,6 +29,8 @@ categories: 交易
 - 套路五：用补亏损、分成话术锁住你
 
 - 进群前的三个查证动作
+
+{% asset_img stock-tip-group-scam-identify-routines-fig03.webp %}
 
 - 三种容易被误伤的正规服务
 
@@ -138,3 +147,4 @@ categories: 交易
 荐股群的本质是用「别人替你做判断」来换你的钱，而交易这件事，最终的判断和后果都是自己的。关于这一点，很多人是在亏过一次之后才真正明白。如果你想知道自己在盘中有多容易被别人的话术带着走，可以先量一量自己的冲动程度。
 
 免责声明：本文仅为知识分享，不构成投资建议或法律意见。文中的监管提示和案件信息来自公开报道，口径可能有差异，请以证监会、证券业协会等官方渠道的最新信息为准。股市有风险，投资需谨慎。
+

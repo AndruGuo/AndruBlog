@@ -5,19 +5,34 @@ tags: [交易, K线, ICT, 威科夫]
 categories: 交易
 ---
 
+{% asset_img technical-analysis-learning-path-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/technical-analysis-learning-path/
 
 - 引子
 
+{% asset_img article-320-fig01.webp %}
+
 - 为什么越学越乱：方法论本身就没有统一标准
+
+{% asset_img article-320-fig02.webp %}
 
 - 技术分析的真实分类：你首先要知道自己在学哪一派
 
+{% asset_img article-320-fig03.webp %}
+
 - 正确的学习路径：先学一个系统，再说其他
+
+{% asset_img article-320-fig04.webp %}
 
 - 如何判断一个方法是否值得学
 
+{% asset_img article-320-fig05.webp %}
+
 - 补充：几个容易走的弯路
+
+{% asset_img article-320-fig06.webp %}
 
 - 总结
 
@@ -304,3 +319,4 @@ categories: 交易
 学技术分析时经常在不同资料里看到不同叫法，其实指的是同一件事：
 
 搜不到内容时，先换个说法再搜一遍，很多时候不是没人写过，是叫法不同。
+

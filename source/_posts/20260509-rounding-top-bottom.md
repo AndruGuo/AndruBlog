@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img rounding-top-bottom-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/rounding-top-bottom/
 
 - 一、什么是圆顶圆底
@@ -14,6 +17,8 @@ categories: 交易
 - 为什么这种形态重要
 
 - 二、圆顶圆底的 6 个识别标准
+
+{% asset_img rounding-top-bottom-fig01.webp %}
 
 - 标准 1：曲线必须圆滑
 
@@ -470,3 +475,4 @@ categories: 交易
 - 圆顶圆底形态（本篇）
 
 把这 4 篇连起来，你拥有了完整的”经典反转形态知识库”。
+

@@ -5,6 +5,9 @@ tags: [交易, ICT, SMC, 交易心理]
 categories: 交易
 ---
 
+{% asset_img supply-demand-zone-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/supply-demand-zone-criteria/
 
 - 一、供需区的两套口径：经典供需派和 SMC
@@ -48,6 +51,8 @@ categories: 交易
 ## 二、四条判据一次列完
 
 四条同时成立才算一个可用的供需区。其中第三条淘汰的候选最多，因为图上大部分好看的区域早就被回踩过了。
+
+{% asset_img supply-demand-zone-criteria-fig01.webp %}
 
 ## 三、和支撑压力位的三点区别
 
@@ -129,6 +134,8 @@ categories: 交易
 
 这种情况按缺口处理，不按供需区处理。 跳空说明有外部信息驱动，不是订单堆积的自然结果。缺口该怎么分类和处理，缺口什么情况下会回补那篇有四类缺口的分类判据。
 
+{% asset_img supply-demand-zone-criteria-fig02.webp %}
+
 ## 七、四个失效场景
 
 A股一字板不适用。涨跌停封死期间没有有效的基底和离开腿。
@@ -163,14 +170,21 @@ A股一字板不适用。涨跌停封死期间没有有效的基底和离开腿�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img bar-counting-variants-in-practice-thumb.webp %}
+
 数K线的变体与实战判断
 
 标准高2、更深的高2、数到高4。数字越大质量越差，高1到高2是质量提升，高3高4则说明买方一直走不出去。数到高4基本可以判定已经进入交易区间。
+
+{% asset_img channel-is-a-sloped-range-thumb.webp %}
 
 通道就是倾斜的交易区间
 
 上升通道里同样有人在上轨卖出、下轨买入，结构和水平区间完全一样，只是整体在移动。把通道理解成倾斜的区间，就知道上轨附近该减仓而不是加仓。
 
+{% asset_img counting-bars-h1-h2-l1-l2-thumb.webp %}
+
 数K线技巧：高1高2低1低2
 
 把「回调结束了没有」这个模糊判断，变成一个可以数的客观事实：高点有没有超过前一根，这是二元的，换个人来数结果一样。高2 是这套体系里最常用的进场信号。
+

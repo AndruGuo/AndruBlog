@@ -5,21 +5,38 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img six-essentials-one-quality-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/six-essentials-one-quality-trading/
 
 - 第一件事：风险管理
 
+{% asset_img article-016-fig01.webp %}
+
 - 第二件事：系统性
+
+{% asset_img article-016-fig02.webp %}
 
 - 第三件事：耐心
 
+{% asset_img article-016-fig03.webp %}
+
 - 第四件事：客观性
+
+{% asset_img article-016-fig04.webp %}
 
 - 第五件事：适应性
 
+{% asset_img article-016-fig05.webp %}
+
 - 第六件事：记录复盘
 
+{% asset_img article-016-fig06.webp %}
+
 - 这6件事共同指向1个关键品质：自律
+
+{% asset_img article-016-fig07.webp %}
 
 - 从6件事里找到你最欠缺的那一件
 
@@ -174,3 +191,4 @@ categories: 交易
 - 新手交易者最常犯的5个错误
 
 本文内容仅作教育分享，不构成任何投资建议。
+

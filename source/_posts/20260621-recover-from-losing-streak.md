@@ -5,23 +5,42 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img recover-from-losing-streak-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/recover-from-losing-streak/
 
 - 引子：让你真正受伤的，往往不是那几笔亏损
 
+{% asset_img recover-from-losing-streak-fig01.webp %}
+
 - 连亏时最危险的，不是亏损，是心态崩了开始乱来
+
+{% asset_img recover-from-losing-streak-fig02.webp %}
 
 - 为什么你越想快速翻本，陷得越深
 
+{% asset_img recover-from-losing-streak-fig03.webp %}
+
 - 自救第一步：先停手，把仓位和频率都降下来
+
+{% asset_img recover-from-losing-streak-fig04.webp %}
 
 - 自救第二步：回到复盘，搞清楚是系统问题还是执行问题
 
+{% asset_img recover-from-losing-streak-fig05.webp %}
+
 - 自救第三步：接受回撤是正常的，别跟概率较劲
+
+{% asset_img recover-from-losing-streak-fig06.webp %}
 
 - 自救第四步：用小仓位，把信心一点点重建起来
 
+{% asset_img recover-from-losing-streak-fig07.webp %}
+
 - 什么时候，你该停下来求助
+
+{% asset_img recover-from-losing-streak-fig08.webp %}
 
 - 写在最后
 
@@ -196,3 +215,4 @@ categories: 交易
 低谷期不可怕，可怕的是一个人在低谷里，没人拉你一把。
 
 本文为交易教育与复盘方法分享，不构成任何投资建议。市场有风险，交易需谨慎，请根据自身情况独立决策。
+

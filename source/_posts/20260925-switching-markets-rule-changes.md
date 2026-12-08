@@ -5,9 +5,14 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img switching-markets-rule-changes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/switching-markets-rule-changes/
 
 - 一、五项规则总表
+
+{% asset_img switching-markets-rule-changes-fig01.webp %}
 
 - 二、从 A 股到期货：四个习惯会坏
 
@@ -18,6 +23,8 @@ categories: 交易
 - 五、规则变了，你的交易规则哪些要重测
 
 - 六、迁移前的五步清单
+
+{% asset_img switching-markets-rule-changes-fig02.webp %}
 
 - 七、想系统学可以去哪
 
@@ -132,6 +139,9 @@ A 股这一列的细节，站内有单独的拆解：T+1 到底是什么意思�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img funding-rate-and-liquidation-price-thumb.webp %}
+
 资金费率与强平价
 
 资金费率在多空之间转移，按仓位名义价值计费，极端读数不预示方向但预示波动，第一反应应该是降杠杆而不是反手。强平价会随权益变化而移动，加仓之后一定要重新看一眼。永远不要把强平价当成止损位。
+

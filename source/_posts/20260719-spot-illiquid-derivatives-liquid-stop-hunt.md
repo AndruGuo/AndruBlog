@@ -5,25 +5,42 @@ tags: [交易, K线, 止损, 比特币]
 categories: 交易
 ---
 
+{% asset_img spot-illiquid-derivatives-liquid-stop-hunt-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/spot-illiquid-derivatives-liquid-stop-hunt/
 
 - 引子：为什么这一次，止损没有保护你
+
+{% asset_img spot-illiquid-derivatives-liquid-stop-hunt-fig01.webp %}
 
 - 止损这套方法论，藏着一个没人告诉你的前提
 
 - 现货和合约，从来不是同一个流动性
 
+{% asset_img spot-illiquid-derivatives-liquid-stop-hunt-fig02.webp %}
+
 - 谁在利用这个错配，怎么利用的
+
+{% asset_img spot-illiquid-derivatives-liquid-stop-hunt-fig03.webp %}
 
 - 教科书止损法，为什么反而变成了靶心
 
+{% asset_img spot-illiquid-derivatives-liquid-stop-hunt-fig04.webp %}
+
 - 交易前的自查清单：这个标的有没有结构性风险
 
+{% asset_img spot-illiquid-derivatives-liquid-stop-hunt-fig05.webp %}
+
 - 结构错配之下，风险管理该怎么改
+
+{% asset_img spot-illiquid-derivatives-liquid-stop-hunt-fig06.webp %}
 
 - 战术层面怎么应对：三篇延伸阅读
 
 - 写在最后
+
+{% asset_img spot-illiquid-derivatives-liquid-stop-hunt-fig07.webp %}
 
 很多交易者相信一件事：只要把止损设在技术上合理的位置，比如前低下方、支撑位下方一个ATR，风险就被控制住了。这个信念支撑着无数人的交易系统，也是几乎所有交易教科书的核心建议。但这个信念有一个从没被拆开检验过的前提：这个标的的价格，是由真实的买卖盘决定的。一旦这个前提不成立，教科书止损法不是效果打折，而是从根子上失效。今天要讲的，就是这个前提为什么会崩塌，以及为什么某些标的上，你设的止损位越”标准”，越容易被精准点爆。
 
@@ -146,3 +163,4 @@ categories: 交易
 交易里最贵的教训，往往不是因为你不懂某个技巧，而是因为你从没意识到，自己一直站在一个错误的假设上做判断。希望这篇文章能帮你把这个假设找出来，补上这一课。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。市场有风险，交易需谨慎，请根据自身风险承受能力独立决策。
+

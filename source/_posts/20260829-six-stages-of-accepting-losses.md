@@ -5,21 +5,38 @@ tags: [交易, 资金管理, 止损, 期货]
 categories: 交易
 ---
 
+{% asset_img six-stages-of-accepting-losses-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/six-stages-of-accepting-losses/
 
 - 引子
 
+{% asset_img six-stages-of-accepting-losses-fig01.webp %}
+
 - 第一层：拒绝，宁可死扛也不承认这笔单子错了
+
+{% asset_img six-stages-of-accepting-losses-fig02.webp %}
 
 - 第二层：努力规避，拼命找一个永远不会错的方法
 
+{% asset_img six-stages-of-accepting-losses-fig03.webp %}
+
 - 第三层：承认亏损的合理性，给每一笔单子都上止损
+
+{% asset_img six-stages-of-accepting-losses-fig04.webp %}
 
 - 第四层：意识到盈亏同源，止损和暴利是同一套逻辑
 
+{% asset_img six-stages-of-accepting-losses-fig05.webp %}
+
 - 第五层：得失随缘，剩下的都是资金管理和运气
 
+{% asset_img six-stages-of-accepting-losses-fig06.webp %}
+
 - 第六层：我爱亏损，连续小亏是把聪明人挡在门外的筛子
+
+{% asset_img six-stages-of-accepting-losses-fig07.webp %}
 
 - 写在最后
 
@@ -122,3 +139,4 @@ categories: 交易
 如果你现在还在第一层或者第二层挣扎，不用觉得羞耻，这条路上几乎每一个人都从这里起步过。你可以问自己一个具体的问题：上一笔亏损单子，是在计划好的止损位离场的，还是拖到实在扛不住才离场的。这个问题的答案，大致能告诉你自己现在站在哪一层。
 
 交易有风险，本文不构成任何投资建议。
+

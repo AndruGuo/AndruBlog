@@ -5,13 +5,22 @@ tags: [交易, 止损, 仓位管理, 均线]
 categories: 交易
 ---
 
+{% asset_img setting-stop-loss-levels-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/setting-stop-loss-levels-strategy/
 
 - 引子：你的止损是怎么定的
 
+{% asset_img article-214-fig01.webp %}
+
 - 一、止损的根本原则：放在逻辑被证伪的地方
 
+{% asset_img article-214-fig02.webp %}
+
 - 二、三类有效止损位置的具体识别方法
+
+{% asset_img article-214-fig03.webp %}
 
 - 第一类：结构高低点之外
 
@@ -21,13 +30,23 @@ categories: 交易
 
 - 三、为什么止损要放在技术位外侧，而不是正好在上面
 
+{% asset_img article-214-fig04.webp %}
+
 - 四、整数位止损：为什么精准被扫不是运气差
+
+{% asset_img article-214-fig05.webp %}
 
 - 五、止损距离与仓位的联动计算
 
+{% asset_img article-214-fig06.webp %}
+
 - 六、实操避坑：常见的四个止损错误
 
+{% asset_img article-214-fig07.webp %}
+
 - 七、一套可以立刻用上的止损决策流程
+
+{% asset_img article-214-fig08.webp %}
 
 - 总结
 
@@ -338,3 +357,4 @@ categories: 交易
 - 仓位管理：为什么你总是赚小亏大
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

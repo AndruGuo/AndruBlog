@@ -5,17 +5,30 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img right-direction-wrong-position-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/right-direction-wrong-position/
 
 - 引子：看对方向，是最不值钱的能力
 
+{% asset_img right-direction-wrong-position-fig01.webp %}
+
 - 机制一：进场位置太差，一个正常回撤就被扫掉
+
+{% asset_img right-direction-wrong-position-fig02.webp %}
 
 - 机制二：仓位太重，价格还没到目标你自己先割了
 
+{% asset_img right-direction-wrong-position-fig04.webp %}
+
 - 机制三：被双向波动来回扫，主力先洗多头再洗空头
 
+{% asset_img right-direction-wrong-position-fig06.webp %}
+
 - 三个机制，其实是同一个病
+
+{% asset_img right-direction-wrong-position-fig08.webp %}
 
 - 写在最后
 
@@ -61,6 +74,8 @@ categories: 交易
 
 被扫掉的那一刻，趋势没有任何变化。回撤结束，行情继续往上，你看对的方向原封不动地兑现，只是你已经不在车上。
 
+{% asset_img right-direction-wrong-position-fig03.webp %}
+
 这里的核心矛盾是：你的止损放在了”正常波动会触及”的范围里，而不是”趋势真的失效”的位置上。
 
 说白了，你的止损不是被趋势打掉的，是被噪音打掉的。
@@ -93,6 +108,8 @@ categories: 交易
 
 跟机制一的剧情一样，你刚割完，行情就掉头兑现了你当初的判断。
 
+{% asset_img right-direction-wrong-position-fig05.webp %}
+
 这里有个很多人忽略的真相：同样一段回撤，仓位轻的人觉得是小波动，仓位重的人觉得是天塌了。
 
 回撤的幅度是客观的，可它带给你的心理压力，被仓位大小放大了。仓位越重，放大倍数越高。重到一定程度，任何一个正常波动在你眼里都是灭顶之灾。
@@ -120,6 +137,8 @@ categories: 交易
 于是它先往下插一针，把下方多头的止损全部扫掉，扫的是看多的人。多头被打出去之后，价格迅速拉回。接着它再往上插一针，把追涨的、上方空头的止损也扫掉，扫的是另一拨人。
 
 一来一回，两个方向的人都被插了出去。等两边的浮筹清理干净，真正的趋势才开始启动。
+
+{% asset_img right-direction-wrong-position-fig07.webp %}
 
 最残酷的地方在于：整个过程里，趋势的大方向从头到尾没有变过。 你看多看对了，却在下插那一针被洗掉。你不甘心反手做空，又在上插那一针被洗掉。两个方向你都看对过，两个方向你都亏了钱。
 
@@ -182,3 +201,4 @@ categories: 交易
 判断对，只是第一步。 拿得到，才是赚到钱。
 
 免责声明：本文内容仅为交易方法论与认知层面的探讨，不构成任何投资建议或操作指引。市场有风险，交易需谨慎。文中所述的进场位置、仓位管理、止损设置等方法，均需结合个人风险承受能力、资金状况和具体品种特性独立判断。任何依据本文内容做出的交易决策，其风险与后果由操作者自行承担。
+

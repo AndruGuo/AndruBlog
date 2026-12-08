@@ -5,21 +5,36 @@ tags: [交易, 仓位管理, 趋势交易, 震荡]
 categories: 交易
 ---
 
+{% asset_img signal-vs-noise-investing-framework-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/signal-vs-noise-investing-framework/
 
 - 引子
 
+{% asset_img signal-vs-noise-investing-framework-fig01.webp %}
+
 - 噪音的画像：数量巨大、传播极快、对真实价值的影响趋近于零
 
+{% asset_img signal-vs-noise-investing-framework-fig02.webp %}
+
 - 信号躲在无聊的地方：真正决定资产走向的三类信息
+
+{% asset_img signal-vs-noise-investing-framework-fig03.webp %}
 
 - 大脑天生偏爱噪音：三个认知机制在拖你下水
 
 - 过滤方法一：拉长你的信息更新周期
 
+{% asset_img signal-vs-noise-investing-framework-fig05.webp %}
+
 - 过滤方法二：建立一份”值得调仓的信息类型清单”
 
+{% asset_img signal-vs-noise-investing-framework-fig06.webp %}
+
 - 过滤方法三：一周检验法，问自己一个反直觉的问题
+
+{% asset_img signal-vs-noise-investing-framework-fig07.webp %}
 
 - 写在最后
 
@@ -170,3 +185,4 @@ categories: 交易
 市场从不缺信息，缺的是分辨信息的能力。学会把噪音关在门外，你才有余力去看见真正重要的东西。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,25 +5,40 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img take-profit-science-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/take-profit-science/
 
 - 一、还原你的心理过程
 
+{% asset_img take-profit-science-fig01.webp %}
+
 - 二、处置效应：你的大脑在欺骗你
+
+{% asset_img take-profit-science-fig02.webp %}
 
 - 处置效应在交易中的连锁反应
 
 - 三、三种止盈方法全对比
 
+{% asset_img take-profit-science-fig03.webp %}
+
 - 方法一：固定止盈（涨10%就跑）
+
+{% asset_img take-profit-science-fig04.webp %}
 
 - 方法二：移动止盈（最高价回撤5%离场）
 
 - 方法三：ATR止盈（波动率动态调整）
 
+{% asset_img take-profit-science-fig05.webp %}
+
 - 三种方法收益对比
 
 - 四、三种方法怎么选？
+
+{% asset_img take-profit-science-fig06.webp %}
 
 - 震荡行情 → 固定止盈
 
@@ -223,6 +238,8 @@ ATR衡量的是市场近期的波动幅度。波动大的时候，ATR值大，�
 
 视频里讲了三种方法各自的适用场景，但有一个进阶策略视频里没展开，三种方法可以组合使用。
 
+{% asset_img take-profit-science-fig07.webp %}
+
 具体怎么组合？分仓执行：
 
 第一部分仓位（50%）：固定止盈。 设定一个合理的盈利目标（比如2R或3R），到了就平掉一半。这部分的目的是锁定确定性利润，解决”浮盈回吐”的心理焦虑。
@@ -284,3 +301,4 @@ ATR衡量的是市场近期的波动幅度。波动大的时候，ATR值大，�
 评论区聊聊：你平时用哪种止盈方法？有没有过”卖早了然后看着涨到天上”的经历？
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。文中提到的止盈方法和ATR参数仅为教学示例，实际交易需根据个人情况和市场环境做出判断。
+

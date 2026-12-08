@@ -5,25 +5,42 @@ tags: [交易, 交易心理, 流动性]
 categories: 交易
 ---
 
+{% asset_img small-capital-information-edge-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/small-capital-information-edge/
 
 - 引子：你羡慕的那些资源，其实是别人的枷锁
 
+{% asset_img small-capital-information-edge-fig01.webp %}
+
 - 小资金的劣势清单：先老实承认，再谈翻盘
+
+{% asset_img small-capital-information-edge-fig02.webp %}
 
 - 大资金甩不掉的镣铐：容量
 
+{% asset_img small-capital-information-edge-fig03.webp %}
+
 - 小资金能去的地方，比你想象的宽得多
+
+{% asset_img small-capital-information-edge-fig04.webp %}
 
 - 但光有资格进场不够：机会摆在那，你未必看得见
 
+{% asset_img small-capital-information-edge-fig05.webp %}
+
 - 信息差从哪里来：别人的渠道抢不来，自己的观察抢不走
+
+{% asset_img small-capital-information-edge-fig06.webp %}
 
 - 方法一：主动收窄，专注一两个细分领域
 
 - 方法二：建立自己的观察和记录习惯
 
 - 一个具体的例子：从零散关注到系统认知
+
+{% asset_img small-capital-information-edge-fig07.webp %}
 
 - 信息差比本金多少更值钱的三个理由
 
@@ -160,3 +177,4 @@ categories: 交易
 如果你现在正因为本金小而觉得低人一等，不妨换个问题问自己：过去一个月，我有没有在哪个细分领域，比市场上大多数人多知道一点什么？如果答案是有，那份多知道的东西，就是你正在积累的信息差，也是比本金规模更值钱的东西。如果答案是没有，那今天就是开始的最好时机。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

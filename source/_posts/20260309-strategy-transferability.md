@@ -5,19 +5,34 @@ tags: [交易, 止损, 比特币, 期货]
 categories: 交易
 ---
 
+{% asset_img strategy-transferability-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/strategy-transferability/
 
 - 引子
 
+{% asset_img strategy-transferability-fig01.webp %}
+
 - 策略迁移最常见的误区：赚了钱就以为方法是对的
+
+{% asset_img strategy-transferability-fig02.webp %}
 
 - 什么决定了策略能不能迁移
 
+{% asset_img strategy-transferability-fig03.webp %}
+
 - 即使底层逻辑通用，也有三个地方需要重新校准
+
+{% asset_img strategy-transferability-fig04.webp %}
 
 - 迁移前必须走的验证流程
 
+{% asset_img strategy-transferability-fig05.webp %}
+
 - 一个实际的案例拆解
+
+{% asset_img strategy-transferability-fig06.webp %}
 
 - 总结
 
@@ -246,3 +261,4 @@ categories: 交易
 - 交易系统失效的三个根本原因
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

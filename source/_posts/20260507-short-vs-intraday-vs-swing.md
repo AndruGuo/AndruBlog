@@ -5,11 +5,16 @@ tags: [交易, 止损, 新手入门, 投资]
 categories: 交易
 ---
 
+{% asset_img short-vs-intraday-vs-swing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/short-vs-intraday-vs-swing/
 
 - 一、先把 4 种赛道讲清楚
 
 - 二、为什么散户执着于短线：神经机制的真相
+
+{% asset_img short-vs-intraday-vs-swing-fig01.webp %}
 
 - 短线的”多巴胺反馈回路”
 
@@ -18,6 +23,8 @@ categories: 交易
 - 为什么人均都在错的赛道
 
 - 三、3 个维度判断你适合哪个赛道
+
+{% asset_img short-vs-intraday-vs-swing-fig02.webp %}
 
 - 维度 1：人格类型
 
@@ -34,6 +41,8 @@ categories: 交易
 - 错配 3：高焦虑人格做长线
 
 - 五、找到匹配赛道后怎么开始
+
+{% asset_img short-vs-intraday-vs-swing-fig03.webp %}
 
 - 日内交易入门（适合：高焦虑 + 中等资金 + 时间充裕）
 
@@ -368,3 +377,4 @@ categories: 交易
 这才是稳定盈利的真正路径。
 
 日内交易系列下一篇：日内交易亏损的9个隐性真相：技术之外的状态系统。如果你已经选定日内赛道但还是亏损，看这一篇。
+

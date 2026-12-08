@@ -5,23 +5,42 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img speculation-fascination-clarity-vs-ambiguity-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/speculation-fascination-clarity-vs-ambiguity/
 
 - 引子：那个说不清为什么赢的人，反而最被人崇拜
 
+{% asset_img speculation-fascination-clarity-vs-ambiguity-fig01.webp %}
+
 - 模糊本身自带解释力：像一张没有清晰定义的签文
+
+{% asset_img speculation-fascination-clarity-vs-ambiguity-fig02.webp %}
 
 - 黑箱的诱惑：清晰的事物没有神秘性，模糊的事物自带想象空间
 
+{% asset_img speculation-fascination-clarity-vs-ambiguity-fig03.webp %}
+
 - 运气与技巧交织：说不清楚的东西为什么更让人上瘾
+
+{% asset_img speculation-fascination-clarity-vs-ambiguity-fig04.webp %}
 
 - 事后归因：模糊的决策特别容易被讲成传奇
 
+{% asset_img speculation-fascination-clarity-vs-ambiguity-fig05.webp %}
+
 - 交易系统存在的意义：把模糊变成清晰的是非题
+
+{% asset_img speculation-fascination-clarity-vs-ambiguity-fig06.webp %}
 
 - 消灭模糊为什么这么难：它牵扯到的是自我认同，不只是方法选择
 
+{% asset_img speculation-fascination-clarity-vs-ambiguity-fig07.webp %}
+
 - 怎么判断自己有没有掉进模糊魅力的陷阱
+
+{% asset_img speculation-fascination-clarity-vs-ambiguity-fig08.webp %}
 
 - 写在最后
 
@@ -158,3 +177,4 @@ categories: 交易
 这个过程注定反直觉，因为它要求你放弃被崇拜、被认为有天赋的心理报酬，换取一种听起来平淡得多的东西：活得久一点，亏得少一点。听起来不够精彩，但市场从来不按精彩程度发钱，它只按规则的清晰程度和执行的稳定程度发钱。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

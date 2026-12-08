@@ -5,23 +5,42 @@ tags: [交易, 交易心理, 震荡, 流动性]
 categories: 交易
 ---
 
+{% asset_img sell-put-hidden-risk-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/sell-put-hidden-risk/
 
 - 引子：一个听起来很划算的交易
 
+{% asset_img sell-put-hidden-risk-fig01.webp %}
+
 - 先看清收益结构：赚的有限，亏的没有明确上限
+
+{% asset_img sell-put-hidden-risk-fig02.webp %}
 
 - “到期结果”和”中途路径”是两件完全不同的事
 
+{% asset_img sell-put-hidden-risk-fig03.webp %}
+
 - 保证金追缴：你可能在到期前就已经出局
+
+{% asset_img sell-put-hidden-risk-fig04.webp %}
 
 - 快速下探时，流动性往往同时消失
 
+{% asset_img sell-put-hidden-risk-fig05.webp %}
+
 - 一个具体的数字推演
+
+{% asset_img sell-put-hidden-risk-fig06.webp %}
 
 - 三个常见的认知误区
 
+{% asset_img sell-put-hidden-risk-fig07.webp %}
+
 - 想用卖PUT做折价买入，可以怎么控制风险
+
+{% asset_img sell-put-hidden-risk-fig08.webp %}
 
 - 写在最后
 
@@ -164,3 +183,4 @@ categories: 交易
 如果你正在做类似仓位管理和资金分配这类基础功课，不妨把卖PUT也纳入同一套仓位纪律里去衡量，而不是单独当成一个”稳赚小钱”的偏门操作。至于保证金追缴和强制平仓是怎么一步步把一笔看似安全的仓位推向失控的，值得你花时间认真理解一遍，这比记住任何一套期权公式都更重要。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。期权属于高风险衍生品，涉及保证金和强制平仓机制，入市前请充分了解相关规则，交易有风险，入市需谨慎。
+

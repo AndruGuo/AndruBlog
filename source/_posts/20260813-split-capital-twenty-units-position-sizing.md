@@ -5,19 +5,34 @@ tags: [交易, 资金管理, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img split-capital-twenty-units-position-sizing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/split-capital-twenty-units-position-sizing/
 
 - 引子
 
+{% asset_img split-capital-twenty-units-position-sizing-fig01.webp %}
+
 - 为什么资金管理排在心态之后、信号之前
+
+{% asset_img split-capital-twenty-units-position-sizing-fig02.webp %}
 
 - 分20份分仓法：具体怎么算、怎么用
 
+{% asset_img split-capital-twenty-units-position-sizing-fig03.webp %}
+
 - 持仓和出场怎么配合分仓框架
+
+{% asset_img split-capital-twenty-units-position-sizing-fig04.webp %}
 
 - 分20份、固定百分比仓位法、凯利公式，怎么选
 
+{% asset_img split-capital-twenty-units-position-sizing-fig05.webp %}
+
 - 写在最后
+
+{% asset_img split-capital-twenty-units-position-sizing-fig06.webp %}
 
 一位交易者曾经负债累累，靠一套朴素到近乎笨拙的资金管理方法重新爬出来：把本金分成20份，每份固定金额，用最小单位死死控制单笔风险敞口。他不建议任何人负债交易，因为负债带来的心理压力会在信号出现之前就逼你提前下注，把整套交易系统的纪律拆得七零八落。这篇文章完整拆解他的交易体系框架：心态、资金管理、交易信号、持仓、出场，讲清楚为什么资金管理必须排在心态之后、信号之前，以及分20份这种最朴素的仓位控制法，为什么对小资金新手反而是最实用的选择。
 
@@ -132,3 +147,4 @@ categories: 交易
 交易能不能做下去，不取决于你这一单能赚多少，取决于你这一单最多能亏多少。先想清楚最坏情况，再谈最好情况。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

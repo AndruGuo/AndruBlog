@@ -5,19 +5,32 @@ tags: [交易, 仓位管理, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img soros-odds-not-win-rate-pound-short-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/soros-odds-not-win-rate-pound-short/
 
 - 引子：一个经常被讲反的故事
 
 - 索罗斯这句话，到底在说什么
 
+{% asset_img soros-odds-not-win-rate-pound-short-fig01.webp %}
+
 - 1992年那场赌局里，谁的代价在涨，谁的代价封顶
+
+{% asset_img soros-odds-not-win-rate-pound-short-fig02.webp %}
 
 - 高胜率交易和高期望值交易，是两件不同的事
 
+{% asset_img soros-odds-not-win-rate-pound-short-fig03.webp %}
+
 - 入场前必须写下的两个数字
 
+{% asset_img soros-odds-not-win-rate-pound-short-fig04.webp %}
+
 - 常见误区：看起来不对称，其实暗藏无上限亏损
+
+{% asset_img soros-odds-not-win-rate-pound-short-fig05.webp %}
 
 - 写在最后
 
@@ -98,3 +111,4 @@ categories: 交易
 这套方法真正的难点，不在于算这两个数字的算术本身，四则运算谁都会，难点在于愿意在下单之前诚实地面对这两个数字，尤其是那个可能会亏多少的数字。大多数人回避写下止损位置，是因为写下它意味着提前承认自己可能是错的，这种心理上的抗拒，比算术本身要难克服得多。索罗斯这句话之所以值得反复琢磨，正是因为它把一件让人不舒服的事，变成了一套可以量化、可以执行、不依赖天赋的具体流程，胜率会骗人，赔率结构不会。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议，历史人物案例仅作方法论说明，不代表相似情形一定重演。交易有风险，入市需谨慎。
+

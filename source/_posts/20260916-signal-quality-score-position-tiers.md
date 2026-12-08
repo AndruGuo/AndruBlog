@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img signal-quality-score-position-tiers-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/signal-quality-score-position-tiers/
 
 - 一、仓位公式解决了「亏多少」，没解决「这一笔配不配用满」
@@ -13,11 +16,15 @@ categories: 交易
 
 - 三、五项质量维度，每项只判 0 或 1
 
+{% asset_img signal-quality-score-position-tiers-fig01.webp %}
+
 - 四、为什么是二值，不是 0 到 5 分
 
 - 五、阈值必须用自己的品种量出来
 
 - 六、三档映射：满分、缺一项、其余
+
+{% asset_img signal-quality-score-position-tiers-fig02.webp %}
 
 - 七、打分必须在下单前完成，而且要记原始数值
 
@@ -171,6 +178,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img when-and-how-much-to-add-thumb.webp %}
+
 加仓的三个时机与仓位递减
 
 只在回调结束、整理突破、新关键位突破这三个时机加，量要一次比一次少。加完立刻上移止损，让整体风险不超过加仓之前，做不到就说明加多了。
+

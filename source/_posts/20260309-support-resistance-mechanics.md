@@ -5,6 +5,9 @@ tags: [交易, 交易心理, 震荡, 订单流]
 categories: 交易
 ---
 
+{% asset_img support-resistance-mechanics-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/support-resistance-mechanics/
 
 - 引子：画线只是表象
@@ -289,14 +292,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img order-blocks-explained-thumb.webp %}
+
 订单块：机构没吃完的单子留在哪
 
 强劲下跌之前的最后一根阳线，它的最高价到最低价就是看跌订单块。两种解释都指向同一个位置：可能是没成交完的大单，也可能只是一批被套住的成本。订单块和 CHoCH 同时出现时价值最高。
+
+{% asset_img third-test-setup-thumb.webp %}
 
 三次测试战法
 
 前两次做反弹，第三次减半并准备切换，第四次以上只做跌破。但次数只是表象，反弹高度、量能、间隔这三个辅助判据比次数更本质，三个都恶化的话第二次就要小心。
 
+{% asset_img what-order-flow-reads-thumb.webp %}
+
 订单流在读什么
 
 它换掉了那个问题。不问价格会往哪走，问这个位置堆着谁的单子、被触发之后谁在接。第一个要掌握的词是流动性，它指的是止损集中区，不是传统的支撑阻力。
+

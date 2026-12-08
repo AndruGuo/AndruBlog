@@ -5,23 +5,42 @@ tags: [交易, K线, 外汇, 震荡]
 categories: 交易
 ---
 
+{% asset_img small-capital-long-term-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/small-capital-long-term-trading/
 
 - 一、先算一道大多数人从没认真算过的账
 
+{% asset_img small-capital-long-term-trading-fig01.webp %}
+
 - 二、「用时间换空间」是散户最贵的误区
+
+{% asset_img small-capital-long-term-trading-fig02.webp %}
 
 - 三、短线赚钱为什么这么难？不是你技术差，是你打的是错的仗
 
+{% asset_img small-capital-long-term-trading-fig03.webp %}
+
 - 四、翻倍逻辑：小资金做大的正确数学
+
+{% asset_img small-capital-long-term-trading-fig05.webp %}
 
 - 五、等大行情的3个具体标准（不是让你什么都不做）
 
+{% asset_img small-capital-long-term-trading-fig06.webp %}
+
 - 六、等大行情的时候，钱放哪？怎么利用等待期？
+
+{% asset_img small-capital-long-term-trading-fig08.webp %}
 
 - 七、为什么你的直觉是反的？（认知根源）
 
+{% asset_img small-capital-long-term-trading-fig09.webp %}
+
 - 结尾：把小资金的优势真正用起来
+
+{% asset_img small-capital-long-term-trading-fig10.webp %}
 
 小资金要做大，第一直觉是：勤劳点，多做几次交易，慢慢积累。这个直觉错了。小资金最快的死法，就是天天盯盘、频繁交易、赚点小利，然后手续费、点差、情绪错误把你慢慢磨死。
 
@@ -129,6 +148,8 @@ Tony有一个观点让我印象深刻：
 
 所以短线亏钱，不是你技术差，而是：你用技术分析的工具，在一个工具不管用的场景里作战。这不是你能赢的仗。
 
+{% asset_img small-capital-long-term-trading-fig04.webp %}
+
 还有第二个更隐蔽的原因：频繁操作会让你的判断越来越差。
 
 人脑的决策能力是有限的。心理学研究发现，人每天能做出高质量决定的次数是有限的，之后大脑就开始走捷径、走情绪路线，这就是「决策疲劳」。
@@ -198,6 +219,8 @@ Tony的原话说得最清楚：
 真正大行情的标志：周线方向一致、日线出现明确的高点或低点结构、价格没有大幅反复。
 
 标准二：进入的位置有结构性支撑
+
+{% asset_img small-capital-long-term-trading-fig07.webp %}
 
 「感觉会涨」不是理由，「感觉到底了」也不是理由。
 
@@ -318,3 +341,4 @@ Tony的原话说得最清楚：
 点个「在看」，让更多小资金交易者看到这篇文章。
 
 本文所有内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img target-position-not-stop-loss-price-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/target-position-not-stop-loss-price/
 
 - 引子：一句容易被误读的话
 
+{% asset_img target-position-not-stop-loss-price-fig01.webp %}
+
 - 传统止损思维和目标仓位思维，账本记法不一样
+
+{% asset_img target-position-not-stop-loss-price-fig02.webp %}
 
 - 拆开看，那些像止损的动作到底是什么
 
+{% asset_img target-position-not-stop-loss-price-fig03.webp %}
+
 - 配套的匹配规则：级别有多大，投入就该值多大
+
+{% asset_img target-position-not-stop-loss-price-fig04.webp %}
 
 - 这套打法能成立，缺一不可的四个前提
 
+{% asset_img target-position-not-stop-loss-price-fig05.webp %}
+
 - 为什么说这不是不设止损，而是止损换了个位置
 
+{% asset_img target-position-not-stop-loss-price-fig06.webp %}
+
 - 普通交易者能落地的部分，以及不该模仿的部分
+
+{% asset_img target-position-not-stop-loss-price-fig07.webp %}
 
 - 写在最后
 
@@ -122,3 +139,4 @@ categories: 交易
 没有止损位，只有此刻该持有多少，说的从来不是可以不设防线，而是防线换了一种记法。记法可以学，但支撑这套记法的那四个前提，没有一个是可以省略的。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

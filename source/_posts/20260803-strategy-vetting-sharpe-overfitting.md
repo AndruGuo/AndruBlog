@@ -5,21 +5,38 @@ tags: [交易, 回测, 新手入门, 山寨币]
 categories: 交易
 ---
 
+{% asset_img strategy-vetting-sharpe-overfitting-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/strategy-vetting-sharpe-overfitting/
 
 - 引子：一份好看的成绩单，值多少信任
 
+{% asset_img strategy-vetting-sharpe-overfitting-fig01.webp %}
+
 - 第一条：要长期实盘曲线，不要短期妖币战绩
+
+{% asset_img strategy-vetting-sharpe-overfitting-fig02.webp %}
 
 - 第二条：夏普比率大于5，基本可以确定是过拟合
 
+{% asset_img strategy-vetting-sharpe-overfitting-fig03.webp %}
+
 - 第三条：看交易标的的集中度
+
+{% asset_img strategy-vetting-sharpe-overfitting-fig04.webp %}
 
 - 第四条：看资金进出记录是否干净
 
+{% asset_img strategy-vetting-sharpe-overfitting-fig05.webp %}
+
 - 第五条：最大回撤是自己量出来的，还是平台给的
 
+{% asset_img strategy-vetting-sharpe-overfitting-fig06.webp %}
+
 - 一个虚构但典型的对比案例
+
+{% asset_img strategy-vetting-sharpe-overfitting-fig07.webp %}
 
 - 写在最后
 
@@ -124,3 +141,4 @@ categories: 交易
 真正经得起推敲的成绩单，不怕被这五个问题追问，因为它本来就是从真实的、粗糙的、经历过完整回撤周期的交易记录里长出来的，不是被精心裁剪出来的一段好看截图。而你作为被推销的一方，最不需要的就是快速下判断的冲动，多花十分钟问完这五个问题，胜过被一条好看的曲线牵着走整整一年。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

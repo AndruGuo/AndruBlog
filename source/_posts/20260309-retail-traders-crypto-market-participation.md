@@ -5,6 +5,9 @@ tags: [交易, 期货, 美股, A股]
 categories: 交易
 ---
 
+{% asset_img retail-traders-crypto-market-participation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/retail-traders-crypto-market-participation/
 
 - 引子
@@ -234,3 +237,4 @@ BTC在历史上多次出现从高点回撤超过百分之八十的情况，ETH�
 - 杠杆是把双刃剑：从100倍到2倍的降杠杆递进法
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。数字货币市场风险极高，请根据自身风险承受能力谨慎决策。
+

@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 复盘]
 categories: 交易
 ---
 
+{% asset_img suzhou-river-treasury-bond-arbitrage-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/suzhou-river-treasury-bond-arbitrage/
 
 - 引子
 
+{% asset_img suzhou-river-treasury-bond-arbitrage-fig01.webp %}
+
 - 缝隙第一次出现的样子：一群人在做，但没人系统化
+
+{% asset_img suzhou-river-treasury-bond-arbitrage-fig02.webp %}
 
 - 大多数人只做了「一半的动作」
 
+{% asset_img suzhou-river-treasury-bond-arbitrage-fig03.webp %}
+
 - 管金生看到了什么不一样的东西
+
+{% asset_img suzhou-river-treasury-bond-arbitrage-fig04.webp %}
 
 - 缝隙识别的方法论：三个可以复用的问题
 
+{% asset_img suzhou-river-treasury-bond-arbitrage-fig05.webp %}
+
 - 普通人和创业者的区别：愿不愿意把街头智慧当真
 
+{% asset_img suzhou-river-treasury-bond-arbitrage-fig06.webp %}
+
 - 用这套眼光看今天的市场
+
+{% asset_img suzhou-river-treasury-bond-arbitrage-fig07.webp %}
 
 - 写在最后
 
@@ -98,3 +115,4 @@ categories: 交易
 管金生后来创办了万国证券，一度成为上海证券交易所交易量最大的证券公司之一，这次苏州河桥头的观察，是这一切最早的起点。他后来的故事，走向了完全不同的方向，那部分留在了另一篇文章里，讲的是1995年327国债事件中一个几乎所有交易者都会踩的认知盲区，以及事件失控前最后八分钟里发生的极端加码，这里不做展开。这篇文章只想留住这段更早、更积极的部分：一个人如何从街头的一次观察里，训练出发现价格错配的直觉，并且愿意把这份直觉当真。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

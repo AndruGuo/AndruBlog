@@ -5,19 +5,34 @@ tags: [交易, 仓位管理, 交易心理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img small-scalp-big-cash-reserve-for-crash-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/small-scalp-big-cash-reserve-for-crash/
 
 - 引子
 
+{% asset_img small-scalp-big-cash-reserve-for-crash-fig01.webp %}
+
 - 一、两笔钱，两种任务：先把资金功能拆开
+
+{% asset_img small-scalp-big-cash-reserve-for-crash-fig02.webp %}
 
 - 二、什么程度的下跌，才配得上”带血”两个字
 
+{% asset_img small-scalp-big-cash-reserve-for-crash-fig03.webp %}
+
 - 三、小仓位是训练场，不是提款机
+
+{% asset_img small-scalp-big-cash-reserve-for-crash-fig04.webp %}
 
 - 四、区别到底在哪：现金为王不是”越跌越买”
 
+{% asset_img small-scalp-big-cash-reserve-for-crash-fig05.webp %}
+
 - 写在最后
+
+{% asset_img small-scalp-big-cash-reserve-for-crash-fig06.webp %}
 
 大多数人做交易，资金只有一种活法：看到哪里有机会，就把钱往哪里挪。行情热的时候仓位越加越满，等到真正的系统性下跌出现，账户里已经没有余粮。这篇文章讲一套反直觉的资金纪律：把资金拆成功能完全不同的两部分，小仓位用来做短线波段，赚点利息、维持手感，大部分资金则彻底按兵不动，专门等一个词，带血的筹码。结合一个真实案例，讲清楚这套纪律怎么落地，以及什么程度的下跌才真正配得上重仓进场。
 
@@ -114,3 +129,4 @@ categories: 交易
 真正的机会，从来不是等出来的运气，是提前把规则定好、把子弹留住，然后在别人都在割肉离场的时候，你手里刚好还有钱。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

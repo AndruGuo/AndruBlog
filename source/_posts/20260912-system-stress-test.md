@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, A股]
 categories: 交易
 ---
 
+{% asset_img system-stress-test-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/system-stress-test/
 
 - 一、六个场景和各自的结果
@@ -59,6 +62,8 @@ categories: 交易
 
 及格线：按你交易品种在最近一次极端行情里的实际滑点代入。 找不到数据的话，用开盘前 5 分钟和收盘前 5 分钟的平均价差代替，这两段是流动性最差的时候。
 
+{% asset_img system-stress-test-fig01.webp %}
+
 场景五：成本翻倍。
 
 成本占 R 的比例 c = 往返费率 ÷ 止损幅度。A股往返显性成本 0.102%（2026 年 9 月现行规则：佣金双向各 0.025%、印花税 0.05%、过户费双向 0.002%）。止损 2% 时 c = 5.10%。
@@ -97,6 +102,8 @@ categories: 交易
 
 还有一件两者都测不到的事：样本本身够不够。 这是一个独立的前置条件，208 笔的门槛见回测样本量要多少。
 
+{% asset_img system-stress-test-fig02.webp %}
+
 ## 五、不通过怎么改：按场景对应
 
 每个场景不通过，对应的改法不同，不要一律去调参数。
@@ -129,6 +136,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img winrate-rr-matrix-thumb.webp %}
+
 胜率与盈亏比的矩阵
 
 期望值由两个变量决定，任何一个都不能单独说明问题。最差的组合是用高胜率的心态做高盈亏比的方法：赚一点就跑，亏了却扛着，两头都占不到。
+

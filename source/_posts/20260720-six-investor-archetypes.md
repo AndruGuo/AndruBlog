@@ -5,11 +5,18 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img six-investor-archetypes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/six-investor-archetypes/
 
 - 引子：你不是”什么都不会”，你是某一种特定的人
 
+{% asset_img six-investor-archetypes-fig01.webp %}
+
 - 常胜将军型：把几次好运当成实力
+
+{% asset_img six-investor-archetypes-fig02.webp %}
 
 - 典型症状
 
@@ -19,6 +26,8 @@ categories: 交易
 
 - 追风少年型：永远慢一拍地追热点
 
+{% asset_img six-investor-archetypes-fig03.webp %}
+
 - 典型症状
 
 - 底层心理机制
@@ -26,6 +35,8 @@ categories: 交易
 - 改进锚点
 
 - 死磕到底型：亏损单死扛不撒手，盈利单却坐不住
+
+{% asset_img six-investor-archetypes-fig04.webp %}
 
 - 典型症状
 
@@ -35,6 +46,8 @@ categories: 交易
 
 - 研究生型：信息收集无止境，永远在等下一个信号
 
+{% asset_img six-investor-archetypes-fig05.webp %}
+
 - 典型症状
 
 - 底层心理机制
@@ -43,6 +56,8 @@ categories: 交易
 
 - 复仇者型：亏损之后，想立刻扳回来
 
+{% asset_img six-investor-archetypes-fig06.webp %}
+
 - 典型症状
 
 - 底层心理机制
@@ -50,6 +65,8 @@ categories: 交易
 - 改进锚点
 
 - 三分钟热度型：频繁换策略换指标，从不给系统一个交代
+
+{% asset_img six-investor-archetypes-fig07.webp %}
 
 - 典型症状
 
@@ -224,3 +241,4 @@ categories: 交易
 第三，如果你想让这个自我诊断的过程更有据可依，而不是只凭感觉判断”我好像是这一种”，建议配合真实的交易记录来看。一份完整的交易日志会比任何自我感觉都更诚实地告诉你，你到底属于哪一种人格，因为数据不会像大脑一样，为了维护自我认知而悄悄篡改记忆。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,6 +5,9 @@ tags: [交易, 比特币, 交易心理, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img reflexivity-support-resistance-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/reflexivity-support-resistance/
 
 - 引子：为什么支撑阻力”真的有用”
@@ -267,14 +270,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-market-phases-thumb.webp %}
+
 市场的四个阶段循环
 
 筑底、上升、筑顶、下降。第二和第四是趋势阶段方法明确，第一和第三是转换阶段，多数亏损发生在这里。一个实用的建议是只做趋势阶段，转换期空仓。
+
+{% asset_img reading-turnover-footprints-thumb.webp %}
 
 换手的痕迹怎么读
 
 密集区、真空带、换手后突破，三种表现的用法完全不同。密集区当阻力，真空带当加速区。判断关键位强弱时，「换手充不充分」比「被测试过几次」更本质。
 
+{% asset_img support-resistance-flip-thumb.webp %}
+
 支撑与阻力会互相变身
 
 一个价位被有效突破之后，它的角色就反过来了。原来的阻力变支撑，原来的支撑变阻力。这不是玄学，是那批人的处境真的变了。
+

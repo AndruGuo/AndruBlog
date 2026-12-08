@@ -5,23 +5,42 @@ tags: [交易, 止损, 期货, A股]
 categories: 交易
 ---
 
+{% asset_img rth-eth-trading-session-timing-filter-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/rth-eth-trading-session-timing-filter/
 
 - 引子：系统没变，为什么这个月突然开始持续亏损
 
+{% asset_img rth-eth-trading-session-timing-filter-fig01.webp %}
+
 - 时段的本质：谁在主导价格，决定了这套系统好不好用
+
+{% asset_img rth-eth-trading-session-timing-filter-fig02.webp %}
 
 - 怎么判断你现在所处的是主要时段还是非主要时段
 
+{% asset_img rth-eth-trading-session-timing-filter-fig03.webp %}
+
 - 为什么波段交易者在非主要时段做单最痛苦
+
+{% asset_img rth-eth-trading-session-timing-filter-fig04.webp %}
 
 - 时间过滤不是玄学，是可以用数据验证的
 
+{% asset_img rth-eth-trading-session-timing-filter-fig05.webp %}
+
 - 各市场活跃时段与冷清时段的具体对照
+
+{% asset_img rth-eth-trading-session-timing-filter-fig06.webp %}
 
 - 把时间过滤加进你的交易系统里
 
+{% asset_img rth-eth-trading-session-timing-filter-fig07.webp %}
+
 - 常见误区：不要把时间过滤做成因噎废食
+
+{% asset_img rth-eth-trading-session-timing-filter-fig08.webp %}
 
 - 写在最后
 
@@ -153,14 +172,21 @@ A股的活跃时段集中在开盘后半小时到一小时，以及尾盘半小�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img choosing-your-timeframe-thumb.webp %}
+
 交易周期怎么选
 
 日内、波段、主要趋势。短线技术要求高，长线心理要求高，很多人选周期时只考虑了技术。锁定周期比选对周期更重要：进场用四小时、持仓盯十五分钟，结果是方向判断完全正确但拿不住。持仓时把小周期关掉。
+
+{% asset_img crypto-sessions-and-weekend-effect-thumb.webp %}
 
 加密的时段节奏与周末效应
 
 市场不休息，但交易的人要睡觉，所以流动性跟着三个大洲的作息起伏。周末成交量掉到地量、插针频繁、形成的结构周一常被推翻。一个能直接用的节奏是：周末标出窄幅区间上下沿，周一等量能回来再看它往哪边突破。
 
+{% asset_img using-the-four-sessions-thumb.webp %}
+
 四个交易时段怎么用
 
 四个时段对应四批交易员，每一批进场时，上一批的止损就是他们的对手盘。所以时段交界处最容易出假突破。亚洲盘攒区间、伦敦盘取一侧、纽约上午走真行情，是最常见的一种节奏。
+

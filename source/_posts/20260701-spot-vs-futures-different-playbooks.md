@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img spot-vs-futures-different-playbooks-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/spot-vs-futures-different-playbooks/
 
 - 引子
 
+{% asset_img spot-vs-futures-different-playbooks-fig01.webp %}
+
 - 现货和合约，本质上不是同一种游戏
+
+{% asset_img spot-vs-futures-different-playbooks-fig02.webp %}
 
 - 合约的玩法：短平快，盈亏比算在开仓之前
 
+{% asset_img spot-vs-futures-different-playbooks-fig03.webp %}
+
 - 现货的玩法：慢而稳，跟着大级别结构走
+
+{% asset_img spot-vs-futures-different-playbooks-fig04.webp %}
 
 - 错位的根源：两套心态用反了
 
+{% asset_img spot-vs-futures-different-playbooks-fig05.webp %}
+
 - 怎么给两套资金，设计两套规则
 
+{% asset_img spot-vs-futures-different-playbooks-fig06.webp %}
+
 - 自检：你现在的操作，到底属于哪一套
+
+{% asset_img spot-vs-futures-different-playbooks-fig07.webp %}
 
 - 写在最后
 
@@ -208,3 +225,4 @@ categories: 交易
 交易做不好，很多时候不是因为不懂道理，而是道理用错了地方。分清楚现货和合约各自的游戏规则，是你能给自己账户做的最省力、也最有效的一次升级。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

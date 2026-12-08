@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img semi-automate-discretionary-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/semi-automate-discretionary-trading/
 
 - 一、三条判据
@@ -75,6 +78,8 @@ A股现货可以用券商的条件单功能（价格触发后自动委托），�
 
 字段该怎么设见交易日志该记哪些字段，用 Notion 建库的字段结构见用 Notion 做交易日志。
 
+{% asset_img semi-automate-discretionary-trading-fig01.webp %}
+
 ## 四、两个只能半交的环节
 
 环节三：仓位计算，程序算、人确认。
@@ -121,6 +126,8 @@ A股现货可以用券商的条件单功能（价格触发后自动委托），�
 
 四周之后不要继续往下自动化。 剩下的三个环节（信号确认、开仓下单、出场时机）留在人手里是设计选择，不是能力不足。继续往下走，得到的不是更好的主观交易，是一套半吊子的量化系统，而量化系统有它自己的一整套验证要求。
 
+{% asset_img semi-automate-discretionary-trading-fig02.webp %}
+
 ## 七、三个常见的过度自动化
 
 过度一：把主观规则硬写成代码然后全自动跑。 这等于跳过了策略验证的全部流程直接上生产。一套代码化的策略要过样本量、样本外、压力测试三道门，门槛见回测要用多长时间的数据。
@@ -145,10 +152,15 @@ A股现货可以用券商的条件单功能（价格触发后自动委托），�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img how-to-set-up-your-charts-thumb.webp %}
+
 图表怎么配置
 
 主图只放 K 线、两条均线、五条以内的关键位。副图最多两个。配置的目标是减少决策，每一个需要临场判断的地方，都是可能出错的地方。
 
+{% asset_img watchlist-and-alerts-thumb.webp %}
+
 自选列表与预警
 
 自选按状态分三组：持仓中 5 个、观察中 10 个、其余归档。价格提醒是最被低估的工具，它解决的不只是不用盯盘，更重要的是不会因为盯着图而给自己找理由进场。
+

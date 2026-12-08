@@ -5,21 +5,36 @@ tags: [交易, 交易心理, 交易纪律, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img soros-reflexivity-risk-decision-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/soros-reflexivity-risk-decision/
 
 - 引子
 
 - 两个程序：如果我对了会怎样，如果我错了我怎么活下来
 
+{% asset_img soros-reflexivity-risk-decision-fig01.webp %}
+
 - 这套习惯的起点：官方现实和亲眼所见的现实可以完全不同
+
+{% asset_img soros-reflexivity-risk-decision-fig02.webp %}
 
 - 哲学训练：你永远不能证明一个理论是对的，只能证明它是错的
 
+{% asset_img soros-reflexivity-risk-decision-fig03.webp %}
+
 - 把两个程序落地成一份下单前自查清单
+
+{% asset_img soros-reflexivity-risk-decision-fig04.webp %}
 
 - 认知谦逊不等于犹豫不决，它是重仓的前提而不是对立面
 
+{% asset_img soros-reflexivity-risk-decision-fig05.webp %}
+
 - 英镑之战：两个程序在一笔真实交易里怎么运作
+
+{% asset_img soros-reflexivity-risk-decision-fig06.webp %}
 
 - 写在最后
 
@@ -96,3 +111,4 @@ categories: 交易
 反身性理论本身是一个描述市场如何运作的抽象框架，但索罗斯留给普通交易者最实用的遗产，其实是这套朴素到近乎简单的自问习惯。理论层面的东西可以慢慢学，但每次建仓前多问自己一句万一错了怎么办，这件事今天就可以开始做，而且不需要任何门槛，也不需要先读懂反身性理论的全部细节才能受益。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议，历史人物案例仅作方法论说明，不代表相似情形一定重演。交易有风险，入市需谨慎。
+
