@@ -5,6 +5,9 @@ tags: [交易, K线, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img probability-system-testing-backtest-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/probability-system-testing-backtest/
 
 - 引子：你的”70%胜率”是怎么来的
@@ -290,3 +293,4 @@ categories: 交易
 - 交易系统能获利么？如何判断你的系统是否真的有效
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

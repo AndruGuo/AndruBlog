@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img real-or-fake-breakout-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/real-or-fake-breakout-criteria/
 
 - 五个条件一次列完
@@ -34,6 +37,8 @@ categories: 交易
 这五条不是打分制。前三条是与关系，缺一条就不做，不是「打七折仓位做」。
 
 条件四和条件五是二选一：突破后如果直接走高不回踩，用条件五的时间维持来确认；如果回踩了，用条件四看回踩是否守住。两条只会触发其中一条，满足任意一条即可，两条都不满足才算假突破。
+
+{% asset_img real-or-fake-breakout-criteria-fig01.webp %}
 
 ## 条件一：只认收盘价
 
@@ -95,6 +100,8 @@ categories: 交易
 
 这条和条件四通常只会触发其中一个。给回踩机会的走势走条件四，不给回踩机会的强势走势走条件五。两条都不满足的，说明突破之后既没有回踩支撑也没有持续推进，那基本就是假的。
 
+{% asset_img real-or-fake-breakout-criteria-fig02.webp %}
+
 ## 五种最常见的伪突破
 
 第一种：长上影线突破。 盘中大幅越过关键位，收盘拉回下方，留一根长上影。这是条件一挡掉的类型，也是最典型的诱多。这根 K 线本身还是一个反向信号，长下影线多长才算信号那篇讲的判据方向取反就能用来读它。
@@ -135,14 +142,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img failed-breakout-reversal-thumb.webp %}
+
 失败的突破怎么反手
 
 三股力量叠在一起：追突破的人被套、做空的人加仓、观望的人转空。所以形态失败之后往往比形态成功时走得更快。而且止损位极其明确，就是假突破的最高点。
+
+{% asset_img fake-breakout-liquidity-hunt-thumb.webp %}
 
 假突破的本质是流动性猎杀
 
 关键位下方堆积着大量止损单和挂单，形成流动性池。价格被吸引过去把它们吃掉，再回到原来的位置。识别假突破的核心是收盘价和量能，不是影线走到了哪里。
 
+{% asset_img judging-the-breakout-bar-thumb.webp %}
+
 突破当根看三件事
 
 收盘价、量能、实体占比。三件里量能最容易被忽略，也最能过滤假突破，因为穿过关键位必须吃掉那里的挂单，这个过程一定会留下成交量。
+

@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img pro-system-build-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pro-system-build/
 
 追高买入，一买就跌。恐慌割肉，割完就涨。
@@ -20,6 +23,8 @@ categories: 交易
 摆脱情绪的唯一方法，不是修炼心态，而是搭建一套完整的交易系统。
 
 今天这篇文章，手把手教你六步搭建自己的交易系统。不需要高深的数学知识，不需要昂贵的软件工具，只需要认真执行每一步。
+
+{% asset_img pro-system-build-fig01.webp %}
 
 一、第一步：给自己定位
 
@@ -47,6 +52,8 @@ categories: 交易
 
 先定方向，再选周期，最后立规矩。这三步的顺序不能乱。
 
+{% asset_img pro-system-build-fig02.webp %}
+
 关于判断趋势的具体工具，你可以选均线、趋势线、通道等任何一种。但关键是只精通一种，不要同时用五六种工具相互矛盾。工具不在多，在精。
 
 三、第三步：找到关键位
@@ -62,6 +69,8 @@ categories: 交易
 支撑位 = 买点，压力位 = 卖点，空间太小直接放弃。
 
 很多人亏钱不是因为找错了方向，而是因为在盈亏比很差的位置入场。即使方向对了，因为止损太远或者目标太近，最终也赚不到什么钱。
+
+{% asset_img pro-system-build-fig03.webp %}
 
 四、第四步：等待明确入场信号
 
@@ -115,6 +124,8 @@ categories: 交易
 
 执行力决定下限，复盘力决定上限。
 
+{% asset_img pro-system-build-fig05.webp %}
+
 七、完整系统回顾
 
 把六个步骤串起来，就是你的完整交易系统：
@@ -138,3 +149,6 @@ categories: 交易
 如果这篇文章对你有启发，欢迎点赞、收藏、转发。
 
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
+
+
+{% asset_img pro-system-build-fig04.webp %}

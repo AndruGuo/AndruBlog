@@ -5,6 +5,9 @@ tags: [交易, K线, 止损]
 categories: 交易
 ---
 
+{% asset_img position-management-essentials-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/position-management-essentials/
 
 - 引子
@@ -262,3 +265,4 @@ categories: 交易
 - 胜率和盈亏比的平衡艺术
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

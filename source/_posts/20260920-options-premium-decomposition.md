@@ -5,6 +5,9 @@ tags: [交易, 新手入门]
 categories: 交易
 ---
 
+{% asset_img options-premium-decomposition-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/options-premium-decomposition/
 
 - 大多数人买期权的时候，只看见一个总价
@@ -14,6 +17,8 @@ categories: 交易
 - 第二份：时间价值，权利金减掉内在价值，剩下的全是
 
 - 把数字摆出来：同样的标的，三档行权价，两种波动率
+
+{% asset_img options-premium-decomposition-fig01.webp %}
 
 - 第一个关键结论：平值和虚值的时间价值占比，是百分之百
 
@@ -110,6 +115,8 @@ categories: 交易
 这一份没办法像前两份那样用一条公式精确切出来，因为它和时间的作用纠缠在一起。但有个很实用的判断方法：看同一份合约在不同波动率下的价格差。
 
 把表竖着读。行权价 90 那档，IV 从 20% 涨到 40% 翻了一倍，权利金从 10.36 变成 11.29，涨幅 9%。行权价 100 那档，IV 翻倍，权利金从 2.45 变成 4.73，涨幅 93%。行权价 110 那档，IV 翻倍，权利金从 0.14 变成 1.44，涨幅超过 900%，十倍出头。
+
+{% asset_img options-premium-decomposition-fig02.webp %}
 
 同一件事，IV 翻一倍，三档行权价的反应差了两个数量级。
 
@@ -210,3 +217,4 @@ categories: 交易
 下次点开期权链，先花三十秒把总价拆成三份再说别的。
 
 本文所有数字均为 Black-Scholes 理论值，用于说明权利金的结构关系，不构成对任何具体合约的估值或报价参考。期权交易风险较高，入市需谨慎。
+

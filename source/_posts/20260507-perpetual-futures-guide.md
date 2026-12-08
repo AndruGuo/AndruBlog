@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img perpetual-futures-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/perpetual-futures-guide/
 
 - 一、永续合约是什么：3 个核心机制
@@ -16,6 +19,8 @@ categories: 交易
 - 机制 3：资金费率（Funding Rate）
 
 - 二、清算机制：你必须懂的 4 个数字
+
+{% asset_img perpetual-futures-guide-fig01.webp %}
 
 - 4 个核心数字
 
@@ -36,6 +41,8 @@ categories: 交易
 - 策略 5：对冲
 
 - 四、永续合约必踩的 7 个致命坑
+
+{% asset_img perpetual-futures-guide-fig02.webp %}
 
 - 坑 1：高杠杆 + 重仓
 
@@ -444,3 +451,4 @@ BTC 日内 0.5% 波动是常态，100 倍杠杆 = 必然爆仓。
 - DeFi 入门完整指南
 
 - 加密永续合约完全指南（本篇）
+

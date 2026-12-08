@@ -5,13 +5,20 @@ tags: [交易, 止损, 仓位管理, 复盘]
 categories: 交易
 ---
 
+{% asset_img price-amplitude-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/price-amplitude/
 
 - 振幅多少算大
 
+{% asset_img price-amplitude-fig01.webp %}
+
 - 振幅和波动率是什么关系
 
 - 选股和仓位怎么用振幅
+
+{% asset_img price-amplitude-fig02.webp %}
 
 - 复盘时怎么用振幅
 
@@ -102,3 +109,4 @@ categories: 交易
 先跟这只股票自己比：当天振幅超过前 20 个交易日平均的两倍，算少见的日子，2025 年 10 月到 2026 年 10 月这 12 个品种里只占 3.5%。再跟别的股票比，看它平常落在哪一档，长江电力每天中位数 1.22%，中际旭创 5.42%。
 
 本文只讲方法与机制，不构成任何投资建议。
+

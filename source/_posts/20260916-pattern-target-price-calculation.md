@@ -5,6 +5,9 @@ tags: [交易, 止损, 图表形态, 突破]
 categories: 交易
 ---
 
+{% asset_img pattern-target-price-calculation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pattern-target-price-calculation/
 
 - 一、你的目标位是怎么算出来的
@@ -36,6 +39,8 @@ categories: 交易
 站内已经有几篇文章在回答出场这件事的其他环节。止盈出场的设置方法讲的是固定目标、跟踪止盈、结构性出场这三类机制该怎么选，浮盈回吐多少必须走讲的是拿住之后回撤到什么程度必须全部离场。这两篇都有一个共同的默认前提：你手里已经有一个目标位了。
 
 这篇补的就是这个前提本身。它不管你怎么出场，只管那个数字怎么算出来，以及在什么条件下这个算法根本不成立。
+
+{% asset_img pattern-target-price-calculation-fig01.webp %}
 
 ## 二、量法一：形态高度平移，前置条件是两条能测量的边界
 
@@ -92,6 +97,8 @@ categories: 交易
 两种口径分别算：
 
 同一个形态，同一根突破 K 线，两个目标位差 2 元。以 102 的买入价算，两种口径给出的盈利空间相差 1.96 个百分点。
+
+{% asset_img pattern-target-price-calculation-fig02.webp %}
 
 2 个百分点听起来不大，但它足以翻转一笔交易的准入结论。接着上面这组数：
 
@@ -237,14 +244,21 @@ C 点不唯一是第二类失效。一段回调里有三个局部低点，选哪
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img after-a-key-level-fails-thumb.webp %}
+
 关键位破了之后怎么办
 
 先按三条标准确认是不是真的失效，再做三件事：清仓、把它改成反向的位、往前找下一个。最后要分清是你标错了，还是结构真的变了，这两种的应对完全不同。
+
+{% asset_img broadening-formation-how-to-trade-thumb.webp %}
 
 扩散形态怎么处理
 
 高点抬高同时低点降低，波动在放大，多空分歧加剧。这是少数几个最佳操作就是不操作的形态，因为方向不明而且止损距离会越来越大。等它收敛或突破再说。
 
+{% asset_img continuation-patterns-overview-thumb.webp %}
+
 四种上涨中继形态
 
 旗形、上升三角、矩形、楔形。判据都是两条：回撤不超过一半、整理期缩量。但位置决定含义，同一个三角形在中途是整理，在末端可能是顶部。
+

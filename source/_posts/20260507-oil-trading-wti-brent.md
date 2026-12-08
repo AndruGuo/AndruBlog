@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 合约, 期货]
 categories: 交易
 ---
 
+{% asset_img oil-trading-wti-brent-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/oil-trading-wti-brent/
 
 - 一、WTI vs Brent：本质区别
@@ -16,6 +19,8 @@ categories: 交易
 - 两者价差的逻辑
 
 - 二、影响油价的 5 大因素
+
+{% asset_img oil-trading-wti-brent-fig01.webp %}
 
 - 因素 1：OPEC+ 决议
 
@@ -282,3 +287,4 @@ EIA 库存公布瞬间油价波动 1-3 美元，滑点严重。
 把这套框架做成习惯，原油会成为你账户里的”高胜率战场”。
 
 外汇商品系列下一篇：商品期货 vs 外汇：怎么选交易品种。最后一篇拆透两类品种的本质区别，帮你定位最匹配你节奏的市场。
+

@@ -5,19 +5,32 @@ tags: [交易, 止损, 仓位管理, 黄金]
 categories: 交易
 ---
 
+{% asset_img position-too-large-anxiety-check-signals-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/position-too-large-anxiety-check-signals/
 
 - 引子：为什么你会忍不住每隔五分钟刷一次价格
 
 - 信号一：浮亏难受，浮盈也难受
 
+{% asset_img position-too-large-anxiety-check-signals-fig01.webp %}
+
 - 信号二：想盯盘，恰恰说明你拿不住这笔单子
+
+{% asset_img position-too-large-anxiety-check-signals-fig02.webp %}
 
 - 信号三：从几百美金的账户学起，仓位和心理承受力是同步生长的
 
+{% asset_img position-too-large-anxiety-check-signals-fig03.webp %}
+
 - 定性直觉判断和定量记录测试，分别适合什么阶段
 
+{% asset_img position-too-large-anxiety-check-signals-fig04.webp %}
+
 - 常见误区：以为自己扛得住，只是没测试过真实的极限
+
+{% asset_img position-too-large-anxiety-check-signals-fig05.webp %}
 
 - 写在最后
 
@@ -135,6 +148,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img scaling-with-open-profit-thumb.webp %}
+
 浮盈、加仓与周期切换
 
 浮盈会让人变得大胆，用三个事先写死的数字对冲：一倍风险移成本、两倍风险锁一半、回吐三成减仓。加仓前必须算平均成本和总风险两件事。
+

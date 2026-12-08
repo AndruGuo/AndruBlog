@@ -5,6 +5,9 @@ tags: [交易, 趋势交易, 投资]
 categories: 交易
 ---
 
+{% asset_img northbound-fund-tracking-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/northbound-fund-tracking/
 
 - 一、什么是北上资金
@@ -14,6 +17,8 @@ categories: 交易
 - 北上资金为什么重要
 
 - 二、北上资金的 3 大数据来源
+
+{% asset_img northbound-fund-tracking-fig01.webp %}
 
 - 数据源 1：每日资金流入流出（已于 2024 年 8 月停止披露）
 
@@ -406,3 +411,4 @@ A 股系列阅读组合：
 - 北上资金跟踪与机构动向（本篇）
 
 把这 4 篇连起来，你拥有了完整的”A 股交易框架”。
+

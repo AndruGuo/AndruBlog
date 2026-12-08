@@ -5,25 +5,46 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img one-liquidation-reshapes-your-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/one-liquidation-reshapes-your-trading/
 
 - 引子：那道伤疤，比账户曲线更真实
 
+{% asset_img one-liquidation-reshapes-your-trading-fig01.webp %}
+
 - 创伤不是比喻，是真实发生在你身上的生理事件
+
+{% asset_img one-liquidation-reshapes-your-trading-fig02.webp %}
 
 - “创伤后风险厌恶”：正常反应，还是需要克服的心魔
 
+{% asset_img one-liquidation-reshapes-your-trading-fig03.webp %}
+
 - 为什么”好不容易赚的钱，不想再亏回去”这么难摆脱
+
+{% asset_img one-liquidation-reshapes-your-trading-fig04.webp %}
 
 - 现货成了终点站：这是退缩，还是重新划定了游戏边界
 
+{% asset_img one-liquidation-reshapes-your-trading-fig05.webp %}
+
 - 要不要”治愈”这种保守心态：一个理性的判断框架
+
+{% asset_img one-liquidation-reshapes-your-trading-fig06.webp %}
 
 - 与保守心态共处，而不是硬扛回原来的激进打法
 
+{% asset_img one-liquidation-reshapes-your-trading-fig07.webp %}
+
 - 一份诚实的自检：你现在的保守，是铠甲还是牢笼
 
+{% asset_img one-liquidation-reshapes-your-trading-fig08.webp %}
+
 - 从”感觉”到”证据”：把交易复盘变成一种习惯
+
+{% asset_img one-liquidation-reshapes-your-trading-fig09.webp %}
 
 - 写在最后
 
@@ -206,3 +227,4 @@ categories: 交易
 分清楚这两者，比盲目地”重新变勇敢”或者”永远缩着不出手”，都要难得多，也重要得多。这条路没有捷径，只能靠一次次诚实的复盘，一点点靠数据说话，慢慢把你对自己的信任，重新建立起来。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

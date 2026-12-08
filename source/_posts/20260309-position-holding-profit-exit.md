@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 美股]
 categories: 交易
 ---
 
+{% asset_img position-holding-profit-exit-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/position-holding-profit-exit/
 
 - 引子
@@ -234,3 +237,4 @@ EURAUD当时处于一段上升趋势之中，这笔交易的入场依托的是�
 - 交易系统搭建入门：从随机交易到有规则交易的第一步
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

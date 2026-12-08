@@ -5,19 +5,34 @@ tags: [交易, 期货, 复盘, 新手入门]
 categories: 交易
 ---
 
+{% asset_img national-futures-contest-group-analysis-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/national-futures-contest-group-analysis/
 
 - 引子
 
+{% asset_img national-futures-contest-group-analysis-fig01.webp %}
+
 - 1 四个分组，四种账户命运
+
+{% asset_img national-futures-contest-group-analysis-fig02.webp %}
 
 - 2 排名靠前的账户，无一例外重仓了同一批品种
 
+{% asset_img national-futures-contest-group-analysis-fig03.webp %}
+
 - 3 轻量组暴露的问题：喜欢止盈，也喜欢扛单
+
+{% asset_img national-futures-contest-group-analysis-fig04.webp %}
 
 - 4 量化组为什么是唯一的例外：客观，是它最大的优势
 
+{% asset_img national-futures-contest-group-analysis-fig05.webp %}
+
 - 5 一份公开数据能给普通交易者的三点启示
+
+{% asset_img national-futures-contest-group-analysis-fig06.webp %}
 
 - 写在最后
 
@@ -88,3 +103,4 @@ categories: 交易
 这场大赛的结算数据每年都会更新，具体的品种、具体的行情年年不同，但这份数据反复验证的那几条规律，几乎每一届都会重复出现：分散布局的账户很难靠单一品种的行情实现明显的净值跃升，主观情绪化的方向偏好会持续侵蚀资金曲线，而愿意在确认的趋势里重仓、并且能够干脆止损的账户，长期来看总是排在前面。这些规律不依赖任何一年的具体行情，它们描述的是交易这件事本身的底层结构，这也是为什么同一份大赛数据，值得年复一年地拿出来重新复盘一遍。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

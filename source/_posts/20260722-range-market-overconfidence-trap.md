@@ -5,19 +5,32 @@ tags: [交易, 止损, 交易心理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img range-market-overconfidence-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/range-market-overconfidence-trap/
 
 - 引子：震荡市攒出来的自信，是一种借来的东西
 
+{% asset_img range-market-overconfidence-trap-fig01.webp %}
+
 - 震荡市：天下武学尽在我手的虚假全能感
+
+{% asset_img range-market-overconfidence-trap-fig02.webp %}
 
 - 提醒自己的方法
 
 - 逆风时：清楚自己的止损线在哪
 
+{% asset_img range-market-overconfidence-trap-fig03.webp %}
+
 - 趋势来临：意识到自己只是一叶小舟
 
+{% asset_img range-market-overconfidence-trap-fig04.webp %}
+
 - 顺风时：见好就收，找到自己的节奏
+
+{% asset_img range-market-overconfidence-trap-fig05.webp %}
 
 - 写在最后
 
@@ -108,3 +121,6 @@ categories: 交易
 这四种心态说起来都不复杂，难的是在正确的时间切换到正确的那一种。大多数人一辈子只用一套心态应对所有行情，这才是很多账户曲线长期小赚、偶尔巨亏的根源。下次当你在震荡市里连续赚到几笔小钱、开始觉得自己摸到门道的时候，不妨提醒自己一句：这份自信，是借来的，别急着带去下一段行情里挥霍。
 
 免责声明：本文为交易教育与交易心理方法分享，所有内容仅用于交易心态与交易纪律训练的学习交流，不构成任何投资建议，也不推荐任何具体标的或操作。市场有风险，交易需谨慎，请根据自身风险承受能力独立决策，盈亏自负。
+
+
+{% asset_img range-market-overconfidence-trap-fig06.webp %}

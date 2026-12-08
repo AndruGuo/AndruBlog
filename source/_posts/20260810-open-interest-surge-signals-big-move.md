@@ -5,21 +5,38 @@ tags: [交易, 止损, 仓位管理, ICT]
 categories: 交易
 ---
 
+{% asset_img open-interest-surge-signals-big-move-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/open-interest-surge-signals-big-move/
 
 - 引子：一条持续了几个月的异常曲线
 
+{% asset_img open-interest-surge-signals-big-move-fig01.webp %}
+
 - 持仓量本身代表什么：场内没有离场的钱
+
+{% asset_img open-interest-surge-signals-big-move-fig02.webp %}
 
 - 为什么脱离均值区间的暴增值得警惕：酝酿期的特征
 
+{% asset_img open-interest-surge-signals-big-move-fig03.webp %}
+
 - 洗盘还是决战：看暴增之后持仓量能不能重新创新高
+
+{% asset_img open-interest-surge-signals-big-move-fig04.webp %}
 
 - 一个简化的数字推演，帮你建立直觉
 
+{% asset_img open-interest-surge-signals-big-move-fig05.webp %}
+
 - 普通交易者具体怎么做
 
+{% asset_img open-interest-surge-signals-big-move-fig06.webp %}
+
 - 实操清单：用持仓量数据辅助判断行情阶段
+
+{% asset_img open-interest-surge-signals-big-move-fig07.webp %}
 
 - 这个信号不能告诉你的事
 
@@ -115,14 +132,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-stages-of-volume-price-thumb.webp %}
+
 量价配合的四个阶段
 
 底部地量 → 放量启动 → 缩量回调 → 高位放量滞涨。节奏保持住就是健康，被打破就是警告。量能的变化常常出现在价格变化之前。
+
+{% asset_img one-way-move-vs-slow-bleed-thumb.webp %}
 
 单边、阴跌与变盘
 
 单边行情用移动止损跟，别预设目标。无量阴跌最难做，正确应对是不做。变盘有三个前兆：波动率收缩、量能异常、结构收敛。
 
+{% asset_img pattern-time-window-thumb.webp %}
+
 形态的时间窗口
 
 单根信号 3-5 根、组合 5-8 根、中型形态 8-12 根、大型形态 15-20 根。形态形成用了多久，影响力大致也持续那么久。把时间当成第三个出场条件，和止损位、目标位并列。
+

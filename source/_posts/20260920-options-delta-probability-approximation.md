@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 合约]
 categories: 交易
 ---
 
+{% asset_img options-delta-probability-approximation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/options-delta-probability-approximation/
 
 - 同一个 0.3，三个人给出三种解释
@@ -70,6 +73,8 @@ Black-Scholes 给出的看涨期权 Delta 恰好等于 N(d1)，一个正态分�
 用得最多的是卖方。卖期权的人挑行权价时，常常直接说「我卖 0.16 Delta 的 put」，意思是留出大约六分之五的安全边际。这个用法是有效的，它让不同标的、不同到期日、不同价格量级的合约有了一把可比的尺子。
 
 但在 Black-Scholes 里，真正的「到期变成实值的概率」是另一个数：N(d2)。
+
+{% asset_img options-delta-probability-approximation-fig01.webp %}
 
 ## 高估多少：平值 3.4 个百分点，两端反而小
 
@@ -143,6 +148,8 @@ Delta 自己会变。标的价格一动，Delta 立刻是另一个数，变化�
 
 所以「我买的是 30 Delta 的 call」，严格说只在下单那一秒成立。标的涨了 3%，它可能已经变成 45 Delta；标的跌了 3% 再过一周，它可能只剩 12 Delta。
 
+{% asset_img options-delta-probability-approximation-fig02.webp %}
+
 还有一点跟模型无关，跟市场有关：券商界面上显示的 Delta，是做市商按该合约的实际隐含波动率算出来的。同一到期日的不同行权价，隐含波动率并不相同（这就是波动率微笑或者波动率偏斜），所以真实期权链上的 Delta 不是一条光滑的理论曲线，它带着市场对不同价位风险的定价偏好。
 
 ## 落到下单：买方和卖方各自该怎么用这个数
@@ -200,3 +207,4 @@ Delta 这一列数字，最好的用法是把它当成三件事的合体：一�
 这个「市场的观点不等于你的优势」有一个干净的极端案例： 垂直价差看起来是用卖腿补贴买腿， 算下来两边的期望值恰好相等，一分优势都不产生，它只压缩方差。 而 N(d2) 这一列的实际用法，行权价怎么选 那篇拿它划出了「虚到什么程度就是买彩票」的分界。
 
 真正的功课不在于把 Delta 读得多准，而在于你能不能说清楚：为什么你认为这张合约的真实概率，和市场给它标的那个数不一样。
+

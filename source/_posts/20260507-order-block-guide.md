@@ -5,6 +5,9 @@ tags: [交易, 止损, ICT, SMC]
 categories: 交易
 ---
 
+{% asset_img order-block-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/order-block-guide/
 
 - 一、订单块的本质：机构建仓的”地理位置”
@@ -12,6 +15,8 @@ categories: 交易
 - 订单块的精确定义
 
 - 二、看涨订单块的识别和入场
+
+{% asset_img order-block-guide-fig01.webp %}
 
 - 识别看涨订单块的 5 步法
 
@@ -22,6 +27,8 @@ categories: 交易
 - 三、看跌订单块（镜像逻辑）
 
 - 四、破坏块（Breaker Block）：被套单的坟场
+
+{% asset_img order-block-guide-fig02.webp %}
 
 - 什么是破坏块
 
@@ -52,6 +59,8 @@ categories: 交易
 - 误用 4：止损放得太紧
 
 - 七、订单块和其他 ICT 概念的组合使用
+
+{% asset_img order-block-guide-fig03.webp %}
 
 - 组合 1：订单块 + 流动性扫荡
 
@@ -356,3 +365,4 @@ SMS 之后的反向 K 线 = 破坏块 → 高胜率反向入场 BMS 之后的反
 下次看图的时候，第一件事不是问”这里会不会反弹”，而是问：“这一段下跌的最后一根阴线在哪？我能用它做下一次入场吗？”
 
 ICT/SMC 系列下一篇：FVG价值缺口完全指南：大阳线里的”流动性真相”。FVG 是 ICT 体系里最被误解的概念。这一篇用订单簿视角讲透”大阳线里没有卖单”为什么是错的，FVG 的真正成因是什么。
+

@@ -5,19 +5,34 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img position-sizing-by-market-cap-tier-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/position-sizing-by-market-cap-tier/
 
 - 引子：一笔重仓，可以让你直接下牌桌
 
+{% asset_img position-sizing-by-market-cap-tier-fig01.webp %}
+
 - 为什么”我觉得这次机会很大”是个危险的判断标准
+
+{% asset_img position-sizing-by-market-cap-tier-fig02.webp %}
 
 - 分档定仓位的核心逻辑：仓位跟着标的的客观属性走
 
+{% asset_img position-sizing-by-market-cap-tier-fig03.webp %}
+
 - 具体怎么分档：一张能直接照抄的仓位对照表
+
+{% asset_img position-sizing-by-market-cap-tier-fig04.webp %}
 
 - 为什么”分档纪律”比”临场判断”更能让你留在牌桌上
 
+{% asset_img position-sizing-by-market-cap-tier-fig05.webp %}
+
 - 小资金账户的三个常见分档误区
+
+{% asset_img position-sizing-by-market-cap-tier-fig06.webp %}
 
 - 写在最后
 
@@ -134,3 +149,4 @@ C档：小盘/冷门高波动标的 股票对应小盘股、微盘题材股；�
 如果你现在还没有属于自己的分档表，不妨花十分钟，把你常交易的几个标的按照市值、流动性、波动性归类，写下每一档对应的仓位上限。这十分钟，可能比你研究一百个交易信号更有价值。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,25 +5,40 @@ tags: [交易, 杠杆, 投资]
 categories: 交易
 ---
 
+{% asset_img off-exchange-margin-financing-legal-and-what-to-do-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/off-exchange-margin-financing-legal-and-what-to-do/
 
 - 引子：配资最诱人的地方，也是最危险的地方
+
+{% asset_img off-exchange-margin-financing-legal-and-what-to-do-fig01.webp %}
 
 - 先看判据表：场外配资和合法融资差在哪
 
 - 场外配资的四种常见模式
 
+{% asset_img off-exchange-margin-financing-legal-and-what-to-do-fig02.webp %}
+
 - 法律怎么说：为什么配资被认定为非法
 
 - 证监会2022年公布的8个典型案例
+
+{% asset_img off-exchange-margin-financing-legal-and-what-to-do-fig03.webp %}
 
 - 配资合同的效力：能不能告，能追回多少
 
 - 合法的杠杆：融资融券的门槛和最近的变化
 
+{% asset_img off-exchange-margin-financing-legal-and-what-to-do-fig04.webp %}
+
 - 为什么配资的亏损速度比你想象的快
 
+{% asset_img off-exchange-margin-financing-legal-and-what-to-do-fig05.webp %}
+
 - 已经配资出了问题，怎么办：三件事
+
+{% asset_img off-exchange-margin-financing-legal-and-what-to-do-fig06.webp %}
 
 - 第一件：保全证据
 
@@ -158,3 +173,4 @@ categories: 交易
 监管规则会继续调整，本文只覆盖截至2026年10月的公开信息。涉及具体个案，请咨询持牌律师，并以证监会和交易所最新公告为准。
 
 免责声明：本文仅为知识分享，不构成法律意见或投资建议。文中涉及的法律条文、案例和交易所规则截至2026年10月，请以官方最新文本为准。杠杆交易可能导致本金全部损失，股市有风险，投资需谨慎。
+

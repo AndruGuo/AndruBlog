@@ -5,21 +5,36 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img pain-is-the-price-of-discipline-dopamine-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pain-is-the-price-of-discipline-dopamine-trading/
 
 - 引子：一句话讲透交易的反人性代价
 
+{% asset_img pain-is-the-price-of-discipline-dopamine-trading-fig01.webp %}
+
 - 多巴胺：为什么放纵比自律更快乐
+
+{% asset_img pain-is-the-price-of-discipline-dopamine-trading-fig02.webp %}
 
 - 放纵的快乐是要付出成本的，这个成本就是亏损
 
+{% asset_img pain-is-the-price-of-discipline-dopamine-trading-fig03.webp %}
+
 - 为什么很多人分不清”求财”和”求爽”
 
+{% asset_img pain-is-the-price-of-discipline-dopamine-trading-fig04.webp %}
+
 - 反人性不是一句口号，而是要对抗真实的生理机制
+
+{% asset_img pain-is-the-price-of-discipline-dopamine-trading-fig05.webp %}
 
 - 多巴胺耐受性：为什么同样的仓位越来越无法带来最初的兴奋感
 
 - 一个具体的场景还原：从正常交易滑向情绪化超额交易
+
+{% asset_img pain-is-the-price-of-discipline-dopamine-trading-fig06.webp %}
 
 - 与常见的反人性讨论有什么不同
 
@@ -110,3 +125,4 @@ categories: 交易
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请结合自身实际情况独立判断。
 
 想知道自己最近的交易里，有多少次决策是被多巴胺带偏的冲动，而不是真正的系统信号，光靠感觉判断是不够的，需要一份真实的数据反馈。
+

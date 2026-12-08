@@ -5,11 +5,16 @@ tags: [交易, 杠杆, 合约, 交易心理]
 categories: 交易
 ---
 
+{% asset_img options-strike-selection-lottery-line-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/options-strike-selection-lottery-line/
 
 - 一、「赔率高」这句话缺的那半句
 
 - 二、六档合约摆在一起，每一档在赌什么
+
+{% asset_img options-strike-selection-lottery-line-fig01.webp %}
 
 - 三、同一批合约，涨 5% 和涨 15% 的排名完全相反
 
@@ -64,6 +69,8 @@ categories: 交易
 上面那张表还不足以定案，因为它只说了概率，没说赔率。下面这张才是全文最值钱的。
 
 同样六档合约，都在买入 15 天后平仓（合约还剩 15 天到期），分别看标的涨 5% 走到 105、和涨 15% 走到 115 这两种情形。
+
+{% asset_img options-strike-selection-lottery-line-fig02.webp %}
 
 左边那一列，只涨 5% 的时候，回报最高的是平值，64%。实值 55% 排第三，虚值 58% 排第二，深虚值掉到 33%，极虚值亏 5%，彩票区亏 43%。
 
@@ -182,3 +189,4 @@ N(d2) ≥ 1 减 0.2 的 n 分之一次方，约等于 1.6 ÷ n
 第四步，查买卖价差占权利金的比例。这个数超过 5%，无论前面三步多漂亮，这张合约都不值得碰。权利金低于 0.20 的合约基本都过不了这一关。
 
 四步走完，你会发现自己能买的档位比想象中少得多，而且多半集中在平值附近。这不是这套方法保守，这是期权链本来就没有便宜可捡。便宜的那几档之所以便宜，是因为它们大概率一文不值，这件事从第一张表的 N(d2) 那一列就已经明写在那里了。
+

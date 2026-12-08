@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img no-stoploss-waiting-blowup-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/no-stoploss-waiting-blowup/
 
 - 引子
 
+{% asset_img no-stoploss-waiting-blowup-fig01.webp %}
+
 - 散户不设止损的三种心态
+
+{% asset_img no-stoploss-waiting-blowup-fig02.webp %}
 
 - 数学上的必然性：没有止损+杠杆=迟早爆仓
 
+{% asset_img no-stoploss-waiting-blowup-fig03.webp %}
+
 - “死扛”的真实代价：不只是这次亏损
+
+{% asset_img no-stoploss-waiting-blowup-fig04.webp %}
 
 - 为什么设置止损反而能让你长期赚更多
 
+{% asset_img no-stoploss-waiting-blowup-fig05.webp %}
+
 - 实操：如何正确设置止损
 
+{% asset_img no-stoploss-waiting-blowup-fig06.webp %}
+
 - 总结
+
+{% asset_img no-stoploss-waiting-blowup-fig07.webp %}
 
 
 
@@ -344,3 +361,4 @@ ATR（平均真实波幅）衡量的是市场正常情况下的价格波动幅�
 - 为什么赚了拿不住亏了死扛
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img on-chain-whale-monitoring-method-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/on-chain-whale-monitoring-method/
 
 - 引子：一次精准到离谱的挂单区间
 
+{% asset_img on-chain-whale-monitoring-method-fig01.webp %}
+
 - 监控链上巨鲸，需要的不是内幕消息，是持续性
+
+{% asset_img on-chain-whale-monitoring-method-fig02.webp %}
 
 - 具体该看什么：持仓变化、挂单区间、和资金转入转出的关联
 
+{% asset_img on-chain-whale-monitoring-method-fig03.webp %}
+
 - 工具不是关键，看数据的习惯才是关键
+
+{% asset_img on-chain-whale-monitoring-method-fig04.webp %}
 
 - 回到开头的案例：把这套方法拆开还原一遍
 
+{% asset_img on-chain-whale-monitoring-method-fig05.webp %}
+
 - 发现异常之后，该怎么用，而不是该不该信
 
+{% asset_img on-chain-whale-monitoring-method-fig06.webp %}
+
 - 别忽略反面样本：不是每一次异常仓位都对应着后续行情
+
+{% asset_img on-chain-whale-monitoring-method-fig07.webp %}
 
 - 写在最后
 
@@ -96,3 +113,4 @@ categories: 交易
 延伸阅读：如果你想了解发现巨鲸仓位落空之后该如何做出反向下注的决策，可以读一读巨鲸没有意外的那一刻最危险：一个反向下注的判断框架。想进一步了解机构行为在K线层面留下的痕迹，可以参考流动性扫荡进阶识别。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

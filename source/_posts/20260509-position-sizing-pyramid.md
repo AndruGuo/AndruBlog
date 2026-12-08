@@ -5,6 +5,9 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img position-sizing-pyramid-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/position-sizing-pyramid/
 
 - 一、为什么散户的仓位管理是灾难
@@ -14,6 +17,8 @@ categories: 交易
 - 专业交易员的仓位逻辑
 
 - 二、3 种金字塔加仓法
+
+{% asset_img position-sizing-pyramid-fig01.webp %}
 
 - 类型 1：正金字塔（最常用）
 
@@ -490,3 +495,4 @@ categories: 交易
 - 金字塔加仓法（本篇）
 
 把这 2 篇连起来，你拥有了完整的”仓位管理实战知识库”。
+

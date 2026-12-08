@@ -5,6 +5,9 @@ tags: [交易, K线, ICT, SMC]
 categories: 交易
 ---
 
+{% asset_img order-block-validity-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/order-block-validity/
 
 - 一、订单块的三套口径：ICT、SMC 和供需派
@@ -61,6 +64,8 @@ categories: 交易
 
 结构破坏的判定标准在什么叫结构破坏里有四条规则，本文第四条直接用那一套，包括只认收盘价这条。
 
+{% asset_img order-block-validity-fig01.webp %}
+
 ## 三、位移强度为什么定在 2 倍
 
 这个数来自订单块这个概念本身的逻辑。
@@ -112,6 +117,8 @@ categories: 交易
 这个期限没有权威数值，我给的起点是日线 30 根K线。 这个数字的来历是一个粗略的推算：日线 30 根约等于一个半月，多数中期结构在这个时间尺度上会完成一次重构。
 
 校准方法：记录你用过的所有订单块，按「形成到被触及」的间隔根数分档，看哪一档之后的成功率明显下降，那一档的边界就是你的期限。样本不足 50 个不作数。
+
+{% asset_img order-block-validity-fig02.webp %}
 
 ## 六、三种最常见的无效订单块
 
@@ -167,14 +174,21 @@ A股的涨跌停板行情不适用。一字板的位移是规则产物，不反�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img bar-counting-variants-in-practice-thumb.webp %}
+
 数K线的变体与实战判断
 
 标准高2、更深的高2、数到高4。数字越大质量越差，高1到高2是质量提升，高3高4则说明买方一直走不出去。数到高4基本可以判定已经进入交易区间。
+
+{% asset_img channel-is-a-sloped-range-thumb.webp %}
 
 通道就是倾斜的交易区间
 
 上升通道里同样有人在上轨卖出、下轨买入，结构和水平区间完全一样，只是整体在移动。把通道理解成倾斜的区间，就知道上轨附近该减仓而不是加仓。
 
+{% asset_img counting-bars-h1-h2-l1-l2-thumb.webp %}
+
 数K线技巧：高1高2低1低2
 
 把「回调结束了没有」这个模糊判断，变成一个可以数的客观事实：高点有没有超过前一根，这是二元的，换个人来数结果一样。高2 是这套体系里最常用的进场信号。
+

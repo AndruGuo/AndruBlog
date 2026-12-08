@@ -5,13 +5,22 @@ tags: [交易, K线, 图表形态, 外汇]
 categories: 交易
 ---
 
+{% asset_img pin-bar-essence-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pin-bar-essence/
 
 - 先纠正一个定义：什么是Pin-Bar
 
+{% asset_img pin-bar-essence-fig01.webp %}
+
 - 第一个误区：Pin-Bar是一种”独立形态”
 
+{% asset_img pin-bar-essence-fig02.webp %}
+
 - 第二个误区：Pin-Bar的核心是”形状”
+
+{% asset_img pin-bar-essence-fig03.webp %}
 
 - 案例对比：相同的Pin-Bar，不同的命运
 
@@ -19,17 +28,23 @@ categories: 交易
 
 - 第三个误区：把Pin-Bar当”交易信号”
 
+{% asset_img pin-bar-essence-fig04.webp %}
+
 - 正确的用法：Pin-Bar是迹象，不是信号
 
 - 为什么不能用单根K线做交易依据？
 
 - Pin-Bar真正告诉你的两件事
 
+{% asset_img pin-bar-essence-fig05.webp %}
+
 - 第一：价格在某个水平的停留时间
 
 - 第二：反转的力度
 
 - 实操指南：如何正确使用Pin-Bar
+
+{% asset_img pin-bar-essence-fig06.webp %}
 
 - Step 1：Pin-Bar最好出现在关键位置
 
@@ -42,6 +57,8 @@ categories: 交易
 - 一个特殊情况
 
 - 一句话总结
+
+{% asset_img pin-bar-essence-fig07.webp %}
 
 Pin-Bar，可能是价格行为交易中被谈论最多、也被误用最多的一种K线形态。很多交易者学Price Action的第一课就是：“看到Pin-Bar就反转做单。“在支撑位出现长下影线就做多，在阻力位出现长上影线就做空。听起来简单粗暴，实操起来亏得一塌糊涂。因为这个用法从根子上就是错的，Pin-Bar不是一个交易信号，它是一个市场迹象。两者的区别，决定了你能不能用好这根K线。
 
@@ -264,3 +281,4 @@ Pin-Bar不是信号灯，不是看到绿灯就通行。它是一个路标，告�
 搞清楚这三点，你对K线形态的理解会比90%的交易者深一个层级。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

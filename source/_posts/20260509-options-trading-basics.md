@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 合约, 期货]
 categories: 交易
 ---
 
+{% asset_img options-trading-basics-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/options-trading-basics/
 
 - 一、什么是期权
@@ -14,6 +17,8 @@ categories: 交易
 - 期权 vs 期货
 
 - 二、期权的 5 大基础概念
+
+{% asset_img options-trading-basics-fig01.webp %}
 
 - 概念 1：看涨期权（Call）
 
@@ -514,3 +519,4 @@ categories: 交易
 - 期权交易入门（本篇）
 
 把这 2 篇连起来，你拥有了完整的”衍生品交易知识库”。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 合约]
 categories: 交易
 ---
 
+{% asset_img position-size-per-trade-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/position-size-per-trade/
 
 - 引子：为什么「三成仓」是个没有意义的说法
@@ -62,6 +65,8 @@ categories: 交易
 止损距离：进场价到止损价的距离。这个数由市场结构决定，不由你决定。止损位怎么定的完整方法在止损应该设多少个点里。
 
 每点价值：一个单位的标的，价格变动一个最小单位，你的盈亏变动多少。股票就是1股1元，期货和外汇需要按合约规格换算。
+
+{% asset_img position-size-per-trade-fig01.webp %}
 
 ## 二、三档风险比例，各自的适用条件
 
@@ -143,6 +148,8 @@ categories: 交易
 
 区分这两种情况需要记录，交易复盘表格怎么做里的「守规矩了吗」那一列就是干这个用的。
 
+{% asset_img position-size-per-trade-fig02.webp %}
+
 ## 六、四个常见错误
 
 第一，用信心决定仓位。 「这次我很有把握，多下点」。你对哪一笔更有把握的判断，准确率通常接近随机。而重仓那几笔一旦亏损，会吃掉前面很多笔的利润。
@@ -183,10 +190,15 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img equal-risk-position-sizing-thumb.webp %}
+
 仓位怎么算：等风险法
 
 止损金额是固定的，持仓金额是算出来的，大多数人把这两个搞混了。把钱从 1 份拆成 5 份，因连亏出局的概率从 65% 降到 11%，而拆分仓位不需要任何技术能力。决定风险的从来不是杠杆倍数。
 
+{% asset_img three-step-sizing-and-scaling-in-thumb.webp %}
+
 仓位管理的三步与分批
 
 定风险金额 → 看止损距离 → 倒推仓位。这个顺序会自动奖励好的进场时机，因为止损近的位置自动分到更大的仓位。多笔持仓要按相关性分组算总风险。
+

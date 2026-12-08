@@ -5,6 +5,9 @@ tags: [交易, 回测, 新手入门]
 categories: 交易
 ---
 
+{% asset_img quit-job-for-trading-conditions-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/quit-job-for-trading-conditions/
 
 - 六个条件一览
@@ -34,6 +37,8 @@ categories: 交易
 ## 六个条件一览
 
 六条是与的关系，不是或。差一条就先不要提交辞职信。
+
+{% asset_img quit-job-for-trading-conditions-fig01.webp %}
 
 ## 条件一：24 个月生活储备，且不能和交易本金混在一起
 
@@ -101,6 +106,8 @@ categories: 交易
 
 关于全职之后在财务、心理、时间三个层面怎么做防护，全职交易如何走得稳里有一套更完整的生存设计。
 
+{% asset_img quit-job-for-trading-conditions-fig02.webp %}
+
 ## 六条不齐的时候，更划算的做法是半职过渡
 
 如果核对下来只满足三到四条，直接辞职的期望值是负的，但也不必原地不动。中间态有三种，都比全裸辞职强：
@@ -120,3 +127,4 @@ categories: 交易
 站内该不该辞职做全职交易和全职交易的决策是从案例和心态角度写的。本篇是核验清单。 需要说明一处口径差异：早期文章写的 6 个月储备是上班族口径，全职要按一个完整回撤周期算，所以本篇取 24 个月。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

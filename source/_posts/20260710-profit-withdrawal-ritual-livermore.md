@@ -5,21 +5,38 @@ tags: [交易, 资金管理, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img profit-withdrawal-ritual-livermore-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/profit-withdrawal-ritual-livermore/
 
 - 引子：那串数字，你真的相信它是钱吗
 
+{% asset_img profit-withdrawal-ritual-livermore-fig01.webp %}
+
 - 浮盈是一种还没兑现的抽象概念
+
+{% asset_img profit-withdrawal-ritual-livermore-fig02.webp %}
 
 - 利弗莫尔的「把钱点一遍」
 
+{% asset_img profit-withdrawal-ritual-livermore-fig03.webp %}
+
 - 提现不是资金管理，是心理锚点
+
+{% asset_img profit-withdrawal-ritual-livermore-fig04.webp %}
 
 - 长期只看数字，会让人对风险变钝
 
+{% asset_img profit-withdrawal-ritual-livermore-fig05.webp %}
+
 - 提现如何反过来强化交易纪律
 
+{% asset_img profit-withdrawal-ritual-livermore-fig06.webp %}
+
 - 一个可以直接执行的提现节奏
+
+{% asset_img profit-withdrawal-ritual-livermore-fig07.webp %}
 
 - 写在最后
 
@@ -150,3 +167,4 @@ categories: 交易
 如果你已经很久没有认真数过自己到底赢了多少，不妨从下一次平仓开始，试着提出一小部分，转到一个平时不会碰的账户里。不需要很多，重要的是完成这个确认的动作。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

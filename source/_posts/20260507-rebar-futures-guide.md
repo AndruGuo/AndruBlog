@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 图表形态, 合约]
 categories: 交易
 ---
 
+{% asset_img rebar-futures-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/rebar-futures-guide/
 
 - 一、螺纹钢期货的基础信息
@@ -24,6 +27,8 @@ categories: 交易
 - 因素 4：库存数据
 
 - 三、螺纹钢的 3 个交易时段
+
+{% asset_img rebar-futures-guide-fig01.webp %}
 
 - 时段 1：日盘开盘（北京时间 9:00-10:15）
 
@@ -410,3 +415,4 @@ categories: 交易
 把螺纹做精，你会理解中国宏观经济的”温度计”是怎么运作的。
 
 期货系列下一篇：铁矿石期货完全指南：螺纹的”原料兄弟”。铁矿石和螺纹的价差就是一个独立的交易机会。
+

@@ -5,6 +5,9 @@ tags: [交易, 交易心理, 复盘, 回测]
 categories: 交易
 ---
 
+{% asset_img optimal-trading-frequency-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/optimal-trading-frequency-guide/
 
 - 引子：一天20笔和一周1笔，哪个更好？
@@ -270,3 +273,4 @@ Lester在视频里专门讲了这个话题，提了3个判断频率的要点。�
 如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

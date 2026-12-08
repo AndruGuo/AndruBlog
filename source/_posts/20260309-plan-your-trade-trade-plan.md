@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img plan-your-trade-trade-plan-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/plan-your-trade-trade-plan/
 
 - 引子：你真的知道这句话的意思吗
@@ -276,3 +279,4 @@ categories: 交易
 - 为什么你的胜率不低，但账户还是在亏钱
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

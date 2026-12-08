@@ -5,11 +5,18 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img neckline-how-to-draw-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/neckline-how-to-draw/
 
 - 头肩顶的颈线怎么画：比特币 2021 年 3 到 6 月
 
+{% asset_img neckline-how-to-draw-fig01.webp %}
+
 - 双顶的颈线怎么找：比特币 2024 年 3 到 8 月
+
+{% asset_img neckline-how-to-draw-fig02.webp %}
 
 - 颈线怎么算：目标位一步一步量
 
@@ -118,3 +125,4 @@ categories: 交易
 不一定。比特币 2024 年的双顶，8 月 5 日收盘跌破颈线 4.5%、放量 5.2 倍，连着三天收在线下，8 月 8 日又收回了，11 月还创了新高。收盘收回颈线上方，就按形态失败处理。
 
 本文只讲方法与机制，不构成任何投资建议。
+

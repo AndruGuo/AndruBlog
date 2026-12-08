@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img optimize-trading-system-profit-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/optimize-trading-system-profit/
 
 - 引子
 
+{% asset_img article-054-fig01.webp %}
+
 - 盈利最大化的正确理解：整体期望值才是核心
+
+{% asset_img article-054-fig02.webp %}
 
 - 优化方向一：提高入场质量，减少低质量信号
 
+{% asset_img article-054-fig03.webp %}
+
 - 优化方向二：改善盈亏比，拉长止盈还是收紧止损
+
+{% asset_img article-054-fig04.webp %}
 
 - 优化方向三：减少系统磨损，那些无声无息吃掉利润的东西
 
+{% asset_img article-054-fig05.webp %}
+
 - 科学优化方法：一次只改一个变量
+
+{% asset_img article-054-fig06.webp %}
 
 - 总结
 
@@ -376,3 +391,4 @@ categories: 交易
 - 六步搭建交易系统：从韭菜到系统化交易者
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,25 +5,42 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img reading-long-short-open-price-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/reading-long-short-open-price/
 
 - 引子：你看到的是价格，别人看到的是账本
 
+{% asset_img reading-long-short-open-price-fig01.webp %}
+
 - 一、开仓均价到底是什么：一份记录场内筹码成本的账本
+
+{% asset_img reading-long-short-open-price-fig02.webp %}
 
 - 解药
 
 - 二、均价的三种移动模式：谁在退场、谁在补仓
 
+{% asset_img reading-long-short-open-price-fig03.webp %}
+
 - 三、均价+持仓量：四象限读数矩阵
+
+{% asset_img reading-long-short-open-price-fig04.webp %}
 
 - 解药
 
 - 四、去哪里看这些数据：不同市场的对应入口
 
+{% asset_img reading-long-short-open-price-fig05.webp %}
+
 - 五、数据和价格形态打架时，听谁的
 
+{% asset_img reading-long-short-open-price-fig06.webp %}
+
 - 六、三个容易踩的坑
+
+{% asset_img reading-long-short-open-price-fig07.webp %}
 
 - 坑一：只看均价方向，不看持仓量变化
 
@@ -185,14 +202,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img reversal-patterns-ranked-thumb.webp %}
+
 四种底部反转形态的排序
 
 头肩底、双底、圆弧底、V型底，可靠度依次递减。排序的依据是形成时间、有没有明确进场点、止损位远不远。新手只做前两种，它们能被规则化。
+
+{% asset_img rounding-top-and-bottom-thumb.webp %}
 
 圆弧顶与圆弧底
 
 没有尖点，量能也是碗形的。可靠度高但没有明确的进场点，这是最大的问题。实用的解法是等它突破右侧的一个小高点，把那个高点当成人造颈线。
 
+{% asset_img signal-chain-of-trend-end-thumb.webp %}
+
 趋势结束的四个信号有先后
 
 推进变小 → 回调变深 → 高点上不去 → 跌破前低。按顺序逐步降低敞口，而不是等到最后一个信号才全部承受。多数人的问题是只看第四个。
+

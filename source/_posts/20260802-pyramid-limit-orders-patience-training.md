@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 突破, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img pyramid-limit-orders-patience-training-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pyramid-limit-orders-patience-training/
 
 - 引子：一个常年接不到单的人
 
+{% asset_img pyramid-limit-orders-patience-training-fig01.webp %}
+
 - 大小金字塔嵌套：一台油电混合车
+
+{% asset_img pyramid-limit-orders-patience-training-fig02.webp %}
 
 - 挂单本来就不该全部成交
 
+{% asset_img pyramid-limit-orders-patience-training-fig03.webp %}
+
 - 挂多远该由波动率决定，不是拍脑袋
+
+{% asset_img pyramid-limit-orders-patience-training-fig04.webp %}
 
 - 金字塔最大的陷阱：仓位错觉
 
+{% asset_img pyramid-limit-orders-patience-training-fig05.webp %}
+
 - 预挂单和无脑补仓，外表像内核完全相反
 
+{% asset_img pyramid-limit-orders-patience-training-fig06.webp %}
+
 - 这套体系真正在生产的东西是耐心
+
+{% asset_img pyramid-limit-orders-patience-training-fig07.webp %}
 
 - 写在最后
 
@@ -264,3 +281,4 @@ categories: 交易
 在一个所有人都急着做点什么的市场里，你唯一需要建立的优势，可能就是比别人更能等。挂单体系存在的全部意义，就是让“等”这件事变得不那么难。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

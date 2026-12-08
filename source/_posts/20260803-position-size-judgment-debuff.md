@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img position-size-judgment-debuff-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/position-size-judgment-debuff/
 
 - 引子：一个值得长期反复验证的问题
 
+{% asset_img position-size-judgment-debuff-fig01.webp %}
+
 - 仓位和情绪：因果顺序可能是反的
+
+{% asset_img position-size-judgment-debuff-fig02.webp %}
 
 - 这不是意志力问题，是一个可以测出来的个人参数
 
+{% asset_img position-size-judgment-debuff-fig03.webp %}
+
 - 具体测法：连续记录30笔交易
+
+{% asset_img position-size-judgment-debuff-fig04.webp %}
 
 - 这个阈值会随时间变化，需要重新测
 
+{% asset_img position-size-judgment-debuff-fig05.webp %}
+
 - 为什么这条路径比苦练心态更有效率
 
+{% asset_img position-size-judgment-debuff-fig06.webp %}
+
 - 一个虚构但符合真实规律的演示
+
+{% asset_img position-size-judgment-debuff-fig07.webp %}
 
 - 写在最后
 
@@ -136,3 +153,4 @@ categories: 交易
 仓位一大人就变笨，这不是一句自我调侃，是一条值得你用真实数据去验证的规律。测出来之后，把它当成你此刻最该遵守的一条纪律，而不是一个等以后”练好了”再去突破的天花板。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

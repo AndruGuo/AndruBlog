@@ -5,13 +5,20 @@ tags: [交易, 外汇, 交易心理, 投资]
 categories: 交易
 ---
 
+{% asset_img pig-butchering-trading-scam-fixed-routines-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pig-butchering-trading-scam-fixed-routines/
 
 - 引子：为什么叫「杀猪」，为什么交易类特别多
 
+{% asset_img pig-butchering-trading-scam-fixed-routines-fig01.webp %}
+
 - 先放一张总表：六个阶段
 
 - 阶段一和二：接触与养号，利用的是「关系信任」
+
+{% asset_img pig-butchering-trading-scam-fixed-routines-fig02.webp %}
 
 - 阶段三：引流，利用的是「看起来很正规」
 
@@ -26,6 +33,8 @@ categories: 交易
 - 骗子利用的四种心理
 
 - 交易类杀猪盘的几个固定识别特征
+
+{% asset_img pig-butchering-trading-scam-fixed-routines-fig04.webp %}
 
 - 被骗以后，最先做的三件事
 
@@ -78,6 +87,8 @@ categories: 交易
 - 拉高了期待。 小额能赚，大额就能赚更多。
 
 要打断这个阶段，需要记住一件反直觉的事：小额盈利、小额出金，不能证明平台真实。 虚假平台的盈亏数字是后台可以任意设置的，它愿意让小额出金，是因为这笔钱的成本，远远小于之后能收割的金额。
+
+{% asset_img pig-butchering-trading-scam-fixed-routines-fig03.webp %}
 
 判断平台是否真实，应该看能不能和公开行情核对、资金是否进入持牌机构的托管账户、监管名单里能不能查到，而不是看你出没出过金。
 
@@ -142,3 +153,4 @@ categories: 交易
 杀猪盘能得手，很多时候不是因为受害者不懂金融，而是因为在一个看似友善、人人盈利的环境里，人的判断被情绪带着走。如果你想知道自己在「别人都在赚」的时候有多容易冲动，可以先量一量自己的冲动程度。
 
 免责声明：本文仅为反诈知识分享，不构成投资建议或法律意见。案例信息来自公开的警方通报和媒体报道，细节以原始通报为准。如遭遇诈骗，请立即拨打110报警。
+

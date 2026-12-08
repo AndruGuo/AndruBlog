@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img playing-dead-as-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/playing-dead-as-strategy/
 
 - 一、三个条件，必须同时成立
@@ -30,6 +33,8 @@ categories: 交易
 ## 一、三个条件，必须同时成立
 
 这三条是「与」的关系。只中两条，装死就不是策略。
+
+{% asset_img playing-dead-as-strategy-fig01.webp %}
 
 ## 二、条件一：标的不会归零
 
@@ -93,6 +98,8 @@ categories: 交易
 
 需要用钱时装死：被迫卖出的时点通常是最差的，因为现金需求和市场下跌往往同源：经济环境不好时，收入变差和资产下跌同时来。
 
+{% asset_img playing-dead-as-strategy-fig02.webp %}
+
 ## 七、装死和有计划的持有，区别只有一个
 
 装死没有复核节点。
@@ -124,3 +131,4 @@ categories: 交易
 三个条件放在这里，不用谁评价你的持仓，自己对一遍就知道落在哪一侧。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。退市指标以交易所现行股票上市规则为准，历史回本年限为指数点位口径且不预示未来。交易有风险，入市须谨慎。
+

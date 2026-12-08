@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 合约, 新手入门]
 categories: 交易
 ---
 
+{% asset_img options-leverage-vs-perp-leverage-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/options-leverage-vs-perp-leverage/
 
 - 一、先把「都是杠杆」这四个字拆开
@@ -71,6 +74,8 @@ categories: 交易
 
 把同一张 30 天 100 call 放在不同的标的价格上算一遍：
 
+{% asset_img options-leverage-vs-perp-leverage-fig02.webp %}
+
 这张表里藏着一个反直觉的结构：杠杆最高的时候，恰恰是这笔交易最不可能兑现的时候。
 
 标的在 90，这张 call 的有效杠杆是 24.2 倍，比多数平台能开出来的合约杠杆都高，但它到期变成实值的概率只有 10.9%。你确实握着一个 24 倍的放大器，只是这个放大器有九成概率放大的是零。标的涨到 115，这张 call 几乎必定行权，概率 94.7%，可这时候杠杆只剩 7.1 倍，比 10 倍合约还低。
@@ -86,6 +91,8 @@ categories: 交易
 ## 四、同一笔看涨，两个工具跑九种行情
 
 参数还是上面那组。两边本金都是 100，都持有 15 天，一边开 10 倍杠杆多单，一边把 100 块全部买成平值 call。
+
+{% asset_img options-leverage-vs-perp-leverage-fig01.webp %}
 
 先看右半边。涨 30% 的时候期权赚 740，合约赚 300，是合约的 2.5 倍。这就是绝大多数人对期权的全部印象，也是「期权就是更高的杠杆」这个错觉的来源。
 
@@ -211,6 +218,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img how-perpetual-futures-work-thumb.webp %}
+
 永续合约的机制
 
 交割合约靠到期日强制收敛，永续没有到期日，靠资金费率这个持续成本把价格拉回现货附近。表面杠杆只决定占用多少保证金，真正决定风险的是实际杠杆和止损距离。选杠杆的正确方式是让强平价明显远于止损位。
+

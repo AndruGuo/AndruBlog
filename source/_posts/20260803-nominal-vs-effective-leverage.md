@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 仓位管理, 外汇]
 categories: 交易
 ---
 
+{% asset_img nominal-vs-effective-leverage-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/nominal-vs-effective-leverage/
 
 - 引子：一个每天都在发生的误解
 
+{% asset_img nominal-vs-effective-leverage-fig01.webp %}
+
 - 名义杠杆和实际杠杆，分别是什么
+
+{% asset_img nominal-vs-effective-leverage-fig02.webp %}
 
 - 为什么这个误解会每天发生
 
+{% asset_img nominal-vs-effective-leverage-fig03.webp %}
+
 - 正确的看法：只算实际杠杆
+
+{% asset_img nominal-vs-effective-leverage-fig04.webp %}
 
 - 一个可以逐年追踪的成长指标
 
+{% asset_img nominal-vs-effective-leverage-fig05.webp %}
+
 - 全仓和逐仓模式下的换算，需要分开看
 
+{% asset_img nominal-vs-effective-leverage-fig06.webp %}
+
 - 三组数字，练一遍怎么算
+
+{% asset_img nominal-vs-effective-leverage-fig07.webp %}
 
 - 写在最后
 
@@ -140,3 +157,4 @@ categories: 交易
 杠杆这件事，从来不是显示屏上的数字说了算，是你实际动用了多少仓位说了算。下次再看到一张写着惊人倍数的晒单截图，不妨先把它当成一道计算题，而不是一个可以直接下结论的答案，算完你可能会发现，真正的风险和那个显眼的数字，完全不是一回事。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

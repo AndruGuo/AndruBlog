@@ -5,11 +5,18 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img position-sizing-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/position-sizing-guide/
 
 - 引子：两个看对方向的人，一个赚翻一个出局
 
+{% asset_img position-sizing-guide-fig01.webp %}
+
 - 重仓为什么是致命的：它从两个方向同时杀你
+
+{% asset_img position-sizing-guide-fig02.webp %}
 
 - 第一个杀招：回撤被放大，一两笔就让你出局
 
@@ -17,17 +24,23 @@ categories: 交易
 
 - 单笔风险该控制在多少：1-2% 规则和它背后的算法
 
+{% asset_img position-sizing-guide-fig03.webp %}
+
 - 为什么是 1-2%，不是 5%、10%
 
 - 不同账户阶段怎么选
 
 - 怎么根据止损距离反推仓位：一个公式搞定
 
+{% asset_img position-sizing-guide-fig04.webp %}
+
 - 一个完整的例子
 
 - 止损越远，仓位越小，这才是对的
 
 - 为什么固定比例风险，比固定手数科学
+
+{% asset_img position-sizing-guide-fig05.webp %}
 
 - 问题一：它不随账户大小调整，风险忽大忽小
 
@@ -37,6 +50,8 @@ categories: 交易
 
 - 轻仓的好处：你以为是少赚，其实是多赚
 
+{% asset_img position-sizing-guide-fig06.webp %}
+
 - 好处一：扛得住浮亏，才拿得住单子
 
 - 好处二：心态稳，判断不变形
@@ -44,6 +59,8 @@ categories: 交易
 - 好处三：留足子弹，机会来了能下手
 
 - 一套能直接上手的仓位管理流程
+
+{% asset_img position-sizing-guide-fig07.webp %}
 
 - 写在最后：仓位失控是看不见的，除非你把它复盘出来
 
@@ -298,3 +315,4 @@ categories: 交易
 我得说清楚，工具不能替你交易，也不能保证你赚钱。它能做的，是把你那些藏在感觉里、自己骗自己的坏习惯，变成黑纸白字的数据，让你想赖都赖不掉。改掉重仓和超额，你的账户存活率立刻就上一个台阶。
 
 免责声明：本文为交易教育与复盘方法分享，文中所有数据、案例和计算均为说明仓位管理原理所用，不构成任何投资建议。交易有风险，入市需谨慎。仓位管理能帮你控制风险、提高存活率，但不能保证盈利。请根据自身风险承受能力，独立做出交易决策，并对自己的账户负责。
+

@@ -5,25 +5,46 @@ tags: [交易, K线, 止损, 期货]
 categories: 交易
 ---
 
+{% asset_img price-action-bar-counting-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/price-action-bar-counting/
 
 - 引子：为什么你总在回调里被反复打脸
 
+{% asset_img price-action-bar-counting-fig01.webp %}
+
 - 什么是数K线：把回调拆成可计数的恢复尝试
+
+{% asset_img price-action-bar-counting-fig02.webp %}
 
 - H2 和 L2 为什么是最可靠的信号
 
+{% asset_img price-action-bar-counting-fig03.webp %}
+
 - 信号K vs 入场K：先有计划，再有动作
+
+{% asset_img price-action-bar-counting-fig04.webp %}
 
 - 止损放哪里：永远在市场结构之外
 
+{% asset_img price-action-bar-counting-fig05.webp %}
+
 - 边界警告：H4、L4 和”无尽回调”
+
+{% asset_img price-action-bar-counting-fig06.webp %}
 
 - 数K线背后的数学：为什么回调是高胜率机会
 
+{% asset_img price-action-bar-counting-fig07.webp %}
+
 - 实战5步：从看盘到下单的完整流程
 
+{% asset_img price-action-bar-counting-fig08.webp %}
+
 - 写在最后
+
+{% asset_img price-action-bar-counting-fig09.webp %}
 
 回调是趋势里最好的顺势入场点，也是散户最容易翻车的地方。上涨趋势走得好好的，价格往下两根你就慌了：是不是要反转？该不该进？进早了被回调扫损，进晚了又踏空。根子在于你把回调当成了一道”预测题”。而做价格行为（price action）的人，把它当成一道数数题。这套方法英文叫 bar counting，就是数 H1、H2、L1、L2 这几个能一根一根数出来的信号。会数之后，你看回调不再是猜涨跌，而是问自己：这是第几次了。（如果你要查 Al Brooks 精确计数规则图解，可先看PA 数 K 线实战公式或体系教材价格行为回调计数与数腿详解；本文聚焦 H2/L2 双腿回调的 5 步实战执行流程。）
 
@@ -257,14 +278,21 @@ H4、L4 是顺势力量衰竭的警报，超过20根K线的回调是趋势降格
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img counting-bars-h1-h2-l1-l2-thumb.webp %}
+
 数K线技巧：高1高2低1低2
 
 把「回调结束了没有」这个模糊判断，变成一个可以数的客观事实：高点有没有超过前一根，这是二元的，换个人来数结果一样。高2 是这套体系里最常用的进场信号。
+
+{% asset_img three-entries-on-simple-pullback-thumb.webp %}
 
 简单回调的三种进场
 
 高1激进、高2推荐、箱体突破较少用。高2的止损放在「高2之前那次回落的低点」之下，不是高2这根的低点，因为那个回落低点才是第二次尝试的起点。
 
+{% asset_img three-push-wedge-reversal-thumb.webp %}
+
 三推楔形反转
 
 核心不是机械地数三段，是看推动在不在变弱。同一个形态在趋势末端是反转、在中途是复杂回调、在区间边界是折返，区别只在于它出现在哪里。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 美股, 交易心理]
 categories: 交易
 ---
 
+{% asset_img paul-tudor-jones-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/paul-tudor-jones-trading/
 
 - 一、Paul Tudor Jones 是谁
@@ -16,6 +19,8 @@ categories: 交易
 - 经典名场面
 
 - 二、Paul Tudor Jones 宏观交易的 5 大哲学
+
+{% asset_img paul-tudor-jones-trading-fig01.webp %}
 
 - 哲学 1：防守第一（Defense First）
 
@@ -466,3 +471,4 @@ Paul Tudor Jones 用 30 年证明：“宏观投机不是赌博，是风控的�
 - Paul Tudor Jones 交易哲学（本篇）
 
 把这 4 篇连起来，你拥有了横跨 100 年的完整”交易传奇知识库”。
+

@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 美股, 黄金]
 categories: 交易
 ---
 
+{% asset_img opening-30min-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/opening-30min-strategy/
 
 - 一、为什么开盘这么重要
@@ -12,6 +15,8 @@ categories: 交易
 - 数据：开盘 30 分钟的影响力
 
 - 二、开盘策略的 5 个细分窗口
+
+{% asset_img opening-30min-strategy-fig01.webp %}
 
 - 窗口 1：开盘瞬间（0-30 秒）
 
@@ -516,3 +521,4 @@ A 股数据分析：
 把这 30 分钟做精，你的日内会有完全不同的水平。
 
 短线系列下一篇：VWAP 在日内交易中的核心用法。VWAP 是日内交易最重要的指标。
+

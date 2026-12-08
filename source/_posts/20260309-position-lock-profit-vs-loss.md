@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 黄金]
 categories: 交易
 ---
 
+{% asset_img position-lock-profit-vs-loss-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/position-lock-profit-vs-loss/
 
 - 引子
@@ -342,3 +345,4 @@ categories: 交易
 - 亏损交易者的5个人性弱点
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

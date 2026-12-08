@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img progress-stop-loss-no-profit-by-bar-n-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/progress-stop-loss-no-profit-by-bar-n/
 
 - 一、被漏掉的那一段：单子从来没赚过
@@ -17,9 +20,13 @@ categories: 交易
 
 - 五、连吃八次，两种走法差多少
 
+{% asset_img progress-stop-loss-no-profit-by-bar-n-fig01.webp %}
+
 - 六、适用边界：只给”入场后就该立刻有利润”的那类入场
 
 - 七、和时段止损、移动止损怎么分工
+
+{% asset_img progress-stop-loss-no-profit-by-bar-n-fig02.webp %}
 
 - 八、三个最常见的走形
 
@@ -187,6 +194,9 @@ X 的上限在哪里。 X 不能往 1R 的方向抬。抬到那个量级，这�
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img long-signal-bar-stop-placement-thumb.webp %}
+
 长信号 K 线的止损该放哪
 
 那根长下影本身就是一次流动性猎取的结果，既然那个位置被扫过一次，就很可能被扫第二次。止损应该放在判断被证伪的位置，不是放在形态边缘的位置。放宽之后仓位要跟着减，目标位不能跟着挪。
+

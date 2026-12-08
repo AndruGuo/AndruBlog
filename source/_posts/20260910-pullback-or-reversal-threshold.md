@@ -5,6 +5,9 @@ tags: [交易, K线, 资金管理, 止损]
 categories: 交易
 ---
 
+{% asset_img pullback-or-reversal-threshold-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pullback-or-reversal-threshold/
 
 - 一、四道阈值和对应的动作
@@ -32,6 +35,8 @@ categories: 交易
 ## 一、四道阈值和对应的动作
 
 这四档不是四条线，是四种市场状态。 从上到下，每往下一档，同样的做多动作胜率都在下降，而止损空间在扩大，盈亏比迅速恶化。
+
+{% asset_img pullback-or-reversal-threshold-fig01.webp %}
 
 ## 二、阈值一：0.382 以内是强势
 
@@ -91,6 +96,8 @@ categories: 交易
 
 两个辅助判据的组合用法：位置在标准区间、时间不超、量能萎缩，这是最好的做多机会；位置在标准区间但时间拖长或量能放大，把位置判定往下降一档处理。
 
+{% asset_img pullback-or-reversal-threshold-fig02.webp %}
+
 ## 七、四种阈值会失灵的行情
 
 跳空造成的深度回撤。一次跳空低开直接从 0.2 跳到 0.7，中间没有成交。这种情况下斐波那契位没有被逐级测试过，它们不构成真实的支撑。正确做法是等价格重新走出一个低点再重新起算。
@@ -129,14 +136,21 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img four-conditions-simple-pullback-thumb.webp %}
+
 简单回调的四个成立条件
 
 前面有急速推进、回调本身简单、不是久未回调的趋势、处在趋势初段。核心判据是「重叠」：重叠多说明形成了新的成交密集区，那会成为后续推进路上的阻力。
+
+{% asset_img how-trading-ranges-form-thumb.webp %}
 
 交易区间是怎么形成的
 
 趋势推进 → 深度回调 → 突破失败 → 两高两低确立边界。区间代表共识达成了，双方都认为当前价格合理，所以买卖都很积极，这就是假突破频繁的原因。
 
+{% asset_img is-the-pullback-complete-thumb.webp %}
+
 回调到位怎么判断
 
 深度看是三成、五成还是七成八，另外三个维度是时间、量能、结构。结构那一条最硬：前低没破就还是回调。进场要等位置、量能、企稳信号三个同时出现。
+

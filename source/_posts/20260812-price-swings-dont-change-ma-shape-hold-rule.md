@@ -5,11 +5,18 @@ tags: [交易, 仓位管理, 图表形态, 均线]
 categories: 交易
 ---
 
+{% asset_img price-swings-dont-change-ma-shape-hold-rule-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/price-swings-dont-change-ma-shape-hold-rule/
 
 - 引子：反弹三天，账户信心先崩了
 
+{% asset_img price-swings-dont-change-ma-shape-hold-rule-fig01.webp %}
+
 - 一、逢高做空的判断依据：均线形态没变，观点就不该变
+
+{% asset_img price-swings-dont-change-ma-shape-hold-rule-fig02.webp %}
 
 - 一个具体的复盘案例
 
@@ -17,11 +24,19 @@ categories: 交易
 
 - 二、什么时候该真正改变观点：只有两种触发条件
 
+{% asset_img price-swings-dont-change-ma-shape-hold-rule-fig03.webp %}
+
 - 三、为什么这套规则比”耐心”这两个字更好用
+
+{% asset_img price-swings-dont-change-ma-shape-hold-rule-fig04.webp %}
 
 - 逢低做多的镜像场景：同一套规则反过来用
 
+{% asset_img price-swings-dont-change-ma-shape-hold-rule-fig06.webp %}
+
 - 四、这套规则不是让你机械地无脑扛单
+
+{% asset_img price-swings-dont-change-ma-shape-hold-rule-fig05.webp %}
 
 - 一套完整的持仓检查流程
 
@@ -124,3 +139,4 @@ categories: 交易
 判断该不该继续持有一个观点，不需要靠意志力硬扛，需要的是一个明确到可以对照检查的标准。标准越清晰，情绪能干扰你的空间就越小。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

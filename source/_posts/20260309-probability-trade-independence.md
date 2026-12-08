@@ -5,6 +5,9 @@ tags: [交易, 止损]
 categories: 交易
 ---
 
+{% asset_img probability-trade-independence-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/probability-trade-independence/
 
 - 一、你连亏了4笔，第5笔”该赢”了吗？
@@ -266,3 +269,4 @@ categories: 交易
 如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

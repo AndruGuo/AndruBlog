@@ -5,6 +5,9 @@ tags: [交易, 止损, ICT, SMC]
 categories: 交易
 ---
 
+{% asset_img order-block-identification-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/order-block-identification/
 
 - 一、14 根标准 K 线几何图解：看懂有效订单块全貌与 4.0R 交易结构
@@ -43,9 +46,13 @@ ICT 订单块（Order Block，简称 OB）到底怎么精准找到、怎样才�
 
 - 止盈目标：上方外部买方流动性池（BSL）106.0（潜在盈利 5.6 点 → 精确 4.00 : 1 盈亏比）。
 
+{% asset_img order-block-identification-fig01.webp %}
+
 ## 二、过滤掉绝大多数假订单块：4 个有效筛选条件与 2 种回踩入场法
 
 学会画框只是第一步，实战赚钱的关键在于敢于删除绝大多数不合格的平庸订单块。下单前必须用下面 4 条刚性筛选条件 逐条打钩（更多判据交叉参考 订单块有效性四条判据 与 SMC 与价格行为互补框架）：
+
+{% asset_img order-block-identification-fig02.webp %}
 
 ### 有效订单块的 4 个刚性筛选条件（缺一不可）
 
@@ -67,6 +74,8 @@ ICT 订单块（Order Block，简称 OB）到底怎么精准找到、怎样才�
 
 订单块绝不是永远有效的铁板支撑。出现下面 3 种作废特征 时，立刻从图表上删掉该矩形框，绝不硬扛（配合 下单前说不清凭什么下单 与 止损总被扫怎么改）：
 
+{% asset_img order-block-identification-fig03.webp %}
+
 ### 遇到这 3 种情况，订单块立刻作废删除
 
 - 作废 1 · 实体 K 线强势收盘跌破 OB 下沿：影线短暂刺入 OB 内部甚至轻触下沿收回仍可观察，但只要操作级别 K 线实体收盘跌破 OB 下沿（本例 99.2 下方），证明机构护盘失败或反手出货，订单块瞬间失效（甚至可能转化为反向破位块 Breaker Block）。
@@ -84,3 +93,4 @@ ICT 订单块（Order Block，简称 OB）到底怎么精准找到、怎样才�
 - 盈亏比够格吗？ OB 入场至上方清晰流动性目标至少满足 2.5R–3.0R 空间？
 
 - 止损和风控锁死了吗？ 止损挂死在 OB 外侧且单笔亏损严格压在总净值 1% 以内（详见 开仓前 5 模块交易计划 与 4 层仓位框架）？
+

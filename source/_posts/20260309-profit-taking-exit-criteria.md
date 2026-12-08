@@ -5,21 +5,38 @@ tags: [交易, 资金管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img profit-taking-exit-criteria-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/profit-taking-exit-criteria/
 
 - 引子
 
+{% asset_img article-124-fig01.webp %}
+
 - 大多数人对「会平仓」的两个误解
+
+{% asset_img article-124-fig02.webp %}
 
 - 「会平仓」的真正标准：规则出场，不是感觉出场
 
+{% asset_img article-124-fig03.webp %}
+
 - 平仓的三种情况及对应标准
+
+{% asset_img article-124-fig04.webp %}
 
 - 为什么感觉驱动的平仓是致命的
 
+{% asset_img article-124-fig06.webp %}
+
 - 建立规则出场体系的实操步骤
 
+{% asset_img article-124-fig07.webp %}
+
 - 总结
+
+{% asset_img article-124-fig08.webp %}
 
 
 
@@ -164,6 +181,8 @@ categories: 交易
 只要这个条件触发，不等止损，提前出场。
 
 这需要你在入场前就想得足够清楚，把「让这笔交易不成立的关键信号」写下来。这是高水平交易者做的事情。
+
+{% asset_img article-124-fig05.webp %}
 
 ## 为什么感觉驱动的平仓是致命的
 
@@ -316,3 +335,4 @@ categories: 交易
 - 为什么连续止损之后，交易者会集体做错反向
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

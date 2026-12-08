@@ -5,23 +5,42 @@ tags: [交易, 止损, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img predicting-tops-bottoms-is-a-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/predicting-tops-bottoms-is-a-trap/
 
 - 引子：那个总差一点就赢的人
 
+{% asset_img predicting-tops-bottoms-is-a-trap-fig01.webp %}
+
 - 凯恩斯那句话，是写给每一个想猜顶底的人的
+
+{% asset_img predicting-tops-bottoms-is-a-trap-fig02.webp %}
 
 - 预测顶底的本质，是和账户寿命对赌
 
+{% asset_img predicting-tops-bottoms-is-a-trap-fig03.webp %}
+
 - 为什么我们就是忍不住想猜顶底
+
+{% asset_img predicting-tops-bottoms-is-a-trap-fig04.webp %}
 
 - 解药不是猜得更准，是干脆不猜：右侧交易
 
+{% asset_img predicting-tops-bottoms-is-a-trap-fig05.webp %}
+
 - 用结构和高低点说话，别用感觉
+
+{% asset_img predicting-tops-bottoms-is-a-trap-fig06.webp %}
 
 - 前低只能用来设止损，不是买入的理由
 
+{% asset_img predicting-tops-bottoms-is-a-trap-fig07.webp %}
+
 - 写在最后：把命运从豪赌换成活法
+
+{% asset_img predicting-tops-bottoms-is-a-trap-fig08.webp %}
 
 - 你真的管得住那只想抄底摸顶的手吗？
 
@@ -224,3 +243,4 @@ categories: 交易
 - 真人教练：在你又想猜顶底、又想重仓接刀的时候，有人拦你一把。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

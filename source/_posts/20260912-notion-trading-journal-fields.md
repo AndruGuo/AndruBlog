@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, A股]
 categories: 交易
 ---
 
+{% asset_img notion-trading-journal-fields-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/notion-trading-journal-fields/
 
 - 一、三个数据库和它们的关系
@@ -69,6 +72,8 @@ Notion 的公式语法按 2.0 版本写，字段名用你自己的实际名称�
 
 标出所有亏损超过 1.5R 的笔。这一列做成筛选条件之后，能立刻看出风控有没有漏洞：比值超过 3 说明止损机制有问题。
 
+{% asset_img notion-trading-journal-fields-fig01.webp %}
+
 ## 四、Rules 数据库和 Reviews 数据库
 
 Rules 数据库字段（保持极简）：
@@ -94,6 +99,8 @@ Reviews 数据库字段：
 视图四：问题笔筛选（Table，筛选 R 倍数 < −1.5 或 守规 = false）。 所有需要单独看的笔集中在这里。
 
 四个视图之外不要再加。 视图越多，每次打开越要选，而选择本身就是消耗。按六个维度做深度切分是季度的事，那时候导出到 Excel 做数据透视表比在 Notion 里点更快，做法见交易日志记了半年怎么挖出问题。
+
+{% asset_img notion-trading-journal-fields-fig02.webp %}
 
 ## 六、两个常见的建库错误
 
@@ -131,10 +138,15 @@ Notion 做交易日志的全部优势，可以浓缩成一个 Relation 字段：
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img how-to-set-up-your-charts-thumb.webp %}
+
 图表怎么配置
 
 主图只放 K 线、两条均线、五条以内的关键位。副图最多两个。配置的目标是减少决策，每一个需要临场判断的地方，都是可能出错的地方。
 
+{% asset_img watchlist-and-alerts-thumb.webp %}
+
 自选列表与预警
 
 自选按状态分三组：持仓中 5 个、观察中 10 个、其余归档。价格提醒是最被低估的工具，它解决的不只是不用盯盘，更重要的是不会因为盯着图而给自己找理由进场。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, 交易心理, 突破]
 categories: 交易
 ---
 
+{% asset_img price-action-trading-range-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/price-action-trading-range/
 
 - 一、为什么散户在震荡行情里特别痛苦
@@ -15,6 +18,8 @@ categories: 交易
 
 - 二、什么是第二段陷阱（Second Leg Trap）
 
+{% asset_img price-action-trading-range-fig01.webp %}
+
 - 第二段陷阱的定义
 
 - 为什么第二段更吓人但概率更低
@@ -22,6 +27,8 @@ categories: 交易
 - 第二段陷阱 vs 真破位
 
 - 三、左侧挂单：第二段陷阱的标准入场法
+
+{% asset_img price-action-trading-range-fig02.webp %}
 
 - 什么是左侧挂单
 
@@ -31,11 +38,15 @@ categories: 交易
 
 - 四、为什么追大阳线反而是错的
 
+{% asset_img price-action-trading-range-fig03.webp %}
+
 - 大阳线的”陷阱属性”
 
 - ”K 线越大，留给你的空间越小”
 
 - 五、初始风险 vs 实际风险：盈亏比的真相
+
+{% asset_img price-action-trading-range-fig04.webp %}
 
 - 初始盈亏比的常见计算
 
@@ -54,6 +65,8 @@ categories: 交易
 - 铁律 4：止损放结构外，不放固定点数
 
 - 七、震荡行情的退出信号：怎么知道要进入趋势
+
+{% asset_img price-action-trading-range-fig05.webp %}
 
 - 信号 1：连续 5+ 根无重叠 K 线
 
@@ -543,6 +556,9 @@ PA 系列下一篇：PA 信号K线完全指南：Pin Bar/Inside Bar/Outside Bar 
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img range-breakout-and-failure-thumb.webp %}
+
 区间突破与突破失败
 
 真突破、突破失败、反复穿越。区间边界是所有人都看得到的位置，所以假突破特别多，判据要比平时更严。而突破失败反而是区间里风险回报比最好的一类机会。
+

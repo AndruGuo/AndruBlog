@@ -5,25 +5,46 @@ tags: [交易, K线, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img quality-trend-identification-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/quality-trend-identification/
 
 - 引子
 
+{% asset_img article-096-fig01.webp %}
+
 - 有方向不等于有趋势
+
+{% asset_img article-096-fig02.webp %}
 
 - 要素一：清晰的结构
 
+{% asset_img article-096-fig03.webp %}
+
 - 如何量化”清晰”
+
+{% asset_img article-096-fig04.webp %}
 
 - 要素二：健康的节奏
 
+{% asset_img article-096-fig05.webp %}
+
 - 要素三：足够的空间
+
+{% asset_img article-096-fig06.webp %}
 
 - 三要素缺一不可
 
+{% asset_img article-096-fig07.webp %}
+
 - 实操：开盘前的快速扫描
 
+{% asset_img article-096-fig08.webp %}
+
 - 一个容易忽视的细节：级别匹配
+
+{% asset_img article-096-fig09.webp %}
 
 - 总结
 
@@ -300,3 +321,4 @@ K线形态： 推进段应该是实体大、方向明确的K线为主。阳线�
 - 如何30秒判断当前趋势方向
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

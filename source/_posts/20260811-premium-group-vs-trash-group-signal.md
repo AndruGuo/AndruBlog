@@ -5,17 +5,30 @@ tags: [交易, 交易心理, 复盘, 震荡]
 categories: 交易
 ---
 
+{% asset_img premium-group-vs-trash-group-signal-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/premium-group-vs-trash-group-signal/
 
 - 引子：不是群太多，是群不对
 
+{% asset_img premium-group-vs-trash-group-signal-fig01.webp %}
+
 - 社群好坏看质量，不看数量
+
+{% asset_img premium-group-vs-trash-group-signal-fig02.webp %}
 
 - 垃圾群的真面目：立场先于逻辑，情绪代替分析
 
+{% asset_img premium-group-vs-trash-group-signal-fig03.webp %}
+
 - 精品群的真面目：观点可以不同，逻辑必须经得起推敲
 
+{% asset_img premium-group-vs-trash-group-signal-fig04.webp %}
+
 - 四个可操作的甄别维度，具体怎么判断
+
+{% asset_img premium-group-vs-trash-group-signal-fig05.webp %}
 
 - 维度一：说错的时候，会不会承认，会不会复盘
 
@@ -27,7 +40,11 @@ categories: 交易
 
 - 落地：给自己一个月的观察期，再决定去留
 
+{% asset_img premium-group-vs-trash-group-signal-fig06.webp %}
+
 - 写在最后
+
+{% asset_img premium-group-vs-trash-group-signal-fig07.webp %}
 
 ## 引子：不是群太多，是群不对
 
@@ -148,3 +165,4 @@ categories: 交易
 给自己一个月的时间去观察，用这四条标准逐一核对。你会发现，真正配得上”精品”两个字的群，往往没那么吵，甚至有点安静，但每一条发言都值得你认真看完。而那些每天几百条消息刷屏、情绪浓度极高的群，多半只是在用热闹掩盖内容的空洞。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

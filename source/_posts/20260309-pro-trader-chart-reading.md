@@ -5,6 +5,9 @@ tags: [交易, K线, 均线, MACD]
 categories: 交易
 ---
 
+{% asset_img pro-trader-chart-reading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pro-trader-chart-reading/
 
 - 引子
@@ -290,3 +293,4 @@ K线形态有没有出现确认信号？
 - 高手与散户的根本区别：一个看结构一个看涨跌
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

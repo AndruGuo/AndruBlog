@@ -5,21 +5,38 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img portfolio-level-drawdown-position-sizing-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/portfolio-level-drawdown-position-sizing/
 
 - 引子：三笔仓位同时止损，你算过总账吗
 
+{% asset_img portfolio-level-drawdown-position-sizing-fig01.webp %}
+
 - 逐仓思维的陷阱：为什么「每笔都是2%」反而最危险
+
+{% asset_img portfolio-level-drawdown-position-sizing-fig02.webp %}
 
 - 换个算法：把持仓当成一个投资组合，用总回撤反推每笔仓位
 
+{% asset_img portfolio-level-drawdown-position-sizing-fig03.webp %}
+
 - 等风险敞口实验：A涨10%、B跌10%，账户为什么几乎打平
+
+{% asset_img portfolio-level-drawdown-position-sizing-fig04.webp %}
 
 - 相关性会放大风险：BTC和ETH不能各给一份满额敞口
 
+{% asset_img portfolio-level-drawdown-position-sizing-fig05.webp %}
+
 - 完整流程走一遍：从总回撤上限到每个品种的具体止损仓位
 
+{% asset_img portfolio-level-drawdown-position-sizing-fig06.webp %}
+
 - 别忘了给持仓数量本身设一个上限
+
+{% asset_img portfolio-level-drawdown-position-sizing-fig07.webp %}
 
 - 写在最后
 
@@ -130,3 +147,4 @@ BTC和ETH的价格走势相关性常年维持在很高的水平，大部分时�
 把持仓当成一个投资组合去看待，先定总回撤上限，再往下拆分到每个品种，最后还要留意品种之间的相关性有没有偷偷放大你的实际风险，这三步做扎实了，你才真正拥有了一个能经受住多品种同时波动的账户，而不是一堆看起来各自都很稳健、加在一起却随时可能一起爆掉的孤立仓位。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

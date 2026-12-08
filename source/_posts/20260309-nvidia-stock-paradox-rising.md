@@ -5,17 +5,28 @@ tags: [交易, 美股, 趋势交易, 支撑阻力]
 categories: 交易
 ---
 
+{% asset_img nvidia-stock-paradox-rising-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/nvidia-stock-paradox-rising/
 
 - 引子
 
 - 一、美股长期涨的三个底层驱动
 
+{% asset_img article-427-fig01.webp %}
+
 - 二、英伟达的4万亿：不只是业绩，是叙事的力量
+
+{% asset_img article-427-fig02.webp %}
 
 - 三、坏消息里涨：市场是如何消化信息的
 
+{% asset_img article-427-fig01.webp %}
+
 - 四、普通人应该怎么做：长期指数 vs 短线博弈
+
+{% asset_img article-427-fig04.webp %}
 
 - 总结：坏消息是噪音，驱动才是信号
 
@@ -178,3 +189,4 @@ AI叙事有相似的结构：技术变革是真实的，但未来的赢家和输
 如果这篇文章对你有帮助，欢迎转发给同样在思考这些问题的朋友。
 
 本文仅供交易学习与思考，不构成任何投资建议。市场有风险，决策需谨慎。
+

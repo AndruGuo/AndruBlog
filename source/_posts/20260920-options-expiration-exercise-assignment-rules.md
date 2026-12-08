@@ -5,11 +5,18 @@ tags: [交易, 图表形态, 合约, 美股]
 categories: 交易
 ---
 
+{% asset_img options-expiration-exercise-assignment-rules-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/options-expiration-exercise-assignment-rules/
 
 - 忘了平仓，不等于自动作废
 
+{% asset_img options-expiration-exercise-assignment-rules-fig01.webp %}
+
 - 到期日有两个截止时间，不是一个
+
+{% asset_img options-expiration-exercise-assignment-rules-fig02.webp %}
 
 - 被指派是抽签的结果，不是先来后到
 
@@ -192,3 +199,4 @@ categories: 交易
 到期日不是一条终点线，是一个换乘口。你手上那张合约在那一刻会变成别的东西：变成股票，变成一笔现金差额，或者变成零。变成哪一样，由合约条款和清算规则决定，不由你的判断决定，也不由你的期望决定。
 
 所以这一篇没有策略，只有一句操作建议：在你不确定到期会发生什么之前，不要把任何一张合约留过到期日。 平掉的成本是确定的、可以提前算的；留着的成本是一个你不掌握的分布。这两者不该放在一起比较。
+

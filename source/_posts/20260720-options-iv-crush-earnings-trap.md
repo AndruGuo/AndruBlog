@@ -5,21 +5,38 @@ tags: [交易, 新手入门]
 categories: 交易
 ---
 
+{% asset_img options-iv-crush-earnings-trap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/options-iv-crush-earnings-trap/
 
 - 引子：赌对了方向，账户却还在流血
 
+{% asset_img options-iv-crush-earnings-trap-fig01.webp %}
+
 - 期权价格由两部分组成，你付的钱不只是在赌方向
+
+{% asset_img options-iv-crush-earnings-trap-fig02.webp %}
 
 - 财报这类确定性事件前，隐含波动率会被显著推高
 
+{% asset_img options-iv-crush-earnings-trap-fig03.webp %}
+
 - 财报一公布，不确定性消失，隐含波动率必然回落
+
+{% asset_img options-iv-crush-earnings-trap-fig04.webp %}
 
 - 拆一个具体的数字案例，看清”猜对方向也会亏钱”是怎么发生的
 
+{% asset_img options-iv-crush-earnings-trap-fig05.webp %}
+
 - 期权交易和买正股，最本质的区别在这里
 
+{% asset_img options-iv-crush-earnings-trap-fig06.webp %}
+
 - 财报前想买期权，先问自己这几个问题
+
+{% asset_img options-iv-crush-earnings-trap-fig07.webp %}
 
 - 写在最后
 
@@ -128,3 +145,4 @@ IV Crush不是一个交易系统的漏洞，也不是某个平台故意设计出
 市场从不会因为你猜对了一半，就免掉你在另一半上应付的代价。期权定价里的每一个变量，都会独立地找上门来结账。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。期权交易涉及杠杆和多重风险维度，入市需谨慎。
+

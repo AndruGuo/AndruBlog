@@ -5,9 +5,14 @@ tags: [交易, 杠杆, 止损, 期货]
 categories: 交易
 ---
 
+{% asset_img real-trader-or-course-seller-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/real-trader-or-course-seller/
 
 - 六条判据一览
+
+{% asset_img real-trader-or-course-seller-fig01.webp %}
 
 - 判据一：随机指定日期要对账单
 
@@ -119,6 +124,8 @@ categories: 交易
 
 反过来，一个从不给价格的账号，说明他的产品不是判断，是情绪。
 
+{% asset_img real-trader-or-course-seller-fig02.webp %}
+
 ## 四种会误判的情况
 
 ### 持牌机构从业人员
@@ -158,3 +165,4 @@ categories: 交易
 你花在翻别人时间线上的一个小时，值一次学费。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

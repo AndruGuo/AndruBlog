@@ -5,17 +5,30 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img ostrich-effect-four-trading-blind-spots-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/ostrich-effect-four-trading-blind-spots/
 
 - 引子
 
+{% asset_img ostrich-effect-four-trading-blind-spots-fig01.webp %}
+
 - 1 逃避亏损：不看账户，不等于亏损不存在
+
+{% asset_img ostrich-effect-four-trading-blind-spots-fig02.webp %}
 
 - 2 逃避隔夜：把交易限制在日内，本质是在逃避而非正视风险
 
+{% asset_img ostrich-effect-four-trading-blind-spots-fig03.webp %}
+
 - 3 怕赌：越是反感”交易是一种赌”，越容易陷入追求确定性的幻觉
 
+{% asset_img ostrich-effect-four-trading-blind-spots-fig04.webp %}
+
 - 4 怕错情结：下单前先找好替罪羊，才敢真正下手
+
+{% asset_img ostrich-effect-four-trading-blind-spots-fig05.webp %}
 
 - 写在最后
 
@@ -92,3 +105,4 @@ categories: 交易
 能够诚实面对自己交易记录的人，才有资格谈提升。躲着不看的账户曲线，永远不会自己变好看。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

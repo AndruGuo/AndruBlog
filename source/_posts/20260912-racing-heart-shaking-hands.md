@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img racing-heart-shaking-hands-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/racing-heart-shaking-hands/
 
 - 一、先接受一件事：这个反应本身是正常的
@@ -59,6 +62,8 @@ categories: 交易
 
 仓位和判断质量的关系有一条更完整的测法，仓位一大人就会变笨那篇给的是从很小的仓位逐档往上加、找到判断质量开始下降的那一档再退回上一档，思路和这里的三步减半是同一个，方向相反。
 
+{% asset_img racing-heart-shaking-hands-fig01.webp %}
+
 ## 四、第三轮仍然出现：不是仓位，查这两件事
 
 单笔风险降到 0.25%，一笔亏掉也只影响账户四百分之一，这个量级下身体仍然有强反应，那么被身体判定为威胁的东西就不是钱。剩下两种可能。
@@ -105,6 +110,8 @@ categories: 交易
 
 不要把手抖当成不该交易的证据然后干脆不做。 三步减半法的第二轮就是用来避免这个结论的：多数人在半仓下是完全正常的，问题只在仓位刻度，不在是否适合交易。
 
+{% asset_img racing-heart-shaking-hands-fig02.webp %}
+
 ## 七、阈值会变，要定期重测
 
 生理阈值不是固定值，它至少受三个因素影响。
@@ -131,6 +138,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img where-trading-stress-comes-from-thumb.webp %}
+
 交易压力从哪来
 
 仓位太重、没有规则、期待不合理、外部因素。第一个是主要来源，也最容易解决：减仓。仓位大到让你紧张，理性就会退场，这是生理反应不是意志力问题。
+

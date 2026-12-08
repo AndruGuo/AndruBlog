@@ -5,6 +5,9 @@ tags: [交易, 图表形态, 交易心理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img price-action-bar-basics-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/price-action-bar-basics/
 
 - 一、一根 K 线：4 个核心信息
@@ -16,6 +19,8 @@ categories: 交易
 - 关键认知：实体 vs 影线
 
 - 二、6 类典型 K 线 + 多空含义
+
+{% asset_img price-action-bar-basics-fig01.webp %}
 
 - 类 1：强势趋势 K 线（Trend Bar）
 
@@ -30,6 +35,8 @@ categories: 交易
 - 类 6：外包 K 线（Outside Bar）
 
 - 三、多空力量的精确读法
+
+{% asset_img price-action-bar-basics-fig02.webp %}
 
 - 读法 1：实体大小
 
@@ -491,6 +498,9 @@ PA 的所有高级技巧（数 K 线 / 信号 K 线 / 区间交易 / Al Brooks �
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img what-price-action-reads-thumb.webp %}
+
 价格行为在读什么
 
 一读单根 K 线的力量强弱，二读高低点排列出的结构规律。形态的名字不重要，背后的力量变化才重要，所以同样的图形会因为前面的走势不同而有完全不同的解读。
+

@@ -5,23 +5,40 @@ tags: [交易, 杠杆, 合约, 美股]
 categories: 交易
 ---
 
+{% asset_img payment-for-order-flow-zero-commission-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/payment-for-order-flow-zero-commission/
 
 - 引子
 
 - 佣金归零之后，券商的钱从哪里来
 
+{% asset_img payment-for-order-flow-zero-commission-fig01.webp %}
+
 - 你按下买入之后，这笔订单真正去了哪里
+
+{% asset_img payment-for-order-flow-zero-commission-fig02.webp %}
 
 - 做市商为什么愿意花钱买散户的订单
 
+{% asset_img payment-for-order-flow-zero-commission-fig03.webp %}
+
 - 显性佣金和隐性价差：这笔账到底怎么算
+
+{% asset_img payment-for-order-flow-zero-commission-fig04.webp %}
 
 - 最优执行义务和订单路由披露：规则说了什么
 
+{% asset_img payment-for-order-flow-zero-commission-fig05.webp %}
+
 - 影响是不对称的：谁真的受益，谁在补贴
 
+{% asset_img payment-for-order-flow-zero-commission-fig06.webp %}
+
 - 几个可以立刻做的核对动作
+
+{% asset_img payment-for-order-flow-zero-commission-fig07.webp %}
 
 - 写在最后
 
@@ -282,3 +299,4 @@ Rule 605 由执行场所发布，按月公开执行质量统计：平均执行�
 零佣金不等于零成本。它意味着你的成本从一张能看见的账单，变成了一个看不见的价格偏差。你的任务不是抱怨这个改变，而是把它算出来，然后判断它对你有利还是不利。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。文中所有数字均为便于说明的假设示例，不代表任何具体券商或做市商的实际费率。交易有风险，入市需谨慎。
+

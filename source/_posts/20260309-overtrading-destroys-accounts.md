@@ -5,6 +5,9 @@ tags: [交易, 止损, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img overtrading-destroys-accounts-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/overtrading-destroys-accounts/
 
 - 危害一：交易成本，一个你可能从未认真算过的数字
@@ -214,3 +217,4 @@ categories: 交易
 - 90%交易者都在做的多余交易动作
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

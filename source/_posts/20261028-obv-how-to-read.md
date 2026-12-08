@@ -5,13 +5,20 @@ tags: [交易, 成交量]
 categories: 交易
 ---
 
+{% asset_img obv-how-to-read-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/obv-how-to-read/
 
 - OBV 怎么算：宁德时代四天的账
 
 - OBV 量价背离怎么判：宁德时代 2024 年 4 到 7 月
 
+{% asset_img obv-how-to-read-fig01.webp %}
+
 - OBV 底背离之后照样跌：中国平安 2023 年
+
+{% asset_img obv-how-to-read-fig02.webp %}
 
 - OBV 什么时候不灵
 
@@ -112,3 +119,4 @@ OBV 的定义，1469学交易的术语词典里有一页OBV 词条。
 正常。OBV 是从某一天开始累加的，起算以后跌的日子量大，就会变成负数。正负没有意义，只比同一条线上两个点谁高谁低。
 
 本文只讲方法与机制，不构成任何投资建议。
+

@@ -5,6 +5,9 @@ tags: [交易, 止损, ICT, SMC]
 categories: 交易
 ---
 
+{% asset_img pa-vs-smc-combined-trading-guide-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pa-vs-smc-combined-trading-guide/
 
 - 为什么同时学 PA 和 SMC 的人反而越看越乱
@@ -55,6 +58,8 @@ categories: 交易
 
 剥掉营销包装和术语外壳，SMC/ICT 的核心元件在传统价格行为学与威科夫里几乎全部找得到同源对应：
 
+{% asset_img pa-vs-smc-combined-trading-guide-fig01.webp %}
+
 看清这张表，分工瞬间水落石出：SMC 擅长「空间预判与流动性地图」，PA 擅长「临盘微观博弈与触发过滤」。 如果你连 SMC 的基础定义还不够熟，可先快速补齐 ICT/SMC 核心概念入门、什么是 FVG 公允价值缺口 与 订单块 Order Block 识别指南。
 
 ## 四步融合 SOP：同一段行情怎么分工才丝滑
@@ -84,6 +89,8 @@ categories: 交易
 - 硬止损：放在 PA 反转信号 K 线或扫荡低点外侧（加少量点差/ATR 缓冲），绝不为了凑高盈亏比而把止损硬挤进噪音里；
 
 - 分批止盈：第一目标（减仓 50%）放在最近一个内部流动性高点或 1.5R–2R 处先落袋锁本；剩余底仓推保本或追踪结构低点，瞄准大周期外部流动性高点（EQH / 前高）。
+
+{% asset_img pa-vs-smc-combined-trading-guide-fig02.webp %}
 
 ## 精确算一笔账：纯 SMC vs 纯 PA vs 融合模型（10,000 U 实盘算例）
 
@@ -133,9 +140,13 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img breaker-blocks-and-imbalance-thumb.webp %}
+
 破坏块与失衡区
 
 失衡区是三根 K 线夹出的一段没被充分交易的价格，会像磁铁一样吸引价格回来。破坏块是被跌穿之后翻面的订单块，需求区变成供应区。两者叠在结构信号上才有用，单独看都只是一个价格区域。
+
+{% asset_img intraday-bias-two-variables-thumb.webp %}
 
 ICT 核心入场三步
 
@@ -144,3 +155,6 @@ ICT 核心入场三步
 日内偏见：只看两个变量
 
 最新一根的收盘价，和上一根的价格极值。收在前一根极值之外，就预期下一根去够它的极值；突破失败之后的反向惯性，比突破成功之后的延续更可靠。它是方向过滤器，不是进场信号。
+
+
+{% asset_img pd-intraday-zoning-thumb.webp %}

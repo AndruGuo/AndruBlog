@@ -5,6 +5,9 @@ tags: [交易, 均线, RSI, 回测]
 categories: 交易
 ---
 
+{% asset_img quantitative-trading-introduction-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/quantitative-trading-introduction/
 
 - 一、量化交易到底是什么
@@ -17,6 +20,8 @@ categories: 交易
 
 - 二、量化交易的 4 大策略框架
 
+{% asset_img quantitative-trading-introduction-fig01.webp %}
+
 - 框架 1：趋势跟随（Trend Following）
 
 - 框架 2：均值回归（Mean Reversion）
@@ -26,6 +31,8 @@ categories: 交易
 - 框架 4：事件驱动（Event-Driven）
 
 - 三、散户能用的 5 个量化工具
+
+{% asset_img quantitative-trading-introduction-fig02.webp %}
 
 - 工具 1：TradingView Pine Script
 
@@ -420,3 +427,4 @@ Druckenmiller 的话：
 把量化当成”提升执行一致性”的工具，不要期望它替你赚钱。
 
 量化系列下一篇：AI 辅助交易工具：让 ChatGPT/Claude 当你的交易员。AI 大模型已经能做基础的市场分析，关键是怎么用。
+

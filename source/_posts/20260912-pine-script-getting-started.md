@@ -5,6 +5,9 @@ tags: [交易, 均线, RSI, 回测]
 categories: 交易
 ---
 
+{% asset_img pine-script-getting-started-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pine-script-getting-started/
 
 - 一、三行代码，一条均线
@@ -36,6 +39,8 @@ categories: 交易
 把参数变成可调的，加两行：
 
 input.int 会在指标的设置面板里生成一个输入框，改参数不用再改代码。任何你想调的数字都应该写成 input， 这是写第二个指标之前就该养成的习惯，否则每试一组参数就要改一次源码，试完你也不记得试过哪些。
+
+{% asset_img pine-script-getting-started-fig01.webp %}
 
 ## 二、四条执行规则，决定你写的对不对
 
@@ -83,6 +88,8 @@ if 语句下面那一行必须缩进，Pine 用缩进划分代码块，缩进错
 
 策略跑完之后，图表下方的策略测试面板会给出总收益、最大回撤、胜率、盈亏比等等。这些数字怎么看才不骗人，见回测常见的坑；多少笔样本才够得出结论，见回测样本量要多少。
 
+{% asset_img pine-script-getting-started-fig02.webp %}
+
 ## 五、Pine 做不到的五件事
 
 这五条是它的能力边界，撞上任何一条都说明该换工具了。
@@ -104,3 +111,4 @@ Pine 入门的门槛比多数人想的低得多，三行就能出图。真正的
 给一个建议的练习顺序：先把第一节的均线跑通，再把参数改成 input，然后照着第三节加一个条件，最后才换成 strategy 去看回测数字。每一步都只加一件事，出错了才知道是哪一行的问题。
 
 本文内容仅供教育和参考用途，不构成任何投资建议。交易有风险，入市须谨慎。
+

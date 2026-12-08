@@ -5,23 +5,42 @@ tags: [交易, 杠杆, 止损, 合约]
 categories: 交易
 ---
 
+{% asset_img no-stoploss-equals-margin-call-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/no-stoploss-equals-margin-call/
 
 - 先限定讨论范围
 
+{% asset_img no-stoploss-equals-margin-call-fig01.webp %}
+
 - 你不设止损还在赚钱？恭喜你，你还没遇到那段行情
+
+{% asset_img no-stoploss-equals-margin-call-fig02.webp %}
 
 - “我扛回来过” ≠ “我以后都能扛回来”
 
+{% asset_img no-stoploss-equals-margin-call-fig03.webp %}
+
 - 定时炸弹理论：不止损的本质
+
+{% asset_img no-stoploss-equals-margin-call-fig04.webp %}
 
 - “乱止损比不止损亏得更快” 这个说法对吗？
 
+{% asset_img no-stoploss-equals-margin-call-fig05.webp %}
+
 - 广义止损 vs 狭义止损
+
+{% asset_img no-stoploss-equals-margin-call-fig06.webp %}
 
 - 止损是一个可以进步的技能
 
+{% asset_img no-stoploss-equals-margin-call-fig07.webp %}
+
 - 总结：先活下来，再谈赚钱
+
+{% asset_img no-stoploss-equals-margin-call-fig08.webp %}
 
 “我不设止损，照样赚钱。” “止损才是亏钱最快的方式。” “行情总会回来的，扛一扛就过去了。” 这些话你是不是很熟悉？说不定你自己也说过。我也见过太多持这种观点的交易者，他们不设止损，而且短期内确实在赚钱。但我更见过太多太多的后续剧情：某一天、某一段极端行情，账户直接归零。甚至有人因为追加保证金导致严重的财务危机。他们不是不够聪明，而是在止损这件事上存在一个根本性的认知错误：把暂时的侥幸当成了永恒的正确。今天就把这件事彻底说清楚。
 
@@ -192,3 +211,4 @@ Level 4：精确止损。 结合市场结构、波动率、时间周期设置止
 交易赚钱的前提是活着。活着的前提是不爆仓。不爆仓的前提是止损。所以止损不是让你亏钱的东西，止损是让你能继续赚钱的东西。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

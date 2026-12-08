@@ -5,15 +5,26 @@ tags: [交易, K线, 图表形态, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img reading-buying-selling-pressure-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/reading-buying-selling-pressure/
 
 - 引子：你看的是K线，高手看的是博弈
 
+{% asset_img reading-buying-selling-pressure-fig01.webp %}
+
 - 什么是买卖压力：把市场情绪变成可量化的东西
+
+{% asset_img reading-buying-selling-pressure-fig02.webp %}
 
 - 影线是关键：长影线背后藏着一场被打退的进攻
 
+{% asset_img reading-buying-selling-pressure-fig03.webp %}
+
 - 四种典型K线：把买卖压力分成四个象限
+
+{% asset_img reading-buying-selling-pressure-fig04.webp %}
 
 - 强买入压力：锤子线
 
@@ -25,11 +36,19 @@ categories: 交易
 
 - 应用一：用压力的连续性确认趋势
 
+{% asset_img reading-buying-selling-pressure-fig05.webp %}
+
 - 应用二：在支撑阻力位捕捉压力的反转
+
+{% asset_img reading-buying-selling-pressure-fig06.webp %}
 
 - 应用三：寻找多空力量差最大的时刻进场
 
+{% asset_img reading-buying-selling-pressure-fig07.webp %}
+
 - 把抽象情绪，变成可衡量的力量
+
+{% asset_img reading-buying-selling-pressure-fig08.webp %}
 
 - 写在最后
 
@@ -248,3 +267,4 @@ Al Brooks的买卖压力框架，给了你一把尺子，让你能把抽象的�
 把工具用熟，把纪律守住，这两件事配合起来，你才能在交易这条路上走得更远。
 
 以上内容仅代表个人对价格行为分析方法的理解与思考，不构成任何投资建议。市场有风险，交易需谨慎，请独立决策并自负盈亏。
+

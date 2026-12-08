@@ -5,19 +5,34 @@ tags: [交易, 投资]
 categories: 交易
 ---
 
+{% asset_img peso-crisis-currency-mismatch-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/peso-crisis-currency-mismatch/
 
 - 引子：三重脆弱性，在1994年同时暴露
 
+{% asset_img peso-crisis-currency-mismatch-fig01.webp %}
+
 - 什么是货币错配：收入端和负债端，用的不是同一种货币
+
+{% asset_img peso-crisis-currency-mismatch-fig02.webp %}
 
 - Tesobonos：一种披着本币外衣的美元债务
 
+{% asset_img peso-crisis-currency-mismatch-fig03.webp %}
+
 - 贬值当天，偿债负担瞬间倍增
+
+{% asset_img peso-crisis-currency-mismatch-fig04.webp %}
 
 - 危机时间线：从起义、暗杀到自由浮动
 
+{% asset_img peso-crisis-currency-mismatch-fig05.webp %}
+
 - 给普通交易者的启示：你的账户里，有没有同样的错配
+
+{% asset_img peso-crisis-currency-mismatch-fig06.webp %}
 
 - 写在最后
 
@@ -118,3 +133,4 @@ Tesobonos的设计初衷是想安抚投资者、留住外资、争取时间，�
 1994年的墨西哥政府用一场债务雪崩证明了一件事：本币计价的外衣，掩盖不了一笔债务真正的偿还逻辑。看清楚钱最终要按什么货币还，比看清楚它名义上叫什么货币，重要得多。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,15 +5,24 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img portfolio-risk-parity-2-percent-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/portfolio-risk-parity-2-percent/
 
 - 引子：同样是十万本金，为什么亏损天差地别
 
+{% asset_img portfolio-risk-parity-2-percent-fig01.webp %}
+
 - 什么是统一风险敞口：先讲清楚这个概念
+
+{% asset_img portfolio-risk-parity-2-percent-fig02.webp %}
 
 - 一个容易混淆的地方
 
 - 仓位大小从哪里来：止损宽度反推，而不是先定仓位
+
+{% asset_img portfolio-risk-parity-2-percent-fig03.webp %}
 
 - 仓位反推公式
 
@@ -21,13 +30,21 @@ categories: 交易
 
 - 波动特性怎么量化：别用「感觉」判断一个标的的风险大小
 
+{% asset_img portfolio-risk-parity-2-percent-fig04.webp %}
+
 - 组合层面的意义：极端情况下，总亏损是可预知的
+
+{% asset_img portfolio-risk-parity-2-percent-fig05.webp %}
 
 - 关于相关性的补充
 
 - 凭感觉分配仓位，到底错在哪
 
+{% asset_img portfolio-risk-parity-2-percent-fig06.webp %}
+
 - 落地清单：把这套方法用起来的四个步骤
+
+{% asset_img portfolio-risk-parity-2-percent-fig07.webp %}
 
 - 写在最后
 
@@ -200,3 +217,4 @@ categories: 交易
 如果你现在同时交易多个标的，建议花半小时，把当前所有持仓的止损距离和仓位大小列出来，算一下每一笔的实际风险敞口，再算一下所有持仓同时触发止损的总亏损。如果这个数字超出你的预期，或者你根本算不出来，那就是这套方法最该派上用场的时候。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

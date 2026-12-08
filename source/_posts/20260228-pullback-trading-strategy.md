@@ -5,6 +5,9 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img pullback-trading-strategy-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pullback-trading-strategy/
 
 - 一、回调策略的核心逻辑
@@ -40,6 +43,8 @@ categories: 交易
 - 盈亏比更高（更低的入场价格对应更大的上涨空间）
 
 核心前提：必须是已经确认的趋势。在震荡行情里等回调，结果可能是价格继续下跌，没有反弹，回调变成下跌趋势。回调小也不代表风险小，我们自己的课程站 TradeLearn 有一节简单回调：先有推动，才谈顺势恢复，讲的是先认推动段，再算触发位置和目标空间。
+
+{% asset_img pullback-trading-strategy-fig1.webp %}
 
 ## 二、斐波那契回调位：38.2%和61.8%
 
@@ -109,6 +114,8 @@ MACD底背离：价格在回调过程中有MACD底背离出现，说明下跌动
 
 目标放在前期高点（被回调的那个高点），或前期高点之上的下一个阻力位。盈亏比至少要求2:1。
 
+{% asset_img pullback-trading-strategy-fig2.webp %}
+
 ## 五、回调策略 vs 突破策略：选哪个
 
 两种策略适用的场景不同，不是非此即彼：
@@ -141,14 +148,21 @@ MACD底背离：价格在回调过程中有MACD底背离出现，说明下跌动
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img five-entries-from-one-structure-thumb.webp %}
+
 一个结构里的五个入场点
 
 底部企稳、突破前高、突破回踩、回调均线、整理突破。第三个性价比最高，因为形态已确认、支阻互换成立、止损最近。五个不用都做，挑两三个就够。
+
+{% asset_img four-breakout-retest-entries-thumb.webp %}
 
 突破回踩的四种形式
 
 标准回踩、横盘替代、浅回踩、深回踩失败。前三种的共同点是突破位没破，所以不需要提前判断形式，设一个八根的观察窗口，守住就能进。
 
+{% asset_img multi-timeframe-framework-thumb.webp %}
+
 多周期的三层分工
 
 大周期只看方向，中周期只看位置，小周期只看时机。顺序不能反，从小周期开始看，会先看到形态再倒过来找理由，很容易在逆势的位置进场。
+

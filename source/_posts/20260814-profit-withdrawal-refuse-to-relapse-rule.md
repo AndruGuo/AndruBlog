@@ -5,23 +5,42 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img profit-withdrawal-refuse-to-relapse-rule-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/profit-withdrawal-refuse-to-relapse-rule/
 
 - 引子：账户涨回来又跌回去，问题出在哪一步
 
+{% asset_img profit-withdrawal-refuse-to-relapse-rule-fig01.webp %}
+
 - 提现不是事后动作，是交易系统的一个模块
+
+{% asset_img profit-withdrawal-refuse-to-relapse-rule-fig02.webp %}
 
 - 双层账户结构：高杠杆试验田和现货保险柜
 
+{% asset_img profit-withdrawal-refuse-to-relapse-rule-fig03.webp %}
+
 - 翻倍止盈提现：把机械触发点定成一个数字
+
+{% asset_img profit-withdrawal-refuse-to-relapse-rule-fig04.webp %}
 
 - 爆仓可以补满，但补仓的钱必须干净
 
+{% asset_img profit-withdrawal-refuse-to-relapse-rule-fig05.webp %}
+
 - 提现是为了给自己一个不后悔的理由
+
+{% asset_img profit-withdrawal-refuse-to-relapse-rule-fig06.webp %}
 
 - 风险资金的额度要先定，不能边做边加
 
+{% asset_img profit-withdrawal-refuse-to-relapse-rule-fig08.webp %}
+
 - 写在最后：给自己设计一个提现安全阀
+
+{% asset_img profit-withdrawal-refuse-to-relapse-rule-fig07.webp %}
 
 大多数交易者的账户不是死于一次判断失误，而是死于赢钱之后不知道什么时候该把钱拿出来。浮盈的时候觉得还能再涨一点，翻倍了想着翻三倍再说，结果一个回撤把辛苦攒下的浮盈全部吐回去，甚至连本金一起搭进去。提现这件事，在大多数人的账户里根本没有规则，全凭当天的心情和贪念决定。一位交易者用了一套很朴素但极其坚决的做法：把一部分资金放进高杠杆外汇账户做短线试验，设定「翻倍就提现」的机械触发点，提现之后立刻转去交易所买现货锁定收益。如果这笔试验资金出现回撤甚至爆仓，他允许自己重新补满再来一次，但有一条底线绝不触碰：绝不会因为一次爆仓就动用生活资金或借钱继续加码。这就是「坚决不返贫」。今天把这套安全阀规则拆开讲清楚，以及你该怎么给自己设计一个类似的提现触发点。
 
@@ -118,3 +137,4 @@ categories: 交易
 提现不是一个可有可无的收尾动作，它和进场纪律、止损纪律一样，都是资金管理体系里必须提前设计好的一环。真正决定一个交易者能不能在这条路上走得长久的，往往不是他抓住过多少次翻倍行情，而是他有没有在每一次翻倍之后，把该拿的部分真正拿到自己手里。至于爆仓之后要不要补仓、能不能补仓，答案永远藏在一个更早的问题里：你补仓的钱，到底是不是一笔就算亏光也不会伤筋动骨的闲钱。想清楚这个问题，提现这件事本身就不再是靠情绪拍脑袋决定的事情，而是一套可以反复执行、经得起时间检验的机械规则。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎，请根据自身风险承受能力谨慎决策。
+

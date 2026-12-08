@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img pre-market-routine-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pre-market-routine/
 
 - 一、三道题和它们的计分
@@ -57,6 +60,8 @@ categories: 交易
 
 这里的记分针对的不是概率，是执行率。 连亏三笔之后，人的执行率会下降，这是行为数据能测出来的。降档处理的是执行质量，不是胜率预期。两者的区别在连亏三笔继续还是暂停那篇里说得更清楚，那篇的判据是看这三笔是不是按规则做的，而不是看它们亏了多少。
 
+{% asset_img pre-market-routine-fig01.webp %}
+
 ## 四、题三：动机，为什么它值 2 分
 
 这一题的做法是：在纸上或者备忘录里写一句「我今天要……」，写完看这句话里有没有出现具体金额。
@@ -103,6 +108,8 @@ categories: 交易
 
 样本要求：20 个交易日只能看方向，形成结论需要至少 50 笔交易。 这个门槛的来源在样本量怎么定那篇。
 
+{% asset_img pre-market-routine-fig02.webp %}
+
 ## 写在最后
 
 盘前准备被默认成一件关于市场的事，所以大多数清单里没有一行是关于你自己的。
@@ -117,6 +124,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img where-trading-stress-comes-from-thumb.webp %}
+
 交易压力从哪来
 
 仓位太重、没有规则、期待不合理、外部因素。第一个是主要来源，也最容易解决：减仓。仓位大到让你紧张，理性就会退场，这是生理反应不是意志力问题。
+

@@ -5,23 +5,42 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img perfect-trade-is-a-false-premise-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/perfect-trade-is-a-false-premise/
 
 - 引子：一个被忽略的差距
 
+{% asset_img perfect-trade-is-a-false-premise-fig01.webp %}
+
 - 完美交易的执念，到底在害你什么
+
+{% asset_img perfect-trade-is-a-false-premise-fig02.webp %}
 
 - 为什么完美执行率连10%都难达到
 
+{% asset_img perfect-trade-is-a-false-premise-fig03.webp %}
+
 - 顺其自然：比精确控制更接近本质的心态
+
+{% asset_img perfect-trade-is-a-false-premise-fig04.webp %}
 
 - 计划偏差与系统失效的边界
 
+{% asset_img perfect-trade-is-a-false-premise-fig05.webp %}
+
 - 哪些不完美是可以放过自己的噪音
+
+{% asset_img perfect-trade-is-a-false-premise-fig06.webp %}
 
 - 哪些不完美必须当作警报处理
 
+{% asset_img perfect-trade-is-a-false-premise-fig07.webp %}
+
 - 写在最后
+
+{% asset_img perfect-trade-is-a-false-premise-fig08.webp %}
 
 很多交易者背着一个隐形的包袱：只要这一单没有完全按计划走，就觉得自己又失败了一次。这个包袱背久了，人会变得越来越拧巴，越来越不敢下手。一位交易员给出过一个反直觉的观察：一笔交易能完完全全符合计划标准的比例，可能连10%都达不到。追求「完美交易」本身就是一个伪命题，真正值得练的，不是消灭偏差，而是学会分清哪些偏差是噪音，哪些偏差是系统真的出了问题。
 
@@ -141,6 +160,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img deciding-under-ambiguous-structure-thumb.webp %}
+
 多解结构下怎么下决定
 
 同一张图两种读法的证据一样多，这不是谁看错了。纠结分析的问题在右边走出来之前没有答案，关注计划的问题现在就能回答。两套方案都写出来，选哪套就变成了一个可以比较的问题。
+

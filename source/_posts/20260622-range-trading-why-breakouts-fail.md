@@ -5,17 +5,30 @@ tags: [交易, K线, 止损, 交易心理]
 categories: 交易
 ---
 
+{% asset_img range-trading-why-breakouts-fail-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/range-trading-why-breakouts-fail/
 
 - 引子：为什么你在震荡里总是两头挨打
 
+{% asset_img range-trading-why-breakouts-fail-fig01.webp %}
+
 - 区间的本质：多空在边界上的一场拉锯
+
+{% asset_img range-trading-why-breakouts-fail-fig02.webp %}
 
 - 拆解突破失败：一根假突破K线背后的连锁反应
 
+{% asset_img range-trading-why-breakouts-fail-fig03.webp %}
+
 - 强突破 vs 弱突破：进场前必须先分清
 
+{% asset_img range-trading-why-breakouts-fail-fig04.webp %}
+
 - 区间四类机会：把火力集中在边缘
+
+{% asset_img range-trading-why-breakouts-fail-fig05.webp %}
 
 - 机会一：BP突破回踩（最适合新手）
 
@@ -27,9 +40,15 @@ categories: 交易
 
 - 进场、止损、目标：把四类机会落地成动作
 
+{% asset_img range-trading-why-breakouts-fail-fig06.webp %}
+
 - 一个容易被忽略的问题：区间会结束
 
+{% asset_img range-trading-why-breakouts-fail-fig07.webp %}
+
 - 把这套打法串成一个流程
+
+{% asset_img range-trading-why-breakouts-fail-fig08.webp %}
 
 - 写在最后
 
@@ -271,6 +290,9 @@ categories: 交易
 
 一张图看完这件事，适合存下来随时翻
 
+{% asset_img three-push-wedge-reversal-thumb.webp %}
+
 三推楔形反转
 
 核心不是机械地数三段，是看推动在不在变弱。同一个形态在趋势末端是反转、在中途是复杂回调、在区间边界是折返，区别只在于它出现在哪里。
+

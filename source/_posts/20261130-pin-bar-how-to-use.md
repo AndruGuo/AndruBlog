@@ -5,15 +5,26 @@ tags: [交易, K线, 止损, 比特币]
 categories: 交易
 ---
 
+{% asset_img pin-bar-how-to-use-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pin-bar-how-to-use/
 
 - Pin Bar 放在关键位，后面往哪走
 
+{% asset_img pin-bar-how-to-use-fig03.webp %}
+
 - 比特币 2023 年夏天：四根 Pin Bar，挂单进和收盘进的账不一样
+
+{% asset_img pin-bar-how-to-use-fig01.webp %}
 
 - Pin Bar 怎么进场：四种做法比一比
 
+{% asset_img pin-bar-how-to-use-fig04.webp %}
+
 - A股、币圈、期货各一根：都赚、都亏、没成交
+
+{% asset_img pin-bar-how-to-use-fig02.webp %}
 
 - 位置和次根确认：两道常用的过滤，数下来怎样
 
@@ -136,3 +147,4 @@ Pin Bar 是一头影线很长、实体缩在另一头的K线：实体连同另�
 系列目录：裸K交易系统 上一篇：信号K线是什么：K线买入信号猜不准下一根，它定的是进场价和止损价 下一篇：孕线是什么：实体缩进叫孕线，整根缩进叫内包线，之后往哪破一半对一半
 
 本文只讲方法与机制，不构成任何投资建议。
+

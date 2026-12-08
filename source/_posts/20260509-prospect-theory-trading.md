@@ -5,6 +5,9 @@ tags: [交易, 止损]
 categories: 交易
 ---
 
+{% asset_img prospect-theory-trading-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/prospect-theory-trading/
 
 - 一、前景理论是什么
@@ -14,6 +17,8 @@ categories: 交易
 - 与传统经济学的区别
 
 - 二、前景理论的 4 大核心发现
+
+{% asset_img prospect-theory-trading-fig01.webp %}
 
 - 发现 1：损失厌恶
 
@@ -498,3 +503,4 @@ Kahneman：“改变环境比改变自己容易。”
 - 前景理论（本篇）
 
 把这 3 篇连起来，你拥有了完整的”行为经济学交易知识库”。
+

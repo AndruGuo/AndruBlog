@@ -5,11 +5,18 @@ tags: [交易, K线, 止损, 交易纪律]
 categories: 交易
 ---
 
+{% asset_img reading-the-first-30-minutes-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/reading-the-first-30-minutes/
 
 - 引子：为什么开盘30分钟值得你停下来看
 
+{% asset_img reading-the-first-30-minutes-fig01.webp %}
+
 - 第一个问题：跳空怎么读
+
+{% asset_img reading-the-first-30-minutes-fig02.webp %}
 
 - 小跳空：轻微偏向，看前几根的反应
 
@@ -19,17 +26,23 @@ categories: 交易
 
 - 第二个问题：前两根K线给方向了吗
 
+{% asset_img reading-the-first-30-minutes-fig03.webp %}
+
 - 第一根K线：只是个小区间，别单独定全天
 
 - 前两根K线：方向和重叠，才是真线索
 
 - 第三个问题：突破质量怎么判
 
+{% asset_img reading-the-first-30-minutes-fig04.webp %}
+
 - 强突破长什么样
 
 - 弱突破长什么样
 
 - 把三个问题拼起来：实战怎么用
+
+{% asset_img reading-the-first-30-minutes-fig05.webp %}
 
 - 剧本一：回补预期强，多看反转
 
@@ -38,6 +51,8 @@ categories: 交易
 - 剧本三：看不清，先不做
 
 - 四个最常见的开盘读盘陷阱
+
+{% asset_img reading-the-first-30-minutes-fig06.webp %}
 
 - 陷阱一：只看跳空就站队
 
@@ -48,6 +63,8 @@ categories: 交易
 - 陷阱四：用错了趋势和区间的判断
 
 - 一张开盘读盘检查清单
+
+{% asset_img reading-the-first-30-minutes-fig07.webp %}
 
 - 写在最后
 
@@ -262,3 +279,4 @@ categories: 交易
 下次开盘，别急着点鼠标。先停下来，问自己那六个问题。
 
 风险提示：本文内容仅为交易技术分析与方法论探讨，不构成任何投资建议。文中涉及的跳空、K线形态、突破判断等读盘方法均为概率性工具，不存在百分百准确的信号。市场有风险，交易需谨慎，任何交易决策应基于你自己的独立判断与严格的风险管理，并自行承担相应后果。
+

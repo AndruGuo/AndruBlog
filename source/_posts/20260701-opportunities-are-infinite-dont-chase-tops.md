@@ -5,19 +5,34 @@ tags: [交易, 仓位管理, 黄金, 筹码]
 categories: 交易
 ---
 
+{% asset_img opportunities-are-infinite-dont-chase-tops-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/opportunities-are-infinite-dont-chase-tops/
 
 - 引子：他晒盈利截图的时候，到底在干什么
 
+{% asset_img opportunities-are-infinite-dont-chase-tops-fig01.webp %}
+
 - 越涨越喊单，很多时候就是出货信号
+
+{% asset_img opportunities-are-infinite-dont-chase-tops-fig02.webp %}
 
 - 你看到的暴富截图，是幸存者偏差的橱窗
 
+{% asset_img opportunities-are-infinite-dont-chase-tops-fig03.webp %}
+
 - 错过和接盘，到底哪个成本更高
+
+{% asset_img opportunities-are-infinite-dont-chase-tops-fig04.webp %}
 
 - 机会是无限的：这句话是你不追高的底气
 
+{% asset_img opportunities-are-infinite-dont-chase-tops-fig05.webp %}
+
 - 认知你有了，但手能不能听你的话
+
+{% asset_img opportunities-are-infinite-dont-chase-tops-fig06.webp %}
 
 - 3秒测一下，你的手到底听不听认知的话
 
@@ -150,3 +165,4 @@ categories: 交易
 想清楚这三个问题，你会发现，高位不接盘，你真的不会死。你会失去的，只是一次没有发生的可能性。而机会，只要市场还在运转，就永远不会枯竭。真正难的从来不是找到机会，是在别人的狂热里，守住自己的耐心。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

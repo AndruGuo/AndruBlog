@@ -5,23 +5,42 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img quit-get-rich-quick-mindset-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/quit-get-rich-quick-mindset/
 
 - 引子：你不是来交易的，你是来下注的
 
+{% asset_img quit-get-rich-quick-mindset-fig01.webp %}
+
 - 暴富心理：那个你不愿承认的初心
+
+{% asset_img quit-get-rich-quick-mindset-fig02.webp %}
 
 - 它如何扭曲你的仓位：过度重仓的根源
 
+{% asset_img quit-get-rich-quick-mindset-fig03.webp %}
+
 - 它如何扭曲你的持有：该走不走，贪到回吐
+
+{% asset_img quit-get-rich-quick-mindset-fig04.webp %}
 
 - 长期复利 vs 一夜梭哈：两条路的真实结局
 
+{% asset_img quit-get-rich-quick-mindset-fig05.webp %}
+
 - 把目标换掉：先活下来，再慢慢变富
+
+{% asset_img quit-get-rich-quick-mindset-fig06.webp %}
 
 - 承认自己不是天才，是稳定盈利的起点
 
+{% asset_img quit-get-rich-quick-mindset-fig07.webp %}
+
 - 写在最后：从今天起，把暴富换成守纪律
+
+{% asset_img quit-get-rich-quick-mindset-fig08.webp %}
 
 - 测一测你的”管不住手指数”
 
@@ -276,3 +295,4 @@ categories: 交易
 戒掉暴富心理不是一天的事，但承认它、并且开始每天复盘自己的纪律，就是改变的第一步。先活下来，再慢慢变富，我们一起。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 仓位管理, 比特币]
 categories: 交易
 ---
 
+{% asset_img net-exposure-spot-futures-calculation-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/net-exposure-spot-futures-calculation/
 
 - 引子：你以为的中性，可能是净多1.5倍
 
+{% asset_img net-exposure-spot-futures-calculation-fig01.webp %}
+
 - 先统一账本：净敞口到底是什么
+
+{% asset_img net-exposure-spot-futures-calculation-fig02.webp %}
 
 - 币本位合约的错觉：现货本身就是你的多头底仓
 
+{% asset_img net-exposure-spot-futures-calculation-fig03.webp %}
+
 - U本位为什么直观：两种计价方式的本质区别
+
+{% asset_img net-exposure-spot-futures-calculation-fig04.webp %}
 
 - 仓位能量条：一个公式装下所有情况
 
+{% asset_img net-exposure-spot-futures-calculation-fig05.webp %}
+
 - 三列自测表：现在就算你自己的账户
 
+{% asset_img net-exposure-spot-futures-calculation-fig06.webp %}
+
 - 最反直觉的一条：拿着山寨现货本身就是加了杠杆
+
+{% asset_img net-exposure-spot-futures-calculation-fig07.webp %}
 
 - 写在最后
 
@@ -232,3 +249,4 @@ U 本位路径：10 万稳定币做保证金，开 5 万美元名义的多单。
 大部分人在做这个练习的第三天就会主动去减仓，不是因为看空，只是因为终于看清了自己站在哪里。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

@@ -5,17 +5,28 @@ tags: [交易, 杠杆, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img quant-dump-do-quants-cause-retail-losses-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/quant-dump-do-quants-cause-retail-losses/
 
 - 引子：先把问题拆开，量化到底在做什么
 
+{% asset_img quant-dump-do-quants-cause-retail-losses-fig01.webp %}
+
 - 量化砸盘是怎么形成的：三个环节叠在一起
+
+{% asset_img quant-dump-do-quants-cause-retail-losses-fig02.webp %}
 
 - 量化到底占多大：数字有争议，别被单一说法带跑
 
 - 五个特征：怎么判断一次下跌是不是量化在砸
 
+{% asset_img quant-dump-do-quants-cause-retail-losses-fig03.webp %}
+
 - 量化是不是散户亏钱的原因：一个更公平的回答
+
+{% asset_img quant-dump-do-quants-cause-retail-losses-fig04.webp %}
 
 - 散户能做的四件事
 
@@ -122,3 +133,4 @@ categories: 交易
 很多人读到这里最大的反应是：知道了，但盘中看到下跌，手还是会不受控地去点卖出。那个冲动才是真正需要处理的对象，可以先量一量自己的冲动程度。
 
 免责声明：本文仅为交易知识分享，不构成任何投资建议。文中的市场数据来自公开报道，口径各异，仅作参考。监管规则可能调整，请以交易所和证监会最新公告为准。股市有风险，投资需谨慎。
+

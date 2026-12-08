@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img observe-crowd-before-contrarian-entry-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/observe-crowd-before-contrarian-entry/
 
 - 引子
 
+{% asset_img observe-crowd-before-contrarian-entry-fig01.webp %}
+
 - 1 观察不是凑热闹，而是要追问「为什么」
+
+{% asset_img observe-crowd-before-contrarian-entry-fig02.webp %}
 
 - 2 群体一致性，是最值得警惕的信号
 
+{% asset_img observe-crowd-before-contrarian-entry-fig03.webp %}
+
 - 3 从「观察别人」到「识别自己」的关键一跳
+
+{% asset_img observe-crowd-before-contrarian-entry-fig04.webp %}
 
 - 4 两到三个月，为什么是一个合理的观察周期
 
+{% asset_img observe-crowd-before-contrarian-entry-fig05.webp %}
+
 - 5 一份具体的观察记录模板
+
+{% asset_img observe-crowd-before-contrarian-entry-fig06.webp %}
 
 - 写在最后
 
@@ -100,3 +115,4 @@ categories: 交易
 把这个心态摆正之后，两到三个月的观察期结束时，收获的往往不只是一份行为清单，还有一种更长久的思维习惯：面对任何一次交易冲动，都会先本能地停顿一下，回想一下这个冲动是不是自己之前记录过的某种群体行为模式的翻版，这种停顿本身，就是脱离80%群体最直接的第一步，也是这套方法最终真正落地生效的标志。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

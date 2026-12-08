@@ -5,11 +5,18 @@ tags: [交易, K线, 比特币, 新手入门]
 categories: 交易
 ---
 
+{% asset_img on-chain-data-key-metrics-for-traders-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/on-chain-data-key-metrics-for-traders/
 
 - 引子：价格图表看不到的那一半
 
+{% asset_img on-chain-data-key-metrics-for-traders-fig01.webp %}
+
 - 先搞清楚数据从哪来，怎么查
+
+{% asset_img on-chain-data-key-metrics-for-traders-fig02.webp %}
 
 - 指标一：交易所余额与净流量
 
@@ -19,13 +26,19 @@ categories: 交易
 
 - 指标四：NUPL，全市场的未实现盈亏占比
 
+{% asset_img on-chain-data-key-metrics-for-traders-fig04.webp %}
+
 - 指标五：SOPR，今天卖出的人是赚钱卖还是亏钱卖
 
 - 指标六：长期持有者供应
 
 - 六个指标怎么合起来用：一个例子
 
+{% asset_img on-chain-data-key-metrics-for-traders-fig05.webp %}
+
 - 每周十分钟的看盘流程
+
+{% asset_img on-chain-data-key-metrics-for-traders-fig06.webp %}
 
 - 新手最常见的五个误用
 
@@ -68,6 +81,8 @@ categories: 交易
 ## 指标一：交易所余额与净流量
 
 这是最直观的一个。逻辑很简单：币要卖，通常得先转到交易所；币要长期拿着，通常会提到自己的钱包。所以交易所里存了多少币，以及每天是净流入还是净流出，反映的是潜在卖压的变化。
+
+{% asset_img on-chain-data-key-metrics-for-traders-fig03.webp %}
 
 读法：
 
@@ -198,3 +213,4 @@ SOPR的威力在于它给出的不是持有者的状态，而是持有者的行�
 - 指标出现分歧时，第一反应是降低仓位，不是赌哪一边。
 
 免责声明：本文仅为交易知识分享，不构成任何投资建议。文中例子为虚构演示，不代表对任何真实行情的判断，各指标的阈值来自历史归纳，在不同市场环境下可能失效，相关数据请以数据平台的最新披露为准。加密货币波动剧烈，交易有风险，入市须谨慎。
+

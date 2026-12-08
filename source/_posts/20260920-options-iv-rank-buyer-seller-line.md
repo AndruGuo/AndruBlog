@@ -5,6 +5,9 @@ tags: [交易, 杠杆, 美股, 突破]
 categories: 交易
 ---
 
+{% asset_img options-iv-rank-buyer-seller-line-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/options-iv-rank-buyer-seller-line/
 
 - 一、精确公式、尖峰扭曲陷阱与 Black-Scholes 财报 IV Crush 实测
@@ -45,6 +48,8 @@ categories: 交易
 
 以标准美股 1 张平值看涨期权（行权价 K = 100、无风险利率 r = 4%、每张乘数 100 股）为例，按标准 Black-Scholes 模型精确对比财报前后估值（机制另见 波动率塌陷 IV Crush 词条 与 财报期权陷阱详解）：
 
+{% asset_img options-iv-rank-buyer-seller-line-fig01.webp %}
+
 这就是新手最容易撞碎头骨的 IV Crush（波动率塌陷）：股价明明顺着你的判断涨了 +2%，但财报数据揭晓瞬间，市场不确定性消散、IV 从 80% 腰斩回 35%，Vega 带来的巨额估值蒸发生生压垮了 Delta 方向收益！
 
 ## 二、IV Rank / IVP 4 档阈值查法与买方卖方策略分水岭
@@ -53,9 +58,13 @@ categories: 交易
 
 查清数值后，直接按下面 4 档清晰分水岭 决定站买方还是站卖方（策略与时间配合另见 美股期权实战训练手册 与 期权买错了时间方向对也赚不到）：
 
+{% asset_img options-iv-rank-buyer-seller-line-fig02.webp %}
+
 ## 三、看懂 IV 依然容易爆雷的 3 个误区与下单前 4 步排查清单
 
 高 IV 并不等于「闭眼裸卖躺赚」，低 IV 也不等于「随便买末日 Call 必翻倍」。实盘前务必守住下面 3 条避坑红线 与 4 步排查流程（基础风控参考 什么时候根本不该碰期权五个排除条件 与 期权流动性四个判据）：
+
+{% asset_img options-iv-rank-buyer-seller-line-fig03.webp %}
 
 ### 3 个最容易让期权账户重伤的误区
 
@@ -74,3 +83,4 @@ categories: 交易
 - 验流动性与期限：买卖点差收窄、成交量与未平仓合约充足，选定合理到期日（买方避末日、卖方优选 30–45 DTE）。
 
 - 乘 100 锁风险：美股每张期权对应 100 股（A 股 ETF 期权多为 10,000 份/张），先算出整张合约的最大绝对亏损额，确认严控在账户总风险预算内（风险上限见 4 层仓位框架）。
+

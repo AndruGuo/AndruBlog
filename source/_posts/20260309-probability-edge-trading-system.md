@@ -5,6 +5,9 @@ tags: [交易, 回测]
 categories: 交易
 ---
 
+{% asset_img probability-edge-trading-system-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/probability-edge-trading-system/
 
 - 引子：胜率60%，一定比胜率40%好吗
@@ -308,3 +311,4 @@ categories: 交易
 - 如何检验自己的交易系统：4条判断标准
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

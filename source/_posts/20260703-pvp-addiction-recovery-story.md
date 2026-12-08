@@ -5,21 +5,38 @@ tags: [交易, 期货, 外汇, 复盘]
 categories: 交易
 ---
 
+{% asset_img pvp-addiction-recovery-story-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pvp-addiction-recovery-story/
 
 - 引子：懂道理和改毛病，中间隔着一整年
 
+{% asset_img pvp-addiction-recovery-story-fig01.webp %}
+
 - 沉迷的开始：一种叫“高频对赌”的玩法
+
+{% asset_img pvp-addiction-recovery-story-fig02.webp %}
 
 - 为什么坏习惯养成快、纠正慢
 
+{% asset_img pvp-addiction-recovery-story-fig03.webp %}
+
 - 荒废的一整年：账户在原地打转的代价
+
+{% asset_img pvp-addiction-recovery-story-fig04.webp %}
 
 - 转折点：我是怎么开始正视这个问题的
 
+{% asset_img pvp-addiction-recovery-story-fig05.webp %}
+
 - 戒断框架第一步：识别你的触发场景
 
+{% asset_img pvp-addiction-recovery-story-fig06.webp %}
+
 - 戒断框架第二步：物理隔离，断绝接触环境
+
+{% asset_img pvp-addiction-recovery-story-fig07.webp %}
 
 - 戒断框架第三步：用新的交易节奏替代旧的路径依赖
 
@@ -192,3 +209,4 @@ categories: 交易
 我们做了一个专门帮交易者做这件事的工具：自动分析你的交易记录，揪出藏在盈亏背后的坏习惯和触发场景，生成一份“AI坏习惯病历”，再用一套戒断疗程配合真人教练，陪你一步步走完识别、隔离、重建这三步，不用再像我当年那样，全靠自己一个人摸索。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

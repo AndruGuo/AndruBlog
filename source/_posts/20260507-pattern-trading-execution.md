@@ -5,6 +5,9 @@ tags: [交易, 止损, 仓位管理, 图表形态]
 categories: 交易
 ---
 
+{% asset_img pattern-trading-execution-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/pattern-trading-execution/
 
 - 一、形态识别 5 步流程
@@ -20,6 +23,8 @@ categories: 交易
 - 第 5 步：等待突破 + 确认
 
 - 二、入场前的 8 个过滤条件
+
+{% asset_img pattern-trading-execution-fig01.webp %}
 
 - 过滤 1：长期趋势对吗
 
@@ -318,3 +323,4 @@ Pin Bar / 吞没 / Inside Bar 等 PA 信号能进一步确认。
 - 持续形态完全指南
 
 - 形态交易实战：从识别到入场的完整执行框架（本篇）
+

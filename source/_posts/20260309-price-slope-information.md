@@ -5,6 +5,9 @@ tags: [交易, 仓位管理, 趋势交易]
 categories: 交易
 ---
 
+{% asset_img price-slope-information-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/price-slope-information/
 
 - 一、斜率是什么，为什么值得专门研究
@@ -196,3 +199,4 @@ categories: 交易
 - [占位：趋势判断相关文章]
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

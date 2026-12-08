@@ -5,19 +5,32 @@ tags: [交易, K线, 杠杆, 止损]
 categories: 交易
 ---
 
+{% asset_img no-weekend-futures-holding-rule-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/no-weekend-futures-holding-rule/
 
 - 引子：一根跳空缺口，打掉了一整周的利润
+
+{% asset_img no-weekend-futures-holding-rule-fig01.webp %}
 
 - 一条听起来保守，实际上极其清醒的纪律
 
 - 原因一：周末流动性枯竭，薄流动性下价格容易被撬动
 
+{% asset_img no-weekend-futures-holding-rule-fig02.webp %}
+
 - 原因二：消息面在没有交易时段的情况下集中发酵
+
+{% asset_img no-weekend-futures-holding-rule-fig03.webp %}
 
 - 原因三：杠杆把周末的不确定性放大成了穿仓风险
 
+{% asset_img no-weekend-futures-holding-rule-fig04.webp %}
+
 - 同一个方向判断，两种持仓结构，两种周末结局
+
+{% asset_img no-weekend-futures-holding-rule-fig05.webp %}
 
 - 可执行的判断标准：什么仓位能扛过周末，什么仓位必须清仓
 
@@ -150,3 +163,4 @@ categories: 交易
 大部分关于持仓管理的建议都停留在”不要拿过周末”这句话上，说完就结束了，留下一个空洞的原则，具体到什么仓位该留、什么仓位该清，全靠交易者自己摸索。真正有用的纪律，从来不是一句口号，而是背后有完整的因果链条支撑，流动性枯竭到什么程度会失真、消息为什么偏爱周末发酵、杠杆怎么把不连续的跳空变成穿仓风险，想清楚这三层，才知道这条纪律不是保守，而是对风险结构的清醒认知。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

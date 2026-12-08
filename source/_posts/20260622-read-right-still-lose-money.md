@@ -5,29 +5,46 @@ tags: [交易, K线, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img read-right-still-lose-money-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/read-right-still-lose-money/
 
 - 引子：方向对了，钱却没到口袋
 
+{% asset_img read-right-still-lose-money-fig01.webp %}
+
 - 根源一：执行与判断分离，看盘和做盘是两回事
 
+{% asset_img read-right-still-lose-money-fig02.webp %}
+
 - 根源二：入场位置太差，Mid-bar追单压缩了盈亏比
+
+{% asset_img read-right-still-lose-money-fig03.webp %}
 
 - 怎么改
 
 - 根源三：止损设错，为了省钱放太近被正常回撤扫掉
 
+{% asset_img read-right-still-lose-money-fig04.webp %}
+
 - 怎么改
 
 - 根源四：保本时机不当，刚进场就推保本被打出去
+
+{% asset_img read-right-still-lose-money-fig05.webp %}
 
 - 怎么改
 
 - 根源五：过度干预，每根bar重新判断破坏一致性
 
+{% asset_img read-right-still-lose-money-fig06.webp %}
+
 - 中段小结：判断对、执行差，差的到底是什么
 
 - 系统解法：从进场到出场的四道纪律
+
+{% asset_img read-right-still-lose-money-fig07.webp %}
 
 - 进场：宁可错过，不要追单
 
@@ -38,6 +55,8 @@ categories: 交易
 - 纪律：Fire and forget
 
 - 自检清单：你的钱漏在哪一环
+
+{% asset_img read-right-still-lose-money-fig08.webp %}
 
 散户最憋屈的一种亏法：你看对了方向。涨势判断对了，跌势也提前嗅到了，行情后来确实按你想的走了。但打开账户，你没赚到钱，甚至还亏了。这种”看对做不对”比看错还折磨人，它会让你怀疑自己是不是天生不适合交易。今天把这件事彻底拆开讲清楚：方向看对只是第一步，赚不到钱的根源不在判断力，而在判断和执行之间那条没人告诉你的鸿沟。
 
@@ -244,3 +263,4 @@ categories: 交易
 看对做不对，差在没有一致的纪律和持续的复盘。journal 是一套专门治”管不住手”的交易复盘工具：给你的纪律打分，用AI揪出你反复犯的执行坏习惯，把它们做成一份”坏习惯病历”，再用戒断疗程和真人教练陪你一条一条改掉。如果你也是那个看对方向却总赚不到钱的人，来这里把你漏钱的那道缝补上。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

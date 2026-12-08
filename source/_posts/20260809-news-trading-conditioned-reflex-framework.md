@@ -5,21 +5,38 @@ tags: [交易, 仓位管理, 交易心理, 复盘]
 categories: 交易
 ---
 
+{% asset_img news-trading-conditioned-reflex-framework-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/news-trading-conditioned-reflex-framework/
 
 - 引子：看新闻的意义，不在新闻本身，在看了多少年
 
+{% asset_img news-trading-conditioned-reflex-framework-fig01.webp %}
+
 - 这和站内已有的结论并不矛盾：两件事发生在不同的时间维度上
+
+{% asset_img news-trading-conditioned-reflex-framework-fig02.webp %}
 
 - 一个具体的简化示例：把复杂新闻拆成二元规则
 
+{% asset_img news-trading-conditioned-reflex-framework-fig03.webp %}
+
 - 睡觉时错过的事件，复盘价值不打折扣
+
+{% asset_img news-trading-conditioned-reflex-framework-fig04.webp %}
 
 - 这套训练最终要达成的效果：情绪判断先于价格判断
 
+{% asset_img news-trading-conditioned-reflex-framework-fig05.webp %}
+
 - 训练这套条件反射，需要多久，怎么判断自己训练到了没有
 
+{% asset_img news-trading-conditioned-reflex-framework-fig06.webp %}
+
 - 一个常见的偏差：把二元规则当成了万能预测公式
+
+{% asset_img news-trading-conditioned-reflex-framework-fig07.webp %}
 
 - 写在最后
 
@@ -96,3 +113,4 @@ categories: 交易
 延伸阅读：如果你还没看过站内关于要不要看新闻的完整讨论，可以先读一读做交易到底要不要看新闻。想了解为什么很多人本能地会排斥和自己判断相反的坏消息，也可以参考为什么交易者本能排斥坏消息。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

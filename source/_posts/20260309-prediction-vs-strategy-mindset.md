@@ -5,6 +5,9 @@ tags: [交易, 止损, 外汇, 交易心理]
 categories: 交易
 ---
 
+{% asset_img prediction-vs-strategy-mindset-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/prediction-vs-strategy-mindset/
 
 - 引子
@@ -320,3 +323,4 @@ categories: 交易
 - 计划你的交易，交易你的计划
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

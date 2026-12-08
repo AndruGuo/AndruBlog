@@ -5,6 +5,9 @@ tags: [交易, 资金管理, 止损, 仓位管理]
 categories: 交易
 ---
 
+{% asset_img reading-vs-trading-execution-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/reading-vs-trading-execution/
 
 - 引子
@@ -206,3 +209,4 @@ categories: 交易
 - 交易顶尖思维：真正理解知行合一
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
+

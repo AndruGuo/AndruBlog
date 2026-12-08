@@ -5,19 +5,34 @@ tags: [交易, 止损, 仓位管理, 交易心理]
 categories: 交易
 ---
 
+{% asset_img profitable-but-wrong-system-discipline-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/profitable-but-wrong-system-discipline/
 
 - 引子：一句反直觉的话，为什么成了交易圈的共识
 
+{% asset_img profitable-but-wrong-system-discipline-fig01.webp %}
+
 - 结果对不等于过程对：两件被大多数人混为一谈的事
+
+{% asset_img profitable-but-wrong-system-discipline-fig02.webp %}
 
 - 违规但赚钱，为什么比违规且亏钱更危险
 
+{% asset_img profitable-but-wrong-system-discipline-fig03.webp %}
+
 - 四象限自检框架：把每一笔交易拆成两个维度
+
+{% asset_img profitable-but-wrong-system-discipline-fig04.webp %}
 
 - 把入场条件写死在纸面上，堵住事后找借口的空间
 
+{% asset_img profitable-but-wrong-system-discipline-fig05.webp %}
+
 - 复盘该问的问题，不是赚了多少，而是是否按规则执行
+
+{% asset_img profitable-but-wrong-system-discipline-fig06.webp %}
 
 交易圈里流传着一句被反复引用的话：不遵守交易系统的开仓，即使赚钱了，依然是一次错误的交易。第一次听到这句话，大多数人的反应是不理解，赚钱了怎么还会是错的，账户余额涨了，这不就是交易的目的吗。但真正做过几年交易的人，会在这句话面前停下来，因为它戳中了一个大多数人都想绕过去的事实：判断一笔交易好坏的标准，从来不是它赚了多少，而是它是不是在你自己定的规则之内完成的。
 
@@ -100,3 +115,4 @@ categories: 交易
 时间拉长之后，这套评估标准会慢慢改变一个人对交易的整体感受。不再需要靠账户当天的涨跌来决定心情，因为心情的锚点已经从结果转移到了过程。一个能稳定守住自己规则的人，早晚会等到属于自己系统的那部分正期望值兑现，但一个靠侥幸和违规撑起账户曲线的人，曲线迟早会被自己亲手挖的坑填平，只是时间早晚的问题。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

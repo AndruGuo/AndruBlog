@@ -5,21 +5,38 @@ tags: [交易, 杠杆, 复盘, 投资]
 categories: 交易
 ---
 
+{% asset_img rating-agency-conflict-2008-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/rating-agency-conflict-2008/
 
 - 引子：一张写着AAA的纸，凭什么让人放心
 
+{% asset_img rating-agency-conflict-2008-fig01.webp %}
+
 - 谁在给评级机构发工资：付费模式的一次根本转向
+
+{% asset_img rating-agency-conflict-2008-fig02.webp %}
 
 - 把次贷包装成AAA：结构化分层这门工程
 
+{% asset_img rating-agency-conflict-2008-fig03.webp %}
+
 - 逐底竞争的螺旋：评级越来越松，没人愿意先收紧
+
+{% asset_img rating-agency-conflict-2008-fig04.webp %}
 
 - AAA标签的下游：谁被迫必须相信这个分数
 
+{% asset_img rating-agency-conflict-2008-fig05.webp %}
+
 - 崩溃时刻：评级为什么会成批跳级下调
 
+{% asset_img rating-agency-conflict-2008-fig06.webp %}
+
 - 这个逻辑不只属于2008年：谁付钱，谁的话就要打折听
+
+{% asset_img rating-agency-conflict-2008-fig07.webp %}
 
 - 写在最后
 
@@ -172,3 +189,4 @@ categories: 交易
 谁付钱，谁说了算，这句话听起来像玩笑，但拆开任何一次系统性的信任崩塌事件去看，背后几乎都能找到这条朴素规律的影子。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+

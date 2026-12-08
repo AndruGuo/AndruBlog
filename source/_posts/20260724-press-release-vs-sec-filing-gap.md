@@ -5,21 +5,38 @@ tags: [交易, 美股, 投资]
 categories: 交易
 ---
 
+{% asset_img press-release-vs-sec-filing-gap-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/press-release-vs-sec-filing-gap/
 
 - 引子：同一份业绩，两种写法
 
+{% asset_img press-release-vs-sec-filing-gap-fig01.webp %}
+
 - 非GAAP指标的口径蠕变：同一个名字，不同的算法
+
+{% asset_img press-release-vs-sec-filing-gap-fig02.webp %}
 
 - Pro-forma盈利：如果每年都在剥离，还叫非经常性吗
 
+{% asset_img press-release-vs-sec-filing-gap-fig03.webp %}
+
 - 有机增长vs报告增长：并购堆出来的数字和内生增长不是一回事
+
+{% asset_img press-release-vs-sec-filing-gap-fig04.webp %}
 
 - 恒定汇率增长：剔除汇率波动之后，增长故事还成立吗
 
+{% asset_img press-release-vs-sec-filing-gap-fig05.webp %}
+
 - 新闻稿的选择性沉默：讲不好的部分，干脆不讲
 
+{% asset_img press-release-vs-sec-filing-gap-fig06.webp %}
+
 - 写在最后：一套可以立刻上手的核对习惯
+
+{% asset_img press-release-vs-sec-filing-gap-fig07.webp %}
 
 每个财报季，同一家公司都会在同一天发出两份文件。一份是新闻稿，几页纸，配着加粗的增长数字和管理层的乐观引言，几分钟就能读完。另一份是正式监管文件，动辄上百页，密密麻麻的表格和脚注，大部分人翻两页就放弃了。绝大多数投资者只看第一份，然后就去交易了。但这两份文件不是同一件事情的两种写法，它们的撰写动机、法律约束和信息完整度完全不同。新闻稿是公司自愿撰写的营销文本，正式文件是法律强制的问责文件。今天把这两者之间的博弈关系拆开讲清楚，顺带拆穿几种新闻稿里最常见的美化手法。
 
@@ -140,3 +157,4 @@ Pro-forma盈利和调整后EBITDA是近亲，但逻辑更进一步。它的意�
 如果你对财报公布当天股价的短期反应逻辑感兴趣，可以参考财报明明超预期，为什么股价反而大跌这篇文章，里面讲的预期差机制和今天这篇讲的信息博弈，是同一枚硬币的两面：一个决定了市场怎么给已知信息定价，一个决定了你到底能拿到多完整的信息。而如果你想理解为什么「第三方权威认证」本身也需要打个问号，可以看看评级机构的钱是谁给的这篇，里面讲的发行方付费模式，和今天新闻稿里管理层自主裁量叙事的逻辑，本质上是同一类利益冲突的不同表现形式。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。财报解读涉及大量专业会计判断，入市决策请结合自身研究，交易有风险，入市需谨慎。
+

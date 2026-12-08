@@ -5,21 +5,36 @@ tags: [交易, 止损, 期货, 交易心理]
 categories: 交易
 ---
 
+{% asset_img penalty-kick-theory-trial-and-error-cover.webp %}
+
+
 > 原文：https://www.xtradingtime.com/articles/penalty-kick-theory-trial-and-error/
 
 - 引子
 
 - 门将困境：等看清楚方向，你已经输了
 
+{% asset_img penalty-kick-theory-trial-and-error-fig01.webp %}
+
 - 用钞票换位置：重新定义什么叫”提前”
+
+{% asset_img penalty-kick-theory-trial-and-error-fig02.webp %}
 
 - 止损不是保险绳，是试错的门票
 
+{% asset_img penalty-kick-theory-trial-and-error-fig03.webp %}
+
 - 正期望值：判断标准从来不是这一次猜没猜中
+
+{% asset_img penalty-kick-theory-trial-and-error-fig04.webp %}
 
 - 具体场景：趋势启动前的那几分钟，谁在赌，谁在等
 
+{% asset_img penalty-kick-theory-trial-and-error-fig05.webp %}
+
 - 心理障碍：为什么大多数人明知道道理，还是做不到
+
+{% asset_img penalty-kick-theory-trial-and-error-fig06.webp %}
 
 - 写在最后
 
@@ -132,3 +147,4 @@ categories: 交易
 大众用好的位置换钞票，等的是别人先替自己确认风险，代价是拿到打过折的行情。愿意用钞票换位置的人，付出明码标价的试错成本，换来别人还没反应过来时的更好价格。下一次面对方向还不明朗、但结构依据已经足够的机会时，或许可以少一点犹豫，多一点带止损出手的果断。
 
 以上内容仅代表个人观察与思考，不构成任何投资建议。交易有风险，入市需谨慎。
+
