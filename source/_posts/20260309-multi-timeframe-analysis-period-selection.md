@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img multi-timeframe-analysis-period-selection-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/multi-timeframe-analysis-period-selection/
 
 - 引子
@@ -392,17 +391,4 @@ categories: 交易
 
 看清层级才能看清市场。你用哪个周期做决策，就用哪个周期的眼光理解市场，其他周期只是辅助。把这件事想清楚的那天，你的交易才真正有了主心骨。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 大周期定方向小周期找信号：三步搞定多周期交易
-
-- 四倍原则：多周期分析的终极框架
-
-- 多周期冲突到底听谁的：三步决策系统
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

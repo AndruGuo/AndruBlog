@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img how-compounding-gets-interrupted-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/how-compounding-gets-interrupted/
 
 - 先算一道你从没认真算过的账
@@ -324,13 +323,4 @@ categories: 交易
 
 下期我们聊：小资金为什么越应该做长线，而不是短线换手，你的直觉很可能是反的。
 
-往期精选：
-
-- 亏损的数学：为什么亏30%你就再也回不来
-
-- 仓位管理：为什么你总是赚小亏大
-
-- 止损的3种方法：从到了就砍到结构性止损
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

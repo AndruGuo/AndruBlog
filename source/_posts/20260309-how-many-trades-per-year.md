@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img how-many-trades-per-year-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/how-many-trades-per-year/
 
 - 引子：笔数这个数字，单独拿出来毫无意义
@@ -300,7 +299,4 @@ categories: 交易
 
 这个转变，对于任何阶段的交易者来说，都是值得花时间去做的事情。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img harami-pattern-price-compression-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/harami-pattern-price-compression/
 
 - 什么是孕线
@@ -220,8 +219,6 @@ categories: 交易
 
 真正理解价格行为，不是学会识别更多的形态，是学会在任何形态出现时，都能问出正确的问题。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
 - [Pin-Bar的本质：90%交易者用错了这根K线]
 
 - [假突破不是随机的：两个条件帮你提前识别]
@@ -239,4 +236,3 @@ categories: 交易
 简单回调怎么演变成复杂回调
 
 在第一个时刻，你没有任何办法知道它会不会变复杂，右边还没走出来。所以这不是判断失误，是这套方法固有的成本。能做的是分批进场，以及在三个信号出现时果断切换方法。
-

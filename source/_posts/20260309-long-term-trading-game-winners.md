@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img long-term-trading-game-winners-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/long-term-trading-game-winners/
 
 - 引子：一枚不均匀的硬币
@@ -278,15 +277,4 @@ categories: 交易
 
 如果没有，这是比学任何新技术都更值得花时间的一件事。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 凯利公式：资金管理的核心基石
-
-- 放弃确定性：从找百分百机会到概率博弈的思维跃迁
-
-- 交易系统能获利么？如何判断你的系统是否真的有效
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

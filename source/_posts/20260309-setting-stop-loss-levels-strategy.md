@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img setting-stop-loss-levels-strategy-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/setting-stop-loss-levels-strategy/
 
 - 引子：你的止损是怎么定的
@@ -344,17 +343,4 @@ categories: 交易
 
 真正的止损设置，是在市场说”你错了”之前，就已经找好了”如果错了就从这里离开”的出口。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 止损的3种方法：从”到了就砍”到结构性止损
-
-- 为什么你的止损总被精准扫掉
-
-- 仓位管理：为什么你总是赚小亏大
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

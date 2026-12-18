@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img pinbar-strategy-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/pinbar-strategy/
 
 - 一、看涨Pinbar解剖：锤子线的多空密码
@@ -258,7 +257,4 @@ Pinbar在不同时间周期上的可靠性有显著差异：
 
 - 步骤6：连续记录20笔以上Pinbar交易的结果。统计有二次确认 vs 无二次确认的胜率差异
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-

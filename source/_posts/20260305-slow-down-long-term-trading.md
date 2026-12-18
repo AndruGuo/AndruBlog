@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img slow-down-long-term-trading-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/slow-down-long-term-trading/
 
 - 且慢：从指数基金到交易哲学
@@ -272,7 +271,4 @@ Tony还提到过一个现象：很多人很喜欢说”某某某胜率挺高的�
 
 如果这个系列对你有帮助，把它分享给你身边还在亏钱的朋友。不是为了我，是为了他们少走弯路。
 
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容基于Tony微博语录、李法师教学群、TraderFlank微博整理资料的解读，仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

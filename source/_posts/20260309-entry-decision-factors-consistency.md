@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img entry-decision-factors-consistency-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/entry-decision-factors-consistency/
 
 - 引子：你开仓的依据是什么
@@ -412,7 +411,4 @@ K线信号：
 
 系统不需要完美，但必须存在。没有系统的交易，只是披着交易外衣的赌博。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

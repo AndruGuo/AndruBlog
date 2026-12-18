@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img multi-timeframe-contradiction-solution-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/multi-timeframe-contradiction-solution/
 
 - 引子
@@ -270,17 +269,4 @@ categories: 交易
 
 市场里的矛盾从未消失，但有了决策体系之后，矛盾就变成了信息，而不是困扰。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 大周期定方向小周期找信号：三步搞定多周期交易
-
-- 多周期冲突到底听谁的：三步决策系统
-
-- 抛开级别谈趋势就是耍流氓
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

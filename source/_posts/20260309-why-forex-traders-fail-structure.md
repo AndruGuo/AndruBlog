@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img why-forex-traders-fail-structure-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/why-forex-traders-fail-structure/
 
 - 引子
@@ -178,17 +177,4 @@ categories: 交易
 
 结尾金句：那70%不是失败者的集合，是没有系统的人的集合。进入这个数字，不需要做错任何事，只需要什么都没有准备。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 你算过自己的交易成本吗
-
-- 杠杆是把双刃剑：从100倍到2倍的降杠杆递进法
-
-- 六步搭建交易系统：从韭菜到系统化交易者
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

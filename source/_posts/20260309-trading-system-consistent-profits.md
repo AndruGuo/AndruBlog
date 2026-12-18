@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-system-consistent-profits-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-system-consistent-profits/
 
 - 引子
@@ -238,17 +237,4 @@ categories: 交易
 
 稳定盈利的本质，是在一个高度随机的环境里，保持高度一致的执行。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易系统到底包括什么？一张完整的系统组件清单
-
-- 从韭菜到稳定盈利的六个真相
-
-- 为什么市场不可预测却有人稳定盈利
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

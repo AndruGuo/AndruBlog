@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-system-foundation-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-system-foundation/
 
 - 引子
@@ -304,17 +303,4 @@ categories: 交易
 
 交易的本质是概率管理。系统，是你唯一可以依赖的管理工具。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 为什么市场不可预测却有人稳定盈利
-
-- 六步搭建交易系统：从韭菜到系统化交易者
-
-- 分析思维vs交易思维：为什么你分析对了还亏钱
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

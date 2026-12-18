@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img timeframe-selection-impact-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/timeframe-selection-impact/
 
 - 引子
@@ -326,15 +325,4 @@ categories: 交易
 
 找到你的分辨率，然后在那个分辨率上，慢慢做好每一笔。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 多周期分析总出现矛盾：价格传递规律与决策周期
-
-- 多周期分析原理：如何选择你的交易决策周期
-
-- 小周期看多大周期看空怎么办？多周期矛盾解决方案
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img volatility-volume-relationship-market-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/volatility-volume-relationship-market/
 
 - 引子
@@ -288,13 +287,4 @@ categories: 交易
 
 把这篇文章的内容，用在你下一次复盘里。不需要全部分析，先把四种量价组合识别出来，每次看图时多问一句”这根K线的波幅和量是什么组合？这代表什么？“，久而久之，这个分析维度会成为你思维的一部分。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。 往期精选：
-
-- 量价关系入门：理解第一种量价规律
-
-- 市场顶底规律：量、波幅与斜率的秘密
-
-- 突破交易：如何分辨真突破和假突破
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

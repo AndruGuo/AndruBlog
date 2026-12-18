@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img probability-thinking-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/probability-thinking/
 
 - 你为什么找不到女朋友
@@ -270,9 +269,4 @@ Tony说过：要多用概率思维理解交易。
 
 - 下一篇：趋势交易系统，一套傻瓜都能用的赚钱框架 — 趋势判断 + 突破交易 + 开平仓规则
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容基于Tony交易教学群整理资料的解读，仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

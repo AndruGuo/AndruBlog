@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trend-stage-macd-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trend-stage-macd/
 
 下跌趋势形成了，观望再观望，终于忍不住重仓做空，结果套着出不来了。
@@ -142,7 +141,4 @@ MACD背离是一个很好的辅助工具，但它不是万能的。最理想的�
 
 {% asset_img trend-stage-macd-fig05.webp %}
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-

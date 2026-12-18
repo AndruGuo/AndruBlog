@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img contract-rolling-position-method-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/contract-rolling-position-method/
 
 - 滚仓的前提与三段式触发条件
@@ -64,8 +63,6 @@ categories: 交易
 
 - 大资金（高于 5 万 U）：只在 BTC、ETH、黄金、股指等流动性极深的主流合约上滚仓，绝不在盘口薄的山寨币上追仓，避免加仓吃单和止损平仓时产生巨大滑点。
 
-关于顺势金字塔加仓的完整概念与风控边界，也可以在1469学交易的术语词典里对照查核。
-
 ## 每次滚仓加码前的五项核对清单
 
 手指按下加仓键前，按顺序检查下面五条，任意一条不通过立刻放弃本次加仓：
@@ -105,4 +102,3 @@ categories: 交易
 - 实盘合约交易员风控对照：参考熬鹰资本（allincrypto）低杠杆勤提现语录、Bit浪浪资金三分法与止损原则以及法师Tony滚仓心法与语录。
 
 本文只讲方法与机制，不构成任何投资建议。
-

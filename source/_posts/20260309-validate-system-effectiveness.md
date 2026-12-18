@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img validate-system-effectiveness-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/validate-system-effectiveness/
 
 - 引子
@@ -306,13 +305,4 @@ E = 30% × 5 - 70% × 1 = 1.5 - 0.7 = 0.8
 
 没有数据的信念不叫信仰，叫盲目。用数据验证过的系统，才值得你用真金白银去执行。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易系统的三个核心要素
-
-- 为什么大多数散户越做越亏
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

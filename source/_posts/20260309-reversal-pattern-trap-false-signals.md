@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img reversal-pattern-trap-false-signals-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/reversal-pattern-trap-false-signals/
 
 - 引子：复盘骗了你
@@ -174,7 +173,4 @@ categories: 交易
 
 技术分析没有单一绝对可靠的信号，只有高质量和低质量的候选机会之分。把时间花在识别高质量候选机会上，而不是追求一个”百分百有效的形态”，那个东西不存在。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

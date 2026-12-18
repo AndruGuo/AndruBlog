@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img macd-golden-cross-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/macd-golden-cross/
 
 - 一、MACD到底是什么？先把底层逻辑搞清楚
@@ -346,11 +345,4 @@ MACD能告诉你趋势的方向和力量的变化。它不能告诉你突发新�
 
 - 本周只在MACD零轴上方（做多）或零轴下方（做空）寻找交易机会
 
-完整视频版：点击观看视频
-
-觉得有用？点个「在看」+「收藏」，下次找得到。
-
-评论区聊聊：你之前用MACD亏过钱吗？踩了哪个坑？
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

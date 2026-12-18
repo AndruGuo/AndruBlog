@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img candlestick-price-action-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/candlestick-price-action/
 
 - 第一个要点：你学的不是技术，是人性
@@ -192,8 +191,6 @@ categories: 交易
 
 意识到，是改变的开始。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
 - [K线形态的真相：你看到的可能是陷阱]
 
 - [价格行为交易的核心重点梳理]
@@ -223,4 +220,3 @@ Pin Bar 完整系统
 夹心K线与中继信号
 
 两根同向大实体夹一根反向小实体，或者连续几根小实体。它们是趋势中途的停顿而不是反转，识别它们的价值在于不被吓跑，很多人在这时候提前出场然后看着行情继续走。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img mental-edge-trading-stability-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/mental-edge-trading-stability/
 
 - 引子：差距不在技术，在心理资源的分配
@@ -356,9 +355,4 @@ categories: 交易
 
 心态不是交易的附属品，是交易竞争力的核心组成部分。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

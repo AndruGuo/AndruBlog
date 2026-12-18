@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img bull-market-loss-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/bull-market-loss/
 
 - 一、锚定效应：你的大脑在骗你
@@ -238,11 +237,4 @@ categories: 交易
 
 - 每笔交易入场前问自己：这是规则在说话，还是情绪在说话？
 
-完整视频版：点击观看视频
-
-觉得有用？点个「在看」+「收藏」，下次找得到。
-
-评论区聊聊：你在牛市中亏过钱吗？最痛的一次是什么时候？
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

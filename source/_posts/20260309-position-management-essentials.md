@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img position-management-essentials-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/position-management-essentials/
 
 - 引子
@@ -252,17 +251,4 @@ categories: 交易
 
 交易的乐趣在研究，交易的修炼在执行。持仓，是执行里最难的那一环，也是最值得反复打磨的那一环。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 成熟交易者的标志：知道自己要错过什么
-
-- 连续止损：压垮交易者的最后一根稻草
-
-- 胜率和盈亏比的平衡艺术
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img learning-trading-books-reality-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/learning-trading-books-reality/
 
 - 引子
@@ -244,17 +243,4 @@ categories: 交易
 
 书读得再多，也只是在图书馆里练习游泳。真正的游泳，必须跳进水里。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 如何学习投资：高效阅读方法让你少走5年弯路
-
-- 复盘测试的真正作用：90%交易者都搞错了
-
-- 交易道理都明白就是做不到怎么办
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

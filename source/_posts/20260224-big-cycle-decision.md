@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img big-cycle-decision-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/big-cycle-decision/
 
 - 一、12次决定的数学真相
@@ -198,9 +197,6 @@ categories: 交易
 
 不需要做很多。但每一次，都要做对。
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-
 
 {% asset_img big-cycle-decision-fig05.webp %}

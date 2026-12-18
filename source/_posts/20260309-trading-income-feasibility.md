@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-income-feasibility-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-income-feasibility/
 
 - 引子
@@ -234,17 +233,4 @@ categories: 交易
 
 先验证，再过渡，这七个字，可能是我在这篇文章里给你最实用的一句话。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 该不该辞职做全职交易者
-
-- 交易者如何走出低谷
-
-- 小资金越应该做长线
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

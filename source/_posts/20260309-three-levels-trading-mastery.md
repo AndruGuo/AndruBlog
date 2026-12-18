@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img three-levels-trading-mastery-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/three-levels-trading-mastery/
 
 - 引子
@@ -250,9 +249,4 @@ K线是什么，趋势是什么，支撑阻力是什么，常见的图表形态�
 
 结尾金句：交易进阶不是学更多，是学会做减法，减到只剩下你真正验证过、真正执行得了的那一套。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

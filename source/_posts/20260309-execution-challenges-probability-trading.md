@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img execution-challenges-probability-trading-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/execution-challenges-probability-trading/
 
 - 引子：为什么有人进出场那么干脆？
@@ -442,8 +441,6 @@ categories: 交易
 
 {% asset_img article-210-fig11.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
 
 ## 相关图解
@@ -455,4 +452,3 @@ categories: 交易
 主要趋势反转的三种入场
 
 趋势线被突破、原极值测试失败、逆势突破成立，三步缺一不可。只走完前两步的大概率变成区间。同样一个头肩顶，出现在回调末期比出现在明确趋势中值得做得多，很多人识别的是图形，忽略的是图形所处的位置。
-

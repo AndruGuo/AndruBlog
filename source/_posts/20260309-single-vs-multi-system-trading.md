@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img single-vs-multi-system-trading-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/single-vs-multi-system-trading/
 
 - 引子
@@ -254,17 +253,4 @@ categories: 交易
 
 从数量上去找突破是容易的，也是无效的。从深度上去突破，才是真正难的、也是真正有价值的事。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易系统到底包括什么？一张完整的系统组件清单
-
-- 如何检验自己的交易系统：4条判断标准
-
-- 建立交易系统需要注意什么：5个容易踩的坑
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

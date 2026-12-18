@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img efficient-learning-investing-reading-guide-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/efficient-learning-investing-reading-guide/
 
 - 引子
@@ -300,17 +299,4 @@ categories: 交易
 
 学习这件事，和交易本身一样，方向对了，效率就对了；方向错了，再努力也是南辕北辙。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 技术分析方法太多怎么学？先看这个
-
-- 交易者的成长路径：技术成长的12字法则
-
-- 六步搭建你的第一套交易系统
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

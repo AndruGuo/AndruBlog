@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trader-future-five-realities-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trader-future-five-realities/
 
 - 引子
@@ -176,17 +175,4 @@ categories: 交易
 
 结尾金句：交易者是一种思维方式，不是一个职业头衔。把它建进你的大脑，而不是印在你的名片上。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 稳定亏钱的人为什么更容易成功
-
-- 该不该辞职做全职交易者
-
-- 交易者的成长路径：技术成长的12字法则
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

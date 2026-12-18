@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-specialization-over-breadth-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-specialization-over-breadth/
 
 - 引子
@@ -298,17 +297,4 @@ categories: 交易
 
 你不需要精通所有方法。你只需要把一种方法做到足够深，深到在最坏的时候，你仍然知道该做什么。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 越学越多越乱：交易新手的三大认知陷阱
-
-- 六步搭建你的第一套交易系统
-
-- 连续止损：压垮交易者的最后一根稻草
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

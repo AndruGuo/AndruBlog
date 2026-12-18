@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img profit-protection-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/profit-protection/
 
 假如你有100万，先涨100%变成200万，再跌50%，还剩100万。
@@ -146,11 +145,8 @@ EMA20缺口可能只是主力洗盘。 主力故意把价格砸穿EMA20，把散
 
 保护好你的利润，把浮盈变成实实在在的财富。
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 {% asset_img profit-protection-fig04.webp %}
 
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-
 
 {% asset_img profit-protection-fig03.webp %}

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img rational-irrational-cycle-trading-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/rational-irrational-cycle-trading/
 
 - 钟摆是什么
@@ -246,15 +245,4 @@ categories: 交易
 
 建立这个能力，比任何技术指标都更值得投入时间。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 情绪化交易的根源与解药：15年交易员的亲身经历
-
-- 连续止损：压垮交易者的最后一根稻草
-
-- 交易心态管理基础两个正确认知
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

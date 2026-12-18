@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-quotes-check-the-source-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-quotes-check-the-source/
 
 - 同一个名字下面，有五种来路
@@ -46,7 +45,7 @@ categories: 交易
 
 ## 同一个名字下面，有五种来路
 
-我们团队的免费课《交易思想与决策逻辑》第 15 章，开头一节就讲这件事：15.01 读大师之前：怎样分辨真语录和网上编的「名言」。它把挂在大师名下的话，按离本人有多远分成五层，越往下越要小心。拿利弗莫尔和巴菲特套一遍：
+它把挂在大师名下的话，按离本人有多远分成五层，越往下越要小心。拿利弗莫尔和巴菲特套一遍：
 
 {% asset_img trading-quotes-check-the-source-fig01.webp %}
 
@@ -141,4 +140,3 @@ categories: 交易
 能当提醒，不能当下单依据。去掉人名和引号，改写成你自己的进出场条款，规则卡上标待检验，攒够记录、看过连亏和回撤再上真钱。
 
 本文只讲方法与机制，不构成任何投资建议。
-

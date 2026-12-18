@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img price-action-dow-theory-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/price-action-dow-theory/
 
 - 引子
@@ -282,17 +281,4 @@ categories: 交易
 
 结尾金句：市场不在乎你知道什么，它只在乎你有没有看懂它在说什么。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 价格行为交易的核心重点梳理
-
-- 技术分析到底在分析什么？如何学好如何获利
-
-- 放弃预测之后我的账户开始赚钱了
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

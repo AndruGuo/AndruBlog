@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img redefine-trading-loss-not-failure-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/redefine-trading-loss-not-failure/
 
 - 引子
@@ -310,17 +309,4 @@ categories: 交易
 
 结尾金句：不能控制结果，但可以控制执行。先把执行做对，结果会在时间里自己出来。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易道理都明白就是做不到怎么办
-
-- 情绪化交易的根源与解药：15年交易员的亲身经历
-
-- 复盘方法论：职业交易员每天收盘后做的5件事
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

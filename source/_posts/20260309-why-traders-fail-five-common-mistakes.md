@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img why-traders-fail-five-common-mistakes-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/why-traders-fail-five-common-mistakes/
 
 - 引子
@@ -218,17 +217,4 @@ categories: 交易
 
 结尾金句：做不好交易的人，不缺努力，不缺信息，不缺机会。他们缺的是一套匹配这个市场真实规则的认知框架。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 六步搭建交易系统：从韭菜到系统化交易者
-
-- 放弃确定性：从找百分百机会到概率博弈的思维跃迁
-
-- 心理账户：为什么模拟盘赚钱真实盘亏钱
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

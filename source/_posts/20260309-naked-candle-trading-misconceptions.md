@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img naked-candle-trading-misconceptions-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/naked-candle-trading-misconceptions/
 
 - 偏差一：顺势逆势，你连”势”在哪个周期都没搞清楚
@@ -134,8 +133,6 @@ categories: 交易
 
 知其然，更要知其所以然。这才是学裸K最该花时间的地方。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
 - [趋势生命线：用一条横线决定持仓还是离场]
 
 - [假趋势线：你从一开始就画错了]
@@ -143,4 +140,3 @@ categories: 交易
 - [动能衰减Exhaustion Bar：如何识别趋势快要结束]
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

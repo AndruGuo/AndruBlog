@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img media-influence-investment-decisions-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/media-influence-investment-decisions/
 
 - 引子
@@ -284,17 +283,4 @@ categories: 交易
 
 结尾金句：媒体卖的是情绪，不是判断。你付出注意力，它用你的情绪换广告费，而这笔账，全由你的账户来结。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 羊群效应：你的交易决策真的是你自己做的吗
-
-- 情绪化交易的根源与解药：15年交易员的亲身经历
-
-- 关注了100个大佬为什么还是亏成狗
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img overcome-emotional-trading-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/overcome-emotional-trading/
 
 - 引子：系统没问题，问题出在人身上
@@ -298,7 +297,4 @@ L花了将近三年时间，走完了这个认知过程。
 
 这套东西，就是他花三年时间交的学费换来的。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

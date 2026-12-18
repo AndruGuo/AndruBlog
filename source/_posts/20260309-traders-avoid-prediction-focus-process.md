@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img traders-avoid-prediction-focus-process-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/traders-avoid-prediction-focus-process/
 
 - 引子
@@ -148,17 +147,4 @@ categories: 交易
 
 你能控制的不是行情走向，而是你在每一种走向下的行为。把精力放到你能控制的事情上，是从预测游戏走出来的唯一路径。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 预测思维vs策略思维：散户与专业交易者的根本区别
-
-- 放弃预测之后，我的账户开始赚钱了
-
-- 金融市场到底能不能被预测：一个不让你失望的真实答案
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

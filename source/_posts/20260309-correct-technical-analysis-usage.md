@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img correct-technical-analysis-usage-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/correct-technical-analysis-usage/
 
 - 引子
@@ -230,17 +229,4 @@ Lester在他的视频里展示了几笔真实交易：美股市场上接近5倍�
 
 交易里最贵的不是亏掉的钱，而是用错了方法之后，给错误的方法建立起来的信念，那才是让人走弯路最久的东西。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 均线不是用来预测的：6条EMA的正确打开方式
-
-- MACD金叉是陷阱：90%散户不知道的真相
-
-- 分析思维vs交易思维：为什么你分析对了还亏钱
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

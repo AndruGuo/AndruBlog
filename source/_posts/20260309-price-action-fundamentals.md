@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img price-action-fundamentals-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/price-action-fundamentals/
 
 - 第一层：K线是表达价格的工具，不是唯一工具
@@ -220,7 +219,4 @@ K线是工具，读懂内部结构才算入门。四种关键K线（Pin Bar、�
 
 从今天起，对照这七层，看看自己卡在哪里。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

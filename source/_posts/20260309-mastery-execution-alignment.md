@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img mastery-execution-alignment-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/mastery-execution-alignment/
 
 - 引子：“我都懂，就是做不到”
@@ -350,7 +349,4 @@ categories: 交易
 
 这个问题的答案，不在任何一篇文章里，在你接下来一百次、五百次、一千次的有效重复里。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

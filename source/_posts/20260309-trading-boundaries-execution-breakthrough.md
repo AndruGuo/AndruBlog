@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-boundaries-execution-breakthrough-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-boundaries-execution-breakthrough/
 
 - 引子：执行力问题的真正根源
@@ -382,7 +381,4 @@ ADX低于25：观望。不需要分析，不需要判断，不需要”再看看
 
 而”什么是对的时候”，这个问题，只有你的边界能回答。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

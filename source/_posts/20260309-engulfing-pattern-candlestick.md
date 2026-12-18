@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img engulfing-pattern-candlestick-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/engulfing-pattern-candlestick/
 
 - 一、先把基础搞清楚：吞没到底在说什么
@@ -180,8 +179,6 @@ categories: 交易
 
 从认识外形到理解逻辑，这一步跨过去，你对所有K线形态的理解都会升一个维度。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
 - [K线形态的真相：你看到的可能是陷阱]
 
 - [看涨吞没不是买入信号：三个条件缺一不可]
@@ -211,4 +208,3 @@ categories: 交易
 趋势K线与非趋势K线
 
 判据只看实体和影线的比例，但重叠程度是最被低估的那一条。趋势K线可以构成非趋势的区间，非趋势K线也能呈现趋势运动，所以不能只看单根形状，要看它们组合起来的结构。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img technical-analysis-fundamentals-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/technical-analysis-fundamentals/
 
 - 引子：一个问题让我重新想起14年前
@@ -268,17 +267,4 @@ categories: 交易
 
 学技术是为了理解市场，不是为了背口诀。理解了市场，才有可能在市场上稳定地活下去。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 分析思维vs交易思维：为什么你分析对了还亏钱
-
-- 六步搭建交易系统：从韭菜到系统化交易者
-
-- 放弃确定性：从找百分百机会到概率博弈的思维跃迁
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img two-entry-methods-dip-breakout-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/two-entry-methods-dip-breakout/
 
 - 引子
@@ -224,15 +223,4 @@ categories: 交易
 
 搞清楚自己在做什么，比搞清楚市场在做什么更重要。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 开仓前，先想清楚这三件事
-
-- 止损该怎么设？不是越紧越好
-
-- 为什么你的交易系统回测有效，实盘却一直亏？
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

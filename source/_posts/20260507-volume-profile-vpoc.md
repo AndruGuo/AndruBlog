@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img volume-profile-vpoc-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/volume-profile-vpoc/
 
 - Volume Profile 四大核心要素解剖
@@ -70,8 +69,6 @@ Volume Profile 与 TPO 怎么配合？ 美股指数期货（ES/NQ）、黄金期
 
 - 用 LVN 卡死止损位：把止损藏在邻近 LVN 低量凹陷之外，留出正常毛刺空间；一旦价格放量击穿 HVN 冲入 LVN，立刻认错离场。
 
-关于成交量统计口径的基础概念，也可以在1469学交易的术语词典里随时复查。
-
 ## 常见问题
 
 ### TradingView 免费版不能用「可视范围 VRVP」，怎么免费画 Volume Profile？
@@ -109,4 +106,3 @@ TradingView 免费版可以直接在左侧画图工具栏（预测与测量工�
 换手的痕迹怎么读
 
 密集区、真空带、换手后突破，三种表现的用法完全不同。密集区当阻力，真空带当加速区。判断关键位强弱时，「换手充不充分」比「被测试过几次」更本质。
-

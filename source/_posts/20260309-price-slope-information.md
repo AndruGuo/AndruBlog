@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img price-slope-information-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/price-slope-information/
 
 - 一、斜率是什么，为什么值得专门研究
@@ -190,8 +189,6 @@ categories: 交易
 
 交易进阶的过程，很大程度上是把模糊的感知转化成清晰的判断框架的过程。斜率，就是这样一个工具。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
 - [占位：动能衰退相关文章]
 
 - [占位：市场环境识别相关文章]
@@ -199,4 +196,3 @@ categories: 交易
 - [占位：趋势判断相关文章]
 
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

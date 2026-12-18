@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img broker-order-execution-market-maker-vs-ecn-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/broker-order-execution-market-maker-vs-ecn/
 
 - 引子
@@ -200,17 +199,4 @@ ECN/STP 是你的通道，靠佣金和薄溢价盈利，没有对手方利益冲
 
 这是开户前必须想清楚的事，比你选哪个指标、用哪套系统都重要。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 如何选择靠谱的外汇交易平台：监管那些事你必须搞清楚
-
-- 做市商如何猎杀你的止损：市场微观结构入门
-
-- 你算过自己的交易成本吗
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

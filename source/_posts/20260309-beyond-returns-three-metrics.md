@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img beyond-returns-three-metrics-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/beyond-returns-three-metrics/
 
 - 引子
@@ -302,9 +301,4 @@ categories: 交易
 
 结尾金句：账户净值会骗你，最大回撤不会。收益率会让你飘，依从率会让你清醒。真正的交易者，看的是过程，不是结果。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

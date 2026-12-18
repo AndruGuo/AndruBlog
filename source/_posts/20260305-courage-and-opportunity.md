@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img courage-and-opportunity-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/courage-and-opportunity/
 
 - 知识不能改变命运，认知+胆量才能
@@ -262,7 +261,4 @@ Tony第一次玩德州扑克后写了一段感悟：
 
 下一篇预告：且慢，长期主义者的交易哲学 — 慢就是快，指数基金思维和3-8年周期投资的底层逻辑。这也是本系列的最后一篇。
 
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容基于Tony微博语录、TraderFlank微博、杨斌期货讲义整理资料的解读，仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img herd-mentality-market-losses-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/herd-mentality-market-losses/
 
 - 引子
@@ -232,17 +231,4 @@ categories: 交易
 
 结尾金句：从众是人类最便宜的决策方式，也是交易市场里最贵的习惯。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 媒体操控市场情绪：为什么你的投资决策总被新闻左右
-
-- 情绪化交易的根源与解药：15年交易员的亲身经历
-
-- 关注了100个大佬为什么还是亏成狗
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

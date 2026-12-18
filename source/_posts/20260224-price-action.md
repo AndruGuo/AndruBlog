@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img price-action-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/price-action/
 
 查理芒格说过，想成功不难，秘诀就一点，别做蠢事。
@@ -132,7 +131,4 @@ categories: 交易
 
 一步一步来，不要跳。
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img multi-timeframe-conflict-3-steps-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/multi-timeframe-conflict-3-steps/
 
 - 一、交易比的不是技术，而是维度
@@ -214,9 +213,6 @@ categories: 交易
 
 - 步骤6：三灯全绿才下单。不全绿就等。哪怕等一个月
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-
 
 {% asset_img multi-timeframe-conflict-3-steps-fig01.webp %}

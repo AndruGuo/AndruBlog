@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img false-breakout-how-to-judge-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/false-breakout-how-to-judge/
 
 - 假突破是什么意思：收盘越线，2 根K线内又收回去
@@ -58,7 +57,7 @@ categories: 交易
 
 站内旧文什么算假突破：突破后多久回来才算把窗口定在 3 根以内。本系列统一用 2 根。同一批数据，按 3 根算，假突破的比例从 43.6% 升到 50.9%，多出来的那部分，在本系列里算有效突破之后又回落。
 
-假突破的英文是 false breakout，也叫 failed breakout、fakeout。向上的假突破常被叫作 bull trap，向下的假跌破叫 bear trap。斯波朗迪在《专业投机原理》里把「破了前高又收回」叫 2B，ICT 一派叫 liquidity sweep，威科夫叫 upthrust 和 spring，说的都是同一个动作。1469学交易的术语词典也把突破和假突破放在同一个词条下。
+假突破的英文是 false breakout，也叫 failed breakout、fakeout。向上的假突破常被叫作 bull trap，向下的假跌破叫 bear trap。斯波朗迪在《专业投机原理》里把「破了前高又收回」叫 2B，ICT 一派叫 liquidity sweep，威科夫叫 upthrust 和 spring，说的都是同一个动作。
 
 ## 比特币 2023 年：同样放量 2.6 倍，一次被收回，一次站住
 
@@ -157,4 +156,3 @@ false breakout，也叫 failed breakout 或 fakeout。向上的叫 bull trap，�
 系列目录：裸K交易系统 上一篇：支撑阻力互换：被突破的位置回踩时，挡住的比例和随手画的线差不多 下一篇：突破回踩要不要等：等到了进得更便宜，等不到的恰好是最好的那批
 
 本文只讲方法与机制，不构成任何投资建议。
-

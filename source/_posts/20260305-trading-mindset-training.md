@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-mindset-training-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-mindset-training/
 
 - 为什么知道方法还是做不到
@@ -286,9 +285,4 @@ Tony说：我跟你们传授的，只是我在走的路。这条路不一定是�
 
 - 下一篇：普通人的财富密码，Tony的人生哲学与交易启示 — 阶级跃迁 + 财富路径 + 经济周期
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容基于Tony交易教学群整理资料的解读，仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

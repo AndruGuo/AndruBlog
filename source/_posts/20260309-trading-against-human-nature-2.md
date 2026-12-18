@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-against-human-nature-2-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-against-human-nature-2/
 
 - 引子：市场天然设计成让大多数人输
@@ -312,7 +311,4 @@ categories: 交易
 
 {% asset_img article-034-fig11.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

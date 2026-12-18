@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-system-components-checklist-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-system-components-checklist/
 
 - 引子
@@ -378,17 +377,4 @@ categories: 交易
 
 你的账户能走多远，不是由你最好的那几笔交易决定的，而是由你系统里最薄弱的那个组件决定的。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 从零搭建你的第一套交易系统
-
-- 仓位管理：为什么你总是赚小亏大
-
-- 止损的底层逻辑：不是亏少一点而是活久一点
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

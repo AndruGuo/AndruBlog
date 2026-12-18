@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img market-acceleration-chip-analysis-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/market-acceleration-chip-analysis/
 
 - 引子：那一刻你觉得不追就亏大了
@@ -214,7 +213,4 @@ categories: 交易
 
 这不是什么高深的技法，但执行起来需要对市场运作逻辑的深度理解。希望今天这篇文章，能帮你建立起这个底层认知。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

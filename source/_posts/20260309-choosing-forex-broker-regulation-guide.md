@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img choosing-forex-broker-regulation-guide-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/choosing-forex-broker-regulation-guide/
 
 - 引子
@@ -244,17 +243,4 @@ ASIC 的验证地址：connectonline.asic.gov.au CySEC：www.cysec.gov.cy/en-GB/
 
 技术可以慢慢学，钱没了就是没了。把选平台这件事当成交易前最重要的风险管理动作，它本来就是。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易平台的秘密：为什么有些平台总让你亏钱
-
-- 做市商如何猎杀你的止损：市场微观结构入门
-
-- 不设置止损就等于在等待爆仓
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

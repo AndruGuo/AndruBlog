@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img key-candlesticks-volatility-standards-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/key-candlesticks-volatility-standards/
 
 - 引子：你的问题不是找不到K线，是找到了太多
@@ -224,8 +223,6 @@ Outside Bar和Pin Bar是两种常见的关键K线形态，前者代表高波动�
 
 交易从来不是看的越多越好，而是看的越准越好。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
 
 ## 相关图解
@@ -249,4 +246,3 @@ Outside Bar和Pin Bar是两种常见的关键K线形态，前者代表高波动�
 三种止损与一个时间维度
 
 结构止损逻辑最清楚，均线止损适合沿均线的行情，ATR 止损适合没有结构参考的时候。另外还有一个被忽略的维度：时间。拿了很久没动，也该走。
-

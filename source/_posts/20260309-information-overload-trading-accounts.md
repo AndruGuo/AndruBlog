@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img information-overload-trading-accounts-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/information-overload-trading-accounts/
 
 - 引子：学得越多，亏得越多
@@ -218,17 +217,4 @@ categories: 交易
 
 {% asset_img article-238-fig01.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易世界只奖励专才：越学越多越乱怎么办
-
-- 读了很多书还是没做好交易，问题出在哪里
-
-- 关注了100个大佬为什么还是亏成狗
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

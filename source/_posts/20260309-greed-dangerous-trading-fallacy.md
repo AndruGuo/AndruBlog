@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img greed-dangerous-trading-fallacy-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/greed-dangerous-trading-fallacy/
 
 - 引子：不是亏了，是没赚够
@@ -264,7 +263,4 @@ Lester 在他的”反人性的交易禁忌”系列里，专门把这个问题�
 
 {% asset_img article-150-fig11.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

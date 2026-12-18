@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img chart-patterns-human-psychology-collective-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/chart-patterns-human-psychology-collective/
 
 - 一、形态是情绪的痕迹，不是神秘的符号
@@ -170,14 +169,6 @@ categories: 交易
 
 交易者应该把最多的精力花在构建和测试自己的交易体系上，而不是不停地在各种理论之间跳来跳去。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-- [往期文章占位1]
-
-- [往期文章占位2]
-
-- [往期文章占位3]
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
 
 ## 相关图解
@@ -201,4 +192,3 @@ categories: 交易
 三种反转K线
 
 单K、双K、三K 只是同一件事在不同周期上的呈现。小周期的双K反转，合并起来就是大周期的单K反转。所以不用背三套判据，理解「先顺势冲、再被完全推回来」这一件事就够。
-

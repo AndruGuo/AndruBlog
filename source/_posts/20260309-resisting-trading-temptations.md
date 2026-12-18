@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img resisting-trading-temptations-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/resisting-trading-temptations/
 
 - 引子：不是你不想守纪律，是因为诱惑太会伪装
@@ -356,7 +355,4 @@ categories: 交易
 
 你的系统给了你一个赢的概率。诱惑防御系统的作用，是让那个概率真正发挥出来，而不是在每次诱惑出现的时候被一笔笔耗尽。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

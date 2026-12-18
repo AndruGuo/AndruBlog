@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img building-trust-trading-system-confidence-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/building-trust-trading-system-confidence/
 
 - 引子
@@ -268,15 +267,4 @@ categories: 交易
 
 执行力的本质是信任。信任的本质是数据。没有数据支撑的系统，只能带来焦虑，而不是从容。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易执行力：为什么道理都懂就是做不到
-
-- 交易系统的底层逻辑：为什么有系统才能持续盈利
-
-- 学了三年交易还是一亏就慌
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

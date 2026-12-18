@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img financial-freedom-reality-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/financial-freedom-reality/
 
 - 一、财务自由的精确定义：一个数学条件
@@ -246,9 +245,6 @@ A账户里的钱更多，但每个月还是在消耗本金。B的资产规模更
 
 我们专注于交易教育和个人财务认知，每周持续更新。
 
-如果这篇文章对你有帮助，欢迎转发给有需要的朋友。点击右下角”在看”，让更多人看到这篇文章。
-
 ## 风险提示
 
 本文内容仅供参考和学习，不构成任何投资建议。金融市场存在风险，投资需谨慎，请根据自身情况独立做出决策。
-

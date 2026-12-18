@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-system-pitfalls-guide-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-system-pitfalls-guide/
 
 - 引子
@@ -224,15 +223,4 @@ categories: 交易
 
 一个被严格执行的普通系统，长期来看会胜过一个被随意执行的完美系统。系统的价值，不在于它有多好，而在于你能坚持执行多久。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 六步搭建你的第一套交易系统
-
-- 交易系统失效的三个根本原因
-
-- 蒙特卡洛模拟：比交易技术重要10000倍的系统验证
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

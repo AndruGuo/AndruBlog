@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img price-action-market-structure-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/price-action-market-structure/
 
 - 引子
@@ -234,15 +233,4 @@ categories: 交易
 
 把形态当概率工具来用，把大资金当市场机制来理解，你在这个市场的思维框架才算搭对了起点。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 图表形态是人性的集合
-
-- 注意反转形态的陷阱：反转形态不等于反转
-
-- 双底双顶：一眼看穿趋势反转的经典形态
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

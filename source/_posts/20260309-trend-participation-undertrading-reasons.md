@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trend-participation-undertrading-reasons-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trend-participation-undertrading-reasons/
 
 - 引子
@@ -258,17 +257,4 @@ categories: 交易
 
 看对了方向但没赚到钱，说明你的分析能力超过了你的参与能力。修炼参与能力，才能让分析的价值真正体现在账户里。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 追高总被套？你分不清正常回调和真的要跌
-
-- 仓位管理：为什么你总是赚小亏大
-
-- 趋势不反转就不清仓：高手持仓的唯一法则
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

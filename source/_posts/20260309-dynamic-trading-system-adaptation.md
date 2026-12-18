@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img dynamic-trading-system-adaptation-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/dynamic-trading-system-adaptation/
 
 - 引子
@@ -340,17 +339,4 @@ categories: 交易
 
 市场什么时候最难做？不是行情复杂的时候，是你不知道自己在按什么规则做决定的时候。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 连续止损：压垮交易者的最后一根稻草
-
-- 这3种行情我绝对不做
-
-- 小周期看多大周期看空怎么办
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

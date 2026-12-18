@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img profit-from-fear-market-panic-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/profit-from-fear-market-panic/
 
 - 引子：事后看都是千年一遇的买点
@@ -296,7 +295,4 @@ VIX超过40，往后一年多半是赚的，但不保证当下就是底，2001�
 
 {% asset_img article-134-fig11.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

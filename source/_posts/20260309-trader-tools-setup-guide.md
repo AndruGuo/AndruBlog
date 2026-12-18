@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trader-tools-setup-guide-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trader-tools-setup-guide/
 
 - 引子
@@ -236,17 +235,4 @@ TradingView免费版（看图）、MT5（下单，向你的经纪商申请）、
 
 你用什么工具不重要，你怎么用才重要。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- TradingView使用技巧全解析：我用了15年的看盘软件
-
-- 为什么你总是乱做单控制不住自己
-
-- 交易日志：90%交易者没认真做过的事
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

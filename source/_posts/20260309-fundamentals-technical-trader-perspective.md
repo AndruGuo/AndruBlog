@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img fundamentals-technical-trader-perspective-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/fundamentals-technical-trader-perspective/
 
 - 引子
@@ -238,17 +237,4 @@ categories: 交易
 
 知道它能做什么，知道它不能做什么，然后把它放在正确的位置上，这就是宏观分析对技术交易者的正确价值。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 技术面vs基本面：90%的人搞错了用法
-
-- 分析思维vs交易思维：为什么你分析对了还亏钱
-
-- 宏观基本面分析的致命缺陷：它无法被证伪
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

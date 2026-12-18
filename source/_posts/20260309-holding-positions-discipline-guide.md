@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img holding-positions-discipline-guide-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/holding-positions-discipline-guide/
 
 - 引子
@@ -304,17 +303,4 @@ categories: 交易
 
 让利润奔跑不是一句口号，它是一套需要事前设计、事中执行、事后复盘的完整系统。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 为什么赚了拿不住亏了死扛
-
-- 拒绝利润回吐：三大方法把浮盈变成真金白银
-
-- 推保护策略：让浮盈变成真金白银的动态止损术
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

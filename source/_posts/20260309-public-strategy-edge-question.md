@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img public-strategy-edge-question-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/public-strategy-edge-question/
 
 - 引子：一个让人信以为真的逻辑
@@ -324,17 +323,4 @@ categories: 交易
 
 规则可以复制，能力不能。就算摊开底牌给对手看，对手也带不走水面下的那座冰山。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易系统失效的三个真正原因
-
-- 为什么你止损做对了，止盈却总做错
-
-- 稳定亏钱的人为什么更容易成功
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

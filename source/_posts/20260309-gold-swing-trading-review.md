@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img gold-swing-trading-review-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/gold-swing-trading-review/
 
 - 引子
@@ -322,17 +321,4 @@ categories: 交易
 
 做好每一笔该做的事，结果会自然来。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 波段交易实战：如何用中线波段吃到完整行情
-
-- 怎么持仓和获利平仓？3笔真实案例拆解
-
-- 趋势不反转就不清仓：高手持仓的唯一法则
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

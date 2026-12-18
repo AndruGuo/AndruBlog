@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img capital-leverage-trading-game-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/capital-leverage-trading-game/
 
 - 引子
@@ -246,17 +245,4 @@ categories: 交易
 
 筹码在，机会就在。筹码没了，什么都没了。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 仓位管理：为什么你总是赚小亏大
-
-- 小资金如何做大：1万本金的生存策略
-
-- 凯利公式：被神话的资金管理核武器
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

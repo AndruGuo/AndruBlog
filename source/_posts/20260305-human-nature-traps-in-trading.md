@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img human-nature-traps-in-trading-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/human-nature-traps-in-trading/
 
 - 一个残酷的真相：你可能在吃”减肥药”
@@ -262,9 +261,4 @@ Tony也说过类似的话：盈利的单子不一定都是好单子。在涨停�
 
 下一篇预告：交易的兵法，孙子兵学与资金管理的战略本质 — 用兵法框架重新理解交易，以及一个用掷硬币赚钱的真实故事。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容基于Tony交易教学群、杨斌期货讲义及TraderFlank微博整理资料的解读，仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

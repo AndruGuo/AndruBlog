@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trend-hold-rule-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trend-hold-rule/
 
 2015年有人花1万美元买入ETH，一路拿到现在，赚了2亿美元。
@@ -174,7 +173,4 @@ categories: 交易
 
 交易中最奢侈的能力不是选股、不是择时，是”拿得住”。而”拿得住”的前提，从来不是心态好，是系统好。
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-

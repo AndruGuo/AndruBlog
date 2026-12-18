@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img reading-vs-trading-execution-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/reading-vs-trading-execution/
 
 - 引子
@@ -196,17 +195,4 @@ categories: 交易
 
 你的账户里没有你读过的书，只有你实际执行过的规则。这是衡量一切学习成果的唯一标准。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易执行力：为什么道理都懂就是做不到
-
-- 交易道理都明白就是做不到怎么办
-
-- 交易顶尖思维：真正理解知行合一
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

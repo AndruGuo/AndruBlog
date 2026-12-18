@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img stable-profit-without-prediction-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/stable-profit-without-prediction/
 
 - 赌场从不预测骰子朝哪面，但它永远赢
@@ -180,17 +179,4 @@ categories: 交易
 
 这一个转变，可能价值你未来三年的交易学费。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 为什么你总是亏钱：主观交易的致命陷阱
-
-- 三步打破赚小亏大的循环
-
-- 你的交易系统为什么总是失效
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img probability-system-testing-backtest-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/probability-system-testing-backtest/
 
 - 引子：你的”70%胜率”是怎么来的
@@ -282,15 +281,4 @@ categories: 交易
 
 100笔之后，你会对自己的系统有一个全新的认识。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 理解概率优势：交易系统的核心竞争力是什么
-
-- 蒙特卡洛模拟：比交易技术重要10000倍的系统验证
-
-- 交易系统能获利么？如何判断你的系统是否真的有效
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-system-build-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-system-build/
 
 - 一、系统比直觉更可靠
@@ -332,9 +331,4 @@ categories: 交易
 
 - 每笔交易结束后做三维复盘（技术+仓位+心态）
 
-觉得有用？点个「在看」+「收藏」，下次找得到。
-
-评论区聊聊：你有自己的交易系统吗？还是每次交易都在”凭感觉”？
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。文中提到的六步交易系统框架仅为教学示例，实际交易需根据个人情况和市场环境做出判断。
-

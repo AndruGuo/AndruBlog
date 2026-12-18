@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img professional-trader-premarket-checklist-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/professional-trader-premarket-checklist/
 
 - 引子
@@ -284,15 +283,4 @@ categories: 交易
 
 就从这一步开始。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 复盘方法论：职业交易员每天收盘后做的5件事
-
-- 五步制定完美交易计划
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

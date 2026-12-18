@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img volume-price-relationship-basics-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/volume-price-relationship-basics/
 
 - 引子
@@ -228,13 +227,4 @@ categories: 交易
 
 下一篇，我们会讲波幅和成交量的组合关系，同样是成交量，和不同的价格波动幅度组合，含义完全不同。那是另一套理解市场的工具，同样实用。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。 往期精选：
-
-- 新手看价老手看量：成交量六大形态实战手册
-
-- 市场顶底规律：量、波幅与斜率的秘密
-
-- 趋势不反转就不清仓：高手持仓的唯一法则
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

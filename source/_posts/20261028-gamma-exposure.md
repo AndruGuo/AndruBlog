@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img gamma-exposure-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/gamma-exposure/
 
 - 先弄懂 Gamma：Delta 变得有多快
@@ -42,7 +41,7 @@ Gamma Exposure（GEX）是用期权未平仓量和 Gamma，再假设做市商站
 
 ## 先弄懂 Gamma：Delta 变得有多快
 
-Delta 是标的动 1 美元，期权价格动多少。Gamma 是标的动 1 美元，Delta 自己变多少。1469学交易的术语词典里「Gamma」这一条也是这么定义的。
+Delta 是标的动 1 美元，期权价格动多少。Gamma 是标的动 1 美元，Delta 自己变多少。
 
 拿 SPY 2026-11-20 到期、行权价 770 的看涨期权举例。2026-10-27 收盘 SPY 是 769.66，这张合约的 Delta 是 0.531，Gamma 是 0.0138。SPY 涨 1%（7.70 美元），Delta 会涨到 0.634。也就是说，卖给你这张期权的做市商，原来买 53 股 SPY 就能对冲一张，现在得买到 63 股。价格一动，他就得跟着买卖，Gamma 越大，跟着动的量越大。
 
@@ -133,4 +132,3 @@ Gamma 是标的动 1 美元，Delta 自己变多少。SPY 770 看涨的 Gamma �
 标的动 1 美元，期权价格每股大约动多少。SPY 770 看涨的 Delta 是 0.531，SPY 涨 1 美元，这张合约每股大约涨 0.53 美元。
 
 本文只讲方法与机制，不构成任何投资建议。
-

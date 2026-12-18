@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img 15-years-trading-taboos-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/15-years-trading-taboos/
 
 - 引子：有些错误，代价是不可逆的
@@ -348,7 +347,4 @@ categories: 交易
 
 交易中最需要的不是更强的意志力，而是一个好的系统，它在你最脆弱的时刻，替你做出你平静时早就想好的决定。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

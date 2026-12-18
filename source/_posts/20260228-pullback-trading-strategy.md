@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img pullback-trading-strategy-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/pullback-trading-strategy/
 
 - 一、回调策略的核心逻辑
@@ -42,7 +41,7 @@ categories: 交易
 
 - 盈亏比更高（更低的入场价格对应更大的上涨空间）
 
-核心前提：必须是已经确认的趋势。在震荡行情里等回调，结果可能是价格继续下跌，没有反弹，回调变成下跌趋势。回调小也不代表风险小，我们自己的课程站 TradeLearn 有一节简单回调：先有推动，才谈顺势恢复，讲的是先认推动段，再算触发位置和目标空间。
+核心前提：必须是已经确认的趋势。在震荡行情里等回调，结果可能是价格继续下跌，没有反弹，回调变成下跌趋势。
 
 {% asset_img pullback-trading-strategy-fig1.webp %}
 
@@ -165,4 +164,3 @@ MACD底背离：价格在回调过程中有MACD底背离出现，说明下跌动
 多周期的三层分工
 
 大周期只看方向，中周期只看位置，小周期只看时机。顺序不能反，从小周期开始看，会先看到形态再倒过来找理由，很容易在逆势的位置进场。
-

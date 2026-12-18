@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img why-hard-trading-loses-core-mistakes-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/why-hard-trading-loses-core-mistakes/
 
 - 引子：努力方向错了，比不努力更危险
@@ -234,17 +233,4 @@ RSI超卖和KDJ超卖说的是同一件事，它们背后的计算逻辑高度�
 
 {% asset_img article-112-fig01.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易反人性，到底反在哪里
-
-- 亏损交易者的5个人性弱点
-
-- 关注了100个大佬为什么还是亏成狗
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

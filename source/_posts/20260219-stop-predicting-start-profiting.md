@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img stop-predicting-start-profiting-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/stop-predicting-start-profiting/
 
 - “预测大师”的结局
@@ -244,17 +243,4 @@ categories: 交易
 
 这个自问的习惯，一开始会让你少做很多交易。但一个月后你看账户，你会发现，做得少了，赚得多了。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 亏损的数学：为什么亏30%你就再也回不来
-
-- 为什么你止损做得对，止盈却总做错？
-
-- 交易中的恐惧和贪婪：你的情绪正在替你亏钱
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

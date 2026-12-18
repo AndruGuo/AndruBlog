@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trend-lifeline-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trend-lifeline/
 
 别凭感觉猜顶摸底，那是散户的死法。
@@ -144,7 +143,4 @@ categories: 交易
 
 画好这条线，严格执行。你会发现交易变简单了，不是因为市场变简单了，而是你不再和自己的恐惧作战了。
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img three-mistakes-technical-analysis-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/three-mistakes-technical-analysis/
 
 - 引子
@@ -268,17 +267,4 @@ categories: 交易
 
 用技术分析最难的地方，不是学更多，而是对它有正确的期待：它是概率工具，不是预言机。学会和不确定性共处，才是技术分析者真正的进阶。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 分析思维vs交易思维：为什么你分析对了还亏钱
-
-- 放弃预测之后我的账户开始赚钱了
-
-- 趋势交易还是震荡交易：决定盈亏的不是预测能力
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

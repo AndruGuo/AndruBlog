@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img false-breakout-identification-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/false-breakout-identification/
 
 - 引子：假突破为什么那么难规避
@@ -172,13 +171,4 @@ categories: 交易
 
 规避假突破不是要你什么都不做，是要你在真正有优势的位置才做。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-- [往期文章占位1]
-
-- [往期文章占位2]
-
-- [往期文章占位3]
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

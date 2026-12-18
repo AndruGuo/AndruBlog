@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img money-management-basics-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/money-management-basics/
 
 - 内功比招式重要一万倍
@@ -324,7 +323,4 @@ Tony说：看完这篇文章，你有没有发现以前做交易开单的问题�
 
 - 下一篇：交易心态修炼，功夫都在K线之外 — 不盯盘 + 耐心等待 + 独立思考
 
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容基于Tony交易教学群整理资料的解读，仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

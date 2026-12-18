@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img identifying-market-turning-points-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/identifying-market-turning-points/
 
 - 引子
@@ -254,17 +253,4 @@ categories: 交易
 
 市场告诉你的，比你想象的多。你只需要学会听，而不是急着说话。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 多空趋势转换识别：市场结构与多空分歧
-
-- 动能衰减：如何识别趋势快要结束
-
-- 假突破不是随机的：两个条件帮你提前识别
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

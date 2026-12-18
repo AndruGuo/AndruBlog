@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trader-psychology-root-cause-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trader-psychology-root-cause/
 
 - 引子：所有心态问题，都有同一张脸
@@ -396,7 +395,4 @@ categories: 交易
 
 {% asset_img article-038-fig11.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

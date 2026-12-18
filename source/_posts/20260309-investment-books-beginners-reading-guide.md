@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img investment-books-beginners-reading-guide-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/investment-books-beginners-reading-guide/
 
 - 引子
@@ -204,17 +203,4 @@ categories: 交易
 
 结尾金句：最贵的认知，永远是你在市场里用真金白银买来的那种。但如果你先读透这3本书，能少亏一大笔”学费”，代价换得非常值。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 六步搭建你的第一套交易系统
-
-- 交易反人性，到底反在哪里
-
-- 从韭菜到稳定盈利的六个真相
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

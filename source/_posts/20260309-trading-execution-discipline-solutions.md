@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trading-execution-discipline-solutions-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trading-execution-discipline-solutions/
 
 - 引子：那个按不下去的开仓按钮
@@ -290,7 +289,4 @@ categories: 交易
 
 正确的路是：把系统设计好，让执行变成一件容易的事，而不是靠意志力去克服一件困难的事。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

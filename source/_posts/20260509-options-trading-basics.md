@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img options-trading-basics-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/options-trading-basics/
 
 - 一、什么是期权
@@ -141,8 +140,6 @@ categories: 交易
 - 股票跌到 80 → 买方行权，赚 (90-80-3)=7
 
 - 股票涨到 120 → 买方放弃，亏 3
-
-上面两个例子都站在买方一边，同一张合约还有卖方，买看涨、买看跌、卖看涨、卖看跌四个位置的最大盈亏各不相同，我们团队的课程站 TradeLearn 在四个基本位置里放在一起讲了。
 
 ### 概念 3：行权价（Strike Price）
 
@@ -519,4 +516,3 @@ categories: 交易
 - 期权交易入门（本篇）
 
 把这 2 篇连起来，你拥有了完整的”衍生品交易知识库”。
-

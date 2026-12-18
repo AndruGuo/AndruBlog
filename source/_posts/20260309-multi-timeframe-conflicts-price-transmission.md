@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img multi-timeframe-conflicts-price-transmission-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/multi-timeframe-conflicts-price-transmission/
 
 - 引子：你的矛盾，不是技术问题
@@ -376,17 +375,4 @@ categories: 交易
 
 多周期分析不是让你同时听所有周期的，而是让你明确谁说了算，其他周期服从那个周期。没有层级的多周期分析，只是在制造更多困惑。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 小周期看多大周期看空怎么办
-
-- 大周期定方向小周期找信号：三步搞定多周期交易
-
-- 多周期冲突到底听谁的：三步决策系统
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

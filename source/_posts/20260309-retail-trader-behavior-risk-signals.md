@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img retail-trader-behavior-risk-signals-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/retail-trader-behavior-risk-signals/
 
 - 引子
@@ -266,17 +265,4 @@ FOMO驱动的入场，有几个特征：
 
 你的账户就是你决策质量的镜子。每一笔亏损，都是你在某个地方偷懒的账单。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 摆脱投资陷阱：如何规避韭菜被收割的命运
-
-- 情绪化交易的根源与解药：15年交易员的亲身经历
-
-- 为什么你总是亏钱：主观交易的致命陷阱
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

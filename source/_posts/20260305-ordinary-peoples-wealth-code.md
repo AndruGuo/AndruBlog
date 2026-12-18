@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img ordinary-peoples-wealth-code-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/ordinary-peoples-wealth-code/
 
 - 为什么我要拆解这本书
@@ -254,15 +253,4 @@ Tony用了他整个教学群的内容，反反复复地讲这些道理。他知�
 
 - 普通人的财富密码：Tony的人生哲学与交易启示 — 本篇
 
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易员的觉醒之路：从韭菜到职业选手的5个阶段
-
-- 概率思维：90%的交易者不知道的底层逻辑
-
-- 资金管理：交易不传之秘在于仓
-
 免责声明：本文内容基于Tony交易教学群整理资料的解读，仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

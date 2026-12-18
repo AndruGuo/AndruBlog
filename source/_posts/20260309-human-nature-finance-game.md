@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img human-nature-finance-game-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/human-nature-finance-game/
 
 - 引子：感恩节之前，火鸡相信世界是善意的
@@ -284,7 +283,4 @@ categories: 交易
 
 不要等到感恩节才想起来，自己一直是那只火鸡。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

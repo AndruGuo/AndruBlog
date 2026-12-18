@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img small-capital-trading-strategy-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/small-capital-trading-strategy/
 
 - 引子：等有钱了再认真，这是最贵的借口
@@ -368,17 +367,4 @@ Lester说过一个很直接的观点：小资金不是你的问题，用错方�
 
 这才是小资金以小博大的正确姿势。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 小资金如何做大，不靠胜率靠盈亏比
-
-- 小资金越应该做长线
-
-- 你的复利是怎么被打断的
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

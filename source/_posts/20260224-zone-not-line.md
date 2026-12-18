@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img zone-not-line-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/zone-not-line/
 
 看见一段多头趋势，画出关键位，等待信号做多。结果差几十个点，行情就上去了。
@@ -162,7 +161,4 @@ categories: 交易
 
 你的画线方式升级了吗？
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-

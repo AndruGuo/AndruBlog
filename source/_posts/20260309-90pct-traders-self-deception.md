@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img 90pct-traders-self-deception-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/90pct-traders-self-deception/
 
 - 引子：那个骗你的，是你自己
@@ -368,8 +367,6 @@ categories: 交易
 
 {% asset_img 90pct-traders-self-deception-fig09.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
 
 ## 相关图解
@@ -381,4 +378,3 @@ categories: 交易
 四类市场的特点对比
 
 交易时间、跳空、波动特征、流动性、适合周期，五个维度决定了方法要怎么调。选品种最重要的是流动性，在冷门品种上省下的机会往往被滑点和价差吃掉。
-

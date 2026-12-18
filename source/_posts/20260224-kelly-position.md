@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img kelly-position-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/kelly-position/
 
 - 一、翻仓的数学真相：复利，不是暴利
@@ -282,11 +281,4 @@ Kelly公式给你理论上限。实战中用半Kelly，既不保守到浪费复�
 
 - 每月回顾一次系统参数，重新计算Kelly值
 
-完整视频版：点击观看视频
-
-觉得有用？点个「在看」+「收藏」，下次找得到。
-
-评论区聊聊：你现在每笔交易投入多少仓位？是拍脑袋还是有公式？
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

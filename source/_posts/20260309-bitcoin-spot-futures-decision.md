@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img bitcoin-spot-futures-decision-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/bitcoin-spot-futures-decision/
 
 - 引子
@@ -204,17 +203,4 @@ categories: 交易
 
 能拿住一个资产的前提，不是对它有信仰，而是对自己持有的逻辑有清晰的理解。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 比特币多头交易复盘：我在这笔交易里学到了什么
-
-- 高杠杆等于高风险吗
-
-- 锁单：锁住利润还是锁住亏损
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

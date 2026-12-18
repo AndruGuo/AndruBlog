@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img three-market-conditions-to-avoid-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/three-market-conditions-to-avoid/
 
 - 一、重大数据发布前后：不可控风险的集中地带
@@ -380,15 +379,4 @@ categories: 交易
 
 学会不做哪些行情，和学会做哪些行情，同等重要，甚至更重要。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 支撑位和阻力位：为什么有些有效有些直接被跌破
-
-- 这3种行情我绝对不做
-
-- 交易道理都明白就是做不到怎么办
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

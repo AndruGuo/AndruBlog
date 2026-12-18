@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img trend-end-signal-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/trend-end-signal/
 
 1720年，78岁的牛顿还在当老韭菜。
@@ -202,7 +201,4 @@ MACD背离是判断趋势末期最经典的方法之一。
 
 学会识别趋势末期，告别卖飞和追高，这是你成为成熟交易者的第一课。
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-

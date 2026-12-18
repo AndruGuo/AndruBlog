@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img beginner-trap-profit-taking-strategy-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/beginner-trap-profit-taking-strategy/
 
 - 引子：一个真实的进场时机
@@ -298,17 +297,4 @@ meme coin是击鼓传花游戏。最终有人会接到最后一棒，没有人�
 
 交易者最难学的功课，不是在涨势中买入，而是在狂热中保持清醒，在利润还在的时候，有底气走人。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 止盈的艺术：固定止盈vs动态止盈
-
-- 交易反人性，到底反在哪里
-
-- 市场最狠的惩罚：错误地赚到钱
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

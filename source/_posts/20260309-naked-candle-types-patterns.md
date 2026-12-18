@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img naked-candle-types-patterns-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/naked-candle-types-patterns/
 
 - 引子：你真的懂”逐根解读”吗？
@@ -196,13 +195,4 @@ Bar By Bar分析不是要你解读每根K线，而是帮你在流动的价格中
 
 少就是多。精就是赢。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-- [往期文章占位1]
-
-- [往期文章占位2]
-
-- [往期文章占位3]
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

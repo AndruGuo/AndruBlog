@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img count-kline-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/count-kline/
 
 - 一、数K线的唯一目的
@@ -218,11 +217,4 @@ categories: 交易
 
 - 下次实盘交易前，写下入场理由：“这是高几？前低有没有破？”
 
-完整视频版：点击观看视频
-
-觉得有用？点个「在看」+「收藏」，下次找得到。
-
-评论区聊聊：你之前知道”高一高二”的概念吗？学会了吗？
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

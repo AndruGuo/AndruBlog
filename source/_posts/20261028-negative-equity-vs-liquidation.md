@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img negative-equity-vs-liquidation-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/negative-equity-vs-liquidation/
 
 - 期货怎么从爆仓走到穿仓
@@ -82,8 +81,6 @@ categories: 交易
 
 - 追保通知来了先减仓，再考虑补钱：补进去的钱也会一起被跳空吃掉。
 
-想看穿仓、强行平仓、追加保证金这几个词的标准写法，1469学交易的术语词典里各有一条。
-
 ## 常见问题
 
 ### 穿仓是什么意思？
@@ -107,4 +104,3 @@ categories: 交易
 价格会穿过你的破产价，但币安这类平台由保险基金补差额，保险基金不够再自动减仓，普通用户一般最多亏光保证金。用全仓模式时，这个「保证金」是整个合约账户的余额。
 
 本文只讲方法与机制，不构成任何投资建议。
-

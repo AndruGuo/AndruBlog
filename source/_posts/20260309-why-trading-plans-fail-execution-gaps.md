@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img why-trading-plans-fail-execution-gaps-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/why-trading-plans-fail-execution-gaps/
 
 - 引子
@@ -266,15 +265,4 @@ categories: 交易
 
 计划好不好是技术问题，执行不了是结构问题。结构问题有结构解法，不需要靠意志力硬撑。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 五步制定完美交易计划
-
-- 交易执行力：为什么道理都懂就是做不到
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img system-boundaries-trading-discipline-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/system-boundaries-trading-discipline/
 
 - 引子：你的交易系统正在被稀释
@@ -338,7 +337,4 @@ Lester 在视频里用了一个很好的表达，“自己构建的交易世界�
 
 {% asset_img article-154-fig11.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

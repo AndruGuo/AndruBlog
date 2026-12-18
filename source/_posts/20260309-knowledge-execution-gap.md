@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img knowledge-execution-gap-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/knowledge-execution-gap/
 
 - 引子：两年书没白读，还是一亏到底
@@ -318,7 +317,4 @@ categories: 交易
 
 有了方法，方向就对了。方向对了，走够了，就到了。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

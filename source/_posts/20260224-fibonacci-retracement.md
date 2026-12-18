@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img fibonacci-retracement-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/fibonacci-retracement/
 
 - 一、斐波那契到底是什么？先破一个迷信
@@ -238,11 +237,4 @@ categories: 交易
 
 - 本周只在三条件全部满足时入场，记录结果
 
-完整视频版：点击观看视频
-
-觉得有用？点个「在看」+「收藏」，下次找得到。
-
-评论区聊聊：你之前用斐波那契亏过钱吗？踩了哪个坑？
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

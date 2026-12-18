@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img reduce-manual-intervention-system-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/reduce-manual-intervention-system/
 
 - 引子：那个”感觉有点不对”的时刻
@@ -356,7 +355,4 @@ categories: 交易
 
 你已经有了答案，问题只是你愿不愿意相信它。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

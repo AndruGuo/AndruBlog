@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img unnecessary-trading-actions-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/unnecessary-trading-actions/
 
 - 引子：进步有时候意味着”做得更少”
@@ -270,7 +269,4 @@ categories: 交易
 
 这四条，比再学一套新系统更有价值。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

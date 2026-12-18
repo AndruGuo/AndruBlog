@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img managing-greed-three-proven-methods-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/managing-greed-three-proven-methods/
 
 - 引子：每个交易者都知道，但就是做不到
@@ -292,13 +291,4 @@ categories: 交易
 
 {% asset_img article-192-fig11.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 为什么你总是亏在最后一步：贪念的底层逻辑
-
-- 交易日志怎么记才有用：一套真正能改变行为的模板
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

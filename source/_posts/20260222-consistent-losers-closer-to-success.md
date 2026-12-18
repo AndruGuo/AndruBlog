@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img consistent-losers-closer-to-success-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/consistent-losers-closer-to-success/
 
 - 一、两种亏法，天壤之别
@@ -310,21 +309,8 @@ A型3年后清零，B型3年后还有40%的本金。
 
 交易世界最讽刺的真相：能把钱稳定亏掉的人，比能偶尔赚到钱的人，离成功更近。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
 你属于哪种亏损类型？心电图型还是平滑下降型？欢迎在评论区聊聊，也许你的经历能帮到其他人。
 
-往期精选：
-
-- 交易中的恐惧和贪婪：你的情绪正在替你亏钱
-
-- 从零搭建你的第一套交易系统
-
-- 为什么你的复利总是被打断
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-
 
 {% asset_img consistent-losers-closer-to-success-fig08.webp %}

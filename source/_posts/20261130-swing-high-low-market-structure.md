@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img swing-high-low-market-structure-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/swing-high-low-market-structure/
 
 - 高低点怎么标：左右各 2 根K线都比它低，等右边第 2 根收完
@@ -140,8 +139,6 @@ categories: 交易
 
 - 上升时在最近的低点画一条水平线，下降时画在最近的高点。收盘越过它，再等 2 根；没收回，顺势单减仓、收紧止损。
 
-1469学交易的训练手册有免费的一节，讲怎么只用当时能确认的高低点描述趋势。
-
 ## 常见问题
 
 ### 高低点怎么标？
@@ -175,4 +172,3 @@ categories: 交易
 市场结构：BOS 与 CHoCH
 
 BOS 是突破前高前低，说明趋势延续；CHoCH 是制造出最高点的那个前低被跌破，说明推动上涨的那批买盘已经不在了。订单流交易员真正盯的是后者。
-

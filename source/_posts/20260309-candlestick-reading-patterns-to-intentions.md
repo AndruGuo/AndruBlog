@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img candlestick-reading-patterns-to-intentions-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/candlestick-reading-patterns-to-intentions/
 
 - 你会认形态，但你真的在读K线吗？
@@ -274,18 +273,6 @@ K线分析不是独立的交易系统，它是市场分析链条里的一个工�
 
 {% asset_img article-206-fig08.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 占位：相关K线/技术分析文章1
-
-- 占位：相关K线/技术分析文章2
-
-- 占位：相关K线/技术分析文章3
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
 
 ## 相关图解
@@ -309,4 +296,3 @@ K线分析不是独立的交易系统，它是市场分析链条里的一个工�
 三种关键的K线组合
 
 吞没、孕线、星形态。组合比单根可靠，因为它包含了后续的动作而不只是一个截面。代价是位置更差，分批进场可以两头兼顾。
-

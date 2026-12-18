@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img why-professional-traders-avoid-scalping-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/why-professional-traders-avoid-scalping/
 
 - 短线的定义：持仓几分钟到几小时
@@ -194,15 +193,4 @@ categories: 交易
 
 换个战场，不是退缩，是理性。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易成本：80%交易者都亏在这里
-
-- 短中长线的选择和界定：80%交易者的认识误区
-
-- 信号噪音与执行力：为什么道理都懂就是做不到
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img pyramid-trend-scaling-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/pyramid-trend-scaling/
 
 利弗莫尔，投机之王。一生只做一件事：在大趋势里加仓。
@@ -180,7 +179,4 @@ categories: 交易
 
 用已赚到的钱博更大利润，这就是金字塔加仓法的精髓。
 
-如果这篇文章对你有启发，欢迎点赞、收藏、转发。
-
 免责声明：本文仅用于交易教育目的，不构成任何投资建议。交易有风险，入市需谨慎。
-

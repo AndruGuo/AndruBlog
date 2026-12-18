@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img calculate-position-size-personal-trading-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/calculate-position-size-personal-trading/
 
 - 引子：仓位照搬是散户亏钱的隐形原因
@@ -288,10 +287,6 @@ categories: 交易
 
 适合自己的仓位不是靠感觉找到的，是靠数据测出来的。做一次完整的计算，比你接下来三年的”感觉交易”都值钱。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
 
 ## 相关图解
@@ -303,4 +298,3 @@ categories: 交易
 仓位怎么算：等风险法
 
 止损金额是固定的，持仓金额是算出来的，大多数人把这两个搞混了。把钱从 1 份拆成 5 份，因连亏出局的概率从 65% 降到 11%，而拆分仓位不需要任何技术能力。决定风险的从来不是杠杆倍数。
-

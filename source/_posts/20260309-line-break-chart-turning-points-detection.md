@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img line-break-chart-turning-points-detection-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/line-break-chart-turning-points-detection/
 
 - 引子
@@ -272,17 +271,4 @@ Line Break Chart的核心价值是用规则替代感觉。
 
 趋势不反转就不平仓，这不是固执，这是系统化交易者的基本素养。Line Break Chart只是帮你把这个原则从想法变成可执行的规则。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 趋势不反转就不清仓：高手持仓的唯一法则
-
-- ATR平均真实波幅：每个图表交易者都应掌握的指标
-
-- 多周期冲突到底听谁的：三步决策系统
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

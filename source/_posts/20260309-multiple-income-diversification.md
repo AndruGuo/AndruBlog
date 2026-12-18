@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img multiple-income-diversification-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/multiple-income-diversification/
 
 - 引子
@@ -218,17 +217,4 @@ categories: 交易
 
 结尾金句：一个交易者最大的资产，不只是账户余额，还有你积累的对市场的理解，而这份理解，是可以变现两次的。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易之路的三种选法：你适合哪一种
-
-- 收益率陷阱：你看到的交易业绩90%都是精心包装的谎言
-
-- 交易者如何自我驱动成长：没有老师没有反馈机制怎么办
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

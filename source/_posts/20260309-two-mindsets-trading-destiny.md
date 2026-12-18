@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img two-mindsets-trading-destiny-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/two-mindsets-trading-destiny/
 
 - 引子：心态差，不是因为你意志力不够
@@ -368,11 +367,4 @@ categories: 交易
 
 认知不变，心态永远不会真正改变。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易中的恐惧和贪婪：你以为是情绪问题，其实是机制问题
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

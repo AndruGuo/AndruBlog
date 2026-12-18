@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img identify-market-direction-skill-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/identify-market-direction-skill/
 
 - 引子
@@ -288,17 +287,4 @@ categories: 交易
 
 方向对了，输钱只是概率问题；方向错了，赢钱才是概率问题。这就是为什么方向判断是交易里最值得花时间搞清楚的一件事。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 大周期定方向小周期找信号：三步搞定多周期交易
-
-- 多周期冲突到底听谁的：三步决策系统
-
-- 抛开级别谈趋势就是耍流氓
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

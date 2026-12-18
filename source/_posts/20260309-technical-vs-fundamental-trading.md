@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img technical-vs-fundamental-trading-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/technical-vs-fundamental-trading/
 
 - 引子
@@ -260,17 +259,4 @@ categories: 交易
 
 结尾金句：会分析的人很多，能执行的人很少，交易赚的钱，永远只到执行者手里。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 技术分析到底在分析什么？如何学好如何获利
-
-- 分析思维vs交易思维：为什么你分析对了还亏钱
-
-- 交易执行力：为什么道理都懂就是做不到
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

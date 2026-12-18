@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img china-reits-investing-guide-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/china-reits-investing-guide/
 
 - 一、国内公募REITs的特点：以基础设施为主
@@ -230,9 +229,6 @@ REITs在利率下行周期中表现通常较好（融资成本下降，同时债
 
 我们专注于交易教育和个人财务认知，每周持续更新。
 
-如果这篇文章对你有帮助，欢迎转发给有需要的朋友。点击右下角”在看”，让更多人看到这篇文章。
-
 ## 风险提示
 
 本文内容仅供参考和学习，不构成任何投资建议。公募REITs属于上市基金产品，存在市场价格波动风险、底层资产运营风险、流动性风险及政策风险。投资需谨慎，请根据自身风险承受能力独立做出决策。
-

@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img all-in-one-trade-risk-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/all-in-one-trade-risk/
 
 - 一、一波流的心理吸引力：比任何游戏都更真实
@@ -230,15 +229,4 @@ categories: 交易
 
 {% asset_img all-in-one-trade-risk-fig09.webp %}
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。 有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 凯利公式：资金管理的核心基石
-
-- 蒙特卡洛模拟：交易系统验证
-
-- 放弃确定性：从找百分百机会到概率博弈的思维跃迁
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

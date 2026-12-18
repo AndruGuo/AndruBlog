@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img five-losing-trader-psychology-flaws-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/five-losing-trader-psychology-flaws/
 
 - 引子
@@ -284,15 +283,4 @@ categories: 交易
 
 不是你的意志力不够强，是你的系统设计还没把人性弱点的影响计算进去。交易的终极修炼不是打败人性，是在规则里把它驯化。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 交易反人性：到底反在哪里
-
-- 止损的底层逻辑：不是亏少一点而是活久一点
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-

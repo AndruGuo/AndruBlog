@@ -7,7 +7,6 @@ categories: 交易
 
 {% asset_img position-lock-profit-vs-loss-cover.webp %}
 
-
 > 原文：https://www.xtradingtime.com/articles/position-lock-profit-vs-loss/
 
 - 引子
@@ -332,17 +331,4 @@ categories: 交易
 
 止损锁住的是你的亏损上限，锁单锁住的是你的决策能力。前者让你活下去，后者让你越陷越深。
 
-如果这篇文章对你有帮助，点个「在看」让更多交易者看到。
-
-有问题欢迎在评论区交流，我会逐条回复。
-
-往期精选：
-
-- 连续止损：压垮交易者的最后一根稻草
-
-- 胜率和盈亏比的平衡艺术
-
-- 亏损交易者的5个人性弱点
-
 免责声明：本文内容仅供学习交流，不构成任何投资建议。交易有风险，入市需谨慎。
-
